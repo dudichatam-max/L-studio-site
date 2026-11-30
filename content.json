@@ -211,15 +211,15 @@
               },
               {
                 "name": "תיבות מקצב",
-                "text": "עד 33 תיבות, אחת לכל מקצב. הקשה מדליקה תיבה לסיבוב אחד, או מכבה. לחיצה ארוכה קובעת את הסיבובים, מ 1 עד 88, או אינסוף כל עוד התופים נשארים על המקצב. בלי תיבה דולקת הערוץ הוא לופ חופשי. עם תיבה דולקת הוא עוקב אחרי drum Play: הטייק מתחיל כשהתופים נכנסים למקצב, מנגן את מספר הסיבובים, ועוצר כשהתופים עוברים הלאה או נעצרים. עצירה רגילה מנמיכה ודועכת. Keep playing משאיר את הטייק לנגן עד הסוף גם אחרי שהתופים זזים."
+                "text": "עד 88 תיבות, אחת לכל מקצב. הקשה מדליקה תיבה לסיבוב אחד, או מכבה. לחיצה ארוכה קובעת את הסיבובים, מ 1 עד 88, או אינסוף כל עוד התופים נשארים על המקצב. בלי תיבה דולקת הערוץ הוא לופ חופשי. עם תיבה דולקת הוא עוקב אחרי drum Play: הטייק מתחיל כשהתופים נכנסים למקצב, מנגן את מספר הסיבובים, ועוצר כשהתופים עוברים הלאה או נעצרים. עצירה רגילה מנמיכה ודועכת. Keep playing משאיר את הטייק לנגן עד הסוף גם אחרי שהתופים זזים."
               }
             ]
           },
           {
             "id": "drums",
             "title": "תופים",
-            "body": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 33 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן. כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות, בארבע קבוצות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. בכל סגנון אפשר לבחור סאמפלים של Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד, ולכן בבנק Genre יש 3,696 סאמפלים ייחודיים. עם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון וזמינות בלי אינטרנט.",
-            "lead": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 33 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן.",
+            "body": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן. כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות, בארבע קבוצות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. בכל סגנון אפשר לבחור סאמפלים של Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד, ולכן בבנק Genre יש 3,696 סאמפלים ייחודיים. עם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון וזמינות בלי אינטרנט.",
+            "lead": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן.",
             "stylesLead": "כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות. כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. הסגנונות מחולקים כך:",
             "styleGroups": [
               {
@@ -353,7 +353,7 @@
           {
             "question": "האפליקציה כבר בגוגל פליי?",
             "answer": [
-              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.17. יש בה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, והיא ממשיכה את גרסה 1.16, שהביאה ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, פריסטים מחודשים של Factory 64 עם בנק Custom, ועד 33 מקצבים בכל ערכת תופים. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.17. יש בה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, והיא ממשיכה את גרסה 1.16, שהביאה ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, פריסטים מחודשים של Factory 64 עם בנק Custom, ועד 88 מקצבים בכל ערכת תופים. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
               "קונים אותה דרך Google Play. האתר הזה לא מוכר את האפליקציה ואין בו כפתור הורדה."
             ]
           },
@@ -452,7 +452,7 @@
               "כן. לכמה פעולות אין כפתור משלהן, רק לחיצה ארוכה או החזקה.",
               "Presets (מסך Sound): לחיצה ארוכה שומרת מהר את הסאונד הנוכחי בפריסט שנטען.",
               "מקש גל במסך Sound: לחיצה ארוכה פותחת את לוח הגל, עם האוקטבה, הגוון (EQ) ודפים 1 עד 4.",
-              "מספר מקצב במסך Drum: לחיצה ארוכה פותחת את Pattern repeats, עם COPY וגם PASTE. בכל ערכה יש עד 33 מקצבים, והשורה נגללת.",
+              "מספר מקצב במסך Drum: לחיצה ארוכה פותחת את Pattern repeats, עם COPY וגם PASTE. בכל ערכה יש עד 88 מקצבים, והשורה נגללת.",
               "Drum Kits (מסך Drum): החזקה פותחת Random genre, ובו בוחרים את הז'אנר ש RANDOM משתמש בו.",
               "פריסט ב Sound FX, ב Drum FX, ב Looper FX או ב Mic FX: לחיצה ארוכה פותחת Amount, EQ, Transpose וגם Reverb לפריסט הזה.",
               "שורת סשן ב Load Console: לחיצה ארוכה משנה שם.",
@@ -518,7 +518,7 @@
             "answer": [
               "לופר: 32 ערוצים, כלומר 8 עמודים וגם 4 ערוצים בכל עמוד. הקלטה יכולה להימשך עד 30 דקות, וב 30:00 היא נעצרת לבד.",
               "מיקרופון: שישה ערוצים בשני עמודים. הקלטה יכולה להימשך עד 30 דקות בכל ערוץ. בסוף הזמן היא נעצרת לבד, והטייק נשמר.",
-              "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 33 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק LOADED של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
+              "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 88 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק LOADED של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
               "פריסטים: 64 של Factory ועוד 64 משבצות Custom. מיקסר אנלוגי: שלושה ערוצים (תופים, לופר, מיקרופון) וערוץ מאסטר, עם 8 פריסטים. מאסטרינג: 8 סגנונות ועד 12 סגנונות שמורים משלכם (My style)."
             ]
           },
@@ -1627,7 +1627,7 @@
                 ]
               },
               {
-                "text": "הקשה על מספר מקצב טוענת אותו, כולל הטמפו, הסווינג, הסאמפל בכל שורה, כפתורי הסאונד, העוצמות ושמאל וימין. בכל ערכה יש עד 33 מקצבים: השורה נגללת, הכפתור + מוסיף מקצב כהעתק של האחרון, ואפשר למחוק את המקצבים 9 עד 33. מעבר למקצב אחר שומר את המקצב שעזבתם בערכה הנוכחית.",
+                "text": "הקשה על מספר מקצב טוענת אותו, כולל הטמפו, הסווינג, הסאמפל בכל שורה, כפתורי הסאונד, העוצמות ושמאל וימין. בכל ערכה יש עד 88 מקצבים: השורה נגללת, הכפתור + מוסיף מקצב כהעתק של האחרון, ואפשר למחוק את המקצבים 9 עד 88. מעבר למקצב אחר שומר את המקצב שעזבתם בערכה הנוכחית.",
                 "img": "assets/guide/c/drum16-rhythms.jpg",
                 "size": [
                   720,
@@ -1856,7 +1856,7 @@
                       680,
                       128
                     ],
-                    "alt": "שורת המקצבים בעורך הלולאות: עד 33 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
+                    "alt": "שורת המקצבים בעורך הלולאות: עד 88 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
                   },
                   {
                     "text": "לחיצה ארוכה פותחת את Pattern repeats לתיבה: 1 עד 10, שדה שמקלידים בו 1 עד 88, אינסוף, או Default שמכבה את התיבה. כשהתופים מנגנים, הערוץ הולך אחרי התיבות הדולקות. בלי תיבות דולקות, הערוץ ממשיך בלופ לבד.",
@@ -1881,7 +1881,7 @@
                       680,
                       128
                     ],
-                    "alt": "שורת המקצבים בעורך הלולאות: עד 33 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
+                    "alt": "שורת המקצבים בעורך הלולאות: עד 88 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
                   },
                   {
                     "text": "הדלקת KEEP PLAYING בתיבה כבויה מדליקה את התיבה עם המספר 1. בלי KEEP PLAYING, עצירת התופים ב STOP מנמיכה את הערוץ בעדינות במקום לקטוע אותו.",
@@ -1993,7 +1993,7 @@
                       680,
                       918
                     ],
-                    "alt": "עורך Mic ב 1.16: חיתוך, לולאה, תיבות מקצב (עד 33, עם הצצה ורמז לגלילה), EQ, Gain וגם Squeeze."
+                    "alt": "עורך Mic ב 1.16: חיתוך, לולאה, תיבות מקצב (עד 88, עם הצצה ורמז לגלילה), EQ, Gain וגם Squeeze."
                   },
                   {
                     "text": "Save שומר את השינויים עם פרויקט המיק. Redo יכול להחזיר הקלטה מלפני חיתוך.",
@@ -3462,7 +3462,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play. רכישה באתר אינה זמינה כרגע.",
-        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.17 שגודלה 161.9MB, ויש בה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת. יש בה גם ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, פריסטים מחודשים של Factory 64 עם בנק Custom, ועד 33 מקצבים בכל ערכת תופים, בנוסף לביטים לפי ז'אנר, לכפתורים Humanize וגם Ratchet, למיקסר האנלוגי ולחלון המאסטרינג. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
+        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.17 שגודלה 161.9MB, ויש בה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת. יש בה גם ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, פריסטים מחודשים של Factory 64 עם בנק Custom, ועד 88 מקצבים בכל ערכת תופים, בנוסף לביטים לפי ז'אנר, לכפתורים Humanize וגם Ratchet, למיקסר האנלוגי ולחלון המאסטרינג. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
         "priceNote": "אין רכישה באתר כרגע",
         "includes": [
           "L Studio Pro לאנדרואיד ב Google Play",
@@ -3497,7 +3497,7 @@
         "navLabel": "עדכונים",
         "pageTitle": "מה חדש בתוכנת L Studio?",
         "pageKicker": "L-STUDIO / עדכונים",
-        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.17, שמביאה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם. יש גם את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, Factory 64 המחודש, 33 מקצבים בערכה, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.17, שמביאה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם. יש גם את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, Factory 64 המחודש, 88 מקצבים בערכה, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
         "tickerLabel": "עדכונים",
         "statusLabels": {
           "in_progress": "בעבודה",
@@ -4428,15 +4428,15 @@
               },
               {
                 "name": "Rhythm boxes",
-                "text": "Up to 33 boxes, one per rhythm. A tap turns a box on for one pass, or off. A long-press sets the passes, from 1 to 88, or infinity for as long as the drums stay on that rhythm. With no box on, the channel is a free loop. With a box on, it follows drum Play: the take starts when the drums enter that rhythm, plays its count, and stops when the drums move on or stop. A plain stop fades out. Keep playing lets that take finish even after the drums move on."
+                "text": "Up to 88 boxes, one per rhythm. A tap turns a box on for one pass, or off. A long-press sets the passes, from 1 to 88, or infinity for as long as the drums stay on that rhythm. With no box on, the channel is a free loop. With a box on, it follows drum Play: the take starts when the drums enter that rhythm, plays its count, and stops when the drums move on or stop. A plain stop fades out. Keep playing lets that take finish even after the drums move on."
               }
             ]
           },
           {
             "id": "drums",
             "title": "Drums",
-            "body": "Drums run on 8 channels and 16 steps, with up to 33 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing. The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles, grouped as Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell, so the Genre bank holds 3,696 unique samples. Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone and available offline.",
-            "lead": "Drums run on 8 channels and 16 steps, with up to 33 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing.",
+            "body": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing. The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles, grouped as Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell, so the Genre bank holds 3,696 unique samples. Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone and available offline.",
+            "lead": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing.",
             "stylesLead": "The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles. With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. The styles are grouped as:",
             "styleGroups": [
               {
@@ -4570,7 +4570,7 @@
           {
             "question": "Is L Studio on Google Play yet?",
             "answer": [
-              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.17. It has a new look with realistic knobs and brushed metal panels, and builds on 1.16, which brought four new Sound FX worlds (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, the redesigned Factory 64 presets with a Custom bank, and up to 33 rhythms in every drum kit. New versions arrive as automatic updates through Google Play once they are approved.",
+              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.17. It has a new look with realistic knobs and brushed metal panels, and builds on 1.16, which brought four new Sound FX worlds (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, the redesigned Factory 64 presets with a Custom bank, and up to 88 rhythms in every drum kit. New versions arrive as automatic updates through Google Play once they are approved.",
               "You buy it through Google Play. This website does not sell the app and has no download button."
             ]
           },
@@ -4669,7 +4669,7 @@
               "Yes. Some actions have no button of their own, only a long-press or a hold.",
               "Presets (Sound screen): a long-press quick-saves the current sound into the loaded preset.",
               "A wave key on the Sound screen: a long-press opens its wave panel, with the octave, the EQ, and pages 1 to 4.",
-              "A rhythm number on the Drum screen: a long-press opens Pattern repeats, with COPY and PASTE. A kit holds up to 33 rhythms, and the row scrolls.",
+              "A rhythm number on the Drum screen: a long-press opens Pattern repeats, with COPY and PASTE. A kit holds up to 88 rhythms, and the row scrolls.",
               "Drum Kits (Drum screen): hold it to open Random genre, where you pick the genre that RANDOM uses.",
               "A preset in Sound FX, Drum FX, Looper FX, or Mic FX: a long-press opens Amount, EQ, Transpose, and Reverb for that preset.",
               "A session row in the Load Console: a long-press renames it.",
@@ -4735,7 +4735,7 @@
             "answer": [
               "Looper: 32 channels, which is 8 pages with 4 channels on each. A recording can run up to 30 minutes, and at 30:00 it stops by itself.",
               "Mic: six channels on two pages. A recording can run up to 30 minutes on every channel. At the limit it stops by itself and keeps the take.",
-              "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 33 rhythms in each kit, and 16 steps in each row. Each row also has a LOADED bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
+              "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 88 rhythms in each kit, and 16 steps in each row. Each row also has a LOADED bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
               "Presets: 64 Factory and 64 Custom slots. Analog Mixer: three channel strips (Drums, Looper, Mic) and a Master strip, with 8 presets. Mastering: 8 styles and up to 12 saved My styles."
             ]
           },
@@ -5844,7 +5844,7 @@
                 ]
               },
               {
-                "text": "A tap on a rhythm number loads that rhythm, including its tempo, swing, the sample on each row, the sound knobs, the volumes, and left and right. A kit holds up to 33 rhythms: the row scrolls, + adds a rhythm as a copy of the last one, and rhythms 9 to 33 can be deleted. Switching to another rhythm saves the one you leave into the current kit.",
+                "text": "A tap on a rhythm number loads that rhythm, including its tempo, swing, the sample on each row, the sound knobs, the volumes, and left and right. A kit holds up to 88 rhythms: the row scrolls, + adds a rhythm as a copy of the last one, and rhythms 9 to 88 can be deleted. Switching to another rhythm saves the one you leave into the current kit.",
                 "img": "assets/guide/c/drum16-rhythms.jpg",
                 "size": [
                   720,
@@ -6073,7 +6073,7 @@
                       680,
                       128
                     ],
-                    "alt": "Loop editor rhythm row: up to 33 boxes, with a peek of the next box and a scroll hint."
+                    "alt": "Loop editor rhythm row: up to 88 boxes, with a peek of the next box and a scroll hint."
                   },
                   {
                     "text": "A long press opens Pattern repeats for that box: 1 to 10, a field where you type 1 to 88, infinity, or Default, which turns the box off. When the drums play, the channel follows the boxes that are on. With no boxes on, the channel keeps looping on its own.",
@@ -6098,7 +6098,7 @@
                       680,
                       128
                     ],
-                    "alt": "Loop editor rhythm row: up to 33 boxes, with a peek of the next box and a scroll hint."
+                    "alt": "Loop editor rhythm row: up to 88 boxes, with a peek of the next box and a scroll hint."
                   },
                   {
                     "text": "Turning KEEP PLAYING on for a box that is off lights the box with a count of 1. Without it, a drum STOP fades the channel out gently instead of cutting it.",
@@ -6210,7 +6210,7 @@
                       680,
                       918
                     ],
-                    "alt": "Mic editor in 1.16: trim, loop, rhythm boxes (up to 33, with a peek and a scroll hint), EQ, Gain and Squeeze."
+                    "alt": "Mic editor in 1.16: trim, loop, rhythm boxes (up to 88, with a peek and a scroll hint), EQ, Gain and Squeeze."
                   },
                   {
                     "text": "Save keeps the changes with the mic project. Redo can bring back a take from before a trim.",
@@ -7679,7 +7679,7 @@
         "titleLead": "Get L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro for Android is available now on Google Play. Purchases are not available on this website right now.",
-        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.17, 161.9 MB, which has a new look with realistic knobs and brushed metal panels. It also has four new Sound FX worlds (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, the redesigned Factory 64 presets with a Custom bank, and up to 33 rhythms in every drum kit, on top of genre-based beats, Humanize, Ratchet, the Analog Mixer and the Mastering window. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button. This website is not taking payment for it right now.",
+        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.17, 161.9 MB, which has a new look with realistic knobs and brushed metal panels. It also has four new Sound FX worlds (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, the redesigned Factory 64 presets with a Custom bank, and up to 88 rhythms in every drum kit, on top of genre-based beats, Humanize, Ratchet, the Analog Mixer and the Mastering window. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button. This website is not taking payment for it right now.",
         "priceNote": "Not for sale on this site",
         "includes": [
           "L Studio Pro for Android on Google Play",
@@ -7714,7 +7714,7 @@
         "navLabel": "Updates",
         "pageTitle": "What's new in L Studio?",
         "pageKicker": "L-STUDIO / UPDATES",
-        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.17, which brings a new look with realistic knobs and brushed metal panels, and a Factory restore for drum kits, presets, or both, on top of the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, 33 rhythms per kit, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
+        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.17, which brings a new look with realistic knobs and brushed metal panels, and a Factory restore for drum kits, presets, or both, on top of the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, 88 rhythms per kit, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
         "tickerLabel": "Updates",
         "statusLabels": {
           "in_progress": "In progress",
@@ -8645,15 +8645,15 @@
               },
               {
                 "name": "Ячейки ритма",
-                "text": "До 33 ячеек, по одной на ритм. Нажатие включает ячейку на один проход или выключает. Долгое нажатие задаёт проходы, от 1 до 88, или бесконечность, пока ударные остаются на этом ритме. Без включённой ячейки канал это свободный луп. С включённой ячейкой он следует за drum Play: тейк стартует, когда ударные входят в ритм, играет свой счёт и останавливается, когда ударные уходят или останавливаются. Обычный стоп затухает. Keep playing даёт тейку доиграть до конца, даже когда ударные ушли."
+                "text": "До 88 ячеек, по одной на ритм. Нажатие включает ячейку на один проход или выключает. Долгое нажатие задаёт проходы, от 1 до 88, или бесконечность, пока ударные остаются на этом ритме. Без включённой ячейки канал это свободный луп. С включённой ячейкой он следует за drum Play: тейк стартует, когда ударные входят в ритм, играет свой счёт и останавливается, когда ударные уходят или останавливаются. Обычный стоп затухает. Keep playing даёт тейку доиграть до конца, даже когда ударные ушли."
               }
             ]
           },
           {
             "id": "drums",
             "title": "Ударные",
-            "body": "Ударные работают на 8 каналах и 16 шагах, до 33 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют. Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей, в четырёх группах: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre, поэтому банк Genre содержит 3696 уникальных семплов. В Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне и доступны офлайн.",
-            "lead": "Ударные работают на 8 каналах и 16 шагах, до 33 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют.",
+            "body": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют. Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей, в четырёх группах: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre, поэтому банк Genre содержит 3696 уникальных семплов. В Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне и доступны офлайн.",
+            "lead": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют.",
             "stylesLead": "Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей. Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. Стили сгруппированы так:",
             "styleGroups": [
               {
@@ -8787,7 +8787,7 @@
           {
             "question": "L Studio уже в Google Play?",
             "answer": [
-              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.17. В ней новый вид с реалистичными ручками и панелями из шлифованного металла, а из версии 1.16 в ней четыре мира Sound FX (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов, обновлённые пресеты Factory 64 с банком Custom и до 33 ритмов в каждом наборе ударных. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
+              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.17. В ней новый вид с реалистичными ручками и панелями из шлифованного металла, а из версии 1.16 в ней четыре мира Sound FX (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов, обновлённые пресеты Factory 64 с банком Custom и до 88 ритмов в каждом наборе ударных. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
               "Купить приложение можно через Google Play. Этот сайт не продаёт приложение, и кнопки скачивания здесь нет."
             ]
           },
@@ -8886,7 +8886,7 @@
               "Да. У некоторых действий нет своей кнопки, только долгое нажатие или удержание.",
               "Presets (экран Sound): долгое нажатие быстро сохраняет текущий звук в загруженный пресет.",
               "Клавиша волны на экране Sound: долгое нажатие открывает панель волны с октавой, EQ и страницами 1–4.",
-              "Номер ритма на экране Drum: долгое нажатие открывает Pattern repeats с COPY и PASTE. В наборе до 33 ритмов, и ряд прокручивается.",
+              "Номер ритма на экране Drum: долгое нажатие открывает Pattern repeats с COPY и PASTE. В наборе до 88 ритмов, и ряд прокручивается.",
               "Drum Kits (экран Drum): удержание открывает Random genre, где выбирается жанр для RANDOM.",
               "Пресет в Sound FX, Drum FX, Looper FX или Mic FX: долгое нажатие открывает Amount, EQ, Transpose и Reverb для этого пресета.",
               "Строка сессии в Load Console: долгое нажатие переименовывает.",
@@ -8952,7 +8952,7 @@
             "answer": [
               "Looper: 32 канала, то есть 8 страниц по 4 канала. Запись может идти до 30 минут, а на 30:00 она останавливается сама.",
               "Mic: шесть каналов на двух страницах. Запись может длиться до 30 минут на каждом канале. На пределе она останавливается сама и сохраняет тейк.",
-              "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 33 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк LOADED до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
+              "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 88 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк LOADED до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
               "Пресеты: 64 Factory и 64 ячейки Custom. Analog Mixer: три канальные линейки (Drums, Looper, Mic) и линейка Master, с 8 пресетами. Мастеринг: 8 стилей и до 12 сохранённых My style."
             ]
           },
@@ -10061,7 +10061,7 @@
                 ]
               },
               {
-                "text": "Нажатие на номер ритма загружает этот ритм вместе с темпом, свингом, сэмплом каждого ряда, ручками звука, громкостями и панорамой. В наборе до 33 ритмов: ряд прокручивается, + добавляет ритм как копию последнего, а ритмы с 9 по 33 можно удалить. При переходе на другой ритм тот, который вы покидаете, сохраняется в текущий набор.",
+                "text": "Нажатие на номер ритма загружает этот ритм вместе с темпом, свингом, сэмплом каждого ряда, ручками звука, громкостями и панорамой. В наборе до 88 ритмов: ряд прокручивается, + добавляет ритм как копию последнего, а ритмы с 9 по 88 можно удалить. При переходе на другой ритм тот, который вы покидаете, сохраняется в текущий набор.",
                 "img": "assets/guide/c/drum16-rhythms.jpg",
                 "size": [
                   720,
@@ -10290,7 +10290,7 @@
                       680,
                       128
                     ],
-                    "alt": "Ряд ритмов в редакторе лупа: до 33 ячеек, виден край следующей и подсказка прокрутки."
+                    "alt": "Ряд ритмов в редакторе лупа: до 88 ячеек, виден край следующей и подсказка прокрутки."
                   },
                   {
                     "text": "Долгое нажатие открывает Pattern repeats для этой ячейки: от 1 до 10, поле, куда вводится число от 1 до 88, бесконечность или Default, который выключает ячейку. Пока играют ударные, канал следует включённым ячейкам. Без включённых ячеек канал сам продолжает луп.",
@@ -10315,7 +10315,7 @@
                       680,
                       128
                     ],
-                    "alt": "Ряд ритмов в редакторе лупа: до 33 ячеек, виден край следующей и подсказка прокрутки."
+                    "alt": "Ряд ритмов в редакторе лупа: до 88 ячеек, виден край следующей и подсказка прокрутки."
                   },
                   {
                     "text": "Если включить KEEP PLAYING у выключенной ячейки, она загорается с числом 1. Без него STOP ударных плавно гасит канал, а не обрывает его.",
@@ -10427,7 +10427,7 @@
                       680,
                       918
                     ],
-                    "alt": "Редактор Mic в 1.16: обрезка, луп, ячейки ритма (до 33, с краем следующей и подсказкой прокрутки), EQ, Gain и Squeeze."
+                    "alt": "Редактор Mic в 1.16: обрезка, луп, ячейки ритма (до 88, с краем следующей и подсказкой прокрутки), EQ, Gain и Squeeze."
                   },
                   {
                     "text": "Save сохраняет изменения с проектом микрофона. Redo может вернуть запись до обрезки.",
@@ -11896,7 +11896,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro для Android уже доступен в Google Play. Покупки на этом сайте сейчас недоступны.",
-        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.17, 161.9 МБ, в которой новый вид с реалистичными ручками и панелями из шлифованного металла. В ней также четыре мира Sound FX (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов, обновлённые пресеты Factory 64 с банком Custom и до 33 ритмов в каждом наборе ударных, в дополнение к битам по жанрам, Humanize, Ratchet, Analog Mixer и окну мастеринга. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и пак Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
+        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.17, 161.9 МБ, в которой новый вид с реалистичными ручками и панелями из шлифованного металла. В ней также четыре мира Sound FX (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов, обновлённые пресеты Factory 64 с банком Custom и до 88 ритмов в каждом наборе ударных, в дополнение к битам по жанрам, Humanize, Ratchet, Analog Mixer и окну мастеринга. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и пак Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
         "priceNote": "На сайте сейчас не продаётся",
         "includes": [
           "L Studio Pro для Android в Google Play",
@@ -11931,7 +11931,7 @@
         "navLabel": "Обновления",
         "pageTitle": "Что нового в L Studio?",
         "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.17, в которой новый вид с реалистичными ручками и панелями из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих, а также четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, 33 ритма в наборе, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.17, в которой новый вид с реалистичными ручками и панелями из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих, а также четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, 88 ритмов в наборе, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
         "tickerLabel": "Обновления",
         "statusLabels": {
           "in_progress": "В работе",
@@ -12862,15 +12862,15 @@
               },
               {
                 "name": "مربعات الإيقاع",
-                "text": "حتى 33 مربعاً، واحد لكل إيقاع. الضغط يشغّل مربعاً لمرور واحد أو يطفئه. الضغط المطول يحدد عدد المرور، من 1 إلى 88، أو ما لا نهاية ما دامت الطبول على ذلك الإيقاع. بلا مربع مضاء تكون القناة لوباً حراً. مع مربع مضاء تتبع drum Play: يبدأ المقطع عندما تدخل الطبول الإيقاع، ويعزف عدده، ويتوقف عندما تنتقل الطبول أو تتوقف. التوقف العادي يخفت. Keep playing يترك المقطع يعزف حتى نهايته حتى بعد أن تتحرك الطبول."
+                "text": "حتى 88 مربعاً، واحد لكل إيقاع. الضغط يشغّل مربعاً لمرور واحد أو يطفئه. الضغط المطول يحدد عدد المرور، من 1 إلى 88، أو ما لا نهاية ما دامت الطبول على ذلك الإيقاع. بلا مربع مضاء تكون القناة لوباً حراً. مع مربع مضاء تتبع drum Play: يبدأ المقطع عندما تدخل الطبول الإيقاع، ويعزف عدده، ويتوقف عندما تنتقل الطبول أو تتوقف. التوقف العادي يخفت. Keep playing يترك المقطع يعزف حتى نهايته حتى بعد أن تتحرك الطبول."
               }
             ]
           },
           {
             "id": "drums",
             "title": "الطبول",
-            "body": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 33 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً، في أربع مجموعات: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة، لذلك يضم بنك Genre 3696 عيّنة فريدة. يشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف ومتاحة دون اتصال.",
-            "lead": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 33 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف.",
+            "body": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً، في أربع مجموعات: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة، لذلك يضم بنك Genre 3696 عيّنة فريدة. يشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف ومتاحة دون اتصال.",
+            "lead": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف.",
             "stylesLead": "زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً. عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. الأساليب مقسّمة هكذا:",
             "styleGroups": [
               {
@@ -13004,7 +13004,7 @@
           {
             "question": "هل L Studio على Google Play الآن؟",
             "answer": [
-              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.17. يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، ويضم من الإصدار 1.16 أربعة عوالم في Sound FX ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وإعدادات Factory 64 المجددة مع بنك Custom، وحتى 33 إيقاعاً في كل مجموعة طبول. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.17. يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، ويضم من الإصدار 1.16 أربعة عوالم في Sound FX ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وإعدادات Factory 64 المجددة مع بنك Custom، وحتى 88 إيقاعاً في كل مجموعة طبول. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
               "تشتريه عبر Google Play. هذا الموقع لا يبيع التطبيق وليس فيه زر تنزيل."
             ]
           },
@@ -13103,7 +13103,7 @@
               "نعم. بعض الإجراءات ليس لها زر خاص، بل ضغط مطوّل أو إمساك فقط.",
               "Presets (شاشة Sound): الضغط المطوّل يحفظ الصوت الحالي بسرعة في الـ Preset المحمّل.",
               "مفتاح موجة في شاشة Sound: الضغط المطول يفتح لوحة الموجة، مع الأوكتاف وEQ والصفحات من 1 إلى 4.",
-              "رقم إيقاع في شاشة Drum: الضغط المطول يفتح Pattern repeats مع COPY وPASTE. تضم المجموعة حتى 33 إيقاعاً، والصف قابل للتمرير.",
+              "رقم إيقاع في شاشة Drum: الضغط المطول يفتح Pattern repeats مع COPY وPASTE. تضم المجموعة حتى 88 إيقاعاً، والصف قابل للتمرير.",
               "Drum Kits (شاشة Drum): الإمساك يفتح Random genre، حيث تختار النوع الذي يستخدمه RANDOM.",
               "Preset في Sound FX أو Drum FX أو Looper FX أو Mic FX: الضغط المطوّل يفتح Amount وEQ وTranspose وReverb لذلك الـ Preset.",
               "صف جلسة في Load Console: الضغط المطوّل يغيّر الاسم.",
@@ -13169,7 +13169,7 @@
             "answer": [
               "Looper: 32 قناة، أي 8 صفحات في كل منها 4 قنوات. يمكن للتسجيل أن يستمر حتى 30 دقيقة، وعند 30:00 يتوقف من تلقاء نفسه.",
               "Mic: ست قنوات على صفحتين. يمكن أن يستمر التسجيل حتى 30 دقيقة على كل قناة. عند الحد يتوقف من تلقاء نفسه ويحتفظ بالمقطع.",
-              "الطبول: 8 صفوف (Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice)، وحتى 33 إيقاعاً في كل مجموعة، و16 خطوة في كل صف. ولكل صف أيضاً بنك LOADED يصل إلى 88 من عيناتك، كل منها حتى 30 ثانية، وعدد تكرار الإيقاع يصل إلى 88.",
+              "الطبول: 8 صفوف (Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice)، وحتى 88 إيقاعاً في كل مجموعة، و16 خطوة في كل صف. ولكل صف أيضاً بنك LOADED يصل إلى 88 من عيناتك، كل منها حتى 30 ثانية، وعدد تكرار الإيقاع يصل إلى 88.",
               "الإعدادات: 64 من Factory و64 خانة Custom. الميكسر التناظري: ثلاث قنوات (Drums وLooper وMic) وقناة Master، مع 8 إعدادات. الماسترنغ: 8 أساليب وحتى 12 أسلوباً محفوظاً خاصاً بك (My style)."
             ]
           },
@@ -14278,7 +14278,7 @@
                 ]
               },
               {
-                "text": "الضغط على رقم إيقاع يحمّله مع الإيقاع الزمني والسوينغ وعيّنة كل صف ومقابض الصوت ومستويات الصوت واليسار واليمين. تضم المجموعة حتى 33 إيقاعاً: الصف قابل للتمرير، ويضيف + إيقاعاً كنسخة من الأخير، ويمكن حذف الإيقاعات من 9 إلى 33. الانتقال إلى إيقاع آخر يحفظ الإيقاع الذي تتركه في المجموعة الحالية.",
+                "text": "الضغط على رقم إيقاع يحمّله مع الإيقاع الزمني والسوينغ وعيّنة كل صف ومقابض الصوت ومستويات الصوت واليسار واليمين. تضم المجموعة حتى 88 إيقاعاً: الصف قابل للتمرير، ويضيف + إيقاعاً كنسخة من الأخير، ويمكن حذف الإيقاعات من 9 إلى 88. الانتقال إلى إيقاع آخر يحفظ الإيقاع الذي تتركه في المجموعة الحالية.",
                 "img": "assets/guide/c/drum16-rhythms.jpg",
                 "size": [
                   720,
@@ -14507,7 +14507,7 @@
                       680,
                       128
                     ],
-                    "alt": "صف إيقاعات محرر اللوب: حتى 33 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
+                    "alt": "صف إيقاعات محرر اللوب: حتى 88 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
                   },
                   {
                     "text": "الضغط المطوّل يفتح Pattern repeats لذلك المربع: من 1 إلى 10، أو خانة تكتب فيها من 1 إلى 88، أو اللانهاية، أو Default الذي يوقف المربع. أثناء عزف الطبول، تتبع القناة المربعات المشغّلة. بلا مربعات مشغّلة، تواصل القناة اللوب وحدها.",
@@ -14532,7 +14532,7 @@
                       680,
                       128
                     ],
-                    "alt": "صف إيقاعات محرر اللوب: حتى 33 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
+                    "alt": "صف إيقاعات محرر اللوب: حتى 88 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
                   },
                   {
                     "text": "وتشغيل KEEP PLAYING لمربع متوقف يضيء المربع بالعدد 1. ومن دونه، يخفت STOP الطبول القناة بلطف بدلاً من قطعها.",
@@ -14644,7 +14644,7 @@
                       680,
                       918
                     ],
-                    "alt": "محرر Mic في 1.16: قصّ، لوب، مربعات إيقاع (حتى 33، مع لمحة وتلميح للتمرير)، وEQ وGain وSqueeze."
+                    "alt": "محرر Mic في 1.16: قصّ، لوب، مربعات إيقاع (حتى 88، مع لمحة وتلميح للتمرير)، وEQ وGain وSqueeze."
                   },
                   {
                     "text": "Save يحفظ التغييرات مع مشروع الميكروفون. يمكن لـ Redo أن يعيد أخذاً من قبل القص.",
@@ -16113,7 +16113,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro لأندرويد متاح الآن على Google Play. المشتريات غير متاحة على هذا الموقع حالياً.",
-        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.17، 161.9 ميغابايت، الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول. ويضم أيضاً أربعة عوالم في Sound FX ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وإعدادات Factory 64 المجددة مع بنك Custom، وحتى 33 إيقاعاً في كل مجموعة طبول، إلى جانب الإيقاعات حسب النوع وHumanize وRatchet والميكسر التناظري ونافذة الماسترنغ. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
+        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.17، 161.9 ميغابايت، الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول. ويضم أيضاً أربعة عوالم في Sound FX ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وإعدادات Factory 64 المجددة مع بنك Custom، وحتى 88 إيقاعاً في كل مجموعة طبول، إلى جانب الإيقاعات حسب النوع وHumanize وRatchet والميكسر التناظري ونافذة الماسترنغ. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
         "priceNote": "غير معروض للبيع على هذا الموقع",
         "includes": [
           "L Studio Pro لأندرويد على Google Play",
@@ -16148,7 +16148,7 @@
         "navLabel": "التحديثات",
         "pageTitle": "ما الجديد في L Studio؟",
         "pageKicker": "L-STUDIO / التحديثات",
-        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.17 الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما، إلى جانب أربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث و33 إيقاعاً في الطقم وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.17 الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما، إلى جانب أربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث و88 إيقاعاً في الطقم وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
         "tickerLabel": "التحديثات",
         "statusLabels": {
           "in_progress": "قيد العمل",

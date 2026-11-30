@@ -103,7 +103,7 @@ export type SlideImage = {
   height: number;
 };
 
-export const CAROUSEL_VER = "carousel-r6";
+export const CAROUSEL_VER = "carousel-r7";
 const SMALL = 360;
 const LARGE = 630;
 
