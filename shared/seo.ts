@@ -205,20 +205,20 @@ const COPY: Record<SeoPageId, Record<Language, SeoCopy>> = {
     en: {
       title: "Updates | L Studio",
       description:
-        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.17, which brings a new look with realistic knobs and brushed metal panels and a Factory restore for drum kits, presets, or both, on top of the four Sound FX worlds from 1.16 (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, the redesigned Factory 64 and up to 88 rhythms per drum kit. New versions arrive as automatic updates through Google Play once they are approved.",
+        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.18, which brings Sound FX SYNC that stays on and follows the kit BPM, Looper L/R on all pages saved in the session, up to 88 rhythms per kit, and much smaller session saves, with older sessions loading unchanged, on top of the new look from 1.17, Factory restore, the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
     },
     he: {
       title: "עדכונים | L Studio",
-      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.17, שמביאה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם. יש גם את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, את Factory 64 המחודש ועד 88 מקצבים בכל ערכת תופים. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.18, שמביאה SYNC ב Sound FX שנשמר ועוקב אחרי ה BPM של הערכה, L/R ב Looper בכל העמודים שנשמר בסשן, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך בהרבה, כשסשנים ישנים נטענים בלי שינוי. יש גם את העיצוב החדש מגרסה 1.17, שחזור יצרן, את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, את Factory 64 המחודש, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     },
     ru: {
       title: "Обновления | L Studio",
       description:
-        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.17, в которой новый вид с реалистичными ручками и панелями из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих, а также четыре мира Sound FX из версии 1.16 (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов, обновлённый Factory 64 и до 88 ритмов в наборе ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.18, в которой SYNC в Sound FX сохраняется и следует BPM набора, L/R в Looper на всех страницах сохраняется в сессии, до 88 ритмов в каждом наборе, и гораздо более лёгкое сохранение сессий, при этом старые сессии загружаются без изменений, а также новый вид из версии 1.17, восстановление Factory, четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     },
     ar: {
       title: "التحديثات | L Studio",
-      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.17 الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما، إلى جانب أربعة عوالم في Sound FX من الإصدار 1.16 ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وFactory 64 المجدد، وحتى 88 إيقاعاً في مجموعة الطبول. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.18 الذي يأتي ب SYNC في Sound FX يبقى شغّالاً ويتبع BPM للطقم، وL/R في Looper على كل الصفحات ويُحفظ في الجلسة، وحتى 88 إيقاعاً في كل طقم، وحفظ جلسات أخف بكثير، مع تحميل الجلسات القديمة دون تغيير، إلى جانب المظهر الجديد من الإصدار 1.17، واستعادة Factory، وأربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     },
   },
   buy: {
@@ -333,15 +333,15 @@ type SeoMobileApplication = {
  * App facts for structured data, and the ONE Play-version constant for site badges.
  * Change softwareVersion here when the current Google Play version changes (then
  * update Privacy/Terms/hero fallbacks automatically, and the matching sentences
- * in content.json). Source: Google Play listing, version 1.17, updated 2026-11-24
- * (checked 2026-11-25; previous: 1.16, build c865bf08, live 2026-11-19),
+ * in content.json). Source: Google Play listing, version 1.18, updated 2026-11-30
+ * (checked 2026-11-30; previous: 1.17, updated 2026-11-24),
  * minSdk 24 = Android 7.0. Size: see the fileSize line below.
  * No price on the site or in JSON-LD (David, 2026-11-27): the price lives on Google Play only.
  */
 export const APP_FACTS = {
   operatingSystem: "Android 7.0+",
-  softwareVersion: "1.17",
-  fileSize: "161.9MB", // signed 1.17 Play APK 2801740d (vc18): 169,729,998 bytes = 161.9 MiB (same method as 1.14-1.16: universal APK bytes / 2^20)
+  softwareVersion: "1.18",
+  fileSize: "160.5MB", // signed 1.18 Play APK, universal 168,285,166 bytes = 160.5 MiB (same method as 1.14-1.17: universal APK bytes / 2^20)
 } as const;
 
 const APP_SCREENSHOTS = [

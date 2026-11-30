@@ -3,7 +3,7 @@
     "navLabel": "עדכונים",
     "pageTitle": "מה חדש בתוכנת L Studio?",
     "pageKicker": "L-STUDIO / עדכונים",
-    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.17, שמביאה עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם. יש גם את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, Factory 64 המחודש, 88 מקצבים בערכה, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.18, שמביאה SYNC ב Sound FX שנשמר ועוקב אחרי ה BPM של הערכה, L/R ב Looper בכל העמודים שנשמר בסשן, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך בהרבה, כשסשנים ישנים נטענים בלי שינוי. יש גם את העיצוב החדש מגרסה 1.17, שחזור יצרן, את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, את Factory 64 המחודש, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     "tickerLabel": "עדכונים",
     "statusLabels": {
       "in_progress": "בעבודה",
@@ -16,6 +16,24 @@
       "shipped": "עלה לאחרונה"
     },
     "items": [
+      {
+        "id": "app-1-18",
+        "status": "shipped",
+        "title": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם עד 88 מקצבים ושמירת סשנים במשקל נמוך",
+        "ticker": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים, ושמירת סשנים במשקל נמוך",
+        "summary": "גרסה 1.18 זמינה עכשיו בחנות Google Play, ועודכנה ביום 30 בנובמבר 2026.",
+        "sections": [
+          {
+            "title": "מה חדש ב 1.18",
+            "bullets": [
+              "ב Sound FX, SYNC דולק כברירת מחדל בפריסטים בלי FX שמור. מצב ה SYNC נשמר, הכפתור בזהב כשהוא פעיל, והוא עוקב אחרי ה BPM של הערכה החדשה.",
+              "L/R ב Looper עובד בכל העמודים ונשמר בסשן.",
+              "עד 88 מקצבים לערכה.",
+              "הסשנים נשמרים במשקל נמוך בהרבה. סשנים ישנים נטענים בלי שינוי."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-17",
         "status": "shipped",
@@ -584,7 +602,7 @@
     "navLabel": "Updates",
     "pageTitle": "What's new in L Studio?",
     "pageKicker": "L-STUDIO / UPDATES",
-    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.17, which brings a new look with realistic knobs and brushed metal panels, and a Factory restore for drum kits, presets, or both, on top of the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, 88 rhythms per kit, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
+    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.18, which brings Sound FX SYNC that stays on and follows the kit BPM, Looper L/R on all pages saved in the session, up to 88 rhythms per kit, and much smaller session saves, with older sessions loading unchanged, on top of the new look from 1.17, Factory restore, the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
     "tickerLabel": "Updates",
     "statusLabels": {
       "in_progress": "In progress",
@@ -597,6 +615,24 @@
       "shipped": "Recently shipped"
     },
     "items": [
+      {
+        "id": "app-1-18",
+        "status": "shipped",
+        "title": "On Google Play now: version 1.18 with 88 rhythms and smaller session saves",
+        "ticker": "On Google Play now: version 1.18, Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms, and much smaller session saves",
+        "summary": "Version 1.18 is on Google Play now (updated Nov 30, 2026).",
+        "sections": [
+          {
+            "title": "What's new in 1.18",
+            "bullets": [
+              "Sound FX SYNC is on by default for presets without saved FX. The SYNC state is kept, the button is gold when on, and it follows the new kit BPM.",
+              "Looper L/R works on all pages and is saved in the session.",
+              "Up to 88 rhythms per kit.",
+              "Sessions save in a much smaller size. Older sessions load unchanged."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-17",
         "status": "shipped",
@@ -1165,7 +1201,7 @@
     "navLabel": "Обновления",
     "pageTitle": "Что нового в L Studio?",
     "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.17, в которой новый вид с реалистичными ручками и панелями из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих, а также четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, 88 ритмов в наборе, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.18, в которой SYNC в Sound FX сохраняется и следует BPM набора, L/R в Looper на всех страницах сохраняется в сессии, до 88 ритмов в каждом наборе, и гораздо более лёгкое сохранение сессий, при этом старые сессии загружаются без изменений, а также новый вид из версии 1.17, восстановление Factory, четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     "tickerLabel": "Обновления",
     "statusLabels": {
       "in_progress": "В работе",
@@ -1178,6 +1214,24 @@
       "shipped": "Недавно вышло"
     },
     "items": [
+      {
+        "id": "app-1-18",
+        "status": "shipped",
+        "title": "Теперь в Google Play: версия 1.18 с 88 ритмами и более лёгким сохранением сессий",
+        "ticker": "Теперь в Google Play: версия 1.18, SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов и гораздо более лёгкое сохранение сессий",
+        "summary": "Версия 1.18 уже в Google Play (обновлена 30 ноября 2026).",
+        "sections": [
+          {
+            "title": "Что нового в 1.18",
+            "bullets": [
+              "В Sound FX функция SYNC включена по умолчанию у пресетов без сохранённого FX. Состояние SYNC сохраняется, кнопка золотая, когда он включён, и он следует BPM нового набора.",
+              "L/R в Looper работает на всех страницах и сохраняется в сессии.",
+              "До 88 ритмов в каждом наборе.",
+              "Сессии сохраняются в гораздо меньшем размере. Старые сессии загружаются без изменений."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-17",
         "status": "shipped",
@@ -1746,7 +1800,7 @@
     "navLabel": "التحديثات",
     "pageTitle": "ما الجديد في L Studio؟",
     "pageKicker": "L-STUDIO / التحديثات",
-    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.17 الذي يأتي بمظهر جديد مع مقابض واقعية وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما، إلى جانب أربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث و88 إيقاعاً في الطقم وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.18 الذي يأتي ب SYNC في Sound FX يبقى شغّالاً ويتبع BPM للطقم، وL/R في Looper على كل الصفحات ويُحفظ في الجلسة، وحتى 88 إيقاعاً في كل طقم، وحفظ جلسات أخف بكثير، مع تحميل الجلسات القديمة دون تغيير، إلى جانب المظهر الجديد من الإصدار 1.17، واستعادة Factory، وأربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     "tickerLabel": "التحديثات",
     "statusLabels": {
       "in_progress": "قيد العمل",
@@ -1759,6 +1813,24 @@
       "shipped": "صدر مؤخراً"
     },
     "items": [
+      {
+        "id": "app-1-18",
+        "status": "shipped",
+        "title": "الآن على Google Play: الإصدار 1.18 مع 88 إيقاعاً وحفظ جلسات أخف",
+        "ticker": "الآن على Google Play: الإصدار 1.18، وSYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً، وحفظ جلسات أخف بكثير",
+        "summary": "الإصدار 1.18 متاح الآن على Google Play (حُدّث في 30 نوفمبر 2026).",
+        "sections": [
+          {
+            "title": "ما الجديد في 1.18",
+            "bullets": [
+              "في Sound FX، يكون SYNC شغّالاً افتراضياً في الإعدادات المسبقة بلا FX محفوظ. تُحفظ حالة SYNC، والزر ذهبي عندما يكون شغّالاً، ويتبع BPM للطقم الجديد.",
+              "L/R في Looper يعمل على كل الصفحات ويُحفظ في الجلسة.",
+              "حتى 88 إيقاعاً في كل طقم.",
+              "تُحفظ الجلسات بحجم أصغر بكثير. الجلسات القديمة تُحمَّل دون تغيير."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-17",
         "status": "shipped",
