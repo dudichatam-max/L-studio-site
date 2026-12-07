@@ -43,7 +43,7 @@ export const carouselSlides: Record<CarouselId, SlideDef[]> = {
     slide("sound-01"), // effect knobs on long press
     slide("sound-02"), // scales
     slide("sound-03"), // two keyboards
-    slide("sound-04"), // Sound FX: 16 worlds, chain up to four
+    slide("sound-04"), // Sound FX: four new worlds on the last page
   ],
   mic: [
     slide("mic-01"),
@@ -103,7 +103,7 @@ export type SlideImage = {
   height: number;
 };
 
-export const CAROUSEL_VER = "carousel-r8";
+export const CAROUSEL_VER = "carousel-r9";
 const SMALL = 360;
 const LARGE = 630;
 

@@ -104,7 +104,7 @@
           {
             "id": "sound-fx",
             "title": "Sound FX / 20 עולמות",
-            "body": "עשרים עולמות Sound FX. הקשה מדליקה עולם או מכבה אותו, ועד ארבעה מנגנים יחד כשרשרת אחת, לפי סדר ההדלקה, ולכל אחד EQ משלו. צמדים שמתנגשים, כמו Floor Pump עם Kick Bond, לא משתלבים, והודעה קצרה מסבירה למה. לחיצה ארוכה פותחת את ההגדרות של העולם: Amount, Low, Mid, High, Tilt, Transpose, Reverb וגם Rate. לעולמות Analog Delay, Bitcrusher, Ring Mod וגם Granular יש כפתורים משלהם ביחידות אמיתיות. Sub Forge, Bass Clamp, Iron Growl וגם Thick Vein עוקבים רק אחרי Rate. שמונת האחרים מבין שנים עשר הראשונים עוקבים אחרי הטמפו של התופים כשהמתג SYNC דולק. סיבוב Rate משחרר את השעון, גם בזמן שהתופים מנגנים. המתג SYNC, או התחלת התופים, נועל שוב את השעון על הטמפו של התופים ועל תחילת התיבה. כשהתופים עצורים, השעון רץ חופשי לפי Rate, על 120 עד שמשנים אותו.",
+            "body": "עשרים עולמות Sound FX. הקשה מדליקה עולם או מכבה אותו, ועד ארבעה מנגנים יחד כשרשרת אחת, לפי סדר ההדלקה, ולכל אחד EQ משלו. צמדים שמתנגשים, כמו Floor Pump עם Kick Bond, לא משתלבים, והודעה קצרה מסבירה למה. לחיצה ארוכה פותחת את ההגדרות של העולם: Amount, Low, Mid, High, Tilt, Transpose, Reverb וגם Rate. לעולמות Analog Delay, Bitcrusher, Ring Mod וגם Granular יש כפתורים משלהם ביחידות אמיתיות. גם ל Vowel Morph, ל Worn Tape, ל Trance Gate ול Shimmer Reverb יש כפתורים משלהם. Sub Forge, Bass Clamp, Iron Growl וגם Thick Vein עוקבים רק אחרי Rate. שמונת האחרים מבין שנים עשר הראשונים עוקבים אחרי הטמפו של התופים כשהמתג SYNC דולק. סיבוב Rate משחרר את השעון, גם בזמן שהתופים מנגנים. המתג SYNC, או התחלת התופים, נועל שוב את השעון על הטמפו של התופים ועל תחילת התיבה. כשהתופים עצורים, השעון רץ חופשי לפי Rate, על 120 עד שמשנים אותו.",
             "lines": [
               {
                 "name": "Sub Forge",
@@ -428,7 +428,7 @@
             "question": "אפשר להשתמש בצלילים ובקבצי אודיו משלי?",
             "answer": [
               "כן, בשורות התופים ובערוצי הלופר. לערוצי המיק אין Load: הם מקליטים מהמיקרופון, וגם Save כותב קובץ WAV.",
-              "תופים: במסך Drum, הקשה על שם שורה (Kick, Snare ועוד) פותחת רשימת צלילים. Load בשורה בוחר קובץ אודיו אחד, וגם LOAD בלשונית LOADED בוחר קובץ אחד או כמה בבת אחת. לכל אחת מ 8 השורות יש בנק LOADED משלה של עד 88 סאמפלים, והקצב הנוכחי מנגן את הקובץ האחרון שנוסף. אפשר לחתוך כל סאמפל ברשימה ולעצב אותו עם GAIN, SQUEEZE, ATTACK, SUSTAIN, RELEASE וגם REVERB, והסאמפל שומר את ההגדרות האלה.",
+              "תופים: במסך Drum, הקשה על שם שורה (Kick, Snare ועוד) פותחת רשימת צלילים. הלשוניות הן Factory, Exclusive, Genre וגם Custom, וב Voice יש גם Authentic. Load בשורה בוחר קובץ אודיו אחד אל Custom. LOAD בלשונית Custom בוחר קובץ אחד או כמה בבת אחת. לכל אחת מ 8 השורות יש בנק Custom משלה של עד 88 סאמפלים, וגם Genre מחזיק עד 120. הסאמפלים יושבים 4 בעמוד. אפשר לחתוך כל סאמפל ולעצב אותו עם GAIN מ ‎-18 dB עד ‎+18 dB, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH וגם CUTOFF. COPY מעתיק את הסאמפל, את החיתוך ואת הכפתורים האלה. PASTE מוסיף אותו בסוף Custom או Genre.",
               "לופר: Load בערוץ בוחר קובץ אודיו לערוץ הזה ומחליף את ההקלטה שבו. Redo לא יחזיר את ההקלטה הקודמת. יש 32 ערוצים, קובץ אחד בכל ערוץ.",
               "אילו קבצים: כל קובץ אודיו שהאנדרואיד בפלאפון שלכם יודע לנגן ולפענח. ל L Studio אין רשימת פורמטים משלה, ולכן פורמט שהטלפון לא מפענח נכשל עם הודעה (Could not load audio או Could not load the audio file).",
               "איך הקובץ נקרא: קובץ סטריאו מעורבב למונו. כל קצב דגימה מומר לקצב של האפליקציה, שהוא קצב יציאת האודיו של הטלפון (44.1 kHz אם הטלפון לא מדווח).",
@@ -442,7 +442,7 @@
             "question": "מה ההבדל בין Preset לבין סשן?",
             "answer": [
               "Preset שומר סאונד אחד, כולל אילו גלים דולקים, ולכל גל את האוקטבה, הגוון (EQ) והדפים 2 עד 4 שלו. הוא שומר גם את הגדרות Sound FX. לחיצה ארוכה על Presets שומרת מהר את הסאונד הנוכחי בפריסט שנטען.",
-              "סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים, הפריסטים, Sound FX, פריסטי התדרים, בחירות הסמפלים בתופים, סאמפלי LOADED שהקצבים משתמשים בהם, יעדי הפד, המילים, והמיקסר האנלוגי עם 8 הפריסטים שלו. המאסטרינג שייך להקלטה אחת ולא נשמר בסשן.",
+              "סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים, הפריסטים, Sound FX, פריסטי התדרים, בחירות הסמפלים בתופים, סאמפלי Custom שהקצבים משתמשים בהם, יעדי הפד, המילים, והמיקסר האנלוגי עם 8 הפריסטים שלו. המאסטרינג שייך להקלטה אחת ולא נשמר בסשן.",
               "האפשרות New session מזהירה קודם שעבודה שלא נשמרה, כולל ערכות Custom, תאבד. הכפתור Keep Presets שומר את פריסטי הסאונד, והכפתור Reset מחזיר את Factory 64. בשני המקרים ערוצי Looper וגם Mic מתרוקנים, והתופים חוזרים להגדרות ההתחלה."
             ]
           },
@@ -492,7 +492,7 @@
             "question": "מה זה PRO וגם LIVE בשורה העליונה?",
             "answer": [
               "PRO הוא המצב הרגיל, עם הכול פתוח. LIVE נועל כמה כפתורים כדי שתוכלו להתרכז בנגינה, וכדי שהקשה בטעות לא תמחק הקלטה ולא תטען קובץ.",
-              "LIVE נועל Clear בערוצי הלופר והמיק, Load בשורות התופים ובערוצי הלופר, טעינה, שינוי שם ומחיקה של סאמפלי LOADED בתופים, שמות של ערוצים, Import והקלדת מספר על נוב. במיקסר האנלוגי הוא נועל שינוי שם של פריסט.",
+              "LIVE נועל Clear בערוצי הלופר והמיק, Load בשורות התופים ובערוצי הלופר, טעינה, שינוי שם, מחיקה וגם הדבקה של סאמפלי Custom בתופים, שמות של ערוצים, Import והקלדת מספר על נוב. במיקסר האנלוגי הוא נועל שינוי שם של פריסט.",
               "הוא משאיר פתוחים Rec, Play, Stop, השתקה וסולו, Save, Export, מעבר בין עמודים, פריסטים, החלפת קיט תופים וכל מה שמנגנים. הקשה נוספת על הכפתור מחזירה ל PRO."
             ]
           },
@@ -534,8 +534,8 @@
             "answer": [
               "לופר: 32 ערוצים, כלומר 8 עמודים וגם 4 ערוצים בכל עמוד. הקלטה יכולה להימשך עד 30 דקות, וב 30:00 היא נעצרת לבד.",
               "מיקרופון: שישה ערוצים בשני עמודים. הקלטה יכולה להימשך עד 30 דקות בכל ערוץ. בסוף הזמן היא נעצרת לבד, והטייק נשמר.",
-              "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 88 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק LOADED של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
-              "פריסטים: 64 של Factory ועוד 64 משבצות Custom. מיקסר אנלוגי: שלושה ערוצים (תופים, לופר, מיקרופון) וערוץ מאסטר, עם 8 פריסטים. מאסטרינג: 8 סגנונות ועד 12 סגנונות שמורים משלכם (My style)."
+              "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 88 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק Custom של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
+              "פריסטים: 64 משבצות Factory, 128 משבצות Exclusive, ועמודי Custom שמוסיפים, עד 33. מיקסר אנלוגי: שלושה ערוצים (תופים, לופר, מיקרופון) וערוץ מאסטר, עם 8 פריסטים. מאסטרינג: 8 סגנונות ועד 12 סגנונות שמורים משלכם (My style)."
             ]
           },
           {
@@ -649,7 +649,7 @@
                     ]
                   },
                   {
-                    "text": "ברשימת הסאונדים של התופים, LOAD, RENAME וגם DELETE. Import במסכי Loop וגם Mic, וגם Import ב Drum styles.",
+                    "text": "ברשימת הסאונדים של התופים, LOAD, RENAME, DELETE וגם PASTE. Import במסכי Loop וגם Mic, וגם Import ב Drum styles.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -826,6 +826,96 @@
                 ]
               },
               {
+                "id": "voice-panels",
+                "title": "החלונות מאחורי הכפתורים",
+                "steps": [
+                  {
+                    "text": "הקשה על שם כפתור פותחת את החלון שלו. לחיצה ארוכה על DETUNE פותחת את Unison. המקלדת נשארת פתוחה, אז שומעים את השינוי תוך כדי נגינה."
+                  },
+                  {
+                    "text": "FILTER ENV יושב על CUTOFF. ‏ATTACK, DECAY, SUSTAIN וגם RELEASE מעצבים את הפילטר.",
+                    "img": "assets/guide/c/vx-filter.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "חלון מעטפת הפילטר."
+                  },
+                  {
+                    "text": "RESONANCE קובע כמה חדה הפסגה של הפילטר.",
+                    "img": "assets/guide/c/vx-resonance.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "חלון Resonance."
+                  },
+                  {
+                    "text": "LFO יושב על SUSTAIN. הוא יכול להזיז cutoff, גובה או ווליום.",
+                    "img": "assets/guide/c/vx-lfo.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "חלון LFO ל cutoff, לגובה או לווליום."
+                  },
+                  {
+                    "text": "AMP ENV יושב על DECAY וגם RELEASE ומעצב את העוצמה.",
+                    "img": "assets/guide/c/vx-amp.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "חלון מעטפת העוצמה."
+                  },
+                  {
+                    "text": "KEY CLICK יושב על ATTACK ומוסיף קליק בתחילת תו.",
+                    "img": "assets/guide/c/vx-click.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "חלון Key click."
+                  },
+                  {
+                    "text": "PITCH ENV יושב על GLIDE ומצייר את הגובה מתחילת התו.",
+                    "img": "assets/guide/c/vx-pitch.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "חלון מעטפת הגובה."
+                  },
+                  {
+                    "text": "UNISON יושב על לחיצה ארוכה של DETUNE ומניח עותקים של התו אחד על השני.",
+                    "img": "assets/guide/c/vx-unison.jpg",
+                    "size": [
+                      686,
+                      503
+                    ],
+                    "alt": "חלון Unison."
+                  },
+                  {
+                    "text": "ECHO יושב על ECHO MIX.",
+                    "img": "assets/guide/c/vx-echo.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "חלון Echo."
+                  },
+                  {
+                    "text": "OUTPUT יושב על VOLUME.",
+                    "img": "assets/guide/c/vx-output.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "חלון Output."
+                  }
+                ]
+              },
+              {
                 "id": "sound-fx",
                 "title": "Sound FX",
                 "steps": [
@@ -838,24 +928,19 @@
                     ]
                   },
                   {
-                    "text": "יש 16 אפקטים: Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, וארבעת החדשים Analog Delay, Bitcrusher, Ring Mod וגם Granular. הם מסודרים בעמודים. מחליקים ימינה ושמאלה, או מקישים על החיצים, והנקודות מראות את העמוד.",
-                    "img": "assets/guide/c/sfx16-pages.jpg",
+                    "text": "יש 20 אפקטים. הארבעה החדשים ב 1.19 הם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, והם בעמוד האחרון. העולמות שלפניהם הם Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod וגם Granular.",
+                    "img": "assets/guide/c/sfx19-last.jpg",
                     "size": [
-                      680,
-                      472
-                    ]
-                  },
-                  {
-                    "text": "עם מקלדת אחת וההגדרות סגורות יש 8 אפקטים בעמוד. עם שתי מקלדות או כשההגדרות פתוחות יש 4. החלון יושב מעל המקלדות, כך שממשיכים לנגן.",
-                    "img": "assets/guide/c/sfx16-two-kbd.jpg",
-                    "size": [
-                      720,
-                      1145
+                      688,
+                      790
                     ],
-                    "alt": "Sound FX פתוח מעל שתי מקלדות, 4 אפקטים בעמוד 2 מתוך 4, ו Psy Orbit דולק"
+                    "alt": "ארבעה עולמות חדשים בעמוד האחרון: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb. עשרים עולמות Sound FX, שרשרת של עד ארבעה."
                   },
                   {
-                    "text": "הקשה מדליקה עולם, והקשה נוספת מכבה אותו. עד ארבעה יכולים לפעול יחד כשרשרת אחת, לפי סדר ההדלקה, ולכל אחד נשאר EQ משלו. צמדים שמתנגשים, כמו Floor Pump עם Kick Bond, או Sub Forge עם Depth Drop, או FM עם Sub Forge, לא משתלבים, והודעה קצרה מסבירה למה. אפשר להפעיל לכל היותר שני אפקטים של זמן בבת אחת.",
+                    "text": "עם מקלדת אחת וההגדרות סגורות יש 8 אפקטים בעמוד, כלומר שלושה עמודים. עם שתי מקלדות, או כשההגדרות פתוחות, יש 4 אפקטים בעמוד, כלומר חמישה עמודים. פתיחת ההגדרות משנה את מספר העמוד, אז הקשה שסוגרת אותן קופצת לעמוד אחר. החלון יושב מעל המקלדות, כך שממשיכים לנגן."
+                  },
+                  {
+                    "text": "הקשה מדליקה עולם, והקשה נוספת מכבה אותו. עד ארבעה יכולים לפעול יחד כשרשרת אחת, לפי סדר ההדלקה, ולכל אחד נשאר EQ משלו. צמדים שמתנגשים, כמו Floor Pump עם Kick Bond, או Sub Forge עם Depth Drop, או FM עם Sub Forge, לא משתלבים, והודעה קצרה מסבירה למה. אפשר להפעיל לכל היותר שני אפקטים של זמן בבת אחת. גם Shimmer Reverb הוא אפקט זמן, יחד עם Mirror Tape, Analog Delay וגם Granular, ושרשרת מחזיקה לכל היותר שני אפקטי זמן.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -900,6 +985,42 @@
                     "alt": "Analog Delay פתוח ב Sound FX, עמוד 4 מתוך 4, עם הכפתורים TIME, ‏FEEDBACK, ‏DARK, ‏MOD וגם MIX, ומקש DLY | EQ"
                   },
                   {
+                    "text": "Vowel Morph זז בין תנועות. VOWEL בוחר A, E, I, O או U. MORPH זז אל התנועה הבאה בקצב, וגם Q קובע כמה צרה התנועה. MIX מערבב עם הצליל היבש. RATE וגם SYNC נמצאים בעמוד הזה, וגם Transpose מזיז את התנועות בחצאי טונים. VOX | EQ פותח את עמוד ה EQ.",
+                    "img": "assets/guide/c/sfx19-vowel.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "כפתורי Vowel Morph: VOWEL, MORPH, Q, MIX, RATE, SYNC וגם Transpose."
+                  },
+                  {
+                    "text": "Worn Tape מוסיף קלטת שחוקה. WOW וגם FLUTTER מזיזים את הגובה לאט ומהר. SAT מוסיף רוויה, HISS מוסיף רחש, וגם CRACKLE מוסיף פצפוצי ויניל. MIX מערבב. אין כפתור TONE נפרד בעמוד הזה. TAPE | EQ פותח את עמוד ה EQ.",
+                    "img": "assets/guide/c/sfx19-tape.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "כפתורי Worn Tape: WOW, FLUTTER, SAT, HISS, CRACKLE וגם MIX."
+                  },
+                  {
+                    "text": "Trance Gate פותח וסוגר את העוצמה לפי תבנית. PATTERN בוחר תבנית אחת מ 8. DEPTH יורד עד 60 dB. SHAPE מרכך את השער, וגם SWING מזיז את הצעדים הזוגיים. RATE וגם SYNC קובעים את הקצב. אין Transpose. GATE | EQ פותח את עמוד ה EQ.",
+                    "img": "assets/guide/c/sfx19-gate.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "כפתורי Trance Gate: PATTERN, DEPTH, SHAPE, SWING, RATE וגם SYNC."
+                  },
+                  {
+                    "text": "Shimmer Reverb הוא אפקט זמן. SHIMMER קובע כמה מהריוורב מטפס. DECAY נע מ 0.5 שניות עד 12. TONE מבהיר או מחשיך, וגם INTERVAL ננעל על +12, +7, +19 או -12. MIX מערבב. אין RATE, אין SYNC ואין Transpose. SHIM | EQ פותח את עמוד ה EQ.",
+                    "img": "assets/guide/c/sfx19-shimmer.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "כפתורי Shimmer Reverb: SHIMMER, DECAY, TONE, INTERVAL וגם MIX."
+                  },
+                  {
                     "text": "FM הוא אפקט FM אמיתי עם 4 אופרטורים. לחיצה ארוכה על FM פותחת את הכפתורים שלו: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY וגם MIX.",
                     "img": "assets/guide/c/sfx13-fm-knobs.jpg",
                     "size": [
@@ -928,8 +1049,7 @@
                   },
                   {
                     "text": "LOW, MID וגם HIGH עובדים כמו EQ של עורך צורת הגל בכל חלונות האפקטים: Sound FX, Looper FX, Mic FX וגם Drum FX. כל אחד פלוס מינוס 12 dB בצעדים של 0.5 dB, ומוצג ב dB."
-                  },
-                  "לעולמות Analog Delay, Bitcrusher, Ring Mod וגם Granular יש כפתורים משלהם ביחידות אמיתיות, במקום RATE, AMOUNT וגם Transpose. ב Analog Delay יש Time, Feedback, Dark, Mod וגם Mix. ב Bitcrusher יש Bits, Hold, SMOOTH וגם Mix. ב Ring Mod יש Freq, את Track שעוקב אחרי התו הנמוך שמנגנים, Wave וגם Mix. ב Granular יש Size, Density, Pitch, Spray, Freeze וגם Mix."
+                  }
                 ]
               },
               {
@@ -937,12 +1057,22 @@
                 "title": "Presets",
                 "steps": [
                   {
-                    "text": "הקשה על Presets פותחת את חלון הפריסטים, עם 8 משבצות. העמודים 1 עד 8 נמצאים למעלה, ובכל עמוד של Factory מופיע הבאנר שלו. מתחתם שם העמוד והכפתור Edit page name, שמשנה אותו. הכפתור Switch to Custom עובר ל 64 משבצות Custom שלכם, והכפתור Switch to Factory חוזר.",
-                    "img": "assets/guide/c/pre-pages.jpg",
+                    "text": "הקשה על Presets פותחת את חלון הפריסטים. מקשים למעלה עוברים בין Factory, Exclusive וגם Custom. ל Factory יש 8 עמודים, ובכל עמוד מופיע הבאנר שלו. ל Exclusive יש 16 עמודים, אחד לכל סגנון תופים, עם 8 פריסטים בעמוד, ואפשר לערוך אותם. הקשה על מספר עמוד רק מראה את העמוד.",
+                    "img": "assets/guide/c/pre19-exclusive.jpg",
                     "size": [
-                      680,
-                      130
-                    ]
+                      656,
+                      1162
+                    ],
+                    "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+                  },
+                  {
+                    "text": "Custom מתחיל בעמוד אחד. + מוסיף עמוד, עד 33, וגם Delete page מוחק את העמוד שפתוח. ב Custom אפשר להחזיק פריסט ולגרור אותו למקום חדש. במשבצת Exclusive שנערכה מופיע Revert, שמחזיר את פריסט החבילה.",
+                    "img": "assets/guide/c/pre19-custom.jpg",
+                    "size": [
+                      656,
+                      1086
+                    ],
+                    "alt": "פריסטי Custom: עמוד 1, הוספת עמוד, וגם Delete page."
                   },
                   {
                     "text": "לחיצה ארוכה על Presets שומרת את הסאונד הנוכחי בפריסט שטעון, והטלפון כותב Preset saved. אם לא טעון פריסט, כתוב No preset loaded. כשהחלון נפתח, הוא מראה את העמוד של הפריסט הטעון.",
@@ -953,15 +1083,16 @@
                     ]
                   },
                   {
-                    "text": "הקשה על Load פותחת את הסאונד השמור במקום. הקשה על Save שומרת את הסאונד הנוכחי שם. הקשה על Edit משנה את השם.",
-                    "img": "assets/guide/c/pre-rows.jpg",
+                    "text": "הקשה על שם פריסט טוענת אותו. Options בשורה פותח את Save, Edit, Copy וגם Paste. הדבקה על משבצת מלאה שואלת קודם. בשורה ריקה של Custom המקש הוא New, וגם X מנקה פריסט שמור. לחיצה ארוכה על Presets עדיין שומרת בפריסט שטעון, והטלפון כותב Preset saved.",
+                    "img": "assets/guide/c/pre19-options.jpg",
                     "size": [
-                      680,
-                      150
-                    ]
+                      656,
+                      1177
+                    ],
+                    "alt": "שורת פריסט עם Options פתוח: Save, Edit, Copy וגם Paste."
                   },
                   {
-                    "text": "הכפתור Save שומר גם את ההגדרות של כל 20 העולמות של Sound FX ואת העולמות שדולקים בשרשרת. הכפתור Load מחזיר אותם בדיוק. לכל פריסט של Factory 64 יש שרשרת Sound FX משלו. פריסט אף פעם לא משנה את הסולם של המקלדת או את התדרים של הקלידים.",
+                    "text": "הכפתור Save שומר גם את ההגדרות של כל 20 העולמות של Sound FX ואת העולמות שדולקים בשרשרת. טעינת הפריסט מחזירה אותם בדיוק. לכל פריסט של Factory 64 יש שרשרת Sound FX משלו. פריסט אף פעם לא משנה את הסולם של המקלדת או את התדרים של הקלידים.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -1262,7 +1393,7 @@
                     ]
                   },
                   {
-                    "text": "הקשה על שם שורה פותחת רשימת סאונדים לשורה הזאת, מכל קיטי Factory, מקיטי Exclusive כשהם באפליקציה, וב Voice גם מ Authentic. בלשונית LOADED נמצאים הסאמפלים שלכם לשורה הזאת. כל שורה מציגה רק סאונדים מהסוג שלה: FX 1 וגם FX 2 חולקים רשימה אחת, וגם Voice מציג רק שירה.",
+                    "text": "הקשה על שם שורה פותחת רשימת סאונדים לשורה הזאת. הלשוניות הן Factory, Exclusive, Genre וגם Custom, וב Voice יש גם Authentic. Factory וגם Exclusive באים מהקיטים שבאפליקציה. כל שורה מציגה רק את סוג הסאונד שלה: FX 1 וגם FX 2 חולקים רשימה אחת, ו Voice מציג שירה בלבד.",
                     "img": "assets/guide/c/pick-head.jpg",
                     "size": [
                       640,
@@ -1270,15 +1401,10 @@
                     ]
                   },
                   {
-                    "text": "הקשה על סאונד שמה אותו בשורה והרשימה נשארת פתוחה. כשהתופים מנגנים שומעים אותו במכה הבאה.",
-                    "img": "assets/guide/c/pick-grid.jpg",
-                    "size": [
-                      640,
-                      440
-                    ]
+                    "text": "הקשה על סאונד שמה אותו בשורה והרשימה נשארת פתוחה. כשהתופים מנגנים שומעים אותו במכה הבאה."
                   },
                   {
-                    "text": "כשהם עצורים הוא מתנגן פעם אחת. החצים ◀ וגם ▶ ליד Load עוברים לסאונד הקודם או הבא. הקשה על Load בוחרת קובץ שמע מהטלפון, מוסיפה אותו לבנק LOADED של השורה ושמה אותו בקצב הנוכחי.",
+                    "text": "כשהתופים עצורים, הסאמפל החדש מתנגן פעם אחת. החצים ליד השורה עוברים לסאונד הקודם או הבא, ואפשר להחליק בין עמודים או להחזיק חץ כדי לזוז מהר יותר. הקשה על Load בוחרת קובץ אודיו מהטלפון, מוסיפה אותו לבנק Custom של השורה, ושמה אותו על הקצב הנוכחי.",
                     "img": "assets/guide/c/drum-rowload.jpg",
                     "size": [
                       400,
@@ -1302,29 +1428,23 @@
                     ]
                   },
                   {
-                    "text": "ברשימת הסאונדים של כל שורה יש צורת גל של הסאמפל הנוכחי, ומתחתיה שמונה כפתורים בשתי שורות: GAIN, SQUEEZE, ATTACK וגם RELEASE, ואחריהם REVERB, SUSTAIN, PAN וגם PITCH.",
-                    "img": "assets/guide/c/pick-wave.jpg",
+                    "text": "ברשימת הסאונדים של כל שורה יש צורת גל של הסאמפל הנוכחי, ומתחתיה שנים עשר כפתורים בשלוש שורות: GAIN, SQUEEZE, ATTACK וגם RELEASE, אחריהם REVERB, SUSTAIN, PAN וגם PITCH, ואחריהם LOW, MID, HIGH וגם CUTOFF. CUTOFF הוא low-pass מ 100 Hz עד 20 kHz, וגם OPEN אומר שהפילטר כבוי.",
+                    "img": "assets/guide/c/pick19.jpg",
                     "size": [
-                      640,
-                      210
-                    ]
+                      656,
+                      1346
+                    ],
+                    "alt": "רשימת סאמפלים עם שנים עשר כפתורים בשלוש שורות, ורשת של 2 על 2."
                   },
                   {
-                    "text": "GAIN מוסיף 0 עד ‎+18 dB. SQUEEZE נע בין 0 ל 100 ומשטיח את הדינמיקה. ATTACK מכניס כל מכה בהדרגה במשך 0 עד 200 ms.",
-                    "img": "assets/guide/c/pick16-knobs-a.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "GAIN נע מ ‎-18 dB עד ‎+18 dB, עם 0 באמצע, בצעדים של 0.5 dB. SQUEEZE נע בין 0 ל 100 ומשטיח את הדינמיקה. ATTACK מכניס כל מכה בהדרגה במשך 0 עד 200 ms."
+                  },
+                  {
+                    "text": "COPY מעתיק את הסאמפל הנבחר עם החיתוך ועם כפתורי הסאונד שלו. הוא לא מעתיק את ווליום השורה ולא את שמאל וימין. PASTE מוסיף את הסאמפל בסוף Custom או Genre. הוא כבוי ב Factory, ב Exclusive וגם ב Authentic. LIVE נועל את PASTE. אותו אודיו עם חיתוך אחר הוא סאמפל נפרד. אותו חיתוך מעדכן את הכפתורים."
                   },
                   "הכפתור PAN מזיז את השורה בין שמאל לימין, והכפתור PITCH משנה את גובה הסאמפל בין 12 חצאי טונים למטה ל 12 למעלה. הקשה כפולה מחזירה כל אחד מהם לאמצע. שניהם נשמרים לכל שורה.",
                   {
-                    "text": "SUSTAIN קובע כמה מהסאמפל מוחזק, מ 0% עד 100%. RELEASE מוציא את הצליל בהדרגה במשך 0 עד 2000 ms, והדעיכה נגמרת בדיוק בסוף החלק שנשמר, גם כש SUSTAIN על 100%. REVERB שולח 0% עד 100% לריוורב של התופים.",
-                    "img": "assets/guide/c/pick16-knobs-b.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "SUSTAIN קובע כמה מהסאמפל מוחזק, מ 0% עד 100%. RELEASE מוציא את הצליל בהדרגה במשך 0 עד 2000 ms, והדעיכה נגמרת בדיוק בסוף החלק שנשמר, גם כש SUSTAIN על 100%. REVERB שולח 0% עד 100% לריוורב של התופים."
                   },
                   {
                     "text": "כל שורה בכל קצב שומרת סאמפל וכפתורים משלה, והם נשמרים עם הקצב בקיט.",
@@ -1338,23 +1458,19 @@
               },
               {
                 "id": "drum-loaded",
-                "title": "הסאמפלים שלכם (LOADED)",
+                "title": "הסאמפלים שלכם (Custom)",
                 "steps": [
                   {
-                    "text": "LOADED היא הלשונית האחרונה ברשימת הסאונדים של כל שורה, אחרי FACTORY וגם EXCLUSIVE, וב Voice גם אחרי AUTHENTIC. לכל אחת מ 8 השורות יש בנק משלה של עד 88 סאמפלים, שנשמר לבד. הסאמפלים מסודרים 10 בעמוד, עם חצים למעבר בין עמודים.",
-                    "img": "assets/guide/c/pick-head.jpg",
+                    "text": "Custom היא הלשונית האחרונה ברשימת הסאונדים של כל שורה, אחרי Factory, Exclusive וגם Genre, וב Voice גם אחרי Authentic. לכל אחת מ 8 השורות יש בנק משלה של עד 88 סאמפלים. Genre מחזיק עד 120. הסאמפלים מסודרים 4 בעמוד, ברשת של 2 על 2, עם חצים, החלקה, והחזקה על חץ כדי לזוז מהר יותר.",
+                    "img": "assets/guide/c/pick19-custom.jpg",
                     "size": [
-                      640,
-                      145
-                    ]
+                      656,
+                      1414
+                    ],
+                    "alt": "לשונית הסאמפלים Custom, עם COPY וגם PASTE ושלוש שורות כפתורים."
                   },
                   {
-                    "text": "LOAD בראש הלשונית LOADED בוחר קובץ אחד או כמה קבצים בבת אחת, ומציג כמה סאמפלים יש בבנק, מתוך 88. קובץ שכבר נמצא בבנק לא נוסף פעמיים, הוא נבחר.",
-                    "img": "assets/guide/c/loaded-tab.jpg",
-                    "size": [
-                      680,
-                      220
-                    ]
+                    "text": "LOAD בראש הלשונית Custom בוחר קובץ אחד או כמה קבצים בבת אחת, ומציג כמה סאמפלים יש בבנק, מתוך 88. קובץ שכבר נמצא בבנק לא נוסף פעמיים, הוא נבחר."
                   },
                   {
                     "text": "מקובץ ארוך מ 30 שניות נשמרות 30 השניות הראשונות. הקובץ האחרון שנוסף נכנס לקצב הנוכחי.",
@@ -1373,7 +1489,7 @@
                     ]
                   },
                   {
-                    "text": "SAVE שומר את החיתוך ואת ששת הכפתורים עם הסאמפל, וכל קצב בקיט הטעון שמשתמש בו בשורה הזאת מקבל אותם. RESET מחזיר את האורך המלא וכפתורים ניטרליים: SAVE שומר את זה, וגם Close מבטל.",
+                    "text": "SAVE שומר את החיתוך ואת כפתורי הסאונד עם הסאמפל, וכל קצב בקיט הטעון שמשתמש בו באותה שורה מקבל אותם. RESET מחזיר את האורך המלא וכפתורים ניטרליים: SAVE שומר את זה, וגם Close מבטל.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -1389,7 +1505,7 @@
                     ]
                   },
                   {
-                    "text": "RENAME וגם DELETE עובדים רק על סאמפלים של LOADED. שם יכול להיות עד 24 תווים.",
+                    "text": "RENAME וגם DELETE עובדים רק על סאמפלים של Custom. שם יכול להיות עד 24 תווים.",
                     "img": "assets/guide/c/loaded-rename.jpg",
                     "size": [
                       680,
@@ -1405,7 +1521,7 @@
                     ]
                   },
                   {
-                    "text": "סשנים וקובץ הקיט שמייצאים מ Drum styles לוקחים איתם את סאמפלי LOADED שהקצבים שלכם משתמשים בהם, עם השמות, החיתוכים והכפתורים שלהם, כך שהם נפתחים גם בפלאפון אחר.",
+                    "text": "סשנים וקובץ הקיט שמייצאים מ Drum styles לוקחים איתם את סאמפלי Custom שהקצבים שלכם משתמשים בהם, עם השמות, החיתוכים והכפתורים שלהם, כך שהם נפתחים גם בפלאפון אחר.",
                     "img": "assets/guide/c/styles-name.jpg",
                     "size": [
                       640,
@@ -1443,12 +1559,13 @@
                     ]
                   },
                   {
-                    "text": "שני כפתורים למעלה עוברים בין העמודים של Factory, העמודים של Exclusive, ובין Custom, שבו שומרים 8 סגנונות משלכם.",
-                    "img": "assets/guide/c/styles16-switch.jpg",
+                    "text": "מקשים למעלה עוברים בין עמודי Factory, עמודי Exclusive וגם Custom. Custom מתחיל בעמוד אחד. + מוסיף עמוד, עד 33, וגם Delete page מוחק את העמוד הפתוח. ב Custom אפשר להחזיק קיט ולגרור אותו למקום חדש.",
+                    "img": "assets/guide/c/kits19-custom.jpg",
                     "size": [
                       640,
-                      144
-                    ]
+                      1162
+                    ],
+                    "alt": "קיטי תופים Custom, עם הוספת עמוד וגם Delete page."
                   },
                   {
                     "text": "יש 8 עמודי factory וגם 11 עמודי Exclusive. לכל עמוד יש 8 קיטים.",
@@ -1459,20 +1576,16 @@
                     ]
                   },
                   {
-                    "text": "הקשה על מספר עמוד רק מראה את העמוד. הקיט נטען בהקשה על Load.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "הקשה על מספר עמוד רק מראה את העמוד. הקיט נטען כשמקישים על השם שלו."
                   },
                   {
-                    "text": "הקשה על Load טוענת את הקיט. הקשה על Save שומרת את הקיט הנוכחי תחת השם. הקשה על Edit משנה את שם הקיט.",
-                    "img": "assets/guide/c/styles-row1.jpg",
+                    "text": "הקשה על שם קיט טוענת אותו. Options בשורה פותח את Save, Edit, Copy וגם Paste. Copy לוקח את כל הקיט. Paste שואל לפני שהוא דורס. בשורה ריקה של Custom המקש הוא New, וגם X מנקה קיט שמור.",
+                    "img": "assets/guide/c/kits19.jpg",
                     "size": [
                       640,
-                      54
-                    ]
+                      1253
+                    ],
+                    "alt": "קיטי תופים עם Options פתוח: Save, Edit, Copy וגם Paste."
                   },
                   {
                     "text": "הקשה על Edit page name משנה את שם העמוד. הקשה על Import בוחרת קובץ סגנון. הקשה על Export מבקשת מהטלפון איפה לשמור את העמוד.",
@@ -1483,12 +1596,7 @@
                     ]
                   },
                   {
-                    "text": "אפשר לטעון ערכה בזמן שהתופים מנגנים. הכפתור LOAD מחליף מיד: התופים נשארים באותו צעד ובאותו מקצב, ועוברים לטמפו של הערכה החדשה. צלילים שעדיין מצלצלים דועכים תוך כעשרים מילישניות, כך שאין קליקים, והעוצמה והפאן גולשים לערכים החדשים תוך כעשר מילישניות.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "אפשר לטעון ערכה בזמן שהתופים מנגנים. הערכה מתחלפת בצעד הבא: התופים נשארים באותו צעד ובאותו מקצב, ועוברים לטמפו של הערכה החדשה. צלילים שעדיין מצלצלים דועכים תוך כעשרים מילישניות, כך שאין קליקים, והעוצמה והפאן גולשים לערכים החדשים תוך כעשר מילישניות."
                   },
                   {
                     "text": "מכות חדשות משתמשות בקיט החדש מיד. הקלטת WAV שומעת את אותו מעבר נקי.",
@@ -2624,7 +2732,7 @@
                     ]
                   },
                   {
-                    "text": "הוא שומר את בחירות הסמפלים בתופים, בנקי התופים Factory וגם Exclusive, סאמפלי LOADED שהקצבים משתמשים בהם עם החיתוך והכפתורים שלהם, וההגדרות השמורות של שאר הסמפלים.",
+                    "text": "הוא שומר את בחירות הסמפלים בתופים, בנקי התופים Factory וגם Exclusive, סאמפלי Custom שהקצבים משתמשים בהם עם החיתוך והכפתורים שלהם, וההגדרות השמורות של שאר הסמפלים.",
                     "img": "assets/guide/c/drum-rows.jpg",
                     "size": [
                       720,
@@ -4193,9 +4301,9 @@
             "alt": "שתי מקלדות. הקישו על הפלוס."
           },
           "sound-04": {
-            "title": "שישה עשר עולמות",
-            "text": "עד ארבעה בשרשרת",
-            "alt": "שישה עשר עולמות. עד ארבעה בשרשרת."
+            "title": "ארבעה עולמות חדשים.",
+            "text": "בעמוד האחרון.",
+            "alt": "ארבעה עולמות חדשים בעמוד האחרון: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb. עשרים עולמות Sound FX, שרשרת של עד ארבעה."
           },
           "mic-01": {
             "title": "הקלטת Mic",
@@ -4502,7 +4610,7 @@
           {
             "id": "sound-fx",
             "title": "Sound FX / 20 worlds",
-            "body": "Twenty Sound FX worlds. A tap turns a world on or off, and up to four play at once as one chain, in the order you turned them on, each with its own EQ. Pairs that clash, such as Floor Pump with Kick Bond, are not combined, and a short note says why. A long-press opens a world's settings: Amount, Low, Mid, High, Tilt, Transpose, Reverb, and Rate. Analog Delay, Bitcrusher, Ring Mod, and Granular show their own knobs in real units. Sub Forge, Bass Clamp, Iron Growl, and Thick Vein follow Rate only. The other eight of the first twelve follow the drum tempo while SYNC is on. Turning Rate lets the clock run free, even while the drums play. SYNC, or the drums starting, locks the clock to the drum BPM and the downbeat again. With the drums stopped, the clock free-runs at Rate, 120 until you change it.",
+            "body": "Twenty Sound FX worlds. A tap turns a world on or off, and up to four play at once as one chain, in the order you turned them on, each with its own EQ. Pairs that clash, such as Floor Pump with Kick Bond, are not combined, and a short note says why. A long-press opens a world's settings: Amount, Low, Mid, High, Tilt, Transpose, Reverb, and Rate. Analog Delay, Bitcrusher, Ring Mod, and Granular show their own knobs in real units. Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb do too. Sub Forge, Bass Clamp, Iron Growl, and Thick Vein follow Rate only. The other eight of the first twelve follow the drum tempo while SYNC is on. Turning Rate lets the clock run free, even while the drums play. SYNC, or the drums starting, locks the clock to the drum BPM and the downbeat again. With the drums stopped, the clock free-runs at Rate, 120 until you change it.",
             "lines": [
               {
                 "name": "Sub Forge",
@@ -4826,7 +4934,7 @@
             "question": "Can I use my own sounds and audio files?",
             "answer": [
               "Yes, on the Drum rows and on the Looper channels. Mic channels have no Load: they record from the microphone, and Save writes a WAV file.",
-              "Drums: on the Drum screen, a tap on a row name (Kick, Snare, and so on) opens a sound list. Load on the row picks one audio file, and LOAD on the LOADED tab picks one or several at once. Each of the 8 rows has its own LOADED bank of up to 88 samples, and the current rhythm plays the last file added. You can trim any sample in the list and shape it with GAIN, SQUEEZE, ATTACK, SUSTAIN, RELEASE, and REVERB, and the sample keeps those settings.",
+              "Drums: on the Drum screen, a tap on a row name (Kick, Snare, and so on) opens a sound list. The tabs are Factory, Exclusive, Genre, and Custom, and Voice also has Authentic. Load on the row picks one audio file into Custom. LOAD on the Custom tab picks one or several at once. Each of the 8 rows has its own Custom bank of up to 88 samples, and Genre holds up to 120. Samples sit 4 to a page. You can trim any sample and shape it with GAIN from -18 dB to +18 dB, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH, and CUTOFF. COPY copies the sample, its trim, and those knobs. PASTE adds it to the end of Custom or Genre.",
               "Looper: Load on a channel picks an audio file for that channel and replaces the take on it. Redo can't bring the old take back. There are 32 channels, one file each.",
               "Which files: any audio file that your phone's Android can play and decode. L Studio has no format list of its own, so a format your phone can't decode fails with a message (Could not load audio, or Could not load the audio file).",
               "How it is read: a stereo file is mixed down to mono. Any sample rate is converted to the app's rate, which is your phone's audio output rate (44.1 kHz if the phone doesn't report one).",
@@ -4840,7 +4948,7 @@
             "question": "What's the difference between a Preset and a Session?",
             "answer": [
               "A Preset saves one sound, including which waves are on and, for each wave, its octave, its EQ, and its pages 2 to 4. It also keeps the Sound FX settings. A long-press on Presets quick-saves the current sound into the preset that is loaded.",
-              "A Session saves the whole project: the loops, the Mic channels, the drums, the presets, the Sound FX, the frequency presets, the drum sample picks, the LOADED drum samples your rhythms use, the Pad targets, the lyrics, and the Analog Mixer with its 8 presets. Mastering is per take and is not saved in the session.",
+              "A Session saves the whole project: the loops, the Mic channels, the drums, the presets, the Sound FX, the frequency presets, the drum sample picks, the Custom drum samples your rhythms use, the Pad targets, the lyrics, and the Analog Mixer with its 8 presets. Mastering is per take and is not saved in the session.",
               "New session first warns that unsaved work, including Custom kits, will be lost. Keep Presets keeps your sound presets, and Reset brings back Factory 64. Both empty the Looper and Mic channels and set the drums back to their defaults."
             ]
           },
@@ -4890,7 +4998,7 @@
             "question": "What are PRO and LIVE in the top bar?",
             "answer": [
               "PRO is the normal mode, with everything open. LIVE locks some buttons so you can focus on playing, and a stray tap can't clear a take or load a file.",
-              "LIVE locks Clear on Looper and Mic channels, Load on the drum rows and on Looper channels, loading, renaming, and deleting LOADED drum samples, channel names, Import, and typing a number on a knob. In the Analog Mixer it locks renaming a preset.",
+              "LIVE locks Clear on Looper and Mic channels, Load on the drum rows and on Looper channels, loading, renaming, deleting, and pasting Custom drum samples, channel names, Import, and typing a number on a knob. In the Analog Mixer it locks renaming a preset.",
               "It leaves open Rec, Play, Stop, mute and solo, Save, Export, switching pages, presets, switching drum kits, and everything you play. Another tap on the chip goes back to PRO."
             ]
           },
@@ -4932,8 +5040,8 @@
             "answer": [
               "Looper: 32 channels, which is 8 pages with 4 channels on each. A recording can run up to 30 minutes, and at 30:00 it stops by itself.",
               "Mic: six channels on two pages. A recording can run up to 30 minutes on every channel. At the limit it stops by itself and keeps the take.",
-              "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 88 rhythms in each kit, and 16 steps in each row. Each row also has a LOADED bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
-              "Presets: 64 Factory and 64 Custom slots. Analog Mixer: three channel strips (Drums, Looper, Mic) and a Master strip, with 8 presets. Mastering: 8 styles and up to 12 saved My styles."
+              "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 88 rhythms in each kit, and 16 steps in each row. Each row also has a Custom bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
+              "Presets: 64 Factory slots, 128 Exclusive slots, and Custom pages you add, up to 33. Analog Mixer: three channel strips (Drums, Looper, Mic) and a Master strip, with 8 presets. Mastering: 8 styles and up to 12 saved My styles."
             ]
           },
           {
@@ -5047,7 +5155,7 @@
                     ]
                   },
                   {
-                    "text": "In the drum sound list, LOAD, RENAME, and DELETE. Import on the Loop and Mic screens, and Import in Drum styles.",
+                    "text": "In the drum sound list, LOAD, RENAME, DELETE, and PASTE. Import on the Loop and Mic screens, and Import in Drum styles.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -5224,6 +5332,96 @@
                 ]
               },
               {
+                "id": "voice-panels",
+                "title": "The windows behind the knobs",
+                "steps": [
+                  {
+                    "text": "A tap on a knob's name opens its window. A long-press on DETUNE opens Unison. The keyboard stays open, so you hear the change while you play."
+                  },
+                  {
+                    "text": "FILTER ENV sits on CUTOFF. ATTACK, DECAY, SUSTAIN, and RELEASE shape the filter.",
+                    "img": "assets/guide/c/vx-filter.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Filter envelope window."
+                  },
+                  {
+                    "text": "RESONANCE sets how sharp the filter peak is.",
+                    "img": "assets/guide/c/vx-resonance.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "Resonance window."
+                  },
+                  {
+                    "text": "LFO sits on SUSTAIN. It can move cutoff, pitch, or volume.",
+                    "img": "assets/guide/c/vx-lfo.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "LFO window for cutoff, pitch, or volume."
+                  },
+                  {
+                    "text": "AMP ENV sits on DECAY and RELEASE and shapes the loudness.",
+                    "img": "assets/guide/c/vx-amp.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "Amp envelope window."
+                  },
+                  {
+                    "text": "KEY CLICK sits on ATTACK and adds a click at the start of a note.",
+                    "img": "assets/guide/c/vx-click.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Key click window."
+                  },
+                  {
+                    "text": "PITCH ENV sits on GLIDE and draws the pitch from the start of the note.",
+                    "img": "assets/guide/c/vx-pitch.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Pitch envelope window."
+                  },
+                  {
+                    "text": "UNISON sits on a long-press of DETUNE and stacks copies of the note.",
+                    "img": "assets/guide/c/vx-unison.jpg",
+                    "size": [
+                      686,
+                      503
+                    ],
+                    "alt": "Unison window."
+                  },
+                  {
+                    "text": "ECHO sits on ECHO MIX.",
+                    "img": "assets/guide/c/vx-echo.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Echo window."
+                  },
+                  {
+                    "text": "OUTPUT sits on VOLUME.",
+                    "img": "assets/guide/c/vx-output.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Output window."
+                  }
+                ]
+              },
+              {
                 "id": "sound-fx",
                 "title": "Sound FX",
                 "steps": [
@@ -5236,24 +5434,19 @@
                     ]
                   },
                   {
-                    "text": "There are 16 effects: Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, and the newest four, Analog Delay, Bitcrusher, Ring Mod, and Granular. They sit on pages. Swipe left and right, or tap the arrows; the dots show the page.",
-                    "img": "assets/guide/c/sfx16-pages.jpg",
+                    "text": "There are 20 effects. The four new ones in 1.19 are Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb, and they sit on the last page. The earlier worlds are Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod, and Granular.",
+                    "img": "assets/guide/c/sfx19-last.jpg",
                     "size": [
-                      680,
-                      472
-                    ]
-                  },
-                  {
-                    "text": "With one keyboard and the settings closed, a page holds 8 effects. With two keyboards or the settings open, it holds 4. The window sits above the keyboards, so you keep playing.",
-                    "img": "assets/guide/c/sfx16-two-kbd.jpg",
-                    "size": [
-                      720,
-                      1145
+                      688,
+                      790
                     ],
-                    "alt": "Sound FX open above two keyboards, 4 effects on page 2 of 4, with Psy Orbit on"
+                    "alt": "Four new worlds on the last page: Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb. Twenty Sound FX worlds, chain up to four."
                   },
                   {
-                    "text": "A tap turns a world on, and another tap turns it off. Up to four can be on at once, as one chain, in the order you turned them on, and each keeps its own EQ. Pairs that clash, such as Floor Pump with Kick Bond, Sub Forge with Depth Drop, or FM with Sub Forge, are not combined, and a short note says why. Two time effects at once is the limit.",
+                    "text": "With one keyboard and the settings closed, a page holds 8 effects, so there are 3 pages. With two keyboards, or with the settings open, a page holds 4, so there are 5 pages. Opening the settings changes the page number, so a tap that closes them jumps to another page. The window sits above the keyboards, so you keep playing."
+                  },
+                  {
+                    "text": "A tap turns a world on, and another tap turns it off. Up to four can be on at once, as one chain, in the order you turned them on, and each keeps its own EQ. Pairs that clash, such as Floor Pump with Kick Bond, Sub Forge with Depth Drop, or FM with Sub Forge, are not combined, and a short note says why. Two time effects at once is the limit. Shimmer Reverb is a time effect too, with Mirror Tape, Analog Delay, and Granular, and a chain holds at most two time effects.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -5298,6 +5491,42 @@
                     "alt": "Analog Delay open in Sound FX, page 4 of 4, with the TIME, FEEDBACK, DARK, MOD and MIX knobs and DLY | EQ"
                   },
                   {
+                    "text": "Vowel Morph moves between vowels. VOWEL picks A, E, I, O, or U. MORPH moves toward the next vowel in time, and Q sets how narrow the vowel is. MIX blends it with the dry sound. RATE and SYNC are on this page, and Transpose shifts the vowels in semitones. VOX | EQ opens the EQ page.",
+                    "img": "assets/guide/c/sfx19-vowel.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Vowel Morph knobs: VOWEL, MORPH, Q, MIX, RATE, SYNC, and Transpose."
+                  },
+                  {
+                    "text": "Worn Tape adds a worn cassette. WOW and FLUTTER move the pitch slowly and quickly. SAT adds saturation, HISS adds noise, and CRACKLE adds vinyl ticks. MIX blends it in. This page has no separate TONE knob. TAPE | EQ opens the EQ page.",
+                    "img": "assets/guide/c/sfx19-tape.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Worn Tape knobs: WOW, FLUTTER, SAT, HISS, CRACKLE, and MIX."
+                  },
+                  {
+                    "text": "Trance Gate opens and closes the level on a pattern. PATTERN picks 1 of 8. DEPTH goes down to 60 dB. SHAPE softens the gate, and SWING moves the even steps. RATE and SYNC set the speed. There is no Transpose. GATE | EQ opens the EQ page.",
+                    "img": "assets/guide/c/sfx19-gate.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Trance Gate knobs: PATTERN, DEPTH, SHAPE, SWING, RATE, and SYNC."
+                  },
+                  {
+                    "text": "Shimmer Reverb is a time effect. SHIMMER sets how much of the reverb climbs. DECAY runs from 0.5 s to 12 s. TONE brightens or darkens it, and INTERVAL snaps to +12, +7, +19, or -12. MIX blends it in. There is no RATE, no SYNC, and no Transpose. SHIM | EQ opens the EQ page.",
+                    "img": "assets/guide/c/sfx19-shimmer.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Shimmer Reverb knobs: SHIMMER, DECAY, TONE, INTERVAL, and MIX."
+                  },
+                  {
                     "text": "FM is a real FM effect with 4 operators. Long-press FM for its knobs: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY and MIX.",
                     "img": "assets/guide/c/sfx13-fm-knobs.jpg",
                     "size": [
@@ -5326,8 +5555,7 @@
                   },
                   {
                     "text": "LOW, MID and HIGH work like the EQ of the waveform editor in every effect window: Sound FX, Looper FX, Mic FX and Drum FX. Each is plus or minus 12 dB in 0.5 dB steps, shown in dB."
-                  },
-                  "Analog Delay, Bitcrusher, Ring Mod, and Granular have their own knobs in real units instead of RATE, AMOUNT, and Transpose. Analog Delay: Time, Feedback, Dark, Mod, and Mix. Bitcrusher: Bits, Hold, SMOOTH, and Mix. Ring Mod: Freq, Track, which follows the lowest note you play, Wave, and Mix. Granular: Size, Density, Pitch, Spray, Freeze, and Mix."
+                  }
                 ]
               },
               {
@@ -5335,12 +5563,22 @@
                 "title": "Presets",
                 "steps": [
                   {
-                    "text": "A tap on Presets opens Presets, with 8 slots. Pages 1 to 8 are at the top, and each Factory page shows its banner. Under them are the page name and Edit page name, which changes it. Switch to Custom moves to your own 64 Custom slots, and Switch to Factory goes back.",
-                    "img": "assets/guide/c/pre-pages.jpg",
+                    "text": "A tap on Presets opens the preset window. Keys at the top move between Factory, Exclusive, and Custom. Factory has 8 pages, and each page shows its banner. Exclusive has 16 pages, one for each drum style, with 8 presets on a page, and you can edit them. A tap on a page number only shows that page.",
+                    "img": "assets/guide/c/pre19-exclusive.jpg",
                     "size": [
-                      680,
-                      130
-                    ]
+                      656,
+                      1162
+                    ],
+                    "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+                  },
+                  {
+                    "text": "Custom starts at one page. + adds a page, up to 33, and Delete page removes the page that is open. On Custom you can hold a preset and drag it to a new place. Edited Exclusive slots show Revert, which puts the factory preset back.",
+                    "img": "assets/guide/c/pre19-custom.jpg",
+                    "size": [
+                      656,
+                      1086
+                    ],
+                    "alt": "Custom presets: page 1, add a page, and Delete page."
                   },
                   {
                     "text": "A long-press on Presets saves the current sound into the preset that is loaded, and the phone says Preset saved. If no preset is loaded, it says No preset loaded. When the window opens, it shows the page of the loaded preset.",
@@ -5351,15 +5589,16 @@
                     ]
                   },
                   {
-                    "text": "A tap on Load opens the saved sound in that slot. A tap on Save stores the current sound there. A tap on Edit changes the name.",
-                    "img": "assets/guide/c/pre-rows.jpg",
+                    "text": "A tap on a preset name loads it. Options on the row opens Save, Edit, Copy, and Paste. Paste onto a filled slot asks first. On an empty Custom row the key is New, and X clears a saved preset. A long-press on Presets still saves into the preset that is loaded, and the phone says Preset saved.",
+                    "img": "assets/guide/c/pre19-options.jpg",
                     "size": [
-                      680,
-                      150
-                    ]
+                      656,
+                      1177
+                    ],
+                    "alt": "Preset row with Options open: Save, Edit, Copy, and Paste."
                   },
                   {
-                    "text": "Save also stores the settings of all 20 Sound FX and which worlds are on in the chain. Load brings them back exactly. Every Factory 64 preset comes with its own Sound FX chain. A preset never changes the keyboard scale or the Hz of the keys.",
+                    "text": "Save also stores the settings of all 20 Sound FX and which worlds are on in the chain. Loading the preset brings them back exactly. Every Factory 64 preset comes with its own Sound FX chain. A preset never changes the keyboard scale or the Hz of the keys.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -5660,7 +5899,7 @@
                     ]
                   },
                   {
-                    "text": "A tap on a row name opens a sound list for that row, from all the Factory kits, from the Exclusive kits when they are in the app, and for Voice also from Authentic. The LOADED tab holds your own samples for that row. Each row lists only its own kind of sound: FX 1 and FX 2 share one list, and Voice lists vocals only.",
+                    "text": "A tap on a row name opens a sound list for that row. The tabs are Factory, Exclusive, Genre, and Custom, and Voice also has Authentic. Factory and Exclusive come from the kits in the app. Each row lists only its own kind of sound: FX 1 and FX 2 share one list, and Voice lists vocals only.",
                     "img": "assets/guide/c/pick-head.jpg",
                     "size": [
                       640,
@@ -5668,15 +5907,10 @@
                     ]
                   },
                   {
-                    "text": "A tap on a sound puts it on the row and the list stays open. While the drums play you hear it on the next hit.",
-                    "img": "assets/guide/c/pick-grid.jpg",
-                    "size": [
-                      640,
-                      440
-                    ]
+                    "text": "A tap on a sound puts it on the row and the list stays open. While the drums play you hear it on the next hit."
                   },
                   {
-                    "text": "When they are stopped it plays once. The ◀ and ▶ arrows next to Load step to the previous or next sound. A tap on Load picks an audio file from the phone, adds it to the row's LOADED bank, and puts it on the current rhythm.",
+                    "text": "When the drums are stopped, the new sample plays once. The arrows next to the row step to the previous or next sound, and you can swipe the pages or hold an arrow to move faster. A tap on Load picks an audio file from the phone, adds it to that row's Custom bank, and puts it on the current rhythm.",
                     "img": "assets/guide/c/drum-rowload.jpg",
                     "size": [
                       400,
@@ -5700,29 +5934,23 @@
                     ]
                   },
                   {
-                    "text": "The sound list of each row has a waveform of the current sample and eight knobs under it, in two rows: GAIN, SQUEEZE, ATTACK, and RELEASE, then REVERB, SUSTAIN, PAN, and PITCH.",
-                    "img": "assets/guide/c/pick-wave.jpg",
+                    "text": "The sound list of each row has a waveform of the current sample and twelve knobs in three rows: GAIN, SQUEEZE, ATTACK, and RELEASE, then REVERB, SUSTAIN, PAN, and PITCH, then LOW, MID, HIGH, and CUTOFF. CUTOFF is a low-pass from 100 Hz to 20 kHz, and OPEN means the filter is skipped.",
+                    "img": "assets/guide/c/pick19.jpg",
                     "size": [
-                      640,
-                      210
-                    ]
+                      656,
+                      1346
+                    ],
+                    "alt": "Drum sample list with twelve knobs in three rows, and a 2 by 2 grid."
                   },
                   {
-                    "text": "GAIN adds 0 to +18 dB. SQUEEZE runs from 0 to 100 and flattens the dynamics. ATTACK fades each hit in over 0 to 200 ms.",
-                    "img": "assets/guide/c/pick16-knobs-a.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "GAIN runs from -18 dB to +18 dB, with 0 in the middle, in steps of 0.5 dB. SQUEEZE runs from 0 to 100 and flattens the dynamics. ATTACK fades each hit in over 0 to 200 ms."
+                  },
+                  {
+                    "text": "COPY copies the chosen sample with its trim and its sound knobs. It does not copy the row volume or the row pan. PASTE adds the sample at the end of Custom or Genre. It is off on Factory, Exclusive, and Authentic. LIVE locks PASTE. The same audio with a different trim is a separate sample. The same trim updates the knobs."
                   },
                   "PAN moves the row between left and right, and PITCH moves the sample from 12 semitones down to 12 up. A double-tap sets either one back to the center. Both are saved per row.",
                   {
-                    "text": "SUSTAIN sets how much of the sample is held, from 0% to 100%. RELEASE fades the sound out over 0 to 2000 ms, and the fade ends exactly where the kept part ends, also with SUSTAIN at 100%. REVERB sends 0% to 100% into the drum reverb.",
-                    "img": "assets/guide/c/pick16-knobs-b.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "SUSTAIN sets how much of the sample is held, from 0% to 100%. RELEASE fades the sound out over 0 to 2000 ms, and the fade ends exactly where the kept part ends, also with SUSTAIN at 100%. REVERB sends 0% to 100% into the drum reverb."
                   },
                   {
                     "text": "Each row of each rhythm keeps its own sample and knobs, and they are saved with the rhythm into the kit.",
@@ -5736,23 +5964,19 @@
               },
               {
                 "id": "drum-loaded",
-                "title": "Your own samples (LOADED)",
+                "title": "Your own samples (Custom)",
                 "steps": [
                   {
-                    "text": "LOADED is the last tab in each row's sound list, after FACTORY and EXCLUSIVE, and after AUTHENTIC on Voice. Each of the 8 rows has its own bank of up to 88 samples, saved by itself. The samples sit 10 to a page, with arrows to turn pages.",
-                    "img": "assets/guide/c/pick-head.jpg",
+                    "text": "Custom is the last tab in each row's sound list, after Factory, Exclusive, and Genre, and after Authentic on Voice. Each of the 8 rows has its own bank of up to 88 samples. Genre holds up to 120. The samples sit 4 to a page, in a grid of 2 by 2, with arrows, a swipe, and a hold on an arrow to move faster.",
+                    "img": "assets/guide/c/pick19-custom.jpg",
                     "size": [
-                      640,
-                      145
-                    ]
+                      656,
+                      1414
+                    ],
+                    "alt": "The Custom sample tab, with COPY and PASTE and three rows of knobs."
                   },
                   {
-                    "text": "LOAD at the top of the LOADED tab picks one file or several at once, and shows how many samples the bank holds, out of 88. A file that is already in the bank is not added twice, it is selected.",
-                    "img": "assets/guide/c/loaded-tab.jpg",
-                    "size": [
-                      680,
-                      220
-                    ]
+                    "text": "LOAD at the top of the Custom tab picks one file or several at once, and shows how many samples the bank holds, out of 88. A file that is already in the bank is not added twice, it is selected."
                   },
                   {
                     "text": "A file longer than 30 seconds keeps its first 30 seconds. The last file added goes on the current rhythm.",
@@ -5771,7 +5995,7 @@
                     ]
                   },
                   {
-                    "text": "SAVE keeps the trim and the six knobs with the sample, and every rhythm of the loaded kit that uses it on that row gets them. RESET puts back the full length and neutral knobs: SAVE keeps that, Close undoes it.",
+                    "text": "SAVE keeps the trim and the sound knobs with the sample, and every rhythm of the loaded kit that uses it on that row gets them. RESET puts back the full length and neutral knobs: SAVE keeps that, Close undoes it.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -5787,7 +6011,7 @@
                     ]
                   },
                   {
-                    "text": "RENAME and DELETE work on LOADED samples only. A name has up to 24 characters.",
+                    "text": "RENAME and DELETE work on Custom samples only. A name has up to 24 characters.",
                     "img": "assets/guide/c/loaded-rename.jpg",
                     "size": [
                       680,
@@ -5803,7 +6027,7 @@
                     ]
                   },
                   {
-                    "text": "Sessions and the kit file you export from Drum styles carry the LOADED samples your rhythms use, with their names, trims, and knobs, so they open on another phone.",
+                    "text": "Sessions and the kit file you export from Drum styles carry the Custom samples your rhythms use, with their names, trims, and knobs, so they open on another phone.",
                     "img": "assets/guide/c/styles-name.jpg",
                     "size": [
                       640,
@@ -5841,12 +6065,13 @@
                     ]
                   },
                   {
-                    "text": "Two keys at the top move between the Factory pages, the Exclusive pages, and Custom, where you keep 8 styles of your own.",
-                    "img": "assets/guide/c/styles16-switch.jpg",
+                    "text": "Keys at the top move between the Factory pages, the Exclusive pages, and Custom. Custom starts at one page. + adds a page, up to 33, and Delete page removes the open page. On Custom you can hold a kit and drag it to a new place.",
+                    "img": "assets/guide/c/kits19-custom.jpg",
                     "size": [
                       640,
-                      144
-                    ]
+                      1162
+                    ],
+                    "alt": "Custom drum kits, with add page and Delete page."
                   },
                   {
                     "text": "There are 8 factory pages and 11 Exclusive pages. Each page has 8 kits.",
@@ -5857,20 +6082,16 @@
                     ]
                   },
                   {
-                    "text": "A tap on a page number only shows that page. The kit loads when you tap Load.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "A tap on a page number only shows that page. The kit loads when you tap its name."
                   },
                   {
-                    "text": "A tap on Load loads that kit. A tap on Save stores the current kit under that name. A tap on Edit changes the kit name.",
-                    "img": "assets/guide/c/styles-row1.jpg",
+                    "text": "A tap on a kit name loads it. Options on the row opens Save, Edit, Copy, and Paste. Copy takes the whole kit. Paste asks before it overwrites. On an empty Custom row the key is New, and X clears a saved kit.",
+                    "img": "assets/guide/c/kits19.jpg",
                     "size": [
                       640,
-                      54
-                    ]
+                      1253
+                    ],
+                    "alt": "Drum kits with Options open: Save, Edit, Copy, and Paste."
                   },
                   {
                     "text": "A tap on Edit page name changes the page name. A tap on Import picks a style file. A tap on Export asks the phone where to store the page.",
@@ -5881,12 +6102,7 @@
                     ]
                   },
                   {
-                    "text": "You can load a kit while the drums play. LOAD switches at once: the drums keep the same step and rhythm, and take the new kit's own BPM. Sounds that still ring fade out in about 20 ms, so there are no clicks, and volume and pan glide to the new values in about 10 ms.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "You can load a kit while the drums play. The kit changes on the next step: the drums keep the same step and rhythm, and take the new kit's own BPM. Sounds that still ring fade out in about 20 ms, so there are no clicks, and volume and pan glide to the new values in about 10 ms."
                   },
                   {
                     "text": "New hits use the new kit at once. A WAV recording hears the same clean change.",
@@ -7022,7 +7238,7 @@
                     ]
                   },
                   {
-                    "text": "It keeps the drum sample picks, the Factory and Exclusive drum banks, the LOADED samples your rhythms use with their trims and knobs, and the saved settings of the other samples.",
+                    "text": "It keeps the drum sample picks, the Factory and Exclusive drum banks, the Custom samples your rhythms use with their trims and knobs, and the saved settings of the other samples.",
                     "img": "assets/guide/c/drum-rows.jpg",
                     "size": [
                       720,
@@ -8591,9 +8807,9 @@
             "alt": "Two keyboards. Tap the plus."
           },
           "sound-04": {
-            "title": "Sixteen worlds.",
-            "text": "Chain up to four.",
-            "alt": "Sixteen worlds. Chain up to four."
+            "title": "Four new worlds.",
+            "text": "On the last page.",
+            "alt": "Four new worlds on the last page: Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb. Twenty Sound FX worlds, chain up to four."
           },
           "mic-01": {
             "title": "Mic recording.",
@@ -8900,7 +9116,7 @@
           {
             "id": "sound-fx",
             "title": "Sound FX / 20 миров",
-            "body": "Двадцать миров Sound FX. Нажатие включает или выключает мир, и до четырёх звучат вместе одной цепочкой, в порядке включения, у каждого свой EQ. Пары, которые конфликтуют, например Floor Pump и Kick Bond, не сочетаются, и короткая подсказка объясняет почему. Долгое нажатие открывает настройки мира: Amount, Low, Mid, High, Tilt, Transpose, Reverb и Rate. У Analog Delay, Bitcrusher, Ring Mod и Granular свои ручки в реальных единицах. Sub Forge, Bass Clamp, Iron Growl и Thick Vein следуют только за Rate. Остальные восемь из первых двенадцати следуют темпу ударных, пока включён SYNC. Поворот Rate отпускает часы, даже пока играют ударные. SYNC или старт ударных снова запирает часы на BPM ударных и на сильную долю. Когда ударные остановлены, часы идут свободно на Rate, 120, пока вы его не измените.",
+            "body": "Двадцать миров Sound FX. Нажатие включает или выключает мир, и до четырёх звучат вместе одной цепочкой, в порядке включения, у каждого свой EQ. Пары, которые конфликтуют, например Floor Pump и Kick Bond, не сочетаются, и короткая подсказка объясняет почему. Долгое нажатие открывает настройки мира: Amount, Low, Mid, High, Tilt, Transpose, Reverb и Rate. У Analog Delay, Bitcrusher, Ring Mod и Granular свои ручки в реальных единицах. У Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb тоже. Sub Forge, Bass Clamp, Iron Growl и Thick Vein следуют только за Rate. Остальные восемь из первых двенадцати следуют темпу ударных, пока включён SYNC. Поворот Rate отпускает часы, даже пока играют ударные. SYNC или старт ударных снова запирает часы на BPM ударных и на сильную долю. Когда ударные остановлены, часы идут свободно на Rate, 120, пока вы его не измените.",
             "lines": [
               {
                 "name": "Sub Forge",
@@ -9224,7 +9440,7 @@
             "question": "Можно использовать свои звуки и аудиофайлы?",
             "answer": [
               "Да, в рядах ударных и в каналах Looper. У каналов Mic кнопки Load нет: они записывают с микрофона, а Save сохраняет файл WAV.",
-              "Ударные: на экране Drum нажатие на название ряда (Kick, Snare и другие) открывает список звуков. Load в ряду выбирает один аудиофайл, а LOAD во вкладке LOADED выбирает один или сразу несколько. У каждого из 8 рядов свой банк LOADED до 88 сэмплов, и текущий ритм играет последний добавленный файл. Любой сэмпл из списка можно обрезать и настроить ручками GAIN, SQUEEZE, ATTACK, SUSTAIN, RELEASE и REVERB, и сэмпл хранит эти настройки.",
+              "Ударные: на экране Drum нажатие на название ряда (Kick, Snare и другие) открывает список звуков. Вкладки: Factory, Exclusive, Genre и Custom, а у Voice есть ещё Authentic. Load в ряду выбирает один аудиофайл в Custom. LOAD на вкладке Custom выбирает один или сразу несколько. У каждого из 8 рядов свой банк Custom до 88 сэмплов, а Genre вмещает до 120. Сэмплы стоят по 4 на странице. Любой сэмпл можно обрезать и настроить ручками GAIN от -18 дБ до +18 дБ, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH и CUTOFF. COPY копирует сэмпл, его обрезку и эти ручки. PASTE добавляет его в конец Custom или Genre.",
               "Looper: Load на канале выбирает аудиофайл для этого канала и заменяет запись на нём. Redo прежнюю запись не вернёт. Каналов 32, по одному файлу на канал.",
               "Какие файлы: любой аудиофайл, который Android на вашем телефоне умеет воспроизводить и декодировать. Собственного списка форматов у L Studio нет, поэтому формат, который телефон не декодирует, не загрузится, и появится сообщение (Could not load audio или Could not load the audio file).",
               "Как читается файл: стереофайл сводится в моно. Любая частота дискретизации преобразуется в частоту приложения, то есть частоту аудиовыхода телефона (44.1 kHz, если телефон её не сообщает).",
@@ -9238,7 +9454,7 @@
             "question": "В чём разница между Preset и сессией?",
             "answer": [
               "Preset сохраняет один звук: какие волны включены, а для каждой волны её октаву, EQ и страницы 2–4. Он также хранит настройки Sound FX. Долгое нажатие на Presets быстро сохраняет текущий звук в загруженный пресет.",
-              "Сессия сохраняет весь проект: лупы, каналы Mic, ударные, пресеты, Sound FX, пресеты частот, выбор сэмплов в ударных, сэмплы LOADED, которые используют ритмы, цели Pad, текст песни и аналоговый микшер с его 8 пресетами. Мастеринг относится к одной записи и в сессии не сохраняется.",
+              "Сессия сохраняет весь проект: лупы, каналы Mic, ударные, пресеты, Sound FX, пресеты частот, выбор сэмплов в ударных, сэмплы Custom, которые используют ритмы, цели Pad, текст песни и аналоговый микшер с его 8 пресетами. Мастеринг относится к одной записи и в сессии не сохраняется.",
               "New session сначала предупреждает, что несохранённая работа, включая наборы Custom, пропадёт. Keep Presets оставляет ваши пресеты звука, а Reset возвращает Factory 64. В обоих случаях каналы Looper и Mic очищаются, а ударные возвращаются к исходным настройкам."
             ]
           },
@@ -9288,7 +9504,7 @@
             "question": "Что такое PRO и LIVE в верхней строке?",
             "answer": [
               "PRO обычный режим, где всё открыто. LIVE блокирует некоторые кнопки, чтобы вы могли сосредоточиться на игре, а случайное нажатие не стёрло запись и не загрузило файл.",
-              "LIVE блокирует Clear в каналах Looper и Mic, Load в рядах ударных и в каналах Looper, загрузку, переименование и удаление сэмплов LOADED, имена каналов, Import и ввод числа на ручке. В аналоговом микшере он блокирует переименование пресета.",
+              "LIVE блокирует Clear в каналах Looper и Mic, Load в рядах ударных и в каналах Looper, загрузку, переименование, удаление и вставку сэмплов Custom, имена каналов, Import и ввод числа на ручке. В аналоговом микшере он блокирует переименование пресета.",
               "Открытыми остаются Rec, Play, Stop, mute и solo, Save, Export, переключение страниц, пресеты, смена наборов ударных и всё, что вы играете. Ещё одно нажатие на значок возвращает PRO."
             ]
           },
@@ -9330,8 +9546,8 @@
             "answer": [
               "Looper: 32 канала, то есть 8 страниц по 4 канала. Запись может идти до 30 минут, а на 30:00 она останавливается сама.",
               "Mic: шесть каналов на двух страницах. Запись может длиться до 30 минут на каждом канале. На пределе она останавливается сама и сохраняет тейк.",
-              "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 88 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк LOADED до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
-              "Пресеты: 64 Factory и 64 ячейки Custom. Analog Mixer: три канальные линейки (Drums, Looper, Mic) и линейка Master, с 8 пресетами. Мастеринг: 8 стилей и до 12 сохранённых My style."
+              "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 88 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк Custom до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
+              "Пресеты: 64 ячейки Factory, 128 ячеек Exclusive и страницы Custom, которые вы добавляете, до 33. Analog Mixer: три канальные линейки (Drums, Looper, Mic) и линейка Master, с 8 пресетами. Мастеринг: 8 стилей и до 12 сохранённых My style."
             ]
           },
           {
@@ -9445,7 +9661,7 @@
                     ]
                   },
                   {
-                    "text": "В списке звуков ударных LOAD, RENAME и DELETE. Import на экранах Loop и Mic, а также Import в Drum styles.",
+                    "text": "В списке звуков ударных LOAD, RENAME, DELETE и PASTE. Import на экранах Loop и Mic, а также Import в Drum styles.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -9622,6 +9838,96 @@
                 ]
               },
               {
+                "id": "voice-panels",
+                "title": "Окна за ручками",
+                "steps": [
+                  {
+                    "text": "Нажатие на имя ручки открывает её окно. Долгое нажатие на DETUNE открывает Unison. Клавиатура остаётся открытой, так что изменение слышно во время игры."
+                  },
+                  {
+                    "text": "FILTER ENV стоит на CUTOFF. ATTACK, DECAY, SUSTAIN и RELEASE рисуют фильтр.",
+                    "img": "assets/guide/c/vx-filter.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Окно огибающей фильтра."
+                  },
+                  {
+                    "text": "RESONANCE задаёт, насколько острый пик фильтра.",
+                    "img": "assets/guide/c/vx-resonance.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "Окно Resonance."
+                  },
+                  {
+                    "text": "LFO стоит на SUSTAIN. Он может двигать срез, высоту или громкость.",
+                    "img": "assets/guide/c/vx-lfo.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "Окно LFO для среза, высоты или громкости."
+                  },
+                  {
+                    "text": "AMP ENV стоит на DECAY и RELEASE и рисует громкость.",
+                    "img": "assets/guide/c/vx-amp.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "Окно огибающей громкости."
+                  },
+                  {
+                    "text": "KEY CLICK стоит на ATTACK и добавляет щелчок в начале ноты.",
+                    "img": "assets/guide/c/vx-click.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Окно Key click."
+                  },
+                  {
+                    "text": "PITCH ENV стоит на GLIDE и рисует высоту от начала ноты.",
+                    "img": "assets/guide/c/vx-pitch.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Окно огибающей высоты."
+                  },
+                  {
+                    "text": "UNISON стоит на долгом нажатии DETUNE и складывает копии ноты.",
+                    "img": "assets/guide/c/vx-unison.jpg",
+                    "size": [
+                      686,
+                      503
+                    ],
+                    "alt": "Окно Unison."
+                  },
+                  {
+                    "text": "ECHO стоит на ECHO MIX.",
+                    "img": "assets/guide/c/vx-echo.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Окно Echo."
+                  },
+                  {
+                    "text": "OUTPUT стоит на VOLUME.",
+                    "img": "assets/guide/c/vx-output.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "Окно Output."
+                  }
+                ]
+              },
+              {
                 "id": "sound-fx",
                 "title": "Sound FX",
                 "steps": [
@@ -9634,24 +9940,19 @@
                     ]
                   },
                   {
-                    "text": "Эффектов 16: Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM и четыре новых: Analog Delay, Bitcrusher, Ring Mod и Granular. Они разложены по страницам. Листайте влево и вправо или нажимайте стрелки; точки показывают страницу.",
-                    "img": "assets/guide/c/sfx16-pages.jpg",
+                    "text": "Эффектов 20. Четыре новых в 1.19 это Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, и они на последней странице. Прежние миры: Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod и Granular.",
+                    "img": "assets/guide/c/sfx19-last.jpg",
                     "size": [
-                      680,
-                      472
-                    ]
-                  },
-                  {
-                    "text": "С одной клавиатурой и закрытыми настройками на странице 8 эффектов. С двумя клавиатурами или открытыми настройками их 4. Окно стоит над клавиатурами, так что можно играть дальше.",
-                    "img": "assets/guide/c/sfx16-two-kbd.jpg",
-                    "size": [
-                      720,
-                      1145
+                      688,
+                      790
                     ],
-                    "alt": "Sound FX открыт над двумя клавиатурами, 4 эффекта на странице 2 из 4, Psy Orbit включён"
+                    "alt": "Четыре новых мира на последней странице: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb. Двадцать миров Sound FX, цепочка до четырёх."
                   },
                   {
-                    "text": "Нажатие включает мир, повторное нажатие выключает. Одновременно можно включить до четырёх, одной цепочкой, в порядке включения, и у каждого остаётся свой EQ. Конфликтующие пары, например Floor Pump и Kick Bond, Sub Forge и Depth Drop или FM и Sub Forge, не сочетаются, и короткая подсказка объясняет почему. Больше двух эффектов времени сразу нельзя.",
+                    "text": "С одной клавиатурой и закрытыми настройками на странице 8 эффектов, то есть 3 страницы. С двумя клавиатурами или с открытыми настройками на странице 4, то есть 5 страниц. Открытие настроек меняет номер страницы, поэтому нажатие, которое их закрывает, перескакивает на другую. Окно стоит над клавиатурами, так что можно играть дальше."
+                  },
+                  {
+                    "text": "Нажатие включает мир, повторное нажатие выключает. Одновременно можно включить до четырёх, одной цепочкой, в порядке включения, и у каждого остаётся свой EQ. Конфликтующие пары, например Floor Pump и Kick Bond, Sub Forge и Depth Drop или FM и Sub Forge, не сочетаются, и короткая подсказка объясняет почему. Больше двух эффектов времени сразу нельзя. Shimmer Reverb тоже эффект времени, вместе с Mirror Tape, Analog Delay и Granular, и в цепочке не больше двух эффектов времени.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -9696,6 +9997,42 @@
                     "alt": "Analog Delay открыт в Sound FX, страница 4 из 4, ручки TIME, FEEDBACK, DARK, MOD и MIX и DLY | EQ"
                   },
                   {
+                    "text": "Vowel Morph переходит между гласными. VOWEL выбирает A, E, I, O или U. MORPH движется к следующей гласной в такт, а Q задаёт, насколько гласная узкая. MIX смешивает с сухим звуком. RATE и SYNC есть на этой странице, а Transpose сдвигает гласные на полутона. VOX | EQ открывает страницу EQ.",
+                    "img": "assets/guide/c/sfx19-vowel.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Ручки Vowel Morph: VOWEL, MORPH, Q, MIX, RATE, SYNC и Transpose."
+                  },
+                  {
+                    "text": "Worn Tape добавляет изношенную кассету. WOW и FLUTTER двигают высоту медленно и быстро. SAT добавляет насыщение, HISS добавляет шум, а CRACKLE добавляет потрескивание винила. MIX подмешивает эффект. На этой странице нет отдельной ручки TONE. TAPE | EQ открывает страницу EQ.",
+                    "img": "assets/guide/c/sfx19-tape.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Ручки Worn Tape: WOW, FLUTTER, SAT, HISS, CRACKLE и MIX."
+                  },
+                  {
+                    "text": "Trance Gate открывает и закрывает уровень по паттерну. PATTERN выбирает 1 из 8. DEPTH опускается до 60 дБ. SHAPE смягчает гейт, а SWING сдвигает чётные шаги. RATE и SYNC задают скорость. Transpose нет. GATE | EQ открывает страницу EQ.",
+                    "img": "assets/guide/c/sfx19-gate.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Ручки Trance Gate: PATTERN, DEPTH, SHAPE, SWING, RATE и SYNC."
+                  },
+                  {
+                    "text": "Shimmer Reverb это эффект времени. SHIMMER задаёт, какая часть реверберации поднимается. DECAY идёт от 0.5 с до 12 с. TONE делает её ярче или темнее, а INTERVAL встаёт на +12, +7, +19 или -12. MIX подмешивает эффект. Нет RATE, нет SYNC и нет Transpose. SHIM | EQ открывает страницу EQ.",
+                    "img": "assets/guide/c/sfx19-shimmer.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "Ручки Shimmer Reverb: SHIMMER, DECAY, TONE, INTERVAL и MIX."
+                  },
+                  {
                     "text": "FM это настоящий эффект FM с 4 операторами. Долгое нажатие на FM открывает его ручки: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY и MIX.",
                     "img": "assets/guide/c/sfx13-fm-knobs.jpg",
                     "size": [
@@ -9724,8 +10061,7 @@
                   },
                   {
                     "text": "LOW, MID и HIGH работают как EQ в редакторе волны во всех окнах эффектов: Sound FX, Looper FX, Mic FX и Drum FX. Каждая полоса плюс или минус 12 dB с шагом 0.5 dB, значения в dB."
-                  },
-                  "У Analog Delay, Bitcrusher, Ring Mod и Granular свои ручки в реальных единицах вместо RATE, AMOUNT и Transpose. Analog Delay: Time, Feedback, Dark, Mod и Mix. Bitcrusher: Bits, Hold, SMOOTH и Mix. Ring Mod: Freq, Track, который следует за самой низкой нотой, Wave и Mix. Granular: Size, Density, Pitch, Spray, Freeze и Mix."
+                  }
                 ]
               },
               {
@@ -9733,12 +10069,22 @@
                 "title": "Presets",
                 "steps": [
                   {
-                    "text": "Нажатие на Presets открывает Presets с 8 ячейками. Страницы 1–8 сверху, и у каждой страницы Factory есть свой баннер. Под ними имя страницы и Edit page name, которая его меняет. Switch to Custom переходит к вашим 64 ячейкам Custom, а Switch to Factory возвращает обратно.",
-                    "img": "assets/guide/c/pre-pages.jpg",
+                    "text": "Нажатие на Presets открывает окно пресетов. Клавиши сверху переключают Factory, Exclusive и Custom. У Factory 8 страниц, и у каждой свой баннер. У Exclusive 16 страниц, по одной на каждый стиль ударных, по 8 пресетов на странице, и их можно править. Нажатие на номер страницы только показывает страницу.",
+                    "img": "assets/guide/c/pre19-exclusive.jpg",
                     "size": [
-                      680,
-                      130
-                    ]
+                      656,
+                      1162
+                    ],
+                    "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+                  },
+                  {
+                    "text": "Custom начинается с одной страницы. + добавляет страницу, до 33, а Delete page удаляет открытую страницу. В Custom пресет можно удерживать и перетащить на новое место. У изменённой ячейки Exclusive есть Revert, он возвращает пресет пакета.",
+                    "img": "assets/guide/c/pre19-custom.jpg",
+                    "size": [
+                      656,
+                      1086
+                    ],
+                    "alt": "Пресеты Custom: страница 1, добавить страницу и Delete page."
                   },
                   {
                     "text": "Долгое нажатие на Presets сохраняет текущий звук в загруженный пресет, и телефон пишет Preset saved. Если пресет не загружен, он пишет No preset loaded. Окно открывается на странице загруженного пресета.",
@@ -9749,15 +10095,16 @@
                     ]
                   },
                   {
-                    "text": "Нажатие на Load открывает сохранённый звук в этом месте. Нажатие на Save кладёт туда текущий звук. Нажатие на Edit меняет имя.",
-                    "img": "assets/guide/c/pre-rows.jpg",
+                    "text": "Нажатие на имя пресета загружает его. Options в строке открывает Save, Edit, Copy и Paste. Вставка в занятую ячейку сначала спрашивает. В пустой строке Custom клавиша называется New, а X очищает сохранённый пресет. Долгое нажатие на Presets по-прежнему сохраняет в загруженный пресет, и телефон пишет Preset saved.",
+                    "img": "assets/guide/c/pre19-options.jpg",
                     "size": [
-                      680,
-                      150
-                    ]
+                      656,
+                      1177
+                    ],
+                    "alt": "Строка пресета с открытым Options: Save, Edit, Copy и Paste."
                   },
                   {
-                    "text": "Save также сохраняет настройки всех 20 Sound FX и то, какие миры включены в цепочке. Load возвращает их точно. У каждого пресета Factory 64 своя цепочка Sound FX. Пресет никогда не меняет гамму клавиатуры и частоты клавиш.",
+                    "text": "Save также сохраняет настройки всех 20 Sound FX и то, какие миры включены в цепочке. Загрузка пресета возвращает их точно. У каждого пресета Factory 64 своя цепочка Sound FX. Пресет никогда не меняет гамму клавиатуры и частоты клавиш.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -10058,7 +10405,7 @@
                     ]
                   },
                   {
-                    "text": "Нажатие на имя ряда открывает список звуков для этого ряда из всех наборов Factory, из наборов Exclusive, когда они есть в приложении, а для Voice ещё и из Authentic. Во вкладке LOADED лежат ваши собственные сэмплы для этого ряда. Каждый ряд показывает только свой вид звуков: FX 1 и FX 2 делят один список, а Voice показывает только вокал.",
+                    "text": "Нажатие на название ряда открывает список звуков этого ряда. Вкладки: Factory, Exclusive, Genre и Custom, а у Voice есть ещё Authentic. Factory и Exclusive берутся из наборов в приложении. Каждый ряд показывает только свой вид звука: FX 1 и FX 2 делят один список, а Voice показывает только вокал.",
                     "img": "assets/guide/c/pick-head.jpg",
                     "size": [
                       640,
@@ -10066,15 +10413,10 @@
                     ]
                   },
                   {
-                    "text": "Нажатие на звук ставит его на ряд, и список остаётся открытым. Пока играют ударные, его слышно на следующем ударе.",
-                    "img": "assets/guide/c/pick-grid.jpg",
-                    "size": [
-                      640,
-                      440
-                    ]
+                    "text": "Нажатие на звук ставит его на ряд, и список остаётся открытым. Пока играют ударные, его слышно на следующем ударе."
                   },
                   {
-                    "text": "Когда они остановлены, он звучит один раз. Стрелки ◀ и ▶ рядом с Load переходят к предыдущему или следующему звуку. Нажатие на Load выбирает аудиофайл с телефона, добавляет его в банк LOADED этого ряда и ставит его в текущий ритм.",
+                    "text": "Когда ударные остановлены, новый сэмпл играет один раз. Стрелки у ряда переходят к предыдущему или следующему звуку, страницы можно листать, а удержание стрелки двигает быстрее. Нажатие на Load выбирает аудиофайл с телефона, добавляет его в банк Custom этого ряда и ставит на текущий ритм.",
                     "img": "assets/guide/c/drum-rowload.jpg",
                     "size": [
                       400,
@@ -10098,29 +10440,23 @@
                     ]
                   },
                   {
-                    "text": "В списке звуков каждого ряда есть форма волны текущего сэмпла и под ней восемь ручек в два ряда: GAIN, SQUEEZE, ATTACK и RELEASE, затем REVERB, SUSTAIN, PAN и PITCH.",
-                    "img": "assets/guide/c/pick-wave.jpg",
+                    "text": "В списке звуков каждого ряда есть форма волны текущего сэмпла и двенадцать ручек в трёх рядах: GAIN, SQUEEZE, ATTACK и RELEASE, затем REVERB, SUSTAIN, PAN и PITCH, затем LOW, MID, HIGH и CUTOFF. CUTOFF это фильтр низких частот от 100 Гц до 20 кГц, а OPEN значит, что фильтр выключен.",
+                    "img": "assets/guide/c/pick19.jpg",
                     "size": [
-                      640,
-                      210
-                    ]
+                      656,
+                      1346
+                    ],
+                    "alt": "Список сэмплов с двенадцатью ручками в трёх рядах и сеткой 2 на 2."
                   },
                   {
-                    "text": "GAIN добавляет от 0 до +18 dB. SQUEEZE от 0 до 100 сглаживает динамику. ATTACK плавно вводит каждый удар за 0-200 ms.",
-                    "img": "assets/guide/c/pick16-knobs-a.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "GAIN идёт от -18 дБ до +18 дБ, с 0 посередине, шагом 0.5 дБ. SQUEEZE идёт от 0 до 100 и сглаживает динамику. ATTACK вводит каждый удар за 0 до 200 мс."
+                  },
+                  {
+                    "text": "COPY копирует выбранный сэмпл вместе с обрезкой и ручками звука. Громкость ряда и панораму ряда он не копирует. PASTE добавляет сэмпл в конец Custom или Genre. На Factory, Exclusive и Authentic он выключен. LIVE блокирует PASTE. То же аудио с другой обрезкой это отдельный сэмпл. Та же обрезка обновляет ручки."
                   },
                   "PAN двигает ряд между левым и правым каналом, а PITCH меняет высоту сэмпла от 12 полутонов вниз до 12 вверх. Двойное нажатие возвращает любую из них в центр. Обе сохраняются для каждого ряда.",
                   {
-                    "text": "SUSTAIN задаёт, какая часть сэмпла удерживается, от 0% до 100%. RELEASE плавно гасит звук за 0-2000 ms, и затухание заканчивается ровно там, где кончается сохранённая часть, даже при SUSTAIN 100%. REVERB отправляет от 0% до 100% в реверб ударных.",
-                    "img": "assets/guide/c/pick16-knobs-b.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "SUSTAIN задаёт, какая часть сэмпла удерживается, от 0% до 100%. RELEASE плавно гасит звук за 0-2000 ms, и затухание заканчивается ровно там, где кончается сохранённая часть, даже при SUSTAIN 100%. REVERB отправляет от 0% до 100% в реверб ударных."
                   },
                   {
                     "text": "Каждый ряд каждого ритма хранит свой сэмпл и свои ручки, и они сохраняются вместе с ритмом в кит.",
@@ -10134,23 +10470,19 @@
               },
               {
                 "id": "drum-loaded",
-                "title": "Свои сэмплы (LOADED)",
+                "title": "Свои сэмплы (Custom)",
                 "steps": [
                   {
-                    "text": "LOADED последняя вкладка в списке звуков каждого ряда, после FACTORY и EXCLUSIVE, а у Voice и после AUTHENTIC. У каждого из 8 рядов свой банк до 88 сэмплов, который сохраняется сам. Сэмплы идут по 10 на странице, со стрелками для перелистывания.",
-                    "img": "assets/guide/c/pick-head.jpg",
+                    "text": "Custom это последняя вкладка в списке звуков каждого ряда, после Factory, Exclusive и Genre, а у Voice ещё и после Authentic. У каждого из 8 рядов свой банк до 88 сэмплов. Genre вмещает до 120. Сэмплы стоят по 4 на странице, сеткой 2 на 2, со стрелками, листанием и удержанием стрелки, чтобы двигаться быстрее.",
+                    "img": "assets/guide/c/pick19-custom.jpg",
                     "size": [
-                      640,
-                      145
-                    ]
+                      656,
+                      1414
+                    ],
+                    "alt": "Вкладка сэмплов Custom, с COPY и PASTE и тремя рядами ручек."
                   },
                   {
-                    "text": "LOAD вверху вкладки LOADED выбирает один файл или сразу несколько и показывает, сколько сэмплов в банке, из 88. Файл, который уже есть в банке, не добавляется второй раз, а выбирается.",
-                    "img": "assets/guide/c/loaded-tab.jpg",
-                    "size": [
-                      680,
-                      220
-                    ]
+                    "text": "LOAD вверху вкладки Custom выбирает один файл или сразу несколько и показывает, сколько сэмплов в банке, из 88. Файл, который уже есть в банке, не добавляется второй раз, а выбирается."
                   },
                   {
                     "text": "У файла длиннее 30 секунд остаются первые 30 секунд. Последний добавленный файл ставится в текущий ритм.",
@@ -10169,7 +10501,7 @@
                     ]
                   },
                   {
-                    "text": "SAVE сохраняет обрезку и шесть регуляторов вместе с сэмплом, и их получает каждый ритм загруженного набора, где этот сэмпл стоит в этом ряду. RESET возвращает полную длину и нейтральные регуляторы: SAVE это сохраняет, Close отменяет.",
+                    "text": "SAVE хранит обрезку и ручки звука вместе со сэмплом, и каждый ритм загруженного набора, который использует его в этом ряду, получает их. RESET возвращает полную длину и нейтральные ручки: SAVE это сохраняет, Close отменяет.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -10185,7 +10517,7 @@
                     ]
                   },
                   {
-                    "text": "RENAME и DELETE работают только с сэмплами LOADED. Имя до 24 символов.",
+                    "text": "RENAME и DELETE работают только с сэмплами Custom. Имя до 24 символов.",
                     "img": "assets/guide/c/loaded-rename.jpg",
                     "size": [
                       680,
@@ -10201,7 +10533,7 @@
                     ]
                   },
                   {
-                    "text": "Сессии и файл набора, который вы экспортируете из Drum styles, несут сэмплы LOADED, которые используют ваши ритмы, с именами, обрезкой и регуляторами, так что они открываются и на другом телефоне.",
+                    "text": "Сессии и файл набора, который вы экспортируете из Drum styles, несут сэмплы Custom, которые используют ваши ритмы, с именами, обрезкой и регуляторами, так что они открываются и на другом телефоне.",
                     "img": "assets/guide/c/styles-name.jpg",
                     "size": [
                       640,
@@ -10239,12 +10571,13 @@
                     ]
                   },
                   {
-                    "text": "Две кнопки сверху переключают страницы Factory, страницы Exclusive и Custom, где хранятся 8 ваших стилей.",
-                    "img": "assets/guide/c/styles16-switch.jpg",
+                    "text": "Клавиши сверху переключают страницы Factory, страницы Exclusive и Custom. Custom начинается с одной страницы. + добавляет страницу, до 33, а Delete page удаляет открытую страницу. В Custom набор можно удерживать и перетащить на новое место.",
+                    "img": "assets/guide/c/kits19-custom.jpg",
                     "size": [
                       640,
-                      144
-                    ]
+                      1162
+                    ],
+                    "alt": "Наборы ударных Custom, с добавлением страницы и Delete page."
                   },
                   {
                     "text": "Есть 8 страниц factory и 11 страниц Exclusive. На каждой странице 8 наборов.",
@@ -10255,20 +10588,16 @@
                     ]
                   },
                   {
-                    "text": "Нажатие на номер страницы только показывает страницу. Набор загружается нажатием на Load.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "Нажатие на номер страницы только показывает страницу. Набор загружается, когда нажимаешь его имя."
                   },
                   {
-                    "text": "Нажатие на Load загружает набор. Нажатие на Save сохраняет текущий набор под этим именем. Нажатие на Edit меняет имя набора.",
-                    "img": "assets/guide/c/styles-row1.jpg",
+                    "text": "Нажатие на имя набора загружает его. Options в строке открывает Save, Edit, Copy и Paste. Copy берёт набор целиком. Paste спрашивает, прежде чем заменить. В пустой строке Custom клавиша называется New, а X очищает сохранённый набор.",
+                    "img": "assets/guide/c/kits19.jpg",
                     "size": [
                       640,
-                      54
-                    ]
+                      1253
+                    ],
+                    "alt": "Наборы ударных с открытым Options: Save, Edit, Copy и Paste."
                   },
                   {
                     "text": "Нажатие на Edit page name меняет имя страницы. Нажатие на Import выбирает файл стиля. Нажатие на Export спрашивает телефон, куда сохранить страницу.",
@@ -10279,12 +10608,7 @@
                     ]
                   },
                   {
-                    "text": "Набор можно загрузить, пока играют ударные. LOAD переключает сразу: ударные остаются на том же шаге и ритме и берут собственный BPM нового набора. Звучащие звуки затухают примерно за 20 ms, поэтому щелчков нет, а громкость и панорама плавно переходят к новым значениям примерно за 10 ms.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "Набор можно загрузить, пока играют ударные. Набор меняется на следующем шаге: ударные остаются на том же шаге и ритме и берут собственный BPM нового набора. Звучащие звуки затухают примерно за 20 ms, поэтому щелчков нет, а громкость и панорама плавно переходят к новым значениям примерно за 10 ms."
                   },
                   {
                     "text": "Новые удары сразу берут новый набор. Запись WAV слышит тот же чистый переход.",
@@ -11420,7 +11744,7 @@
                     ]
                   },
                   {
-                    "text": "Она хранит выбор сэмплов в ударных, банки Factory и Exclusive, сэмплы LOADED, которые используют ритмы, с их обрезкой и ручками, и сохранённые настройки других сэмплов.",
+                    "text": "Она хранит выбор сэмплов в ударных, банки Factory и Exclusive, сэмплы Custom, которые используют ритмы, с их обрезкой и ручками, и сохранённые настройки других сэмплов.",
                     "img": "assets/guide/c/drum-rows.jpg",
                     "size": [
                       720,
@@ -12989,9 +13313,9 @@
             "alt": "Две клавиатуры. Нажмите плюс."
           },
           "sound-04": {
-            "title": "Шестнадцать миров.",
-            "text": "До четырёх в цепочке.",
-            "alt": "Шестнадцать миров. До четырёх в цепочке."
+            "title": "Четыре новых мира.",
+            "text": "На последней странице.",
+            "alt": "Четыре новых мира на последней странице: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb. Двадцать миров Sound FX, цепочка до четырёх."
           },
           "mic-01": {
             "title": "Запись Mic.",
@@ -13298,7 +13622,7 @@
           {
             "id": "sound-fx",
             "title": "Sound FX / 20 عالماً",
-            "body": "عشرون عالماً في Sound FX. الضغط يشغّل العالم أو يطفئه، وحتى أربعة تعزف معاً كسلسلة واحدة، بترتيب تشغيلها، ولكل منها EQ خاص. الأزواج المتعارضة، مثل Floor Pump مع Kick Bond، لا تُجمع، وتشرح رسالة قصيرة السبب. الضغط المطول يفتح إعدادات العالم: Amount وLow وMid وHigh وTilt وTranspose وReverb وRate. لكل من Analog Delay وBitcrusher وRing Mod وGranular مقابض خاصة بوحدات حقيقية. يتبع Sub Forge وBass Clamp وIron Growl وThick Vein معدل Rate فقط. تتبع الثمانية الأخرى من العوالم الاثني عشر الأولى إيقاع الطبول عندما يكون SYNC مشغّلاً. تدوير Rate يحرر الساعة حتى أثناء عزف الطبول. SYNC، أو بدء الطبول، يقفل الساعة من جديد على BPM الطبول وعلى الضربة القوية. عندما تتوقف الطبول، تجري الساعة بحرية على Rate، 120 حتى تغيّره.",
+            "body": "عشرون عالماً في Sound FX. الضغط يشغّل العالم أو يطفئه، وحتى أربعة تعزف معاً كسلسلة واحدة، بترتيب تشغيلها، ولكل منها EQ خاص. الأزواج المتعارضة، مثل Floor Pump مع Kick Bond، لا تُجمع، وتشرح رسالة قصيرة السبب. الضغط المطول يفتح إعدادات العالم: Amount وLow وMid وHigh وTilt وTranspose وReverb وRate. لكل من Analog Delay وBitcrusher وRing Mod وGranular مقابض خاصة بوحدات حقيقية. ولـ Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb مقابضها أيضاً. يتبع Sub Forge وBass Clamp وIron Growl وThick Vein معدل Rate فقط. تتبع الثمانية الأخرى من العوالم الاثني عشر الأولى إيقاع الطبول عندما يكون SYNC مشغّلاً. تدوير Rate يحرر الساعة حتى أثناء عزف الطبول. SYNC، أو بدء الطبول، يقفل الساعة من جديد على BPM الطبول وعلى الضربة القوية. عندما تتوقف الطبول، تجري الساعة بحرية على Rate، 120 حتى تغيّره.",
             "lines": [
               {
                 "name": "Sub Forge",
@@ -13622,7 +13946,7 @@
             "question": "هل أستطيع استخدام أصواتي وملفاتي الصوتية؟",
             "answer": [
               "نعم، في صفوف الطبول وفي قنوات Looper. قنوات Mic ليس فيها Load: فهي تسجّل من الميكروفون، وSave يكتب ملف WAV.",
-              "الطبول: في شاشة Drum، الضغط على اسم صف (Kick وSnare وغيرهما) يفتح قائمة أصوات. Load في الصف يختار ملفاً صوتياً واحداً، وLOAD في تبويب LOADED يختار ملفاً واحداً أو عدة ملفات دفعة واحدة. لكل صف من الصفوف الثمانية بنك LOADED خاص يصل إلى 88 عينة، والإيقاع الحالي يعزف آخر ملف أُضيف. يمكنك قص أي عينة في القائمة وتشكيلها بـ GAIN وSQUEEZE وATTACK وSUSTAIN وRELEASE وREVERB، وتحتفظ العينة بهذه الإعدادات.",
+              "الطبول: في شاشة Drum، الضغط على اسم صف (Kick وSnare وغيرهما) يفتح قائمة أصوات. التبويبات هي Factory وExclusive وGenre وCustom، وفي Voice يوجد أيضاً Authentic. يختار Load في الصف ملفاً صوتياً واحداً إلى Custom. يختار LOAD في تبويب Custom ملفاً واحداً أو عدة ملفات دفعة واحدة. لكل صف من الصفوف الثمانية بنك Custom خاص يصل إلى 88 عينة، ويسع Genre حتى 120. تقف العينات 4 في الصفحة. يمكنك قص أي عينة وتشكيلها بـ GAIN من ‎-18 dB إلى ‎+18 dB وSQUEEZE وATTACK وRELEASE وREVERB وSUSTAIN وPAN وPITCH وLOW وMID وHIGH وCUTOFF. ينسخ COPY العينة وقصّها وهذه المقابض. يضيف PASTE العينة في نهاية Custom أو Genre.",
               "Looper: Load على قناة يختار ملفاً صوتياً لتلك القناة ويستبدل التسجيل الذي عليها. لن يعيد Redo التسجيل السابق. هناك 32 قناة، وملف واحد لكل قناة.",
               "أي الملفات: أي ملف صوتي يستطيع أندرويد في هاتفك تشغيله وفك ترميزه. ليست لدى L Studio قائمة صيغ خاصة بها، لذلك تفشل الصيغة التي لا يفك الهاتف ترميزها مع رسالة (Could not load audio أو Could not load the audio file).",
               "كيف يُقرأ الملف: الملف الستيريو يُدمج إلى أحادي. وأي معدل عيّنات يُحوَّل إلى معدل التطبيق، وهو معدل خرج الصوت في هاتفك (44.1 kHz إذا لم يُبلغ الهاتف عنه).",
@@ -13636,7 +13960,7 @@
             "question": "ما الفرق بين Preset وجلسة؟",
             "answer": [
               "يحفظ Preset صوتاً واحداً، بما في ذلك الموجات المشغّلة، ولكل موجة الأوكتاف وEQ والصفحات من 2 إلى 4. ويحفظ أيضاً إعدادات Sound FX. الضغط المطول على Presets يحفظ الصوت الحالي بسرعة في الإعداد المسبق المحمّل.",
-              "تحفظ الجلسة المشروع كله: اللوبات وقنوات Mic والطبول والإعدادات المسبقة وSound FX وإعدادات الترددات واختيارات عينات الطبول وعينات LOADED التي تستخدمها الإيقاعات وأهداف Pad وكلمات الأغنية، والميكسر التناظري مع إعداداته الثمانية. الماسترنغ خاص بتسجيل واحد ولا يُحفظ في الجلسة.",
+              "تحفظ الجلسة المشروع كله: اللوبات وقنوات Mic والطبول والإعدادات المسبقة وSound FX وإعدادات الترددات واختيارات عينات الطبول وعينات Custom التي تستخدمها الإيقاعات وأهداف Pad وكلمات الأغنية، والميكسر التناظري مع إعداداته الثمانية. الماسترنغ خاص بتسجيل واحد ولا يُحفظ في الجلسة.",
               "ينبّه New session أولاً إلى أن العمل غير المحفوظ، بما فيه مجموعات Custom، سيضيع. Keep Presets يُبقي إعدادات الصوت، وReset يعيد Factory 64. في الحالتين تُفرَّغ قنوات Looper وMic وتعود الطبول إلى إعداداتها الأولى."
             ]
           },
@@ -13686,7 +14010,7 @@
             "question": "ما هما PRO وLIVE في الشريط العلوي؟",
             "answer": [
               "PRO هو الوضع العادي، وكل شيء فيه مفتوح. LIVE يقفل بعض الأزرار لتركّز على العزف، فلا تمسح نقرة بالخطأ تسجيلاً ولا تحمّل ملفاً.",
-              "LIVE يقفل Clear في قنوات Looper وMic، وLoad في صفوف الطبول وفي قنوات Looper، وتحميل عينات LOADED وتغيير أسمائها وحذفها، وأسماء القنوات، وImport، وكتابة رقم على مقبض. وفي الميكسر التناظري يقفل إعادة تسمية الإعداد.",
+              "LIVE يقفل Clear في قنوات Looper وMic، وLoad في صفوف الطبول وفي قنوات Looper، وتحميل عينات Custom وتغيير أسمائها وحذفها ولصقها، وأسماء القنوات، وImport، وكتابة رقم على مقبض. وفي الميكسر التناظري يقفل إعادة تسمية الإعداد.",
               "ويترك مفتوحاً Rec وPlay وStop وكتم الصوت والعزل وSave وExport والتبديل بين الصفحات والـ Presets وتبديل أطقم الطبول وكل ما تعزفه. نقرة أخرى على الشارة تعيدك إلى PRO."
             ]
           },
@@ -13728,8 +14052,8 @@
             "answer": [
               "Looper: 32 قناة، أي 8 صفحات في كل منها 4 قنوات. يمكن للتسجيل أن يستمر حتى 30 دقيقة، وعند 30:00 يتوقف من تلقاء نفسه.",
               "Mic: ست قنوات على صفحتين. يمكن أن يستمر التسجيل حتى 30 دقيقة على كل قناة. عند الحد يتوقف من تلقاء نفسه ويحتفظ بالمقطع.",
-              "الطبول: 8 صفوف (Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice)، وحتى 88 إيقاعاً في كل مجموعة، و16 خطوة في كل صف. ولكل صف أيضاً بنك LOADED يصل إلى 88 من عيناتك، كل منها حتى 30 ثانية، وعدد تكرار الإيقاع يصل إلى 88.",
-              "الإعدادات: 64 من Factory و64 خانة Custom. الميكسر التناظري: ثلاث قنوات (Drums وLooper وMic) وقناة Master، مع 8 إعدادات. الماسترنغ: 8 أساليب وحتى 12 أسلوباً محفوظاً خاصاً بك (My style)."
+              "الطبول: 8 صفوف (Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice)، وحتى 88 إيقاعاً في كل مجموعة، و16 خطوة في كل صف. ولكل صف أيضاً بنك Custom يصل إلى 88 من عيناتك، كل منها حتى 30 ثانية، وعدد تكرار الإيقاع يصل إلى 88.",
+              "الإعدادات: 64 خانة Factory و128 خانة Exclusive وصفحات Custom تضيفها، حتى 33. الميكسر التناظري: ثلاث قنوات (Drums وLooper وMic) وقناة Master، مع 8 إعدادات. الماسترنغ: 8 أساليب وحتى 12 أسلوباً محفوظاً خاصاً بك (My style)."
             ]
           },
           {
@@ -13843,7 +14167,7 @@
                     ]
                   },
                   {
-                    "text": "وفي قائمة أصوات الطبول: LOAD وRENAME وDELETE. Import في شاشتي Loop وMic، وImport في Drum styles.",
+                    "text": "وفي قائمة أصوات الطبول: LOAD وRENAME وDELETE وPASTE. Import في شاشتي Loop وMic، وImport في Drum styles.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -14020,6 +14344,96 @@
                 ]
               },
               {
+                "id": "voice-panels",
+                "title": "النوافذ خلف المقابض",
+                "steps": [
+                  {
+                    "text": "الضغط على اسم مقبض يفتح نافذته. الضغط المطوّل على DETUNE يفتح Unison. تبقى لوحة المفاتيح مفتوحة، فتسمع التغيير أثناء العزف."
+                  },
+                  {
+                    "text": "يقف FILTER ENV على CUTOFF. يشكّل ATTACK وDECAY وSUSTAIN وRELEASE المرشح.",
+                    "img": "assets/guide/c/vx-filter.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "نافذة غلاف المرشح."
+                  },
+                  {
+                    "text": "يحدد RESONANCE مدى حدة قمة المرشح.",
+                    "img": "assets/guide/c/vx-resonance.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "نافذة Resonance."
+                  },
+                  {
+                    "text": "يقف LFO على SUSTAIN. يمكنه تحريك القطع أو الطبقة أو المستوى.",
+                    "img": "assets/guide/c/vx-lfo.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "نافذة LFO للقطع أو الطبقة أو المستوى."
+                  },
+                  {
+                    "text": "يقف AMP ENV على DECAY وRELEASE ويشكّل الجهارة.",
+                    "img": "assets/guide/c/vx-amp.jpg",
+                    "size": [
+                      686,
+                      507
+                    ],
+                    "alt": "نافذة غلاف الجهارة."
+                  },
+                  {
+                    "text": "يقف KEY CLICK على ATTACK ويضيف طقطقة في بداية النغمة.",
+                    "img": "assets/guide/c/vx-click.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "نافذة Key click."
+                  },
+                  {
+                    "text": "يقف PITCH ENV على GLIDE ويرسم الطبقة من بداية النغمة.",
+                    "img": "assets/guide/c/vx-pitch.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "نافذة غلاف الطبقة."
+                  },
+                  {
+                    "text": "يقف UNISON على ضغط مطوّل لـ DETUNE ويكدّس نسخاً من النغمة.",
+                    "img": "assets/guide/c/vx-unison.jpg",
+                    "size": [
+                      686,
+                      503
+                    ],
+                    "alt": "نافذة Unison."
+                  },
+                  {
+                    "text": "يقف ECHO على ECHO MIX.",
+                    "img": "assets/guide/c/vx-echo.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "نافذة Echo."
+                  },
+                  {
+                    "text": "يقف OUTPUT على VOLUME.",
+                    "img": "assets/guide/c/vx-output.jpg",
+                    "size": [
+                      686,
+                      506
+                    ],
+                    "alt": "نافذة Output."
+                  }
+                ]
+              },
+              {
                 "id": "sound-fx",
                 "title": "Sound FX",
                 "steps": [
@@ -14032,24 +14446,19 @@
                     ]
                   },
                   {
-                    "text": "هناك 16 مؤثراً: Sub Forge وDepth Drop وBass Clamp وFloor Pump وIron Growl وPsy Orbit وThick Vein وKick Bond وStep Ladder وVelvet Rotor وMirror Tape وFM، والأربعة الأحدث Analog Delay وBitcrusher وRing Mod وGranular. وهي موزعة على صفحات. اسحب يميناً ويساراً، أو اضغط على الأسهم؛ وتُظهر النقاط الصفحة.",
-                    "img": "assets/guide/c/sfx16-pages.jpg",
+                    "text": "هناك 20 مؤثراً. الأربعة الجديدة في 1.19 هي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، وهي في الصفحة الأخيرة. العوالم السابقة هي Sub Forge وDepth Drop وBass Clamp وFloor Pump وIron Growl وPsy Orbit وThick Vein وKick Bond وStep Ladder وVelvet Rotor وMirror Tape وFM وAnalog Delay وBitcrusher وRing Mod وGranular.",
+                    "img": "assets/guide/c/sfx19-last.jpg",
                     "size": [
-                      680,
-                      472
-                    ]
-                  },
-                  {
-                    "text": "مع لوحة مفاتيح واحدة والإعدادات مغلقة تضم الصفحة 8 مؤثرات. مع لوحتي مفاتيح أو والإعدادات مفتوحة تضم 4. تقع النافذة فوق لوحات المفاتيح، فتواصل العزف.",
-                    "img": "assets/guide/c/sfx16-two-kbd.jpg",
-                    "size": [
-                      720,
-                      1145
+                      688,
+                      790
                     ],
-                    "alt": "نافذة Sound FX مفتوحة فوق لوحتي المفاتيح، 4 مؤثرات في الصفحة 2 من 4 مع تشغيل Psy Orbit"
+                    "alt": "أربعة عوالم جديدة في الصفحة الأخيرة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb. عشرون عالماً في Sound FX، وسلسلة حتى أربعة."
                   },
                   {
-                    "text": "الضغط يشغّل العالم، والضغط مرة أخرى يطفئه. يمكن تشغيل حتى أربعة معاً كسلسلة واحدة، بترتيب تشغيلها، ويحتفظ كل منها بـ EQ خاص. الأزواج المتعارضة، مثل Floor Pump مع Kick Bond، أو Sub Forge مع Depth Drop، أو FM مع Sub Forge، لا تُجمع، وتشرح رسالة قصيرة السبب. الحد الأقصى مؤثران زمنيان في الوقت نفسه.",
+                    "text": "مع لوحة مفاتيح واحدة والإعدادات مغلقة تضم الصفحة 8 مؤثرات، أي 3 صفحات. مع لوحتي مفاتيح، أو والإعدادات مفتوحة، تضم الصفحة 4، أي 5 صفحات. فتح الإعدادات يغيّر رقم الصفحة، فالضغط الذي يغلقها يقفز إلى صفحة أخرى. تقع النافذة فوق لوحات المفاتيح، فتواصل العزف."
+                  },
+                  {
+                    "text": "الضغط يشغّل العالم، والضغط مرة أخرى يطفئه. يمكن تشغيل حتى أربعة معاً كسلسلة واحدة، بترتيب تشغيلها، ويحتفظ كل منها بـ EQ خاص. الأزواج المتعارضة، مثل Floor Pump مع Kick Bond، أو Sub Forge مع Depth Drop، أو FM مع Sub Forge، لا تُجمع، وتشرح رسالة قصيرة السبب. الحد الأقصى مؤثران زمنيان في الوقت نفسه. ويُعد Shimmer Reverb مؤثر زمن أيضاً، مع Mirror Tape وAnalog Delay وGranular، والسلسلة تحمل مؤثرَي زمن على الأكثر.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -14094,6 +14503,42 @@
                     "alt": "Analog Delay مفتوح في Sound FX، الصفحة 4 من 4، مع مقابض TIME وFEEDBACK وDARK وMOD وMIX ومفتاح DLY | EQ"
                   },
                   {
+                    "text": "ينتقل Vowel Morph بين الحركات. يختار VOWEL واحدة من A أو E أو I أو O أو U. يتحرك MORPH نحو الحركة التالية مع الإيقاع، ويحدد Q مدى ضيق الحركة. يمزج MIX مع الصوت الجاف. RATE وSYNC موجودان في هذه الصفحة، وTranspose يزيح الحركات بأنصاف النغمات. يفتح VOX | EQ صفحة EQ.",
+                    "img": "assets/guide/c/sfx19-vowel.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "مقابض Vowel Morph: VOWEL وMORPH وQ وMIX وRATE وSYNC وTranspose."
+                  },
+                  {
+                    "text": "يضيف Worn Tape شريطاً بالياً. يحرّك WOW وFLUTTER الطبقة ببطء وبسرعة. يضيف SAT تشبعاً، ويضيف HISS حفيفاً، ويضيف CRACKLE طقطقة فينيل. يمزج MIX. لا يوجد مقبض TONE منفصل في هذه الصفحة. يفتح TAPE | EQ صفحة EQ.",
+                    "img": "assets/guide/c/sfx19-tape.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "مقابض Worn Tape: WOW وFLUTTER وSAT وHISS وCRACKLE وMIX."
+                  },
+                  {
+                    "text": "يفتح Trance Gate مستوى الصوت ويغلقه حسب نمط. يختار PATTERN نمطاً واحداً من 8. ينزل DEPTH حتى 60 dB. يلطّف SHAPE البوابة، وSWING يزيح الخطوات الزوجية. يحدد RATE وSYNC السرعة. لا يوجد Transpose. يفتح GATE | EQ صفحة EQ.",
+                    "img": "assets/guide/c/sfx19-gate.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "مقابض Trance Gate: PATTERN وDEPTH وSHAPE وSWING وRATE وSYNC."
+                  },
+                  {
+                    "text": "Shimmer Reverb مؤثر زمن. يحدد SHIMMER كم من الريفيرب يصعد. يجري DECAY من 0.5 ثانية إلى 12. يفتح TONE أو يغمّق، وينقفل INTERVAL على +12 أو +7 أو +19 أو -12. يمزج MIX. لا يوجد RATE ولا SYNC ولا Transpose. يفتح SHIM | EQ صفحة EQ.",
+                    "img": "assets/guide/c/sfx19-shimmer.jpg",
+                    "size": [
+                      688,
+                      850
+                    ],
+                    "alt": "مقابض Shimmer Reverb: SHIMMER وDECAY وTONE وINTERVAL وMIX."
+                  },
+                  {
                     "text": "FM مؤثر FM حقيقي بأربعة مشغلات. الضغط المطوّل على FM يفتح مقابضه: RATE وALGO وRATIO وINDEX وFEEDBK وDECAY وMIX.",
                     "img": "assets/guide/c/sfx13-fm-knobs.jpg",
                     "size": [
@@ -14122,8 +14567,7 @@
                   },
                   {
                     "text": "LOW وMID وHIGH تعمل مثل EQ محرر شكل الموجة في كل نوافذ المؤثرات: Sound FX وLooper FX وMic FX وDrum FX. كل منها زائد أو ناقص 12 dB بخطوات 0.5 dB، وتظهر بوحدة dB."
-                  },
-                  "لكل من Analog Delay وBitcrusher وRing Mod وGranular مقابض خاصة بوحدات حقيقية بدلاً من RATE وAMOUNT وTranspose. Analog Delay: ‏Time وFeedback وDark وMod وMix. Bitcrusher: ‏Bits وHold وSMOOTH وMix. Ring Mod: ‏Freq وTrack الذي يتبع أدنى نغمة تعزفها، وWave وMix. Granular: ‏Size وDensity وPitch وSpray وFreeze وMix."
+                  }
                 ]
               },
               {
@@ -14131,12 +14575,22 @@
                 "title": "Presets",
                 "steps": [
                   {
-                    "text": "الضغط على Presets يفتح Presets بثماني خانات. الصفحات 1 إلى 8 في الأعلى، ولكل صفحة Factory لافتتها. تحتها اسم الصفحة وEdit page name الذي يغيّره. Switch to Custom ينتقل إلى خاناتك الـ 64 في Custom، وSwitch to Factory يعود.",
-                    "img": "assets/guide/c/pre-pages.jpg",
+                    "text": "الضغط على Presets يفتح نافذة الإعدادات. مفاتيح في الأعلى تنتقل بين Factory وExclusive وCustom. لدى Factory ‏8 صفحات، ولكل صفحة لافتتها. لدى Exclusive ‏16 صفحة، واحدة لكل أسلوب طبول، مع 8 إعدادات في الصفحة، ويمكن تعديلها. الضغط على رقم صفحة يعرض الصفحة فقط.",
+                    "img": "assets/guide/c/pre19-exclusive.jpg",
                     "size": [
-                      680,
-                      130
-                    ]
+                      656,
+                      1162
+                    ],
+                    "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+                  },
+                  {
+                    "text": "يبدأ Custom بصفحة واحدة. يضيف + صفحة، حتى 33، وDelete page يحذف الصفحة المفتوحة. في Custom يمكنك إمساك إعداد وسحبه إلى مكان جديد. في خانة Exclusive المعدّلة يظهر Revert، ويعيد إعداد الحزمة.",
+                    "img": "assets/guide/c/pre19-custom.jpg",
+                    "size": [
+                      656,
+                      1086
+                    ],
+                    "alt": "إعدادات Custom: الصفحة 1 وإضافة صفحة وDelete page."
                   },
                   {
                     "text": "الضغط المطوّل على Presets يحفظ الصوت الحالي في الإعداد المحمّل، ويكتب الهاتف Preset saved. إذا لم يكن هناك إعداد محمّل، يكتب No preset loaded. عند فتح النافذة تظهر صفحة الإعداد المحمّل.",
@@ -14147,15 +14601,16 @@
                     ]
                   },
                   {
-                    "text": "الضغط على Load يفتح الصوت المحفوظ في الخانة. الضغط على Save يخزّن الصوت الحالي هناك. الضغط على Edit يغيّر الاسم.",
-                    "img": "assets/guide/c/pre-rows.jpg",
+                    "text": "الضغط على اسم الإعداد يحمّله. يفتح Options في الصف Save وEdit وCopy وPaste. اللصق على خانة ممتلئة يسأل أولاً. في صف Custom فارغ المفتاح هو New، وX يمسح إعداداً محفوظاً. الضغط المطوّل على Presets ما زال يحفظ في الإعداد المحمّل، ويكتب الهاتف Preset saved.",
+                    "img": "assets/guide/c/pre19-options.jpg",
                     "size": [
-                      680,
-                      150
-                    ]
+                      656,
+                      1177
+                    ],
+                    "alt": "صف إعداد مع Options مفتوح: Save وEdit وCopy وPaste."
                   },
                   {
-                    "text": "يحفظ Save أيضاً إعدادات كل عوالم Sound FX العشرين وأي العوالم مشغّلة في السلسلة. يعيدها Load كما هي تماماً. لكل إعداد في Factory 64 سلسلة Sound FX خاصة. الإعداد لا يغيّر أبداً سلم لوحة المفاتيح أو ترددات المفاتيح.",
+                    "text": "يحفظ Save أيضاً إعدادات كل عوالم Sound FX العشرين وأي العوالم مشغّلة في السلسلة. تحميل الإعداد يعيدها كما هي تماماً. لكل إعداد في Factory 64 سلسلة Sound FX خاصة. الإعداد لا يغيّر أبداً سلم لوحة المفاتيح أو ترددات المفاتيح.",
                     "img": "assets/guide/c/sfx13-on.jpg",
                     "size": [
                       160,
@@ -14456,7 +14911,7 @@
                     ]
                   },
                   {
-                    "text": "الضغط على اسم صف يفتح قائمة أصوات لذلك الصف من كل أطقم Factory، ومن أطقم Exclusive عندما تكون في التطبيق، ولـ Voice أيضاً من Authentic. وفي تبويب LOADED عيناتك الخاصة لذلك الصف. كل صف يعرض نوع أصواته فقط: FX 1 وFX 2 يتشاركان قائمة واحدة، وVoice يعرض الغناء فقط.",
+                    "text": "الضغط على اسم صف يفتح قائمة أصوات لذلك الصف. التبويبات هي Factory وExclusive وGenre وCustom، وفي Voice يوجد أيضاً Authentic. تأتي Factory وExclusive من الأطقم في التطبيق. يعرض كل صف نوع صوته فقط: يتشارك FX 1 وFX 2 قائمة واحدة، ويعرض Voice غناءً فقط.",
                     "img": "assets/guide/c/pick-head.jpg",
                     "size": [
                       640,
@@ -14464,15 +14919,10 @@
                     ]
                   },
                   {
-                    "text": "الضغط على صوت يضعه على الصف وتبقى القائمة مفتوحة. أثناء عزف الطبول تسمعه في الضربة التالية.",
-                    "img": "assets/guide/c/pick-grid.jpg",
-                    "size": [
-                      640,
-                      440
-                    ]
+                    "text": "الضغط على صوت يضعه على الصف وتبقى القائمة مفتوحة. أثناء عزف الطبول تسمعه في الضربة التالية."
                   },
                   {
-                    "text": "وعندما تكون متوقفة يُعزف مرة واحدة. السهمان ◀ و▶ بجانب Load ينتقلان إلى الصوت السابق أو التالي. الضغط على Load يختار ملف صوت من الهاتف، ويضيفه إلى بنك LOADED للصف، ويضعه في الإيقاع الحالي.",
+                    "text": "عندما تتوقف الطبول، تعزف العينة الجديدة مرة واحدة. الأسهم بجانب الصف تنتقل إلى الصوت السابق أو التالي، ويمكن سحب الصفحات أو إمساك سهم للتحرك أسرع. الضغط على Load يختار ملفاً صوتياً من الهاتف، ويضيفه إلى بنك Custom لذلك الصف، ويضعه على الإيقاع الحالي.",
                     "img": "assets/guide/c/drum-rowload.jpg",
                     "size": [
                       400,
@@ -14496,29 +14946,23 @@
                     ]
                   },
                   {
-                    "text": "في قائمة أصوات كل صف شكل موجة العيّنة الحالية، وتحتها ثمانية مقابض في صفين: GAIN وSQUEEZE وATTACK وRELEASE، ثم REVERB وSUSTAIN وPAN وPITCH.",
-                    "img": "assets/guide/c/pick-wave.jpg",
+                    "text": "في قائمة أصوات كل صف شكل موجة للعينة الحالية واثنا عشر مقبضاً في ثلاثة صفوف: GAIN وSQUEEZE وATTACK وRELEASE، ثم REVERB وSUSTAIN وPAN وPITCH، ثم LOW وMID وHIGH وCUTOFF. ‏CUTOFF مرشح تمرير منخفض من 100 Hz إلى 20 kHz، وOPEN يعني أن المرشح متوقف.",
+                    "img": "assets/guide/c/pick19.jpg",
                     "size": [
-                      640,
-                      210
-                    ]
+                      656,
+                      1346
+                    ],
+                    "alt": "قائمة عينات باثني عشر مقبضاً في ثلاثة صفوف وشبكة 2 في 2."
                   },
                   {
-                    "text": "GAIN يضيف من 0 إلى +18 dB. SQUEEZE من 0 إلى 100 ويُسطّح الديناميكية. ATTACK يُدخل كل ضربة تدريجيًا خلال 0 إلى 200 ms.",
-                    "img": "assets/guide/c/pick16-knobs-a.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "يجري GAIN من ‎-18 dB إلى ‎+18 dB، والصفر في الوسط، بخطوات 0.5 dB. يجري SQUEEZE من 0 إلى 100 ويسطّح الديناميكية. يُدخل ATTACK كل ضربة تدريجياً خلال 0 إلى 200 ms."
+                  },
+                  {
+                    "text": "ينسخ COPY العينة المختارة مع قصّها ومقابض صوتها. لا ينسخ مستوى الصف ولا توازنه يميناً ويساراً. يضيف PASTE العينة في نهاية Custom أو Genre. هو متوقف في Factory وفي Exclusive وفي Authentic. يقفل LIVE الزر PASTE. الصوت نفسه بقص مختلف هو عينة منفصلة. القص نفسه يحدّث المقابض."
                   },
                   "يحرّك PAN الصف بين اليسار واليمين، ويغيّر PITCH طبقة العيّنة من 12 نصف تون للأسفل حتى 12 للأعلى. النقر المزدوج يعيد أياً منهما إلى المنتصف. ويُحفظ كلاهما لكل صف.",
                   {
-                    "text": "SUSTAIN يحدد كم من العينة يُمسك، من 0% إلى 100%. RELEASE يُخفت الصوت خلال 0 إلى 2000 ms، وينتهي الخفوت تماماً عند نهاية الجزء المحفوظ، حتى مع SUSTAIN على 100%. REVERB يرسل من 0% إلى 100% إلى صدى الطبول.",
-                    "img": "assets/guide/c/pick16-knobs-b.jpg",
-                    "size": [
-                      640,
-                      139
-                    ]
+                    "text": "SUSTAIN يحدد كم من العينة يُمسك، من 0% إلى 100%. RELEASE يُخفت الصوت خلال 0 إلى 2000 ms، وينتهي الخفوت تماماً عند نهاية الجزء المحفوظ، حتى مع SUSTAIN على 100%. REVERB يرسل من 0% إلى 100% إلى صدى الطبول."
                   },
                   {
                     "text": "كل صف في كل إيقاع يحتفظ بعينته ومقابضه، وتُحفظ مع الإيقاع في الطقم.",
@@ -14532,23 +14976,19 @@
               },
               {
                 "id": "drum-loaded",
-                "title": "عيناتك الخاصة (LOADED)",
+                "title": "عيناتك الخاصة (Custom)",
                 "steps": [
                   {
-                    "text": "LOADED هو التبويب الأخير في قائمة أصوات كل صف، بعد FACTORY وEXCLUSIVE، وبعد AUTHENTIC في Voice. لكل صف من الصفوف الثمانية بنك خاص يصل إلى 88 عينة، ويُحفظ تلقائياً. العينات معروضة 10 في كل صفحة، مع أسهم للتنقل بين الصفحات.",
-                    "img": "assets/guide/c/pick-head.jpg",
+                    "text": "Custom هو التبويب الأخير في قائمة أصوات كل صف، بعد Factory وExclusive وGenre، وفي Voice أيضاً بعد Authentic. لكل صف من الصفوف الثمانية بنكه حتى 88 عينة. يسع Genre حتى 120. تُرتَّب العينات 4 في الصفحة، في شبكة 2 في 2، مع أسهم وسحب وإمساك سهم للتحرك أسرع.",
+                    "img": "assets/guide/c/pick19-custom.jpg",
                     "size": [
-                      640,
-                      145
-                    ]
+                      656,
+                      1414
+                    ],
+                    "alt": "تبويب العينات Custom، مع COPY وPASTE وثلاثة صفوف مقابض."
                   },
                   {
-                    "text": "LOAD في أعلى تبويب LOADED يختار ملفاً واحداً أو عدة ملفات دفعة واحدة، ويعرض عدد العينات في البنك من أصل 88. الملف الموجود في البنك لا يُضاف مرتين، بل يُختار.",
-                    "img": "assets/guide/c/loaded-tab.jpg",
-                    "size": [
-                      680,
-                      220
-                    ]
+                    "text": "LOAD في أعلى تبويب Custom يختار ملفاً واحداً أو عدة ملفات دفعة واحدة، ويعرض عدد العينات في البنك من أصل 88. الملف الموجود في البنك لا يُضاف مرتين، بل يُختار."
                   },
                   {
                     "text": "ومن الملف الأطول من 30 ثانية تبقى أول 30 ثانية. وآخر ملف أُضيف يدخل الإيقاع الحالي.",
@@ -14567,7 +15007,7 @@
                     ]
                   },
                   {
-                    "text": "SAVE يحفظ القص والمقابض الستة مع العينة، ويأخذها كل إيقاع في الطقم المحمّل يستخدمها في ذلك الصف. RESET يعيد الطول الكامل ومقابض محايدة: SAVE يحفظ ذلك، وClose يلغيه.",
+                    "text": "يحفظ SAVE القص ومقابض الصوت مع العينة، وكل إيقاع في المجموعة المحمّلة يستخدمها في ذلك الصف يحصل عليها. يعيد RESET الطول الكامل والمقابض المحايدة: SAVE يُبقي ذلك، وClose يتراجع عنه.",
                     "img": "assets/guide/c/pick-btns.jpg",
                     "size": [
                       640,
@@ -14583,7 +15023,7 @@
                     ]
                   },
                   {
-                    "text": "RENAME وDELETE يعملان على عينات LOADED فقط. الاسم حتى 24 حرفاً.",
+                    "text": "RENAME وDELETE يعملان على عينات Custom فقط. الاسم حتى 24 حرفاً.",
                     "img": "assets/guide/c/loaded-rename.jpg",
                     "size": [
                       680,
@@ -14599,7 +15039,7 @@
                     ]
                   },
                   {
-                    "text": "الجلسات وملف الطقم الذي تصدّره من Drum styles تحمل عينات LOADED التي تستخدمها إيقاعاتك، بأسمائها وقصّها ومقابضها، فتُفتح على هاتف آخر أيضاً.",
+                    "text": "الجلسات وملف الطقم الذي تصدّره من Drum styles تحمل عينات Custom التي تستخدمها إيقاعاتك، بأسمائها وقصّها ومقابضها، فتُفتح على هاتف آخر أيضاً.",
                     "img": "assets/guide/c/styles-name.jpg",
                     "size": [
                       640,
@@ -14637,12 +15077,13 @@
                     ]
                   },
                   {
-                    "text": "مفتاحان في الأعلى ينقلان بين صفحات Factory وصفحات Exclusive وCustom، حيث تحفظ 8 أساليب خاصة بك.",
-                    "img": "assets/guide/c/styles16-switch.jpg",
+                    "text": "مفاتيح في الأعلى تنتقل بين صفحات Factory وصفحات Exclusive وCustom. يبدأ Custom بصفحة واحدة. يضيف + صفحة، حتى 33، وDelete page يحذف الصفحة المفتوحة. في Custom يمكنك إمساك طقم وسحبه إلى مكان جديد.",
+                    "img": "assets/guide/c/kits19-custom.jpg",
                     "size": [
                       640,
-                      144
-                    ]
+                      1162
+                    ],
+                    "alt": "أطقم طبول Custom، مع إضافة صفحة وDelete page."
                   },
                   {
                     "text": "هناك 8 صفحات factory و11 صفحة Exclusive. لكل صفحة 8 أطقم.",
@@ -14653,20 +15094,16 @@
                     ]
                   },
                   {
-                    "text": "الضغط على رقم صفحة يعرض الصفحة فقط. الطقم يُحمّل عند الضغط على Load.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "الضغط على رقم صفحة يعرض الصفحة فقط. يُحمَّل الطقم عند الضغط على اسمه."
                   },
                   {
-                    "text": "الضغط على Load يحمّل الطقم. الضغط على Save يحفظ الطقم الحالي تحت ذلك الاسم. الضغط على Edit يغيّر اسم الطقم.",
-                    "img": "assets/guide/c/styles-row1.jpg",
+                    "text": "الضغط على اسم الطقم يحمّله. يفتح Options في الصف Save وEdit وCopy وPaste. يأخذ Copy الطقم كاملاً. يسأل Paste قبل أن يستبدل. في صف Custom فارغ المفتاح هو New، وX يمسح طقماً محفوظاً.",
+                    "img": "assets/guide/c/kits19.jpg",
                     "size": [
                       640,
-                      54
-                    ]
+                      1253
+                    ],
+                    "alt": "أطقم الطبول مع Options مفتوح: Save وEdit وCopy وPaste."
                   },
                   {
                     "text": "الضغط على Edit page name يغيّر اسم الصفحة. الضغط على Import يختار ملف أسلوب. الضغط على Export يسأل الهاتف أين يحفظ الصفحة.",
@@ -14677,12 +15114,7 @@
                     ]
                   },
                   {
-                    "text": "يمكنك تحميل مجموعة أثناء عزف الطبول. يبدّل LOAD فوراً: تبقى الطبول على الخطوة والإيقاع نفسيهما، وتأخذ BPM المجموعة الجديدة. الأصوات التي ما زالت ترن تتلاشى خلال نحو 20 ms، فلا نقرات، وينتقل المستوى والبان بسلاسة إلى القيم الجديدة خلال نحو 10 ms.",
-                    "img": "assets/guide/c/styles-rows.jpg",
-                    "size": [
-                      640,
-                      560
-                    ]
+                    "text": "يمكنك تحميل مجموعة أثناء عزف الطبول. يتبدّل الطقم في الخطوة التالية: تبقى الطبول على الخطوة والإيقاع نفسيهما، وتأخذ BPM المجموعة الجديدة. الأصوات التي ما زالت ترن تتلاشى خلال نحو 20 ms، فلا نقرات، وينتقل المستوى والبان بسلاسة إلى القيم الجديدة خلال نحو 10 ms."
                   },
                   {
                     "text": "الضربات الجديدة تستخدم الطقم الجديد فوراً. تسجيل WAV يسمع الانتقال النظيف نفسه.",
@@ -15818,7 +16250,7 @@
                     ]
                   },
                   {
-                    "text": "وتحفظ اختيارات عينات الطبول وبنوك Factory وExclusive وعينات LOADED التي تستخدمها الإيقاعات مع القص والمقابض، والإعدادات المحفوظة لباقي العينات.",
+                    "text": "وتحفظ اختيارات عينات الطبول وبنوك Factory وExclusive وعينات Custom التي تستخدمها الإيقاعات مع القص والمقابض، والإعدادات المحفوظة لباقي العينات.",
                     "img": "assets/guide/c/drum-rows.jpg",
                     "size": [
                       720,
@@ -17387,9 +17819,9 @@
             "alt": "لوحتا مفاتيح. المس علامة الزائد."
           },
           "sound-04": {
-            "title": "ستة عشر عالماً.",
-            "text": "حتى أربعة في سلسلة.",
-            "alt": "ستة عشر عالماً. حتى أربعة في سلسلة."
+            "title": "أربعة عوالم جديدة.",
+            "text": "في الصفحة الأخيرة.",
+            "alt": "أربعة عوالم جديدة في الصفحة الأخيرة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb. عشرون عالماً في Sound FX، وسلسلة حتى أربعة."
           },
           "mic-01": {
             "title": "تسجيل Mic.",
