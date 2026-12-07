@@ -1053,195 +1053,6 @@
                 ]
               },
               {
-                "id": "sound-fx-worlds",
-                "title": "כל עולם",
-                "steps": [
-                  {
-                    "text": "לכל אחד מ 20 עולמות ה Sound FX יש שקופית. האות ליד כל כפתור אומרת מה הוא עושה בגרסה 1.19. השרשרת היא סדר ההדלקה, וזה גם הסדר שהצליל עובר בו. טיפ ה EQ הוא נקודת התחלה, רק לאפקט הזה."
-                  },
-                  {
-                    "text": "Sub Forge. אוקטבה למטה, עם חום של טייפ.",
-                    "img": "assets/fx-worlds/he/01-sub-forge.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Sub Forge: אוקטבה למטה, עם חום של טייפ."
-                  },
-                  {
-                    "text": "Depth Drop. הגובה צולל בכל ביט שני.",
-                    "img": "assets/fx-worlds/he/02-depth-drop.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Depth Drop: הגובה צולל בכל ביט שני."
-                  },
-                  {
-                    "text": "Bass Clamp. שלושה פסים, נמשכים לרמה אחת.",
-                    "img": "assets/fx-worlds/he/03-bass-clamp.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Bass Clamp: שלושה פסים, נמשכים לרמה אחת."
-                  },
-                  {
-                    "text": "Floor Pump. יורד על הביט, ואז גל בהיר.",
-                    "img": "assets/fx-worlds/he/04-floor-pump.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Floor Pump: יורד על הביט, ואז גל בהיר."
-                  },
-                  {
-                    "text": "Iron Growl. גל מקופל, עם תנועה בתוכו.",
-                    "img": "assets/fx-worlds/he/05-iron-growl.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Iron Growl: גל מקופל, עם תנועה בתוכו."
-                  },
-                  {
-                    "text": "Psy Orbit. סוויפ תהודתי והד על הביט.",
-                    "img": "assets/fx-worlds/he/06-psy-orbit.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Psy Orbit: סוויפ תהודתי והד על הביט."
-                  },
-                  {
-                    "text": "Thick Vein. שישה עותקים נסחפים, רחבים.",
-                    "img": "assets/fx-worlds/he/07-thick-vein.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Thick Vein: שישה עותקים נסחפים, רחבים."
-                  },
-                  {
-                    "text": "Kick Bond. קיק מכוון לתו הנמוך ביותר.",
-                    "img": "assets/fx-worlds/he/08-kick-bond.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Kick Bond: קיק מכוון לתו הנמוך ביותר."
-                  },
-                  {
-                    "text": "Step Ladder. שישה עשר צעדים של פילטר.",
-                    "img": "assets/fx-worlds/he/09-step-ladder.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Step Ladder: שישה עשר צעדים של פילטר."
-                  },
-                  {
-                    "text": "Velvet Rotor. ארון רמקול מסתובב.",
-                    "img": "assets/fx-worlds/he/10-velvet-rotor.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Velvet Rotor: ארון רמקול מסתובב."
-                  },
-                  {
-                    "text": "Mirror Tape. הפרוסה, מנוגנת לאחור.",
-                    "img": "assets/fx-worlds/he/11-mirror-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Mirror Tape: הפרוסה, מנוגנת לאחור."
-                  },
-                  {
-                    "text": "FM. ארבעה אופרטורים על התווים.",
-                    "img": "assets/fx-worlds/he/12-fm.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית FM: ארבעה אופרטורים על התווים."
-                  },
-                  {
-                    "text": "Analog Delay. הדים שהולכים ומחשיכים.",
-                    "img": "assets/fx-worlds/he/13-analog-delay.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Analog Delay: הדים שהולכים ומחשיכים."
-                  },
-                  {
-                    "text": "Bitcrusher. פחות ביטים, בכוונה.",
-                    "img": "assets/fx-worlds/he/14-bitcrusher.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Bitcrusher: פחות ביטים, בכוונה."
-                  },
-                  {
-                    "text": "Ring Mod. גובה שני, מוכפל פנימה.",
-                    "img": "assets/fx-worlds/he/15-ring-mod.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Ring Mod: גובה שני, מוכפל פנימה."
-                  },
-                  {
-                    "text": "Granular. התו, חתוך לגרגרים.",
-                    "img": "assets/fx-worlds/he/16-granular.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Granular: התו, חתוך לגרגרים."
-                  },
-                  {
-                    "text": "Vowel Morph. תנועה שזזה על הביט.",
-                    "img": "assets/fx-worlds/he/17-vowel-morph.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Vowel Morph: תנועה שזזה על הביט."
-                  },
-                  {
-                    "text": "Worn Tape. וואו, פלאטר, רחש ופצפוץ.",
-                    "img": "assets/fx-worlds/he/18-worn-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Worn Tape: וואו, פלאטר, רחש ופצפוץ."
-                  },
-                  {
-                    "text": "Trance Gate. שישה עשר צעדים של עוצמה.",
-                    "img": "assets/fx-worlds/he/19-trance-gate.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Trance Gate: שישה עשר צעדים של עוצמה."
-                  },
-                  {
-                    "text": "Shimmer Reverb. ריוורב שמטפס.",
-                    "img": "assets/fx-worlds/he/20-shimmer.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "שקופית Shimmer Reverb: ריוורב שמטפס."
-                  }
-                ]
-              },
-              {
                 "id": "presets",
                 "title": "Presets",
                 "steps": [
@@ -1470,6 +1281,233 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "title": "קרוסלה 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. אוקטבה למטה, עם חום של טייפ.",
+                    "img": "assets/fx-worlds/he/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Sub Forge: אוקטבה למטה, עם חום של טייפ."
+                  },
+                  {
+                    "text": "Depth Drop. הגובה צולל בכל ביט שני.",
+                    "img": "assets/fx-worlds/he/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Depth Drop: הגובה צולל בכל ביט שני."
+                  },
+                  {
+                    "text": "Bass Clamp. שלושה פסים, נמשכים לרמה אחת.",
+                    "img": "assets/fx-worlds/he/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Bass Clamp: שלושה פסים, נמשכים לרמה אחת."
+                  },
+                  {
+                    "text": "Floor Pump. יורד על הביט, ואז גל בהיר.",
+                    "img": "assets/fx-worlds/he/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Floor Pump: יורד על הביט, ואז גל בהיר."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "title": "קרוסלה 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. גל מקופל, עם תנועה בתוכו.",
+                    "img": "assets/fx-worlds/he/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Iron Growl: גל מקופל, עם תנועה בתוכו."
+                  },
+                  {
+                    "text": "Psy Orbit. סוויפ תהודתי והד על הביט.",
+                    "img": "assets/fx-worlds/he/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Psy Orbit: סוויפ תהודתי והד על הביט."
+                  },
+                  {
+                    "text": "Thick Vein. שישה עותקים נסחפים, רחבים.",
+                    "img": "assets/fx-worlds/he/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Thick Vein: שישה עותקים נסחפים, רחבים."
+                  },
+                  {
+                    "text": "Kick Bond. קיק מכוון לתו הנמוך ביותר.",
+                    "img": "assets/fx-worlds/he/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Kick Bond: קיק מכוון לתו הנמוך ביותר."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "title": "קרוסלה 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. שישה עשר צעדים של פילטר.",
+                    "img": "assets/fx-worlds/he/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Step Ladder: שישה עשר צעדים של פילטר."
+                  },
+                  {
+                    "text": "Velvet Rotor. ארון רמקול מסתובב.",
+                    "img": "assets/fx-worlds/he/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Velvet Rotor: ארון רמקול מסתובב."
+                  },
+                  {
+                    "text": "Mirror Tape. הפרוסה, מנוגנת לאחור.",
+                    "img": "assets/fx-worlds/he/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Mirror Tape: הפרוסה, מנוגנת לאחור."
+                  },
+                  {
+                    "text": "FM. ארבעה אופרטורים על התווים.",
+                    "img": "assets/fx-worlds/he/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית FM: ארבעה אופרטורים על התווים."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "title": "קרוסלה 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. הדים שהולכים ומחשיכים.",
+                    "img": "assets/fx-worlds/he/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Analog Delay: הדים שהולכים ומחשיכים."
+                  },
+                  {
+                    "text": "Bitcrusher. פחות ביטים, בכוונה.",
+                    "img": "assets/fx-worlds/he/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Bitcrusher: פחות ביטים, בכוונה."
+                  },
+                  {
+                    "text": "Ring Mod. גובה שני, מוכפל פנימה.",
+                    "img": "assets/fx-worlds/he/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Ring Mod: גובה שני, מוכפל פנימה."
+                  },
+                  {
+                    "text": "Granular. התו, חתוך לגרגרים.",
+                    "img": "assets/fx-worlds/he/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Granular: התו, חתוך לגרגרים."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "title": "קרוסלה 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. תנועה שזזה על הביט.",
+                    "img": "assets/fx-worlds/he/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Vowel Morph: תנועה שזזה על הביט."
+                  },
+                  {
+                    "text": "Worn Tape. וואו, פלאטר, רחש ופצפוץ.",
+                    "img": "assets/fx-worlds/he/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Worn Tape: וואו, פלאטר, רחש ופצפוץ."
+                  },
+                  {
+                    "text": "Trance Gate. שישה עשר צעדים של עוצמה.",
+                    "img": "assets/fx-worlds/he/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Trance Gate: שישה עשר צעדים של עוצמה."
+                  },
+                  {
+                    "text": "Shimmer Reverb. ריוורב שמטפס.",
+                    "img": "assets/fx-worlds/he/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Shimmer Reverb: ריוורב שמטפס."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "טבעת זהב אומרת שהאפקט דולק. טבעת ירוקה היא הצעה, והיא לא דולקת עד שלוחצים.",
+              "סדר ההדלקה הוא הסדר שהצליל עובר בו. אפשר להדליק עד ארבעה אפקטים יחד.",
+              "ב Amount, ‏0% הוא התו היבש. האפקט דולק לגמרי ב 72%, ומעבר לזה הוא נשאר דולק ודוחף יותר."
+            ],
+            "tipAdvanced": "שני אפקטי זמן הם הגבול: Mirror Tape, Analog Delay, Granular וגם Shimmer. אפקט זמן שלישי נדחה.",
+            "steps": [
+              {
+                "text": "עשרים עולמות. עד ארבעה דולקים יחד, בסדר שבו מדליקים אותם. חמש קרוסלות, ארבעה אפקטים בכל אחת. האות על השקופית יושבת על הכפתור, השרשרת היא סדר ההדלקה, וטיפ ה EQ הוא נקודת התחלה לאפקט הזה בלבד."
               }
             ]
           },
@@ -5748,195 +5786,6 @@
                 ]
               },
               {
-                "id": "sound-fx-worlds",
-                "title": "Each world",
-                "steps": [
-                  {
-                    "text": "Each of the 20 Sound FX worlds has a slide. The letter next to a control says what it does in version 1.19. The chain is the turn-on order, and that is also the order the sound passes through. The EQ tip is a starting point, for that effect only."
-                  },
-                  {
-                    "text": "Sub Forge. One octave down, warmed on tape.",
-                    "img": "assets/fx-worlds/en/01-sub-forge.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Sub Forge slide: One octave down, warmed on tape."
-                  },
-                  {
-                    "text": "Depth Drop. The pitch dives on every second beat.",
-                    "img": "assets/fx-worlds/en/02-depth-drop.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Depth Drop slide: The pitch dives on every second beat."
-                  },
-                  {
-                    "text": "Bass Clamp. Three bands, pulled to one level.",
-                    "img": "assets/fx-worlds/en/03-bass-clamp.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Bass Clamp slide: Three bands, pulled to one level."
-                  },
-                  {
-                    "text": "Floor Pump. A duck on the beat, then a bright swell.",
-                    "img": "assets/fx-worlds/en/04-floor-pump.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Floor Pump slide: A duck on the beat, then a bright swell."
-                  },
-                  {
-                    "text": "Iron Growl. A folded wave with a vowel in it.",
-                    "img": "assets/fx-worlds/en/05-iron-growl.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Iron Growl slide: A folded wave with a vowel in it."
-                  },
-                  {
-                    "text": "Psy Orbit. A resonant sweep and a beat echo.",
-                    "img": "assets/fx-worlds/en/06-psy-orbit.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Psy Orbit slide: A resonant sweep and a beat echo."
-                  },
-                  {
-                    "text": "Thick Vein. Six drifting copies, wide.",
-                    "img": "assets/fx-worlds/en/07-thick-vein.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Thick Vein slide: Six drifting copies, wide."
-                  },
-                  {
-                    "text": "Kick Bond. A kick tuned to your lowest note.",
-                    "img": "assets/fx-worlds/en/08-kick-bond.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Kick Bond slide: A kick tuned to your lowest note."
-                  },
-                  {
-                    "text": "Step Ladder. Sixteen steps of filter.",
-                    "img": "assets/fx-worlds/en/09-step-ladder.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Step Ladder slide: Sixteen steps of filter."
-                  },
-                  {
-                    "text": "Velvet Rotor. A spinning speaker cabinet.",
-                    "img": "assets/fx-worlds/en/10-velvet-rotor.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Velvet Rotor slide: A spinning speaker cabinet."
-                  },
-                  {
-                    "text": "Mirror Tape. The slice, played backwards.",
-                    "img": "assets/fx-worlds/en/11-mirror-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Mirror Tape slide: The slice, played backwards."
-                  },
-                  {
-                    "text": "FM. Four operators on your notes.",
-                    "img": "assets/fx-worlds/en/12-fm.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "FM slide: Four operators on your notes."
-                  },
-                  {
-                    "text": "Analog Delay. Echoes that get darker.",
-                    "img": "assets/fx-worlds/en/13-analog-delay.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Analog Delay slide: Echoes that get darker."
-                  },
-                  {
-                    "text": "Bitcrusher. Fewer bits, on purpose.",
-                    "img": "assets/fx-worlds/en/14-bitcrusher.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Bitcrusher slide: Fewer bits, on purpose."
-                  },
-                  {
-                    "text": "Ring Mod. A second pitch, multiplied in.",
-                    "img": "assets/fx-worlds/en/15-ring-mod.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Ring Mod slide: A second pitch, multiplied in."
-                  },
-                  {
-                    "text": "Granular. The note, cut into grains.",
-                    "img": "assets/fx-worlds/en/16-granular.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Granular slide: The note, cut into grains."
-                  },
-                  {
-                    "text": "Vowel Morph. A vowel that moves on the beat.",
-                    "img": "assets/fx-worlds/en/17-vowel-morph.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Vowel Morph slide: A vowel that moves on the beat."
-                  },
-                  {
-                    "text": "Worn Tape. Wow, flutter, hiss and crackle.",
-                    "img": "assets/fx-worlds/en/18-worn-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Worn Tape slide: Wow, flutter, hiss and crackle."
-                  },
-                  {
-                    "text": "Trance Gate. Sixteen steps of volume.",
-                    "img": "assets/fx-worlds/en/19-trance-gate.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Trance Gate slide: Sixteen steps of volume."
-                  },
-                  {
-                    "text": "Shimmer Reverb. A reverb that climbs.",
-                    "img": "assets/fx-worlds/en/20-shimmer.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Shimmer Reverb slide: A reverb that climbs."
-                  }
-                ]
-              },
-              {
                 "id": "presets",
                 "title": "Presets",
                 "steps": [
@@ -6165,6 +6014,233 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "title": "Carousel 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. One octave down, warmed on tape.",
+                    "img": "assets/fx-worlds/en/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Sub Forge slide: One octave down, warmed on tape."
+                  },
+                  {
+                    "text": "Depth Drop. The pitch dives on every second beat.",
+                    "img": "assets/fx-worlds/en/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Depth Drop slide: The pitch dives on every second beat."
+                  },
+                  {
+                    "text": "Bass Clamp. Three bands, pulled to one level.",
+                    "img": "assets/fx-worlds/en/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Bass Clamp slide: Three bands, pulled to one level."
+                  },
+                  {
+                    "text": "Floor Pump. A duck on the beat, then a bright swell.",
+                    "img": "assets/fx-worlds/en/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Floor Pump slide: A duck on the beat, then a bright swell."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "title": "Carousel 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. A folded wave with a vowel in it.",
+                    "img": "assets/fx-worlds/en/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Iron Growl slide: A folded wave with a vowel in it."
+                  },
+                  {
+                    "text": "Psy Orbit. A resonant sweep and a beat echo.",
+                    "img": "assets/fx-worlds/en/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Psy Orbit slide: A resonant sweep and a beat echo."
+                  },
+                  {
+                    "text": "Thick Vein. Six drifting copies, wide.",
+                    "img": "assets/fx-worlds/en/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Thick Vein slide: Six drifting copies, wide."
+                  },
+                  {
+                    "text": "Kick Bond. A kick tuned to your lowest note.",
+                    "img": "assets/fx-worlds/en/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Kick Bond slide: A kick tuned to your lowest note."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "title": "Carousel 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. Sixteen steps of filter.",
+                    "img": "assets/fx-worlds/en/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Step Ladder slide: Sixteen steps of filter."
+                  },
+                  {
+                    "text": "Velvet Rotor. A spinning speaker cabinet.",
+                    "img": "assets/fx-worlds/en/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Velvet Rotor slide: A spinning speaker cabinet."
+                  },
+                  {
+                    "text": "Mirror Tape. The slice, played backwards.",
+                    "img": "assets/fx-worlds/en/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Mirror Tape slide: The slice, played backwards."
+                  },
+                  {
+                    "text": "FM. Four operators on your notes.",
+                    "img": "assets/fx-worlds/en/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "FM slide: Four operators on your notes."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "title": "Carousel 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. Echoes that get darker.",
+                    "img": "assets/fx-worlds/en/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Analog Delay slide: Echoes that get darker."
+                  },
+                  {
+                    "text": "Bitcrusher. Fewer bits, on purpose.",
+                    "img": "assets/fx-worlds/en/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Bitcrusher slide: Fewer bits, on purpose."
+                  },
+                  {
+                    "text": "Ring Mod. A second pitch, multiplied in.",
+                    "img": "assets/fx-worlds/en/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Ring Mod slide: A second pitch, multiplied in."
+                  },
+                  {
+                    "text": "Granular. The note, cut into grains.",
+                    "img": "assets/fx-worlds/en/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Granular slide: The note, cut into grains."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "title": "Carousel 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. A vowel that moves on the beat.",
+                    "img": "assets/fx-worlds/en/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Vowel Morph slide: A vowel that moves on the beat."
+                  },
+                  {
+                    "text": "Worn Tape. Wow, flutter, hiss and crackle.",
+                    "img": "assets/fx-worlds/en/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Worn Tape slide: Wow, flutter, hiss and crackle."
+                  },
+                  {
+                    "text": "Trance Gate. Sixteen steps of volume.",
+                    "img": "assets/fx-worlds/en/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Trance Gate slide: Sixteen steps of volume."
+                  },
+                  {
+                    "text": "Shimmer Reverb. A reverb that climbs.",
+                    "img": "assets/fx-worlds/en/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Shimmer Reverb slide: A reverb that climbs."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "A gold ring means the effect is on. A green ring is a suggestion, and it is not on until you tap.",
+              "Turn-on order is the order the sound passes through. Up to four effects can be on at once.",
+              "On Amount, 0% is the dry note. The effect is fully on at 72%, and past that it stays on and pushes harder."
+            ],
+            "tipAdvanced": "Two time effects is the limit: Mirror Tape, Analog Delay, Granular, and Shimmer. A third time effect is refused.",
+            "steps": [
+              {
+                "text": "Twenty worlds. Up to four are on at once, in the order you turn them on. Five carousels, four effects in each. The letter on the slide sits on the control, the chain is the turn-on order, and the EQ tip is a starting point for that effect only."
               }
             ]
           },
@@ -10443,195 +10519,6 @@
                 ]
               },
               {
-                "id": "sound-fx-worlds",
-                "title": "Каждый мир",
-                "steps": [
-                  {
-                    "text": "У каждого из 20 миров Sound FX есть слайд. Буква рядом с ручкой говорит, что она делает в версии 1.19. Цепочка это порядок включения, и звук проходит в том же порядке. Совет EQ это точка старта, только для этого эффекта."
-                  },
-                  {
-                    "text": "Sub Forge. Октава ниже, с теплом плёнки.",
-                    "img": "assets/fx-worlds/ru/01-sub-forge.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Sub Forge: Октава ниже, с теплом плёнки."
-                  },
-                  {
-                    "text": "Depth Drop. Высота ныряет на каждую вторую долю.",
-                    "img": "assets/fx-worlds/ru/02-depth-drop.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Depth Drop: Высота ныряет на каждую вторую долю."
-                  },
-                  {
-                    "text": "Bass Clamp. Три полосы, к одному уровню.",
-                    "img": "assets/fx-worlds/ru/03-bass-clamp.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Bass Clamp: Три полосы, к одному уровню."
-                  },
-                  {
-                    "text": "Floor Pump. Присед на долю, затем яркий подъём.",
-                    "img": "assets/fx-worlds/ru/04-floor-pump.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Floor Pump: Присед на долю, затем яркий подъём."
-                  },
-                  {
-                    "text": "Iron Growl. Сложенная волна, с гласной внутри.",
-                    "img": "assets/fx-worlds/ru/05-iron-growl.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Iron Growl: Сложенная волна, с гласной внутри."
-                  },
-                  {
-                    "text": "Psy Orbit. Резонансный свип и эхо на долю.",
-                    "img": "assets/fx-worlds/ru/06-psy-orbit.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Psy Orbit: Резонансный свип и эхо на долю."
-                  },
-                  {
-                    "text": "Thick Vein. Шесть плывущих копий, широко.",
-                    "img": "assets/fx-worlds/ru/07-thick-vein.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Thick Vein: Шесть плывущих копий, широко."
-                  },
-                  {
-                    "text": "Kick Bond. Кик, настроенный на нижнюю ноту.",
-                    "img": "assets/fx-worlds/ru/08-kick-bond.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Kick Bond: Кик, настроенный на нижнюю ноту."
-                  },
-                  {
-                    "text": "Step Ladder. Шестнадцать шагов фильтра.",
-                    "img": "assets/fx-worlds/ru/09-step-ladder.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Step Ladder: Шестнадцать шагов фильтра."
-                  },
-                  {
-                    "text": "Velvet Rotor. Вращающийся кабинет.",
-                    "img": "assets/fx-worlds/ru/10-velvet-rotor.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Velvet Rotor: Вращающийся кабинет."
-                  },
-                  {
-                    "text": "Mirror Tape. Кусок, сыгранный назад.",
-                    "img": "assets/fx-worlds/ru/11-mirror-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Mirror Tape: Кусок, сыгранный назад."
-                  },
-                  {
-                    "text": "FM. Четыре оператора на ваших нотах.",
-                    "img": "assets/fx-worlds/ru/12-fm.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд FM: Четыре оператора на ваших нотах."
-                  },
-                  {
-                    "text": "Analog Delay. Эхо, которое темнеет.",
-                    "img": "assets/fx-worlds/ru/13-analog-delay.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Analog Delay: Эхо, которое темнеет."
-                  },
-                  {
-                    "text": "Bitcrusher. Меньше бит, нарочно.",
-                    "img": "assets/fx-worlds/ru/14-bitcrusher.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Bitcrusher: Меньше бит, нарочно."
-                  },
-                  {
-                    "text": "Ring Mod. Вторая высота, умноженная внутрь.",
-                    "img": "assets/fx-worlds/ru/15-ring-mod.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Ring Mod: Вторая высота, умноженная внутрь."
-                  },
-                  {
-                    "text": "Granular. Нота, нарезанная на зёрна.",
-                    "img": "assets/fx-worlds/ru/16-granular.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Granular: Нота, нарезанная на зёрна."
-                  },
-                  {
-                    "text": "Vowel Morph. Гласная, которая движется на доле.",
-                    "img": "assets/fx-worlds/ru/17-vowel-morph.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Vowel Morph: Гласная, которая движется на доле."
-                  },
-                  {
-                    "text": "Worn Tape. Вау, флаттер, шипение и треск.",
-                    "img": "assets/fx-worlds/ru/18-worn-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Worn Tape: Вау, флаттер, шипение и треск."
-                  },
-                  {
-                    "text": "Trance Gate. Шестнадцать шагов громкости.",
-                    "img": "assets/fx-worlds/ru/19-trance-gate.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Trance Gate: Шестнадцать шагов громкости."
-                  },
-                  {
-                    "text": "Shimmer Reverb. Реверберация, которая поднимается.",
-                    "img": "assets/fx-worlds/ru/20-shimmer.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "Слайд Shimmer Reverb: Реверберация, которая поднимается."
-                  }
-                ]
-              },
-              {
                 "id": "presets",
                 "title": "Presets",
                 "steps": [
@@ -10860,6 +10747,233 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "title": "Карусель 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. Октава ниже, с теплом плёнки.",
+                    "img": "assets/fx-worlds/ru/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Sub Forge: Октава ниже, с теплом плёнки."
+                  },
+                  {
+                    "text": "Depth Drop. Высота ныряет на каждую вторую долю.",
+                    "img": "assets/fx-worlds/ru/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Depth Drop: Высота ныряет на каждую вторую долю."
+                  },
+                  {
+                    "text": "Bass Clamp. Три полосы, к одному уровню.",
+                    "img": "assets/fx-worlds/ru/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Bass Clamp: Три полосы, к одному уровню."
+                  },
+                  {
+                    "text": "Floor Pump. Присед на долю, затем яркий подъём.",
+                    "img": "assets/fx-worlds/ru/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Floor Pump: Присед на долю, затем яркий подъём."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "title": "Карусель 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. Сложенная волна, с гласной внутри.",
+                    "img": "assets/fx-worlds/ru/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Iron Growl: Сложенная волна, с гласной внутри."
+                  },
+                  {
+                    "text": "Psy Orbit. Резонансный свип и эхо на долю.",
+                    "img": "assets/fx-worlds/ru/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Psy Orbit: Резонансный свип и эхо на долю."
+                  },
+                  {
+                    "text": "Thick Vein. Шесть плывущих копий, широко.",
+                    "img": "assets/fx-worlds/ru/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Thick Vein: Шесть плывущих копий, широко."
+                  },
+                  {
+                    "text": "Kick Bond. Кик, настроенный на нижнюю ноту.",
+                    "img": "assets/fx-worlds/ru/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Kick Bond: Кик, настроенный на нижнюю ноту."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "title": "Карусель 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. Шестнадцать шагов фильтра.",
+                    "img": "assets/fx-worlds/ru/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Step Ladder: Шестнадцать шагов фильтра."
+                  },
+                  {
+                    "text": "Velvet Rotor. Вращающийся кабинет.",
+                    "img": "assets/fx-worlds/ru/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Velvet Rotor: Вращающийся кабинет."
+                  },
+                  {
+                    "text": "Mirror Tape. Кусок, сыгранный назад.",
+                    "img": "assets/fx-worlds/ru/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Mirror Tape: Кусок, сыгранный назад."
+                  },
+                  {
+                    "text": "FM. Четыре оператора на ваших нотах.",
+                    "img": "assets/fx-worlds/ru/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд FM: Четыре оператора на ваших нотах."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "title": "Карусель 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. Эхо, которое темнеет.",
+                    "img": "assets/fx-worlds/ru/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Analog Delay: Эхо, которое темнеет."
+                  },
+                  {
+                    "text": "Bitcrusher. Меньше бит, нарочно.",
+                    "img": "assets/fx-worlds/ru/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Bitcrusher: Меньше бит, нарочно."
+                  },
+                  {
+                    "text": "Ring Mod. Вторая высота, умноженная внутрь.",
+                    "img": "assets/fx-worlds/ru/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Ring Mod: Вторая высота, умноженная внутрь."
+                  },
+                  {
+                    "text": "Granular. Нота, нарезанная на зёрна.",
+                    "img": "assets/fx-worlds/ru/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Granular: Нота, нарезанная на зёрна."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "title": "Карусель 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. Гласная, которая движется на доле.",
+                    "img": "assets/fx-worlds/ru/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Vowel Morph: Гласная, которая движется на доле."
+                  },
+                  {
+                    "text": "Worn Tape. Вау, флаттер, шипение и треск.",
+                    "img": "assets/fx-worlds/ru/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Worn Tape: Вау, флаттер, шипение и треск."
+                  },
+                  {
+                    "text": "Trance Gate. Шестнадцать шагов громкости.",
+                    "img": "assets/fx-worlds/ru/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Trance Gate: Шестнадцать шагов громкости."
+                  },
+                  {
+                    "text": "Shimmer Reverb. Реверберация, которая поднимается.",
+                    "img": "assets/fx-worlds/ru/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Shimmer Reverb: Реверберация, которая поднимается."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "Золотое кольцо значит, что эффект включён. Зелёное кольцо это подсказка, и оно не включено, пока не коснётесь.",
+              "Порядок включения это порядок, которым проходит звук. Вместе можно включить до четырёх эффектов.",
+              "На Amount 0% это сухая нота. Эффект полностью включён на 72%, а дальше он остаётся включён и давит сильнее."
+            ],
+            "tipAdvanced": "Два эффекта времени это предел: Mirror Tape, Analog Delay, Granular и Shimmer. Третий эффект времени отклоняется.",
+            "steps": [
+              {
+                "text": "Двадцать миров. До четырёх включены сразу, в том порядке, в котором их включают. Пять каруселей, по четыре эффекта. Буква на слайде сидит на ручке, цепочка это порядок включения, а совет EQ это точка старта только для этого эффекта."
               }
             ]
           },
@@ -15138,195 +15252,6 @@
                 ]
               },
               {
-                "id": "sound-fx-worlds",
-                "title": "كل عالم",
-                "steps": [
-                  {
-                    "text": "لكل عالم من عوالم Sound FX العشرين شريحة. الحرف بجانب الزر يقول ماذا يفعل في الإصدار 1.19. السلسلة هي ترتيب التشغيل، وهو أيضًا ترتيب مرور الصوت. نصيحة EQ نقطة بداية، لهذا المؤثر فقط."
-                  },
-                  {
-                    "text": "Sub Forge. أوكتاف إلى الأسفل، مع دفء الشريط.",
-                    "img": "assets/fx-worlds/ar/01-sub-forge.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Sub Forge: أوكتاف إلى الأسفل، مع دفء الشريط."
-                  },
-                  {
-                    "text": "Depth Drop. الطبقة تغوص في كل ضربة ثانية.",
-                    "img": "assets/fx-worlds/ar/02-depth-drop.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Depth Drop: الطبقة تغوص في كل ضربة ثانية."
-                  },
-                  {
-                    "text": "Bass Clamp. ثلاثة نطاقات، تُسحب إلى مستوى واحد.",
-                    "img": "assets/fx-worlds/ar/03-bass-clamp.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Bass Clamp: ثلاثة نطاقات، تُسحب إلى مستوى واحد."
-                  },
-                  {
-                    "text": "Floor Pump. انخفاض على الضربة، ثم انتفاخ ساطع.",
-                    "img": "assets/fx-worlds/ar/04-floor-pump.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Floor Pump: انخفاض على الضربة، ثم انتفاخ ساطع."
-                  },
-                  {
-                    "text": "Iron Growl. موجة مطوية، وفيها حركة.",
-                    "img": "assets/fx-worlds/ar/05-iron-growl.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Iron Growl: موجة مطوية، وفيها حركة."
-                  },
-                  {
-                    "text": "Psy Orbit. مسح رنيني وصدى على الضربة.",
-                    "img": "assets/fx-worlds/ar/06-psy-orbit.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Psy Orbit: مسح رنيني وصدى على الضربة."
-                  },
-                  {
-                    "text": "Thick Vein. ست نسخ منجرفة، واسعة.",
-                    "img": "assets/fx-worlds/ar/07-thick-vein.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Thick Vein: ست نسخ منجرفة، واسعة."
-                  },
-                  {
-                    "text": "Kick Bond. ركلة مضبوطة على أخفض نغمة.",
-                    "img": "assets/fx-worlds/ar/08-kick-bond.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Kick Bond: ركلة مضبوطة على أخفض نغمة."
-                  },
-                  {
-                    "text": "Step Ladder. ست عشرة خطوة من المرشح.",
-                    "img": "assets/fx-worlds/ar/09-step-ladder.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Step Ladder: ست عشرة خطوة من المرشح."
-                  },
-                  {
-                    "text": "Velvet Rotor. خزانة تدور.",
-                    "img": "assets/fx-worlds/ar/10-velvet-rotor.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Velvet Rotor: خزانة تدور."
-                  },
-                  {
-                    "text": "Mirror Tape. الشريحة، تُعزف إلى الوراء.",
-                    "img": "assets/fx-worlds/ar/11-mirror-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Mirror Tape: الشريحة، تُعزف إلى الوراء."
-                  },
-                  {
-                    "text": "FM. أربعة مشغّلات على نغماتك.",
-                    "img": "assets/fx-worlds/ar/12-fm.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة FM: أربعة مشغّلات على نغماتك."
-                  },
-                  {
-                    "text": "Analog Delay. أصداء تزداد عتمة.",
-                    "img": "assets/fx-worlds/ar/13-analog-delay.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Analog Delay: أصداء تزداد عتمة."
-                  },
-                  {
-                    "text": "Bitcrusher. بتات أقل، عن قصد.",
-                    "img": "assets/fx-worlds/ar/14-bitcrusher.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Bitcrusher: بتات أقل، عن قصد."
-                  },
-                  {
-                    "text": "Ring Mod. طبقة ثانية، مضروبة إلى الداخل.",
-                    "img": "assets/fx-worlds/ar/15-ring-mod.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Ring Mod: طبقة ثانية، مضروبة إلى الداخل."
-                  },
-                  {
-                    "text": "Granular. النغمة، مقطّعة إلى حبيبات.",
-                    "img": "assets/fx-worlds/ar/16-granular.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Granular: النغمة، مقطّعة إلى حبيبات."
-                  },
-                  {
-                    "text": "Vowel Morph. حركة تتحرك على الضربة.",
-                    "img": "assets/fx-worlds/ar/17-vowel-morph.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Vowel Morph: حركة تتحرك على الضربة."
-                  },
-                  {
-                    "text": "Worn Tape. واو، رفرفة، فحيح وطقطقة.",
-                    "img": "assets/fx-worlds/ar/18-worn-tape.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Worn Tape: واو، رفرفة، فحيح وطقطقة."
-                  },
-                  {
-                    "text": "Trance Gate. ست عشرة خطوة من العلو.",
-                    "img": "assets/fx-worlds/ar/19-trance-gate.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Trance Gate: ست عشرة خطوة من العلو."
-                  },
-                  {
-                    "text": "Shimmer Reverb. صدى يرتقي.",
-                    "img": "assets/fx-worlds/ar/20-shimmer.jpg",
-                    "size": [
-                      630,
-                      1120
-                    ],
-                    "alt": "شريحة Shimmer Reverb: صدى يرتقي."
-                  }
-                ]
-              },
-              {
                 "id": "presets",
                 "title": "Presets",
                 "steps": [
@@ -15555,6 +15480,233 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "title": "شريط 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. أوكتاف إلى الأسفل، مع دفء الشريط.",
+                    "img": "assets/fx-worlds/ar/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Sub Forge: أوكتاف إلى الأسفل، مع دفء الشريط."
+                  },
+                  {
+                    "text": "Depth Drop. الطبقة تغوص في كل ضربة ثانية.",
+                    "img": "assets/fx-worlds/ar/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Depth Drop: الطبقة تغوص في كل ضربة ثانية."
+                  },
+                  {
+                    "text": "Bass Clamp. ثلاثة نطاقات، تُسحب إلى مستوى واحد.",
+                    "img": "assets/fx-worlds/ar/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Bass Clamp: ثلاثة نطاقات، تُسحب إلى مستوى واحد."
+                  },
+                  {
+                    "text": "Floor Pump. انخفاض على الضربة، ثم انتفاخ ساطع.",
+                    "img": "assets/fx-worlds/ar/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Floor Pump: انخفاض على الضربة، ثم انتفاخ ساطع."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "title": "شريط 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. موجة مطوية، وفيها حركة.",
+                    "img": "assets/fx-worlds/ar/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Iron Growl: موجة مطوية، وفيها حركة."
+                  },
+                  {
+                    "text": "Psy Orbit. مسح رنيني وصدى على الضربة.",
+                    "img": "assets/fx-worlds/ar/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Psy Orbit: مسح رنيني وصدى على الضربة."
+                  },
+                  {
+                    "text": "Thick Vein. ست نسخ منجرفة، واسعة.",
+                    "img": "assets/fx-worlds/ar/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Thick Vein: ست نسخ منجرفة، واسعة."
+                  },
+                  {
+                    "text": "Kick Bond. ركلة مضبوطة على أخفض نغمة.",
+                    "img": "assets/fx-worlds/ar/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Kick Bond: ركلة مضبوطة على أخفض نغمة."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "title": "شريط 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. ست عشرة خطوة من المرشح.",
+                    "img": "assets/fx-worlds/ar/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Step Ladder: ست عشرة خطوة من المرشح."
+                  },
+                  {
+                    "text": "Velvet Rotor. خزانة تدور.",
+                    "img": "assets/fx-worlds/ar/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Velvet Rotor: خزانة تدور."
+                  },
+                  {
+                    "text": "Mirror Tape. الشريحة، تُعزف إلى الوراء.",
+                    "img": "assets/fx-worlds/ar/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Mirror Tape: الشريحة، تُعزف إلى الوراء."
+                  },
+                  {
+                    "text": "FM. أربعة مشغّلات على نغماتك.",
+                    "img": "assets/fx-worlds/ar/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة FM: أربعة مشغّلات على نغماتك."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "title": "شريط 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. أصداء تزداد عتمة.",
+                    "img": "assets/fx-worlds/ar/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Analog Delay: أصداء تزداد عتمة."
+                  },
+                  {
+                    "text": "Bitcrusher. بتات أقل، عن قصد.",
+                    "img": "assets/fx-worlds/ar/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Bitcrusher: بتات أقل، عن قصد."
+                  },
+                  {
+                    "text": "Ring Mod. طبقة ثانية، مضروبة إلى الداخل.",
+                    "img": "assets/fx-worlds/ar/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Ring Mod: طبقة ثانية، مضروبة إلى الداخل."
+                  },
+                  {
+                    "text": "Granular. النغمة، مقطّعة إلى حبيبات.",
+                    "img": "assets/fx-worlds/ar/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Granular: النغمة، مقطّعة إلى حبيبات."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "title": "شريط 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. حركة تتحرك على الضربة.",
+                    "img": "assets/fx-worlds/ar/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Vowel Morph: حركة تتحرك على الضربة."
+                  },
+                  {
+                    "text": "Worn Tape. واو، رفرفة، فحيح وطقطقة.",
+                    "img": "assets/fx-worlds/ar/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Worn Tape: واو، رفرفة، فحيح وطقطقة."
+                  },
+                  {
+                    "text": "Trance Gate. ست عشرة خطوة من العلو.",
+                    "img": "assets/fx-worlds/ar/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Trance Gate: ست عشرة خطوة من العلو."
+                  },
+                  {
+                    "text": "Shimmer Reverb. صدى يرتقي.",
+                    "img": "assets/fx-worlds/ar/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Shimmer Reverb: صدى يرتقي."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "الحلقة الذهبية تعني أن المؤثر يعمل. الحلقة الخضراء اقتراح، ولا يعمل حتى تضغط.",
+              "ترتيب التشغيل هو ترتيب مرور الصوت. يمكن تشغيل حتى أربعة مؤثرات معًا.",
+              "في Amount، ‏0% هي النغمة الجافة. المؤثر يعمل كاملًا عند 72%، وبعد ذلك يبقى يعمل ويدفع أكثر."
+            ],
+            "tipAdvanced": "مؤثرا زمن هما الحد: Mirror Tape و Analog Delay و Granular و Shimmer. مؤثر زمن ثالث يُرفض.",
+            "steps": [
+              {
+                "text": "عشرون عالمًا. حتى أربعة تعمل معًا، بترتيب تشغيلها. خمسة أشرطة، أربعة مؤثرات في كل واحد. الحرف على الشريحة يجلس على الزر، والسلسلة هي ترتيب التشغيل، ونصيحة EQ نقطة بداية لهذا المؤثر فقط."
               }
             ]
           },
