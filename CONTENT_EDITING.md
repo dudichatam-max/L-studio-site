@@ -447,3 +447,7 @@ David (2026-12-07): right under the header (feature graphic) and the demo video 
 ## Top carousel slide 2: 20 Sound FX worlds (2026-12-07)
 
 David (2026-12-07): `home-sound-fx` (top carousel slide 2, FIG. 02) now shows all 20 Sound FX worlds of 1.19 in the same design as the 1.17 poster: "20 effect worlds. Up to four at once." The four 1.19 worlds (Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb) use their app icons with a gold ring, a "4 NEW IN 1.19" tag, and are the example chain in FIG. A. The TRY line was removed. HE has its own RTL file; en, ru and ar use the English file. Files: `assets/carousel/{en,he,ru,ar}/home-sound-fx-w{360,630}.{jpg,webp}` (and `client/public/`), `CAROUSEL_VER` = `carousel-r8`. Title and alt are under `languages.*.carousel.slides.home-sound-fx`. Source and generator: app repo `docs/instagram/1.19-sound-fx/` (`src/fx.js`, `node fx.js` and `node fx.js he`).
+
+## Updates ticker: latest update only (2026-12-07)
+
+David (2026-12-07): the running ticker under the header shows only the latest update, the first item in `languages.*.updates.items` (now `app-1-19`). Its lines are `ticker` plus `tickerMore[]`, short and interesting facts from that update only, in all four languages. The status label (Ready / מוכן / Готово / جاهز) shows once, on the first line. When a new version ships, put its item first and write its `ticker` and `tickerMore`; older items stay on `/updates` but leave the ticker. Keep `content.json`, `client/public/content.json` and `client/src/lib/updatesFallback.json` the same.

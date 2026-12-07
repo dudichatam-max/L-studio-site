@@ -20,7 +20,7 @@
         "id": "app-1-19",
         "status": "shipped",
         "title": "גרסה 1.19 זמינה עכשיו בחנות Google Play, עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
-        "ticker": "גרסה 1.19 זמינה עכשיו בחנות Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, EQ לתופים, וגם 128 פריסטי Exclusive",
+        "ticker": "גרסה 1.19 זמינה עכשיו בחנות Google Play",
         "summary": "גרסה 1.19 זמינה עכשיו בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
@@ -62,7 +62,16 @@
           }
         ],
         "href": "/exclusive-presets",
-        "cta": "כל 16 הסגנונות"
+        "cta": "כל 16 הסגנונות",
+        "tickerMore": [
+          "ארבעה עולמות Sound FX חדשים: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb",
+          "עשרים עולמות Sound FX, עד ארבעה במקביל",
+          "Trance Gate חותך את הצליל ב 16 צעדים, ואפשר לנעול אותו לטמפו של התופים",
+          "Shimmer Reverb מעלה או מוריד את זנב ההד במרווח שבוחרים",
+          "לכל סמפל תופים יש Low, Mid, High, קאטאוף וגיין",
+          "Copy וגם Paste לסמפלי תופים, יחד עם הכפתורים שלהם",
+          "128 פריסטי Exclusive ב 16 סגנונות"
+        ]
       },
       {
         "id": "app-1-18",
@@ -667,7 +676,7 @@
         "id": "app-1-19",
         "status": "shipped",
         "title": "On Google Play now: version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
-        "ticker": "Version 1.19 is on Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, drum EQ, and 128 Exclusive presets",
+        "ticker": "Version 1.19 is on Google Play now",
         "summary": "Version 1.19 is on Google Play now. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
@@ -709,7 +718,16 @@
           }
         ],
         "href": "/exclusive-presets",
-        "cta": "All 16 styles"
+        "cta": "All 16 styles",
+        "tickerMore": [
+          "Four new Sound FX worlds: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb",
+          "Twenty Sound FX worlds, up to four at once",
+          "Trance Gate chops the sound in 16 steps and can lock to the drum tempo",
+          "Shimmer Reverb sends the tail up or down by the interval you pick",
+          "Every drum sample has Low, Mid, High, a cutoff and gain",
+          "Copy and Paste drum samples with their knobs",
+          "128 Exclusive presets in 16 styles"
+        ]
       },
       {
         "id": "app-1-18",
@@ -1314,7 +1332,7 @@
         "id": "app-1-19",
         "status": "shipped",
         "title": "Теперь в Google Play: версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
-        "ticker": "Версия 1.19 уже в Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, EQ ударных и 128 пресетов Exclusive",
+        "ticker": "Версия 1.19 уже в Google Play",
         "summary": "Версия 1.19 уже в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
@@ -1356,7 +1374,16 @@
           }
         ],
         "href": "/exclusive-presets",
-        "cta": "Все 16 стилей"
+        "cta": "Все 16 стилей",
+        "tickerMore": [
+          "Четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb",
+          "Двадцать миров Sound FX, до четырёх сразу",
+          "Trance Gate режет звук на 16 шагов и может идти в темпе ударных",
+          "Shimmer Reverb сдвигает хвост вверх или вниз на выбранный интервал",
+          "У каждого сэмпла ударных есть Low, Mid, High, срез и усиление",
+          "Copy и Paste для сэмплов ударных вместе с их ручками",
+          "128 пресетов Exclusive в 16 стилях"
+        ]
       },
       {
         "id": "app-1-18",
@@ -1961,7 +1988,7 @@
         "id": "app-1-19",
         "status": "shipped",
         "title": "الآن على Google Play: الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
-        "ticker": "الإصدار 1.19 متاح الآن على Google Play: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb وEQ للطبول و128 إعداد Exclusive",
+        "ticker": "الإصدار 1.19 متاح الآن على Google Play",
         "summary": "الإصدار 1.19 متاح الآن على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
@@ -2003,7 +2030,16 @@
           }
         ],
         "href": "/exclusive-presets",
-        "cta": "كل الأساليب الـ 16"
+        "cta": "كل الأساليب الـ 16",
+        "tickerMore": [
+          "أربعة عوالم Sound FX جديدة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb",
+          "عشرون عالماً في Sound FX، حتى أربعة معاً",
+          "Trance Gate يقطّع الصوت إلى 16 خطوة، ويمكن ربطه بإيقاع الطبول",
+          "Shimmer Reverb يرفع ذيل الصدى أو يخفضه بالفاصل الذي تختاره",
+          "لكل عيّنة طبول Low وMid وHigh، مع قطع للترددات ومستوى كسب",
+          "Copy وPaste لعيّنات الطبول مع مقابضها",
+          "128 إعداداً من Exclusive في 16 أسلوباً"
+        ]
       },
       {
         "id": "app-1-18",

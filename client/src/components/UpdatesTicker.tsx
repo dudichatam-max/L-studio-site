@@ -38,7 +38,7 @@ function TickerGroup({
         return lines.map((line, i) => (
           <span className="updates-ticker__slot" key={`${item.id}-${i}`}>
             <Link className="updates-ticker__item" href={`/updates#${item.id}`} tabIndex={clone ? -1 : undefined}>
-              <span className="updates-ticker__status">{status}</span>
+              {i === 0 && <span className="updates-ticker__status">{status}</span>}
               <span>{line}</span>
             </Link>
             <span className="updates-ticker__sep" aria-hidden="true">
@@ -52,7 +52,8 @@ function TickerGroup({
 }
 
 export default function UpdatesTicker({ copy, isRtl }: UpdatesTickerProps) {
-  const items = (copy.items ?? []).filter((item) => item.id && item.title);
+  // Only the latest update (the first item) runs in the ticker; its lines are `ticker` + `tickerMore`.
+  const items = (copy.items ?? []).filter((item) => item.id && item.title).slice(0, 1);
   const viewportRef = useRef<HTMLDivElement>(null);
   const groupRef = useRef<HTMLDivElement>(null);
   const [loop, setLoop] = useState({ shift: 0, copies: 2, signature: "" });
