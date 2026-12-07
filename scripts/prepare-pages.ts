@@ -32,6 +32,7 @@ const targets: Array<{ file: string; path: string }> = [
   { file: "factory-64/index.html", path: "/factory-64/" },
   { file: "factory-64/drums/index.html", path: "/factory-64/drums/" },
   { file: "exclusive/index.html", path: "/exclusive/" },
+  { file: "exclusive-presets/index.html", path: "/exclusive-presets/" },
   { file: "updates/index.html", path: "/updates/" },
   { file: "buy/index.html", path: "/buy/" },
   { file: "buy/success/index.html", path: "/buy/success/" },

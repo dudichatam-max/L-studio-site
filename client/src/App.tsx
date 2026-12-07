@@ -14,6 +14,7 @@ const Guide = lazy(() => import("./pages/Guide"));
 const Factory64 = lazy(() => import("./pages/Factory64"));
 const FactoryDrums = lazy(() => import("./pages/FactoryDrums"));
 const Exclusive = lazy(() => import("./pages/Exclusive"));
+const ExclusivePresets = lazy(() => import("./pages/ExclusivePresets"));
 const Updates = lazy(() => import("./pages/Updates"));
 const Buy = lazy(() => import("./pages/Buy"));
 import DocumentSeo from "./components/DocumentSeo";
@@ -60,6 +61,7 @@ function Router() {
         <Route path="/buy">{() => <Buy mode="checkout" />}</Route>
         <Route path="/factory-64/drums" component={FactoryDrums} />
         <Route path="/factory-64" component={Factory64} />
+        <Route path="/exclusive-presets" component={ExclusivePresets} />
         <Route path="/exclusive" component={Exclusive} />
         <Route path="/updates" component={Updates} />
         <Route path="/404" component={NotFound} />

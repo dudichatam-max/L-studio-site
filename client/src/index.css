@@ -1241,6 +1241,15 @@ bdi[dir="ltr"].bdi-list {
 
 
 /* Google Play badge in every footer (David, 2026-11-27). Same official badge as the hero, smaller. */
+/* Exclusive sound presets: wide style banner, then the eight names. */
+.exclusive-presets-grid { gap: 48px; }
+.exclusive-presets-group { display: flex; flex-direction: column; gap: 22px; }
+.exclusive-presets-group > h2 { margin: 8px 0 0; color: var(--acid); font: 700 13px/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; }
+.exclusive-presets-page .factory64-card { margin: 0; }
+.exclusive-presets-page .exclusive-card-body h3 { margin: 0; color: var(--paper); font: 600 clamp(28px, 3vw, 40px)/1 var(--display); letter-spacing: -.035em; text-transform: none; }
+.exclusive-presets-page .exclusive-card-body h4 { margin: 6px 0 0; color: var(--muted-foreground); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+html[dir="rtl"] .exclusive-presets-page .exclusive-card-body h3 { text-align: right; }
+
 .footer-play-badge { display: inline-block; line-height: 0; border-radius: 6px; }
 .footer-play-badge img { display: block; width: 135px; height: auto; }
 .footer-play-badge:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }

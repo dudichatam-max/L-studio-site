@@ -52,6 +52,7 @@ const pages: SeoPageId[] = [
   "factory-64",
   "factory-drums",
   "exclusive",
+  "exclusive-presets",
   "updates",
   "not-found",
 ];
@@ -66,6 +67,7 @@ const paths: Record<SeoPageId, string> = {
   "factory-64": "/factory-64/",
   "factory-drums": "/factory-64/drums/",
   exclusive: "/exclusive/",
+  "exclusive-presets": "/exclusive-presets/",
   updates: "/updates/",
   "not-found": "/404",
 };
@@ -386,8 +388,8 @@ assert(
   "English prerender uses Exact Frequency Tuning"
 );
 assert(
-  (renderPrerenderInner("home", "/", "en", siteContent) ?? "").includes("<h2>Sound FX / 16 worlds</h2>"),
-  "English prerender uses Sound FX / 16 worlds"
+  (renderPrerenderInner("home", "/", "en", siteContent) ?? "").includes("<h2>Sound FX / 20 worlds</h2>"),
+  "English prerender uses Sound FX / 20 worlds"
 );
 assert(
   (renderPrerenderInner("home", "/", "en", siteContent) ?? "").includes("Sub Forge"),

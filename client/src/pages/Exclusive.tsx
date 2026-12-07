@@ -358,6 +358,9 @@ export default function Exclusive() {
             <Link className="button button--light" href="/factory-64/drums">
               {chrome.drumsLabel}
             </Link>
+            <Link className="button button--light" href="/exclusive-presets">
+              {language === "he" ? "128 פריסטים" : language === "ru" ? "128 пресетов" : language === "ar" ? "128 إعداداً" : "128 presets"}
+            </Link>
           </div>
         </section>
 

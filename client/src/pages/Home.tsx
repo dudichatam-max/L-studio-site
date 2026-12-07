@@ -125,7 +125,7 @@ const featureData = {
     { id: "drum", label: "DRUM", title: "התופים שלך. החוקים שלך.", description: "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה, ולכל ערוץ Pan וגם Pitch משלו. כפתור Random כותב מקצב חדש בכל הקשה, לפי אחד משישה עשר הסגנונות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. לכל סגנון יש 33 סאמפלים בכל ערוץ, ועם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון.", icon: Drum, meta: "DRUM / BEATS / BPM" },
   ],
   en: [
-    { id: "sound", label: "SOUND", title: "Program the keys your way.", description: "8 keys, each with its own frequency in Hz, editable to two decimals, eight ready scales and 8 slots for your own tunings. Sine, Square, Triangle, Saw and Noise play together, each with up to 4 oscillators, plus 16 Sound FX worlds in chains of up to four, 64 Factory presets and 64 Custom slots. You don't need to understand it all before you start.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
+    { id: "sound", label: "SOUND", title: "Program the keys your way.", description: "8 keys, each with its own frequency in Hz, editable to two decimals, eight ready scales and 8 slots for your own tunings. Sine, Square, Triangle, Saw and Noise play together, each with up to 4 oscillators, plus 20 Sound FX worlds in chains of up to four, 64 Factory presets, 128 Exclusive presets, and Custom slots. You don't need to understand it all before you start.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
     { id: "mic", label: "MIC", title: "Bring your voice in.", description: "Six mic channels. Gain, HPF, Gate, Low, Pres and Comp shape the take as it is recorded, up to 30 minutes, with a lyrics teleprompter that scrolls while you sing. The microphone lives inside the app, so you never have to switch apps to keep creating.", icon: Mic2, meta: "MIC / RECORD" },
     { id: "loop", label: "LOOP", title: "Got an idea? Don't let it get away.", description: "A 32-channel real-audio looper, in 8 pages of 4. Start with something small, add another layer, and see where it goes. Save any channel as you hear it, or as the raw take.", icon: Disc3, meta: "LOOP / LAYERS / WAV" },
     { id: "pad", label: "PAD", title: "Play with the sound in real time.", description: "The Performance Pad shapes the sound while you play. On the synth it gives Wah, octave, Chorus, Vibrato, Stutter, chord, chop and freeze, plus SUB, WARM and VIBE. On the drums, looper and mic you select, movement steers pan, LFO, bass and Stutter.", icon: SlidersHorizontal, meta: "PAD / PLAY LIVE" },
@@ -198,6 +198,12 @@ const featuresIntroDefault = { kicker: "03 / PLAY WITH SOUND", title: "Just open
 const hoodDefault = { kicker: "04 / UNDER THE HOOD", title: "There's a lot going on behind the scenes.", body: "A local signal path for sound, performance and capture.", identity: "", features: [] as Array<{ id: string; title: string; body: string }>, closing: "The complexity lives in the engine. Not in the way you have to use it.", details: [] as Array<{ label: string; value: string }>, pipeline: ["KEYS", "SOUND", "FX", "WAV"], specsTitle: "Technical signal map", specsBody: "A practical view of what happens between touch and sound." };
 const justStartDefault = { kicker: "05 / JUST START", title: "There's a lot to do. You don't need to know it all.", body: ["L-Studio was built differently. There's a lot here, but you can start without taking a course."], closing: "Start playing. The rest will come." };
 const factoryDefault = { kicker: "L-STUDIO / FACTORY PACK", lede: "The sound is already waiting for you.", shortText: "8 preset pages. 8 drum kits. Ready to play.", description: "L Studio Pro comes with the full Factory Pack: 8 synth preset pages (64 voices), then 8 drum kits with 8 styles in each kit (64 styles in all, not 64 kits).", detailCta: "Explore Factory 64", drumsCta: "Drum kits", coverAlt: "L Studio Pro pack covers side by side: Factory 64 with 64 presets on 8 pages, Drum Kits with 8 kits and 8 styles, and Exclusive with 11 drum packs" };
+const exclusivePresetsCta: Record<Language, string> = {
+  he: "128 פריסטי Exclusive",
+  en: "128 Exclusive presets",
+  ru: "128 пресетов Exclusive",
+  ar: "128 إعداد Exclusive",
+};
 const exclusiveFan = {
   jpg: `${import.meta.env.BASE_URL}assets/exclusive/exclusive-hero-homepage-fan.jpg`,
   webp: `${import.meta.env.BASE_URL}assets/exclusive/exclusive-hero-homepage-fan.webp`,
@@ -670,6 +676,7 @@ export default function Home() {
             <div className="factory-pack-actions">
               <Link className="button button--primary" href="/factory-64">{factory.detailCta ?? "Explore Factory 64"} <ArrowUpRight size={17} /></Link>
               <Link className="button button--light" href="/factory-64/drums">{factory.drumsCta ?? "Drum kits"} <ArrowUpRight size={17} /></Link>
+              <Link className="button button--light" href="/exclusive-presets">{exclusivePresetsCta[language]} <ArrowUpRight size={17} /></Link>
             </div>
           </div>
         </section>
@@ -684,6 +691,7 @@ export default function Home() {
             <div className="exclusive-home-actions">
               <span className="exclusive-status" role="status">{exclusive.comingSoon}</span>
               <Link className="button button--primary" href="/exclusive">{exclusive.homeCta} <ArrowUpRight size={17} /></Link>
+              <Link className="button button--light" href="/exclusive-presets">{exclusivePresetsCta[language]} <ArrowUpRight size={17} /></Link>
             </div>
           </div>
           <Link className="exclusive-home-fan" href="/exclusive">

@@ -240,6 +240,9 @@ export default function Factory64() {
                 <Link className="button button--light" href="/factory-64/drums">
                   {drumsLabel}
                 </Link>
+                <Link className="button button--light" href="/exclusive-presets">
+                  {language === "he" ? "128 פריסטים" : language === "ru" ? "128 пресетов" : language === "ar" ? "128 إعداداً" : "128 presets"}
+                </Link>
                 <a className="button button--light" href="#factory64-pages">
                   {text.synthsHeading || text.pagesMeta}
                 </a>

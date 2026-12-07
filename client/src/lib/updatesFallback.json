@@ -3,7 +3,7 @@
     "navLabel": "עדכונים",
     "pageTitle": "מה חדש בתוכנת L Studio?",
     "pageKicker": "L-STUDIO / עדכונים",
-    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.18, שמביאה SYNC ב Sound FX שנשמר ועוקב אחרי ה BPM של הערכה, L/R ב Looper בכל העמודים שנשמר בסשן, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך בהרבה, כשסשנים ישנים נטענים בלי שינוי. יש גם את העיצוב החדש מגרסה 1.17, שחזור יצרן, את ארבעת העולמות של Sound FX מגרסה 1.16, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, את Factory 64 המחודש, Humanize, Ratchet וערכות תופים אישיות. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.19. היא מוסיפה ארבעה עולמות Sound FX, בשם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כך שיש עשרים עולמות, ועדיין עד ארבעה יחד. לכל דגימת תוף יש EQ, cutoff של low-pass, וגם Gain שיכול גם להנמיך את המכה, ואפשר להעתיק דגימה מעוצבת אל Custom או אל ז'אנר. יש 128 פריסטי Exclusive, שישה עשר סגנונות עם שמונה פריסטים בכל אחד. נשמרים SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     "tickerLabel": "עדכונים",
     "statusLabels": {
       "in_progress": "בעבודה",
@@ -16,6 +16,54 @@
       "shipped": "עלה לאחרונה"
     },
     "items": [
+      {
+        "id": "app-1-19",
+        "status": "shipped",
+        "title": "גרסה 1.19 זמינה עכשיו בחנות Google Play, עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
+        "ticker": "גרסה 1.19 זמינה עכשיו בחנות Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, EQ לתופים, וגם 128 פריסטי Exclusive",
+        "summary": "גרסה 1.19 זמינה עכשיו בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
+        "images": [
+          "/assets/updates/119/sound-fx.jpg",
+          "/assets/updates/119/drums.jpg",
+          "/assets/updates/119/presets.jpg"
+        ],
+        "imagesCarousel": true,
+        "imageAlts": [
+          "Sound FX בגרסה 1.19: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כש Shimmer Reverb פתוח.",
+          "דגימת תוף בגרסה 1.19: Low, Mid, High, cutoff וגם gain על קיק Lo-fi, עם Copy וגם Paste.",
+          "פריסטי Exclusive בגרסה 1.19: עמוד Psytrance, שמונה פריסטים, כש Mind Lead פתוח."
+        ],
+        "sections": [
+          {
+            "title": "ארבעה עולמות Sound FX חדשים",
+            "bullets": [
+              "Vowel Morph מזיז צליל בין התנועות A, E, I, O וגם U.",
+              "Worn Tape מוסיף wow, flutter, רחש וקרקוש של ויניל.",
+              "Trance Gate חותך את המיקס בשישה עשר צעדים, ואפשר לנעול אותו לטמפו של התופים.",
+              "Shimmer Reverb שולח את הזנב למעלה או למטה לפי אינטרוול שנבחר.",
+              "עכשיו יש עשרים עולמות. עד ארבעה יכולים לדלוק יחד, לפי סדר ההדלקה."
+            ]
+          },
+          {
+            "title": "לעצב את התוף",
+            "bullets": [
+              "לכל דגימת תוף יש Low, Mid וגם High, כל אחד פלוס או מינוס 12 דציבל, וגם cutoff של low-pass.",
+              "Gain נע ממינוס 18 דציבל עד פלוס 18 דציבל, אז מכה יכולה גם לשבת מאחור וגם לבוא קדימה.",
+              "Copy לוקח את הדגימה עם הגזירה ועם הכפתורים. Paste מוסיף אותה בסוף Custom או בסוף ז'אנר, ולא מחליף מה שכבר שם."
+            ]
+          },
+          {
+            "title": "128 פריסטי Exclusive",
+            "bullets": [
+              "שישה עשר סגנונות, שמונה פריסטים בכל עמוד: Classic, Hard, Punk, Indie, Psytrance, Goa, Hi-Tech, Progressive, Boom Bap, Trap, Drill, Lo-fi, Detroit, Minimal, Melodic וגם Hard Techno.",
+              "אפשר לערוך כל אחד מהם. Reset מחזיר את החבילה.",
+              "פריסט עדיין לא נוגע בסולם ובערכי ההרץ."
+            ]
+          }
+        ],
+        "href": "/exclusive-presets",
+        "cta": "כל 16 הסגנונות"
+      },
       {
         "id": "app-1-18",
         "status": "shipped",
@@ -602,7 +650,7 @@
     "navLabel": "Updates",
     "pageTitle": "What's new in L Studio?",
     "pageKicker": "L-STUDIO / UPDATES",
-    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.18, which brings Sound FX SYNC that stays on and follows the kit BPM, Looper L/R on all pages saved in the session, up to 88 rhythms per kit, and much smaller session saves, with older sessions loading unchanged, on top of the new look from 1.17, Factory restore, the four Sound FX worlds from 1.16, Analog Delay, Bitcrusher, Ring Mod and Granular, a chain of up to four effects, the redesigned Factory 64, Humanize, Ratchet and Custom drum kits. New versions arrive as automatic updates through Google Play once they are approved.",
+    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.19. It adds four Sound FX worlds, Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, so there are twenty worlds, still up to four at once. Every drum sample has EQ, a low-pass cutoff, and gain that can also lower the hit, and a shaped sample can be copied into Custom or a genre. There are 128 Exclusive presets, sixteen styles with eight presets each. It keeps Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms per kit, and smaller session saves. New versions arrive as automatic updates through Google Play once they are approved.",
     "tickerLabel": "Updates",
     "statusLabels": {
       "in_progress": "In progress",
@@ -615,6 +663,54 @@
       "shipped": "Recently shipped"
     },
     "items": [
+      {
+        "id": "app-1-19",
+        "status": "shipped",
+        "title": "On Google Play now: version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
+        "ticker": "Version 1.19 is on Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, drum EQ, and 128 Exclusive presets",
+        "summary": "Version 1.19 is on Google Play now. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
+        "images": [
+          "/assets/updates/119/sound-fx.jpg",
+          "/assets/updates/119/drums.jpg",
+          "/assets/updates/119/presets.jpg"
+        ],
+        "imagesCarousel": true,
+        "imageAlts": [
+          "Version 1.19 Sound FX: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, with Shimmer Reverb open.",
+          "Version 1.19 drum sample: Low, Mid, High, cutoff and gain on a Lo-fi kick, with Copy and Paste.",
+          "Version 1.19 Exclusive presets: the Psytrance page, eight presets, with Mind Lead open."
+        ],
+        "sections": [
+          {
+            "title": "Four new Sound FX worlds",
+            "bullets": [
+              "Vowel Morph moves a sound through the vowels A, E, I, O and U.",
+              "Worn Tape adds wow, flutter, hiss and vinyl crackle.",
+              "Trance Gate chops the mix in 16 steps, and can lock to the drum tempo.",
+              "Shimmer Reverb sends the tail up or down by a chosen interval.",
+              "There are twenty worlds now. Up to four can be on at once, in the order you turned them on."
+            ]
+          },
+          {
+            "title": "Shape the drum",
+            "bullets": [
+              "Every drum sample has Low, Mid and High, each plus or minus 12 dB, and a low-pass cutoff.",
+              "Gain runs from minus 18 dB to plus 18 dB, so a hit can sit back as well as come forward.",
+              "Copy takes the sample with its trim and its knobs. Paste adds it at the end of Custom or a genre, and does not replace what is already there."
+            ]
+          },
+          {
+            "title": "128 Exclusive presets",
+            "bullets": [
+              "Sixteen styles, eight presets on each page: Classic, Hard, Punk, Indie, Psytrance, Goa, Hi-Tech, Progressive, Boom Bap, Trap, Drill, Lo-fi, Detroit, Minimal, Melodic and Hard Techno.",
+              "You can edit any of them. Reset restores the pack.",
+              "A preset still leaves your scale and your hertz alone."
+            ]
+          }
+        ],
+        "href": "/exclusive-presets",
+        "cta": "All 16 styles"
+      },
       {
         "id": "app-1-18",
         "status": "shipped",
@@ -1201,7 +1297,7 @@
     "navLabel": "Обновления",
     "pageTitle": "Что нового в L Studio?",
     "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.18, в которой SYNC в Sound FX сохраняется и следует BPM набора, L/R в Looper на всех страницах сохраняется в сессии, до 88 ритмов в каждом наборе, и гораздо более лёгкое сохранение сессий, при этом старые сессии загружаются без изменений, а также новый вид из версии 1.17, восстановление Factory, четыре мира Sound FX из версии 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов, обновлённый Factory 64, Humanize, Ratchet и пользовательские наборы ударных. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.19. В ней четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, так что миров теперь двадцать, и по-прежнему до четырёх сразу. У каждого сэмпла ударных есть EQ, низкочастотный cutoff и gain, который может и снизить удар, а оформленный сэмпл можно скопировать в Custom или в жанр. Есть 128 пресетов Exclusive, шестнадцать стилей по восемь пресетов. Остаются SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов в наборе и более лёгкое сохранение сессий. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     "tickerLabel": "Обновления",
     "statusLabels": {
       "in_progress": "В работе",
@@ -1214,6 +1310,54 @@
       "shipped": "Недавно вышло"
     },
     "items": [
+      {
+        "id": "app-1-19",
+        "status": "shipped",
+        "title": "Теперь в Google Play: версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
+        "ticker": "Версия 1.19 уже в Google Play: Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb, EQ ударных и 128 пресетов Exclusive",
+        "summary": "Версия 1.19 уже в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
+        "images": [
+          "/assets/updates/119/sound-fx.jpg",
+          "/assets/updates/119/drums.jpg",
+          "/assets/updates/119/presets.jpg"
+        ],
+        "imagesCarousel": true,
+        "imageAlts": [
+          "Sound FX версии 1.19: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, Shimmer Reverb открыт.",
+          "Сэмпл ударных версии 1.19: Low, Mid, High, cutoff и gain на кике Lo-fi, с Copy и Paste.",
+          "Пресеты Exclusive версии 1.19: страница Psytrance, восемь пресетов, Mind Lead открыт."
+        ],
+        "sections": [
+          {
+            "title": "Четыре новых мира Sound FX",
+            "bullets": [
+              "Vowel Morph ведёт звук по гласным A, E, I, O и U.",
+              "Worn Tape добавляет wow, flutter, шипение и треск винила.",
+              "Trance Gate рубит микс на 16 шагов и может следовать темпу ударных.",
+              "Shimmer Reverb отправляет хвост вверх или вниз на выбранный интервал.",
+              "Теперь миров двадцать. Одновременно могут быть включены до четырёх, в том порядке, в каком их включили."
+            ]
+          },
+          {
+            "title": "Оформить ударный",
+            "bullets": [
+              "У каждого сэмпла ударных есть Low, Mid и High, каждый плюс или минус 12 дБ, и низкочастотный cutoff.",
+              "Gain идёт от минус 18 дБ до плюс 18 дБ, так что удар может и отступить, и выйти вперёд.",
+              "Copy берёт сэмпл вместе с обрезкой и ручками. Paste добавляет его в конец Custom или жанра и не заменяет то, что уже там есть."
+            ]
+          },
+          {
+            "title": "128 пресетов Exclusive",
+            "bullets": [
+              "Шестнадцать стилей, по восемь пресетов на странице: Classic, Hard, Punk, Indie, Psytrance, Goa, Hi-Tech, Progressive, Boom Bap, Trap, Drill, Lo-fi, Detroit, Minimal, Melodic и Hard Techno.",
+              "Любой из них можно править. Reset возвращает пак.",
+              "Пресет по-прежнему не трогает гамму и герцы клавиш."
+            ]
+          }
+        ],
+        "href": "/exclusive-presets",
+        "cta": "Все 16 стилей"
+      },
       {
         "id": "app-1-18",
         "status": "shipped",
@@ -1800,7 +1944,7 @@
     "navLabel": "التحديثات",
     "pageTitle": "ما الجديد في L Studio؟",
     "pageKicker": "L-STUDIO / التحديثات",
-    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.18 الذي يأتي ب SYNC في Sound FX يبقى شغّالاً ويتبع BPM للطقم، وL/R في Looper على كل الصفحات ويُحفظ في الجلسة، وحتى 88 إيقاعاً في كل طقم، وحفظ جلسات أخف بكثير، مع تحميل الجلسات القديمة دون تغيير، إلى جانب المظهر الجديد من الإصدار 1.17، واستعادة Factory، وأربعة عوالم Sound FX من الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات، وFactory 64 المحدّث وHumanize وRatchet وأطقم طبول مخصصة. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.19. يضيف أربعة عوالم Sound FX، وهي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، فيصير هناك عشرون عالماً، وما زال حتى أربعة معاً. لكل عيّنة طبل EQ وcutoff من نوع low-pass وGain يمكنه أيضاً خفض الضربة، ويمكن نسخ عيّنة مشكّلة إلى Custom أو إلى نوع. هناك 128 إعداد Exclusive، ستة عشر أسلوباً بثمانية إعدادات في كل واحد. يبقى SYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً في الطقم، وحفظ جلسات أخف. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     "tickerLabel": "التحديثات",
     "statusLabels": {
       "in_progress": "قيد العمل",
@@ -1813,6 +1957,54 @@
       "shipped": "صدر مؤخراً"
     },
     "items": [
+      {
+        "id": "app-1-19",
+        "status": "shipped",
+        "title": "الآن على Google Play: الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
+        "ticker": "الإصدار 1.19 متاح الآن على Google Play: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb وEQ للطبول و128 إعداد Exclusive",
+        "summary": "الإصدار 1.19 متاح الآن على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
+        "images": [
+          "/assets/updates/119/sound-fx.jpg",
+          "/assets/updates/119/drums.jpg",
+          "/assets/updates/119/presets.jpg"
+        ],
+        "imagesCarousel": true,
+        "imageAlts": [
+          "Sound FX في الإصدار 1.19: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، وShimmer Reverb مفتوح.",
+          "عيّنة طبل في الإصدار 1.19: Low وMid وHigh وcutoff وgain على كيك Lo-fi، مع Copy وPaste.",
+          "إعدادات Exclusive في الإصدار 1.19: صفحة Psytrance، ثمانية إعدادات، وMind Lead مفتوح."
+        ],
+        "sections": [
+          {
+            "title": "أربعة عوالم Sound FX جديدة",
+            "bullets": [
+              "Vowel Morph ينقل الصوت عبر الحركات A وE وI وO وU.",
+              "Worn Tape يضيف wow وflutter وهمساً وطقطقة فينيل.",
+              "Trance Gate يقطّع المزيج على 16 خطوة، ويمكن قفله على إيقاع الطبول.",
+              "Shimmer Reverb يرسل الذيل للأعلى أو للأسفل حسب فاصل تختاره.",
+              "صار هناك عشرون عالماً. حتى أربعة يمكن أن تعمل معاً، بترتيب تشغيلها."
+            ]
+          },
+          {
+            "title": "تشكيل الطبل",
+            "bullets": [
+              "لكل عيّنة طبل Low وMid وHigh، كل واحد زائد أو ناقص 12 ديسيبل، وcutoff من نوع low-pass.",
+              "Gain يمتد من ناقص 18 ديسيبل إلى زائد 18 ديسيبل، فيمكن للضربة أن تتراجع أو أن تتقدم.",
+              "Copy يأخذ العيّنة مع القص والمقابض. Paste يضيفها في نهاية Custom أو النوع، ولا يستبدل ما هو موجود."
+            ]
+          },
+          {
+            "title": "128 إعداد Exclusive",
+            "bullets": [
+              "ستة عشر أسلوباً، وثمانية إعدادات في كل صفحة: Classic وHard وPunk وIndie وPsytrance وGoa وHi-Tech وProgressive وBoom Bap وTrap وDrill وLo-fi وDetroit وMinimal وMelodic وHard Techno.",
+              "يمكن تعديل أي منها. Reset يعيد الحزمة.",
+              "الإعداد لا يغيّر السلم ولا قيم الهرتز."
+            ]
+          }
+        ],
+        "href": "/exclusive-presets",
+        "cta": "كل الأساليب الـ 16"
+      },
       {
         "id": "app-1-18",
         "status": "shipped",
