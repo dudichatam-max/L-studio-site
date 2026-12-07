@@ -44,6 +44,11 @@ type LangCopy = {
   underHood?: { identity?: string; features?: FeatureBlock[] };
   updates?: { pageIntro?: string; items?: Array<{ title?: string }> };
   guide?: { groups?: Array<{ title?: string }> };
+  soundGuide?: {
+    title?: string;
+    body?: string;
+    carousels?: Array<{ title?: string; slides?: Array<{ title?: string; text?: string; open?: string }> }>;
+  };
 };
 
 export type SiteContent = {
@@ -187,6 +192,23 @@ function renderFeatureArticle(feature: FeatureBlock, language: Language): string
   return parts.join("\n");
 }
 
+function renderSoundGuide(content: SiteContent, language: Language, isolate: boolean): string {
+  const guide = langCopy(content, language).soundGuide;
+  if (!guide?.title) return "";
+  const slides = (guide.carousels ?? []).flatMap(group => group.slides ?? []);
+  return [
+    `      <section id="sound-guide">`,
+    `        <h2>${bidiHtml(guide.title, isolate)}</h2>`,
+    guide.body ? `        <p>${bidiHtml(guide.body, isolate)}</p>` : "",
+    ...slides.map(slide =>
+      `        <h3>${escapeHtml(slide.title ?? "")}</h3>\n        <p>${bidiHtml(`${slide.text ?? ""} ${slide.open ?? ""}`.trim(), isolate)}</p>`
+    ),
+    `      </section>`,
+  ]
+    .filter(Boolean)
+    .join("\n");
+}
+
 function renderHome(content: SiteContent, language: Language): string {
   const doc = seoDocument("/", language);
   const isolate = shouldIsolateLatin(language);
@@ -200,6 +222,7 @@ function renderHome(content: SiteContent, language: Language): string {
     `      <h1>${escapeHtml(doc.title)}</h1>`,
     identity ? `      <p>${bidiHtml(identity, isolate)}</p>` : "",
     `      <p>${bidiHtml(doc.description, isolate)}</p>`,
+    renderSoundGuide(content, language, isolate),
     articles,
     `    </main>`,
   ]

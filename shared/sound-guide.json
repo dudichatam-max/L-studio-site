@@ -1,0 +1,365 @@
+{
+  "version": "sg-119",
+  "languages": {
+    "en": {
+      "kicker": "L-STUDIO / SOUND GUIDE 1.19",
+      "title": "Nine windows behind the Sound knobs.",
+      "body": "On the SOUND tab, a tap on a knob title, or a long press on the DETUNE pedal, opens a window with more control. Here are all nine, in three carousels, with a letter on every control and what it does.",
+      "openLabel": "How to open",
+      "enlarge": "Open full size",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "carousels": [
+        {
+          "title": "CAROUSEL 1 · Shape the tone",
+          "slides": [
+            {
+              "id": "fe",
+              "title": "FILTER ENV",
+              "text": "A filter sweep on every note. Each key press opens the filter up to the CUTOFF knob and then closes it again: the classic pluck.",
+              "open": "Go to the SOUND tab. Tap the CUTOFF knob title.",
+              "alt": "FILTER ENV. A filter sweep on every note. Each key press opens the filter up to the CUTOFF knob and then closes it again: the classic pluck. A: CUTOFF light, B: RESET, C: Close, D: Live display, E: AMT, F: ATK, G: DEC, H: KEY."
+            },
+            {
+              "id": "res",
+              "title": "RESONANCE",
+              "text": "Chooses the filter type and slope, and drives the voice into the filter. The resonance peak lives here too.",
+              "open": "Go to the SOUND tab. Tap the RESONANCE knob title.",
+              "alt": "RESONANCE. Chooses the filter type and slope, and drives the voice into the filter. The resonance peak lives here too. A: RESONANCE light, B: RESET, C: Close, D: Live display, E: LP · HP · BP · NCH, F: 12 · 24, G: DRIVE, H: RESONANCE."
+            },
+            {
+              "id": "lfo",
+              "title": "LFO",
+              "text": "A global LFO that keeps the live synth moving: it sweeps the cutoff, bends the pitch, or pulses the volume.",
+              "open": "Go to the SOUND tab. Tap the SUSTAIN knob title.",
+              "alt": "LFO. A global LFO that keeps the live synth moving: it sweeps the cutoff, bends the pitch, or pulses the volume. A: SUSTAIN light, B: RESET, C: Close, D: Live display, E: CUT · PCH · VOL, F: RATE, G: DEPTH, H: SHAPE."
+            }
+          ]
+        },
+        {
+          "title": "CAROUSEL 2 · Shape the note",
+          "slides": [
+            {
+              "id": "amp",
+              "title": "AMP ENV",
+              "text": "The volume shape of every note: how it falls from the peak, what it holds, and how it fades after you let go.",
+              "open": "Go to the SOUND tab. Tap the DECAY or RELEASE knob title.",
+              "alt": "AMP ENV. The volume shape of every note: how it falls from the peak, what it holds, and how it fades after you let go. A: DECAY light, B: RESET, C: Close, D: Live display, E: DECAY, F: SUSTAIN, G: RELEASE, H: CURVE."
+            },
+            {
+              "id": "kc",
+              "title": "KEY CLICK",
+              "text": "An organ-style attack: a short click and a bright percussive overtone at the start of every note.",
+              "open": "Go to the SOUND tab. Tap the ATTACK knob title.",
+              "alt": "KEY CLICK. An organ-style attack: a short click and a bright percussive overtone at the start of every note. A: ATTACK light, B: RESET, C: Close, D: Live display, E: CLICK, F: PERC."
+            },
+            {
+              "id": "pitch",
+              "title": "PITCH ENV",
+              "text": "Every note starts off pitch and slides into tune. Use it for drops, zaps and kick-like tones.",
+              "open": "Go to the SOUND tab. Tap the GLIDE knob title.",
+              "alt": "PITCH ENV. Every note starts off pitch and slides into tune. Use it for drops, zaps and kick-like tones. A: GLIDE light, B: RESET, C: Close, D: Live display, E: AMT, F: TIME."
+            }
+          ]
+        },
+        {
+          "title": "CAROUSEL 3 · Shape the space",
+          "slides": [
+            {
+              "id": "unison",
+              "title": "UNISON",
+              "text": "Stacks up to 7 detuned copies of every note into one thick, wide voice.",
+              "open": "Go to the SOUND tab. Press and hold DETUNE in the pedal row.",
+              "alt": "UNISON. Stacks up to 7 detuned copies of every note into one thick, wide voice. A: DETUNE light, B: RESET, C: Close, D: Live display, E: VOICES, F: SPREAD, G: WIDTH."
+            },
+            {
+              "id": "echo",
+              "title": "ECHO",
+              "text": "Sets up the synth’s echo: time, repeats, tone and tempo sync. The main ECHO MIX knob sets how much you hear.",
+              "open": "Go to the SOUND tab. Tap the ECHO MIX knob title.",
+              "alt": "ECHO. Sets up the synth’s echo: time, repeats, tone and tempo sync. The main ECHO MIX knob sets how much you hear. A: ECHO light, B: RESET, C: Close, D: Live display, E: SYNC, F: PING PONG, G: TIME, H: FEEDBACK, I: HI CUT."
+            },
+            {
+              "id": "out",
+              "title": "OUTPUT",
+              "text": "The synth voice’s own output stage: stereo position, a soft limiter and a fine trim, with a live L/R meter.",
+              "open": "Go to the SOUND tab. Tap the VOLUME knob title.",
+              "alt": "OUTPUT. The synth voice’s own output stage: stereo position, a soft limiter and a fine trim, with a live L/R meter. A: VOLUME light, B: RESET, C: Close, D: L / R meter, E: PAN, F: LIMIT, G: TRIM."
+            }
+          ]
+        }
+      ]
+    },
+    "he": {
+      "kicker": "L-STUDIO / מדריך סאונד 1.19",
+      "title": "תשעה חלונות מאחורי הכפתורים של Sound.",
+      "body": "בלשונית SOUND, הקשה על שם של כפתור, או לחיצה ארוכה על הפדל DETUNE, פותחת חלון עם עוד שליטה. הנה כל התשעה, בשלוש קרוסלות, עם אות על כל פקד ומה הוא עושה.",
+      "openLabel": "איך פותחים",
+      "enlarge": "פתיחה בגודל מלא",
+      "close": "סגירה",
+      "prev": "הקודם",
+      "next": "הבא",
+      "carousels": [
+        {
+          "title": "קרוסלה 1 · מעצבים את הגוון",
+          "slides": [
+            {
+              "id": "fe",
+              "title": "FILTER ENV",
+              "text": "סוויפ של פילטר על כל תו. כל לחיצה על קליד פותחת את הפילטר עד הכפתור CUTOFF וסוגרת אותו שוב: הפלאק הקלאסי.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם CUTOFF מעל הכפתור.",
+              "alt": "FILTER ENV. סוויפ של פילטר על כל תו. כל לחיצה על קליד פותחת את הפילטר עד הכפתור CUTOFF וסוגרת אותו שוב: הפלאק הקלאסי. A: נורית CUTOFF, B: RESET, C: סגירה, D: תצוגה חיה, E: AMT, F: ATK, G: DEC, H: KEY."
+            },
+            {
+              "id": "res",
+              "title": "RESONANCE",
+              "text": "בוחר סוג פילטר ושיפוע, ומכניס דרייב לתוך הפילטר. גם שיא הרזוננס נמצא כאן.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם RESONANCE מעל הכפתור.",
+              "alt": "RESONANCE. בוחר סוג פילטר ושיפוע, ומכניס דרייב לתוך הפילטר. גם שיא הרזוננס נמצא כאן. A: נורית RESONANCE, B: RESET, C: סגירה, D: תצוגה חיה, E: LP · HP · BP · NCH, F: 12 · 24, G: DRIVE, H: RESONANCE."
+            },
+            {
+              "id": "lfo",
+              "title": "LFO",
+              "text": "LFO גלובלי שמזיז את הסינתיסייזר החי: מסיט את הקאטאוף, מכופף את הגובה או מפעם את העוצמה.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם SUSTAIN מעל הכפתור.",
+              "alt": "LFO. LFO גלובלי שמזיז את הסינתיסייזר החי: מסיט את הקאטאוף, מכופף את הגובה או מפעם את העוצמה. A: נורית SUSTAIN, B: RESET, C: סגירה, D: תצוגה חיה, E: CUT · PCH · VOL, F: RATE, G: DEPTH, H: SHAPE."
+            }
+          ]
+        },
+        {
+          "title": "קרוסלה 2 · מעצבים את התו",
+          "slides": [
+            {
+              "id": "amp",
+              "title": "AMP ENV",
+              "text": "צורת העוצמה של כל תו: איך הוא יורד מהשיא, מה הוא מחזיק, ואיך הוא דועך אחרי שמרפים.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם DECAY או RELEASE מעל הכפתור.",
+              "alt": "AMP ENV. צורת העוצמה של כל תו: איך הוא יורד מהשיא, מה הוא מחזיק, ואיך הוא דועך אחרי שמרפים. A: נורית DECAY, B: RESET, C: סגירה, D: תצוגה חיה, E: DECAY, F: SUSTAIN, G: RELEASE, H: CURVE."
+            },
+            {
+              "id": "kc",
+              "title": "KEY CLICK",
+              "text": "התקפה בסגנון אורגן: קליק קצר וצליל עילי פרקוסיבי ובהיר בתחילת כל תו.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם ATTACK מעל הכפתור.",
+              "alt": "KEY CLICK. התקפה בסגנון אורגן: קליק קצר וצליל עילי פרקוסיבי ובהיר בתחילת כל תו. A: נורית ATTACK, B: RESET, C: סגירה, D: תצוגה חיה, E: CLICK, F: PERC."
+            },
+            {
+              "id": "pitch",
+              "title": "PITCH ENV",
+              "text": "כל תו מתחיל מחוץ לגובה ומחליק לתוכו. מתאים לדרופים, זאפים וצלילים בסגנון קיק.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם GLIDE מעל הכפתור.",
+              "alt": "PITCH ENV. כל תו מתחיל מחוץ לגובה ומחליק לתוכו. מתאים לדרופים, זאפים וצלילים בסגנון קיק. A: נורית GLIDE, B: RESET, C: סגירה, D: תצוגה חיה, E: AMT, F: TIME."
+            }
+          ]
+        },
+        {
+          "title": "קרוסלה 3 · מעצבים את המרחב",
+          "slides": [
+            {
+              "id": "unison",
+              "title": "UNISON",
+              "text": "מערים עד 7 עותקים מכוונים מעט אחרת של כל תו לקול אחד עבה ורחב.",
+              "open": "עוברים ללשונית SOUND. לחיצה ארוכה על DETUNE בשורת הפדלים.",
+              "alt": "UNISON. מערים עד 7 עותקים מכוונים מעט אחרת של כל תו לקול אחד עבה ורחב. A: נורית DETUNE, B: RESET, C: סגירה, D: תצוגה חיה, E: VOICES, F: SPREAD, G: WIDTH."
+            },
+            {
+              "id": "echo",
+              "title": "ECHO",
+              "text": "מכוונים את ההד של הסינתיסייזר: זמן, חזרות, גוון וסנכרון לטמפו. הכפתור ECHO MIX הראשי קובע כמה שומעים.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם ECHO MIX מעל הכפתור.",
+              "alt": "ECHO. מכוונים את ההד של הסינתיסייזר: זמן, חזרות, גוון וסנכרון לטמפו. הכפתור ECHO MIX הראשי קובע כמה שומעים. A: נורית ECHO, B: RESET, C: סגירה, D: תצוגה חיה, E: SYNC, F: PING PONG, G: TIME, H: FEEDBACK, I: HI CUT."
+            },
+            {
+              "id": "out",
+              "title": "OUTPUT",
+              "text": "שלב היציאה של קול הסינתיסייזר: מיקום בסטריאו, לימיטר רך וכיוון עדין, עם מד L/R חי.",
+              "open": "עוברים ללשונית SOUND. מקישים על השם VOLUME מעל הכפתור.",
+              "alt": "OUTPUT. שלב היציאה של קול הסינתיסייזר: מיקום בסטריאו, לימיטר רך וכיוון עדין, עם מד L/R חי. A: נורית VOLUME, B: RESET, C: סגירה, D: מד L / R, E: PAN, F: LIMIT, G: TRIM."
+            }
+          ]
+        }
+      ]
+    },
+    "ru": {
+      "kicker": "L-STUDIO / ГИД ПО ЗВУКУ 1.19",
+      "title": "Девять окон за ручками Sound.",
+      "body": "На вкладке SOUND нажатие на название ручки или долгое нажатие на педаль DETUNE открывает окно с дополнительными настройками. Здесь все девять, в трёх каруселях, с буквой на каждом элементе и описанием того, что он делает.",
+      "openLabel": "Как открыть",
+      "enlarge": "Открыть в полном размере",
+      "close": "Закрыть",
+      "prev": "Назад",
+      "next": "Далее",
+      "carousels": [
+        {
+          "title": "КАРУСЕЛЬ 1 · Формируем тембр",
+          "slides": [
+            {
+              "id": "fe",
+              "title": "FILTER ENV",
+              "text": "Свип фильтра на каждой ноте. Каждое нажатие клавиши открывает фильтр до значения ручки CUTOFF и снова закрывает его: классический щипок (pluck).",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки CUTOFF.",
+              "alt": "FILTER ENV. Свип фильтра на каждой ноте. Каждое нажатие клавиши открывает фильтр до значения ручки CUTOFF и снова закрывает его: классический щипок (pluck). A: Индикатор CUTOFF, B: RESET, C: Закрыть, D: Живой дисплей, E: AMT, F: ATK, G: DEC, H: KEY."
+            },
+            {
+              "id": "res",
+              "title": "RESONANCE",
+              "text": "Выбирает тип и крутизну фильтра и подаёт драйв в фильтр. Пик резонанса тоже здесь.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки RESONANCE.",
+              "alt": "RESONANCE. Выбирает тип и крутизну фильтра и подаёт драйв в фильтр. Пик резонанса тоже здесь. A: Индикатор RESONANCE, B: RESET, C: Закрыть, D: Живой дисплей, E: LP · HP · BP · NCH, F: 12 · 24, G: DRIVE, H: RESONANCE."
+            },
+            {
+              "id": "lfo",
+              "title": "LFO",
+              "text": "Глобальный LFO, который держит живой синт в движении: двигает срез, гнёт высоту или пульсирует громкостью.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки SUSTAIN.",
+              "alt": "LFO. Глобальный LFO, который держит живой синт в движении: двигает срез, гнёт высоту или пульсирует громкостью. A: Индикатор SUSTAIN, B: RESET, C: Закрыть, D: Живой дисплей, E: CUT · PCH · VOL, F: RATE, G: DEPTH, H: SHAPE."
+            }
+          ]
+        },
+        {
+          "title": "КАРУСЕЛЬ 2 · Формируем ноту",
+          "slides": [
+            {
+              "id": "amp",
+              "title": "AMP ENV",
+              "text": "Форма громкости каждой ноты: как она спадает с пика, что удерживает и как затухает после отпускания клавиши.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки DECAY или RELEASE.",
+              "alt": "AMP ENV. Форма громкости каждой ноты: как она спадает с пика, что удерживает и как затухает после отпускания клавиши. A: Индикатор DECAY, B: RESET, C: Закрыть, D: Живой дисплей, E: DECAY, F: SUSTAIN, G: RELEASE, H: CURVE."
+            },
+            {
+              "id": "kc",
+              "title": "KEY CLICK",
+              "text": "Атака в стиле органа: короткий щелчок и яркий перкуссионный обертон в начале каждой ноты.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки ATTACK.",
+              "alt": "KEY CLICK. Атака в стиле органа: короткий щелчок и яркий перкуссионный обертон в начале каждой ноты. A: Индикатор ATTACK, B: RESET, C: Закрыть, D: Живой дисплей, E: CLICK, F: PERC."
+            },
+            {
+              "id": "pitch",
+              "title": "PITCH ENV",
+              "text": "Каждая нота начинается не на своей высоте и скользит в строй. Для дропов, зэпов и звуков в духе бочки.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки GLIDE.",
+              "alt": "PITCH ENV. Каждая нота начинается не на своей высоте и скользит в строй. Для дропов, зэпов и звуков в духе бочки. A: Индикатор GLIDE, B: RESET, C: Закрыть, D: Живой дисплей, E: AMT, F: TIME."
+            }
+          ]
+        },
+        {
+          "title": "КАРУСЕЛЬ 3 · Формируем пространство",
+          "slides": [
+            {
+              "id": "unison",
+              "title": "UNISON",
+              "text": "Складывает до 7 расстроенных копий каждой ноты в один плотный и широкий голос.",
+              "open": "Откройте вкладку SOUND. Нажмите и удерживайте DETUNE в ряду педалей.",
+              "alt": "UNISON. Складывает до 7 расстроенных копий каждой ноты в один плотный и широкий голос. A: Индикатор DETUNE, B: RESET, C: Закрыть, D: Живой дисплей, E: VOICES, F: SPREAD, G: WIDTH."
+            },
+            {
+              "id": "echo",
+              "title": "ECHO",
+              "text": "Настройка эха синта: время, повторы, тон и синхронизация с темпом. Главная ручка ECHO MIX задаёт, сколько эха слышно.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки ECHO MIX.",
+              "alt": "ECHO. Настройка эха синта: время, повторы, тон и синхронизация с темпом. Главная ручка ECHO MIX задаёт, сколько эха слышно. A: Индикатор ECHO, B: RESET, C: Закрыть, D: Живой дисплей, E: SYNC, F: PING PONG, G: TIME, H: FEEDBACK, I: HI CUT."
+            },
+            {
+              "id": "out",
+              "title": "OUTPUT",
+              "text": "Собственный выходной каскад голоса синта: положение в стерео, мягкий лимитер и точная подстройка уровня, с живым индикатором L/R.",
+              "open": "Откройте вкладку SOUND. Нажмите на название ручки VOLUME.",
+              "alt": "OUTPUT. Собственный выходной каскад голоса синта: положение в стерео, мягкий лимитер и точная подстройка уровня, с живым индикатором L/R. A: Индикатор VOLUME, B: RESET, C: Закрыть, D: Индикатор L / R, E: PAN, F: LIMIT, G: TRIM."
+            }
+          ]
+        }
+      ]
+    },
+    "ar": {
+      "kicker": "L-STUDIO / دليل الصوت 1.19",
+      "title": "تسع نوافذ خلف مقابض Sound.",
+      "body": "في تبويب SOUND، الضغط على اسم مقبض، أو الضغط المطوّل على دواسة DETUNE، يفتح نافذة بتحكم إضافي. إليك النوافذ التسع، في ثلاث مجموعات، مع حرف على كل عنصر تحكم وشرح لما يفعله.",
+      "openLabel": "طريقة الفتح",
+      "enlarge": "فتح بالحجم الكامل",
+      "close": "إغلاق",
+      "prev": "السابق",
+      "next": "التالي",
+      "carousels": [
+        {
+          "title": "المجموعة 1 · شكّل الطابع",
+          "slides": [
+            {
+              "id": "fe",
+              "title": "FILTER ENV",
+              "text": "مسح للفلتر مع كل نوتة. كل ضغطة على مفتاح تفتح الفلتر حتى قيمة المقبض CUTOFF ثم تغلقه من جديد: صوت النقر الكلاسيكي.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض CUTOFF.",
+              "alt": "FILTER ENV. مسح للفلتر مع كل نوتة. كل ضغطة على مفتاح تفتح الفلتر حتى قيمة المقبض CUTOFF ثم تغلقه من جديد: صوت النقر الكلاسيكي. A: مؤشر CUTOFF, B: RESET, C: إغلاق, D: العرض الحي, E: AMT, F: ATK, G: DEC, H: KEY."
+            },
+            {
+              "id": "res",
+              "title": "RESONANCE",
+              "text": "يختار نوع الفلتر وانحداره، ويُدخل التشبّع إلى الفلتر. ذروة الرنين موجودة هنا أيضاً.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض RESONANCE.",
+              "alt": "RESONANCE. يختار نوع الفلتر وانحداره، ويُدخل التشبّع إلى الفلتر. ذروة الرنين موجودة هنا أيضاً. A: مؤشر RESONANCE, B: RESET, C: إغلاق, D: العرض الحي, E: LP · HP · BP · NCH, F: 12 · 24, G: DRIVE, H: RESONANCE."
+            },
+            {
+              "id": "lfo",
+              "title": "LFO",
+              "text": "LFO عام يُبقي السنث الحي في حركة: يحرّك تردد القطع، أو يثني حدة الصوت، أو ينبض بمستوى الصوت.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض SUSTAIN.",
+              "alt": "LFO. LFO عام يُبقي السنث الحي في حركة: يحرّك تردد القطع، أو يثني حدة الصوت، أو ينبض بمستوى الصوت. A: مؤشر SUSTAIN, B: RESET, C: إغلاق, D: العرض الحي, E: CUT · PCH · VOL, F: RATE, G: DEPTH, H: SHAPE."
+            }
+          ]
+        },
+        {
+          "title": "المجموعة 2 · شكّل النوتة",
+          "slides": [
+            {
+              "id": "amp",
+              "title": "AMP ENV",
+              "text": "شكل مستوى الصوت لكل نوتة: كيف ينخفض من الذروة، وما الذي يثبت عليه، وكيف يتلاشى بعد رفع إصبعك.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض DECAY أو RELEASE.",
+              "alt": "AMP ENV. شكل مستوى الصوت لكل نوتة: كيف ينخفض من الذروة، وما الذي يثبت عليه، وكيف يتلاشى بعد رفع إصبعك. A: مؤشر DECAY, B: RESET, C: إغلاق, D: العرض الحي, E: DECAY, F: SUSTAIN, G: RELEASE, H: CURVE."
+            },
+            {
+              "id": "kc",
+              "title": "KEY CLICK",
+              "text": "هجمة على طريقة الأورغن: نقرة قصيرة ونغمة توافقية إيقاعية لامعة في بداية كل نوتة.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض ATTACK.",
+              "alt": "KEY CLICK. هجمة على طريقة الأورغن: نقرة قصيرة ونغمة توافقية إيقاعية لامعة في بداية كل نوتة. A: مؤشر ATTACK, B: RESET, C: إغلاق, D: العرض الحي, E: CLICK, F: PERC."
+            },
+            {
+              "id": "pitch",
+              "title": "PITCH ENV",
+              "text": "كل نوتة تبدأ خارج طبقتها وتنزلق إلى مكانها. مناسب للهبوطات والطلقات الصوتية والأصوات الشبيهة بالكيك.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض GLIDE.",
+              "alt": "PITCH ENV. كل نوتة تبدأ خارج طبقتها وتنزلق إلى مكانها. مناسب للهبوطات والطلقات الصوتية والأصوات الشبيهة بالكيك. A: مؤشر GLIDE, B: RESET, C: إغلاق, D: العرض الحي, E: AMT, F: TIME."
+            }
+          ]
+        },
+        {
+          "title": "المجموعة 3 · شكّل الفضاء",
+          "slides": [
+            {
+              "id": "unison",
+              "title": "UNISON",
+              "text": "يكدّس حتى 7 نسخ مختلفة الضبط قليلاً من كل نوتة في صوت واحد سميك وعريض.",
+              "open": "انتقل إلى تبويب SOUND. اضغط مطولاً على DETUNE في صف الدواسات.",
+              "alt": "UNISON. يكدّس حتى 7 نسخ مختلفة الضبط قليلاً من كل نوتة في صوت واحد سميك وعريض. A: مؤشر DETUNE, B: RESET, C: إغلاق, D: العرض الحي, E: VOICES, F: SPREAD, G: WIDTH."
+            },
+            {
+              "id": "echo",
+              "title": "ECHO",
+              "text": "إعداد صدى السنث: الزمن، والتكرارات، والطابع، والمزامنة مع الإيقاع. المقبض الرئيسي ECHO MIX يحدد مقدار ما تسمعه.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض ECHO MIX.",
+              "alt": "ECHO. إعداد صدى السنث: الزمن، والتكرارات، والطابع، والمزامنة مع الإيقاع. المقبض الرئيسي ECHO MIX يحدد مقدار ما تسمعه. A: مؤشر ECHO, B: RESET, C: إغلاق, D: العرض الحي, E: SYNC, F: PING PONG, G: TIME, H: FEEDBACK, I: HI CUT."
+            },
+            {
+              "id": "out",
+              "title": "OUTPUT",
+              "text": "مرحلة الخرج الخاصة بصوت السنث: الموقع في الستيريو، ومحدِّد ناعم، وضبط دقيق للمستوى، مع مقياس L/R حي.",
+              "open": "انتقل إلى تبويب SOUND. اضغط على اسم المقبض VOLUME.",
+              "alt": "OUTPUT. مرحلة الخرج الخاصة بصوت السنث: الموقع في الستيريو، ومحدِّد ناعم، وضبط دقيق للمستوى، مع مقياس L/R حي. A: مؤشر VOLUME, B: RESET, C: إغلاق, D: مقياس L / R, E: PAN, F: LIMIT, G: TRIM."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
