@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, BookOpen, ChevronDown, Sparkles } from "lucide-react";
 import { Link } from "wouter";
+import GuideCarousel from "@/components/GuideCarousel";
 import SiteLogo from "@/components/SiteLogo";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLanguage, type Language } from "@/contexts/LanguageContext";
@@ -23,6 +24,8 @@ type GuideSection = {
   id: string;
   title: string;
   body?: string[];
+  /** When true, `steps` are one swipeable carousel instead of a vertical stack. */
+  carousel?: boolean;
   /** 1.12 layout: text and crops alternate. When present, body and media are not used. */
   steps?: GuideStep[];
   media?: string;
@@ -144,7 +147,10 @@ function GuideSteps({ steps }: { steps: GuideStep[] }) {
 }
 
 /** Copy and screenshots of one topic or subtopic. */
-function GuideBlock({ item }: { item: GuideSection }) {
+function GuideBlock({ item, language, isRtl }: { item: GuideSection; language: Language; isRtl: boolean }) {
+  if (item.carousel && item.steps?.length) {
+    return <GuideCarousel slides={item.steps} label={item.title} language={language} isRtl={isRtl} />;
+  }
   if (item.steps?.length) return <GuideSteps steps={item.steps} />;
   const shots = sectionShots(item);
   return (
@@ -357,11 +363,11 @@ export default function Guide() {
                   <span className="guide-number">{sectionNumber(index)}</span>
                   <h2>{group.title}</h2>
                 </header>
-                {group.steps?.length || group.body?.length || sectionShots(group).length ? <GuideBlock item={group} /> : null}
+                {group.steps?.length || group.body?.length || sectionShots(group).length ? <GuideBlock item={group} language={language} isRtl={isRtl} /> : null}
                 {(group.sections ?? []).map((section) => (
                   <section className="gsub" id={`guide-${section.id}`} data-gsub={section.id} data-gsub-of={group.id} key={section.id}>
                     <h3>{section.title}</h3>
-                    <GuideBlock item={section} />
+                    <GuideBlock item={section} language={language} isRtl={isRtl} />
                   </section>
                 ))}
                 {group.tipsBeginner?.length || group.tipAdvanced ? (

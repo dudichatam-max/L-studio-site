@@ -224,6 +224,23 @@ html[dir="rtl"] .footer-links {
 .guide-bullets li { padding: 12px 14px; border: 1px solid rgba(242,241,235,.12); border-inline-start: 2px solid var(--acid); background: rgba(242,241,235,.03); color: #bcbab1; font-size: 15px; line-height: 1.65; }
 .guide-block-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(160px, 240px); gap: 22px 28px; align-items: start; }
 .guide-block-main--solo { grid-template-columns: 1fr; }
+.guide-carousel { display: flex; flex-direction: column; align-items: center; gap: 12px; max-width: 480px; }
+.guide-carousel__nav { display: flex; align-items: center; justify-content: center; gap: 8px; width: min(100%, 420px); }
+.guide-carousel__stage { position: relative; width: min(100%, 420px); }
+.guide-carousel__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; border-radius: 10px; outline-offset: 4px; }
+.guide-carousel__track::-webkit-scrollbar { display: none; }
+.guide-carousel__track:focus-visible { outline: 2px solid var(--acid, #e3c565); }
+.guide-carousel__slide { flex: 0 0 100%; min-width: 0; margin: 0; scroll-snap-align: center; scroll-snap-stop: always; }
+.guide-carousel__slide img { display: block; width: 100%; height: auto; border: 1px solid rgba(242,241,235,.12); border-radius: 10px; background: #0b0b0a; -webkit-user-drag: none; user-select: none; }
+.guide-carousel__arrow { width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 1px solid rgba(227,197,101,.55); border-radius: 50%; color: var(--paper); background: rgba(8,8,9,.78); cursor: pointer; }
+.guide-carousel__arrow:hover:not(:disabled) { color: var(--acid, #e3c565); border-color: var(--acid, #e3c565); }
+.guide-carousel__arrow:disabled { opacity: .28; cursor: default; }
+.guide-carousel__count { color: var(--acid); font: 12px var(--mono); letter-spacing: .06em; }
+.guide-carousel__dots { display: flex; gap: 2px; }
+.guide-carousel__dots button { width: 28px; height: 28px; display: grid; place-items: center; padding: 0; border: 0; background: none; cursor: pointer; }
+.guide-carousel__dots button span { width: 8px; height: 8px; border-radius: 50%; background: rgba(242,241,235,.28); }
+.guide-carousel__dots button.is-active span { background: var(--acid, #e3c565); transform: scale(1.35); }
+.guide-carousel__caption { margin: 0; max-width: 420px; color: #a8a69f; font-size: 16px; line-height: 1.7; text-align: center; }
 .gsteps { display: flex; flex-direction: column; gap: 18px; max-width: 680px; }
 .gstep p { margin: 0 0 10px; color: #a8a69f; font-size: 16px; line-height: 1.8; }
 .gstep-crop { margin: 0; }

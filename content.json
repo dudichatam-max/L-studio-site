@@ -1290,6 +1290,7 @@
             "sections": [
               {
                 "id": "fx-carousel-1",
+                "carousel": true,
                 "title": "קרוסלה 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
                 "steps": [
                   {
@@ -1332,6 +1333,7 @@
               },
               {
                 "id": "fx-carousel-2",
+                "carousel": true,
                 "title": "קרוסלה 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
                 "steps": [
                   {
@@ -1374,6 +1376,7 @@
               },
               {
                 "id": "fx-carousel-3",
+                "carousel": true,
                 "title": "קרוסלה 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
                 "steps": [
                   {
@@ -1416,6 +1419,7 @@
               },
               {
                 "id": "fx-carousel-4",
+                "carousel": true,
                 "title": "קרוסלה 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
                 "steps": [
                   {
@@ -1458,6 +1462,7 @@
               },
               {
                 "id": "fx-carousel-5",
+                "carousel": true,
                 "title": "קרוסלה 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
                 "steps": [
                   {
@@ -6023,6 +6028,7 @@
             "sections": [
               {
                 "id": "fx-carousel-1",
+                "carousel": true,
                 "title": "Carousel 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
                 "steps": [
                   {
@@ -6065,6 +6071,7 @@
               },
               {
                 "id": "fx-carousel-2",
+                "carousel": true,
                 "title": "Carousel 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
                 "steps": [
                   {
@@ -6107,6 +6114,7 @@
               },
               {
                 "id": "fx-carousel-3",
+                "carousel": true,
                 "title": "Carousel 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
                 "steps": [
                   {
@@ -6149,6 +6157,7 @@
               },
               {
                 "id": "fx-carousel-4",
+                "carousel": true,
                 "title": "Carousel 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
                 "steps": [
                   {
@@ -6191,6 +6200,7 @@
               },
               {
                 "id": "fx-carousel-5",
+                "carousel": true,
                 "title": "Carousel 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
                 "steps": [
                   {
@@ -10756,6 +10766,7 @@
             "sections": [
               {
                 "id": "fx-carousel-1",
+                "carousel": true,
                 "title": "Карусель 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
                 "steps": [
                   {
@@ -10798,6 +10809,7 @@
               },
               {
                 "id": "fx-carousel-2",
+                "carousel": true,
                 "title": "Карусель 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
                 "steps": [
                   {
@@ -10840,6 +10852,7 @@
               },
               {
                 "id": "fx-carousel-3",
+                "carousel": true,
                 "title": "Карусель 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
                 "steps": [
                   {
@@ -10882,6 +10895,7 @@
               },
               {
                 "id": "fx-carousel-4",
+                "carousel": true,
                 "title": "Карусель 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
                 "steps": [
                   {
@@ -10924,6 +10938,7 @@
               },
               {
                 "id": "fx-carousel-5",
+                "carousel": true,
                 "title": "Карусель 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
                 "steps": [
                   {
@@ -15489,6 +15504,7 @@
             "sections": [
               {
                 "id": "fx-carousel-1",
+                "carousel": true,
                 "title": "شريط 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
                 "steps": [
                   {
@@ -15531,6 +15547,7 @@
               },
               {
                 "id": "fx-carousel-2",
+                "carousel": true,
                 "title": "شريط 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
                 "steps": [
                   {
@@ -15573,6 +15590,7 @@
               },
               {
                 "id": "fx-carousel-3",
+                "carousel": true,
                 "title": "شريط 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
                 "steps": [
                   {
@@ -15615,6 +15633,7 @@
               },
               {
                 "id": "fx-carousel-4",
+                "carousel": true,
                 "title": "شريط 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
                 "steps": [
                   {
@@ -15657,6 +15676,7 @@
               },
               {
                 "id": "fx-carousel-5",
+                "carousel": true,
                 "title": "شريط 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
                 "steps": [
                   {
