@@ -15,7 +15,7 @@
         "updates": "עדכונים"
       },
       "hero": {
-        "kicker": "אפליקציית מוזיקה לאנדרואיד · גרסה 1.19, זמינה עכשיו בחנות Google Play",
+        "kicker": "אפליקציית מוזיקה לאנדרואיד · גרסה 1.20, זמינה עכשיו בחנות Google Play",
         "title": "יוצרים מוזיקה בפלאפון.",
         "body": "L Studio היא אפליקציה ליצירת מוזיקה בפלאפון האנדרואיד. מקליטים לופים, מוסיפים תופים, שרים עם המילים מול העיניים, ואם בא לכם לצאת מהתווים הרגילים, מכוונים כל קליד לתדר משלו.",
         "ctaPrimary": "לצפייה בסרטון הקצר",
@@ -234,7 +234,7 @@
           {
             "id": "drums",
             "title": "תופים",
-            "body": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן. כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות, בארבע קבוצות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. בכל סגנון אפשר לבחור סאמפלים של Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד, ולכן בבנק Genre יש 3,696 סאמפלים ייחודיים. עם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון וזמינות בלי אינטרנט.",
+            "body": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן. כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות, בארבע קבוצות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. בכל סגנון אפשר לבחור סאמפלים של Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד. יש 4,754 סאמפלים של תופים על המכשיר. עם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון וזמינות בלי אינטרנט.",
             "lead": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה ושמונה ערכות בכל חבילה. לכל ערוץ יש Pan וגם Pitch משלו, הכפתורים Humanize וגם Ratchet משחררים את הגרוב, ואפשר להחליף ערכה בזמן שהתופים ממשיכים לנגן.",
             "stylesLead": "כפתור Random כותב מקצב חדש בכל הקשה, לפי הכללים של אחד משישה עשר הסגנונות. כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. הסגנונות מחולקים כך:",
             "styleGroups": [
@@ -275,7 +275,7 @@
                 ]
               }
             ],
-            "channels": "בכל סגנון אפשר לבחור סאמפלי Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד, כך שבנק Genre מחזיק 3,696 סאמפלים ייחודיים.",
+            "channels": "בכל סגנון אפשר לבחור סאמפלי Genre לכל ערוץ: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, 33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד. יש 4,754 סאמפלים של תופים על המכשיר.",
             "channelsLead": "בכל סגנון אפשר לבחור סאמפלי Genre לכל ערוץ:",
             "channelNames": [
               "Kick",
@@ -287,7 +287,7 @@
               "FX 2",
               "Voice"
             ],
-            "channelsNote": "33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד, כך שבנק Genre מחזיק 3,696 סאמפלים ייחודיים.",
+            "channelsNote": "33 סאמפלים בכל תא. FX 1 וגם FX 2 חולקים תא Genre אחד. יש 4,754 סאמפלים של תופים על המכשיר.",
             "packs": "ב Pro כלולות גם 8 חבילות Factory וגם 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בפלאפון וזמינות אופליין."
           },
           {
@@ -369,7 +369,7 @@
           {
             "question": "האפליקציה כבר בגוגל פליי?",
             "answer": [
-              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.19. היא מוסיפה ארבעה עולמות Sound FX (Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb), EQ וגם Gain לתופים ממינוס 18 דציבל עד פלוס 18, וגם 128 פריסטי Exclusive. יש בה SYNC ב Sound FX שנשמר ועוקב אחרי ה BPM של הערכה, L/R ב Looper בכל העמודים שנשמר בסשן, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך בהרבה, כשסשנים ישנים נטענים בלי שינוי. יש בה גם עיצוב חדש עם כפתורים ריאליסטיים ולוחות מתכת מוברשת מגרסה 1.17, והיא ממשיכה את גרסה 1.16, שהביאה ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, שרשרת של עד ארבעה אפקטים, ופריסטים מחודשים של Factory 64 עם בנק Custom. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה בשרשרת ולכל אחד EQ משלו, שמונה ערוצי תופים (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice) עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עד 88 מקצבים לערכה, 64 פריסטי Factory וגם 128 פריסטי Exclusive, המיקסר האנלוגי והמאסטרינג. אין בה פרסומות, היא לא דורשת חשבון והיא לא מבקשת הרשאת אינטרנט, ולכן הכול רץ בטלפון, אופליין. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
               "קונים אותה דרך Google Play. האתר הזה לא מוכר את האפליקציה ואין בו כפתור הורדה."
             ]
           },
@@ -384,7 +384,7 @@
           {
             "question": "על אילו מכשירים זה רץ, ובאילו שפות?",
             "answer": [
-              "L Studio היא אפליקציה לאנדרואיד. היא דורשת Android 7.0 ומעלה. הגרסה הנוכחית היא 1.19. אין כרגע גרסה לאייפון.",
+              "L Studio היא אפליקציה לאנדרואיד. היא דורשת Android 7.0 ומעלה. הגרסה הנוכחית היא 1.20. אין כרגע גרסה לאייפון.",
               "האפליקציה נבדקה על טלפוני אנדרואיד שונים. היא לא נבדקה על טאבלטים, ולכן אין הבטחה לתמיכה בטאבלט.",
               "בפלאפון האפליקציה נשארת זקופה, לאורך.",
               "האפליקציה בארבע שפות: עברית, אנגלית, רוסית וערבית. מחליפים ב Settings, בשורה Language."
@@ -394,7 +394,7 @@
             "question": "האפליקציה עובדת בלי אינטרנט? מישהו רואה את המוזיקה שלי?",
             "answer": [
               "כן, היא עובדת בלי חיבור לאינטרנט. האפליקציה לא מבקשת הרשאת אינטרנט בכלל.",
-              "ההרשאה היחידה שהיא מבקשת היא למיקרופון, בפעם הראשונה שמקישים Rec. אפשר לבטל אותה בכל רגע בהגדרות הטלפון.",
+              "ההרשאות שהיא מצהירה עליהן הן מיקרופון, התראות ושירות הפעלת שמע ברקע. היא מבקשת את המיקרופון בפעם הראשונה שמקישים Rec, ואפשר לבטל אותו בכל רגע בהגדרות הטלפון.",
               "ההקלטות, הפריסטים והסשנים נשארים בפלאפון או במקום שבחרתם לשמור אליו. באפליקציה אין פרסומות ואין איסוף נתוני שימוש."
             ]
           },
@@ -402,7 +402,7 @@
             "question": "אני חדש בזה. מאיפה מתחילים?",
             "answer": [
               "פותחים ונוגעים. אין צורך בקורס.",
-              "ב Settings יש Show tutorial, סיור קצר באפליקציה. לסיור יש תפריט תחנות: אפשר לדלג, להמשיך מהמקום שעצרתם או לסיים מהתפריט.",
+              "ב Settings יש Show tutorial, סיור מודרך קצר באפליקציה.",
               "במדריך למשתמש באתר יש תשעה נושאים, כולל המיקסר האנלוגי והמאסטרינג. בסוף כל נושא יש שלושה טיפים למתחילים וטיפ אחד למתקדמים."
             ]
           },
@@ -421,7 +421,7 @@
             "answer": [
               "המיקסר האנלוגי נפתח בהקשה על LIVE SCOPE בראש המסך. לתופים, ללופר ולמיק יש ערוץ עם Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S ופיידר. ערוץ Master עובד על כל המיקס. SPECTRUM וגם MIX MAP מראים איפה הערוצים יושבים ואיפה הם מתנגשים. יש 8 פריסטים.",
               "חלון המאסטרינג מסיים הקלטת WAV או שיר מיובא לקראת שירותי הסטרימינג. במצב Beginner בוחרים אחד משמונה סגנונות, מאזינים לגרסה A (לפני) ולגרסה B (הסגנון), ואז מקישים Start mastering ומייצאים. מצב Advanced פותח את Tone, Dynamics, Stereo וגם Loudness, עם יעד LUFS משלכם. החלון נפתח אחרי הקלטת WAV, עם Master this take, או מהשורה MASTERING בהגדרות.",
-              "שניהם חלק מגרסה 1.19 שנמצאת בחנות Google Play."
+              "שניהם חלק מגרסה 1.20 שנמצאת בחנות Google Play."
             ]
           },
           {
@@ -1281,6 +1281,238 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "carousel": true,
+                "title": "קרוסלה 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. אוקטבה למטה, עם חום של טייפ.",
+                    "img": "assets/fx-worlds/he/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Sub Forge: אוקטבה למטה, עם חום של טייפ."
+                  },
+                  {
+                    "text": "Depth Drop. הגובה צולל בכל ביט שני.",
+                    "img": "assets/fx-worlds/he/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Depth Drop: הגובה צולל בכל ביט שני."
+                  },
+                  {
+                    "text": "Bass Clamp. שלושה פסים, נמשכים לרמה אחת.",
+                    "img": "assets/fx-worlds/he/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Bass Clamp: שלושה פסים, נמשכים לרמה אחת."
+                  },
+                  {
+                    "text": "Floor Pump. יורד על הביט, ואז גל בהיר.",
+                    "img": "assets/fx-worlds/he/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Floor Pump: יורד על הביט, ואז גל בהיר."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "carousel": true,
+                "title": "קרוסלה 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. גל מקופל, עם תנועה בתוכו.",
+                    "img": "assets/fx-worlds/he/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Iron Growl: גל מקופל, עם תנועה בתוכו."
+                  },
+                  {
+                    "text": "Psy Orbit. סוויפ תהודתי והד על הביט.",
+                    "img": "assets/fx-worlds/he/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Psy Orbit: סוויפ תהודתי והד על הביט."
+                  },
+                  {
+                    "text": "Thick Vein. שישה עותקים נסחפים, רחבים.",
+                    "img": "assets/fx-worlds/he/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Thick Vein: שישה עותקים נסחפים, רחבים."
+                  },
+                  {
+                    "text": "Kick Bond. קיק מכוון לתו הנמוך ביותר.",
+                    "img": "assets/fx-worlds/he/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Kick Bond: קיק מכוון לתו הנמוך ביותר."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "carousel": true,
+                "title": "קרוסלה 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. שישה עשר צעדים של פילטר.",
+                    "img": "assets/fx-worlds/he/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Step Ladder: שישה עשר צעדים של פילטר."
+                  },
+                  {
+                    "text": "Velvet Rotor. ארון רמקול מסתובב.",
+                    "img": "assets/fx-worlds/he/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Velvet Rotor: ארון רמקול מסתובב."
+                  },
+                  {
+                    "text": "Mirror Tape. הפרוסה, מנוגנת לאחור.",
+                    "img": "assets/fx-worlds/he/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Mirror Tape: הפרוסה, מנוגנת לאחור."
+                  },
+                  {
+                    "text": "FM. ארבעה אופרטורים על התווים.",
+                    "img": "assets/fx-worlds/he/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית FM: ארבעה אופרטורים על התווים."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "carousel": true,
+                "title": "קרוסלה 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. הדים שהולכים ומחשיכים.",
+                    "img": "assets/fx-worlds/he/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Analog Delay: הדים שהולכים ומחשיכים."
+                  },
+                  {
+                    "text": "Bitcrusher. פחות ביטים, בכוונה.",
+                    "img": "assets/fx-worlds/he/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Bitcrusher: פחות ביטים, בכוונה."
+                  },
+                  {
+                    "text": "Ring Mod. גובה שני, מוכפל פנימה.",
+                    "img": "assets/fx-worlds/he/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Ring Mod: גובה שני, מוכפל פנימה."
+                  },
+                  {
+                    "text": "Granular. התו, חתוך לגרגרים.",
+                    "img": "assets/fx-worlds/he/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Granular: התו, חתוך לגרגרים."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "carousel": true,
+                "title": "קרוסלה 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. תנועה שזזה על הביט.",
+                    "img": "assets/fx-worlds/he/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Vowel Morph: תנועה שזזה על הביט."
+                  },
+                  {
+                    "text": "Worn Tape. וואו, פלאטר, רחש ופצפוץ.",
+                    "img": "assets/fx-worlds/he/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Worn Tape: וואו, פלאטר, רחש ופצפוץ."
+                  },
+                  {
+                    "text": "Trance Gate. שישה עשר צעדים של עוצמה.",
+                    "img": "assets/fx-worlds/he/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Trance Gate: שישה עשר צעדים של עוצמה."
+                  },
+                  {
+                    "text": "Shimmer Reverb. ריוורב שמטפס.",
+                    "img": "assets/fx-worlds/he/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "שקופית Shimmer Reverb: ריוורב שמטפס."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "טבעת זהב אומרת שהאפקט דולק. טבעת ירוקה היא הצעה, והיא לא דולקת עד שלוחצים.",
+              "סדר ההדלקה הוא הסדר שהצליל עובר בו. אפשר להדליק עד ארבעה אפקטים יחד.",
+              "ב Amount, ‏0% הוא התו היבש. האפקט דולק לגמרי ב 72%, ומעבר לזה הוא נשאר דולק ודוחף יותר."
+            ],
+            "tipAdvanced": "שני אפקטי זמן הם הגבול: Mirror Tape, Analog Delay, Granular וגם Shimmer. אפקט זמן שלישי נדחה.",
+            "steps": [
+              {
+                "text": "עשרים עולמות. עד ארבעה דולקים יחד, בסדר שבו מדליקים אותם. חמש קרוסלות, ארבעה אפקטים בכל אחת. האות על השקופית יושבת על הכפתור, השרשרת היא סדר ההדלקה, וטיפ ה EQ הוא נקודת התחלה לאפקט הזה בלבד."
               }
             ]
           },
@@ -2827,7 +3059,7 @@
             ],
             "tipsBeginner": [
               "Preset שומר סאונד אחד. סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים וגם Presets.",
-              "לסיור יש תפריט תחנות. אפשר לדלג, להמשיך מהמקום שעצרתם או לסיים מהתפריט.",
+              "לא בטוחים מאיפה להתחיל? פותחים את Settings ומקישים על Show tutorial לסיור מודרך קצר.",
               "Export all יוצר קובץ אחד עם כל הסשנים. שומרים אותו כגיבוי, או משתמשים בו כדי לעבור לטלפון אחר עם Import all."
             ],
             "tipAdvanced": "שחזור Factory 64 דורס כל שינוי שעשיתם בפריסטים של Factory ובחבילות התופים של Style וגם Exclusive. קבלו את ההצעה להעתיק את הפריסטים ל Custom, או שמרו קודם סשן: הוא שומר את הפריסטים ואת בנקי התופים, כך שאפשר לטעון את הגרסה שלכם בחזרה.",
@@ -3364,7 +3596,7 @@
           {
             "id": "experimental",
             "name": "EXPERIMENTAL",
-            "body": "הערכה המורכבת ביותר באוסף. 8 ערוצים הכוללים Kick, Snare, High, Perc, Bass, Texture, FX וגם Vocal, עם מקצבים מובנים ומעברים אוטומטיים.",
+            "body": "הערכה המורכבת ביותר באוסף. 8 ערוצים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, עם מקצבים מובנים ומעברים אוטומטיים.",
             "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
             "styles": [
               "Seed Lab",
@@ -3586,7 +3818,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play. רכישה באתר אינה זמינה כרגע.",
-        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.19. היא מוסיפה ארבעה עולמות Sound FX, בשם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, EQ וגם Gain לתופים ממינוס 18 דציבל עד פלוס 18, וגם 128 פריסטי סאונד של Exclusive. נשמרים גם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים לערכה, שמירת סשנים במשקל נמוך, המיקסר האנלוגי וחלון המאסטרינג. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילות התופים של Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
+        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, שמונה ערוצי תופים עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, Gain לכל ערוץ תופים ממינוס 18 דציבל עד פלוס 18, וגם 128 פריסטי סאונד של Exclusive. יש בה גם עד 88 מקצבים לערכה, המיקסר האנלוגי וחלון המאסטרינג. אין בה פרסומות, אין בה רכישות בתוך האפליקציה, אין בה חשבון, והיא לא מבקשת הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילות התופים של Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
         "priceNote": "אין רכישה באתר כרגע",
         "includes": [
           "L Studio Pro לאנדרואיד ב Google Play",
@@ -3621,7 +3853,7 @@
         "navLabel": "עדכונים",
         "pageTitle": "מה חדש בתוכנת L Studio?",
         "pageKicker": "L-STUDIO / עדכונים",
-        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.19. היא מוסיפה ארבעה עולמות Sound FX, בשם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כך שיש עשרים עולמות, ועדיין עד ארבעה יחד. לכל דגימת תוף יש EQ, cutoff של low-pass, וגם Gain שיכול גם להנמיך את המכה, ואפשר להעתיק דגימה מעוצבת אל Custom או אל ז'אנר. יש 128 פריסטי Exclusive, שישה עשר סגנונות עם שמונה פריסטים בכל אחד. נשמרים SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
         "tickerLabel": "עדכונים",
         "statusLabels": {
           "in_progress": "בעבודה",
@@ -3635,11 +3867,58 @@
         },
         "items": [
           {
+            "id": "app-1-20",
+            "status": "shipped",
+            "title": "גרסה 1.20 זמינה עכשיו בחנות Google Play, רכישה אחת עם 20 עולמות Sound FX וגם 4,754 סאמפלים של תופים",
+            "ticker": "גרסה 1.20 זמינה עכשיו בחנות Google Play",
+            "summary": "גרסה 1.20 זמינה עכשיו בחנות Google Play. רכישה אחת: בלי מנוי, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון, והיא לא מבקשת הרשאת אינטרנט, אז הכול רץ בטלפון, אופליין.",
+            "sections": [
+              {
+                "title": "Sound FX",
+                "bullets": [
+                  "20 אפקטים, עד ארבעה בשרשרת, לכל אחד EQ משלו (LOW, MID, HIGH, TILT), וברובם גם RATE וגם SYNC לטמפו של התופים.",
+                  "זוגות שמתנגשים חסומים, שותפים טובים נדלקים בירוק, ושרשרת כבדה מזהירה."
+                ]
+              },
+              {
+                "title": "תופים",
+                "bullets": [
+                  "שמונה ערוצים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice. 16 צעדים, BPM מ 1 עד 240, Swing, Humanize וגם Ratchet, ועד 88 מקצבים לערכה.",
+                  "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות עם 33 סאמפלים בכל תא של Kick, Snare, Hi-Hat, Perc, Bass, FX וגם Voice.",
+                  "64 ערכות Factory ב 8 חבילות, 88 ערכות Exclusive ב 11 חבילות, עד 33 דפים משלכם, ועד 88 סאמפלים שלכם לכל ערוץ."
+                ]
+              },
+              {
+                "title": "לופר, מיקסר ומאסטרינג",
+                "bullets": [
+                  "הלופר מקליט בדיוק מה ששומעים: Sound FX, אקו, PAN, הרול של הפד, STOP והוואבל נכנסים להקלטה.",
+                  "במיקסר האנלוגי יש ערוצים לתופים, ללופר, למיקרופון ולמאסטר, וגם 8 פריסטים.",
+                  "המאסטרינג מייבא WAV, MP3, AAC, FLAC וגם M4A, ומייצא WAV (24 או 16 ביט), FLAC או MP3 320."
+                ]
+              },
+              {
+                "title": "סאונד",
+                "bullets": [
+                  "שמונה קלידים, כל אחד נקבע ב Hz עם שתי ספרות אחרי הנקודה, חמישה קלידים שחורים מכוונים ביניהם, שמונה סולמות מוכנים ושמונה חריצים לכיוונים משלכם.",
+                  "64 פריסטי Factory וגם 128 פריסטי Exclusive."
+                ]
+              }
+            ],
+            "tickerMore": [
+              "עשרים עולמות Sound FX, עד ארבעה בשרשרת, ולכל אחד EQ משלו",
+              "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות",
+              "שמונה ערוצי תופים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice",
+              "הלופר מקליט בדיוק מה ששומעים",
+              "המאסטרינג מייצא WAV, FLAC וגם MP3 320",
+              "רכישה אחת: בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט"
+            ]
+          },
+          {
             "id": "app-1-19",
             "status": "shipped",
-            "title": "גרסה 1.19 זמינה עכשיו בחנות Google Play, עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
-            "ticker": "גרסה 1.19 זמינה עכשיו בחנות Google Play",
-            "summary": "גרסה 1.19 זמינה עכשיו בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
+            "title": "גרסה 1.19 עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
+            "ticker": "גרסה 1.19 בחנות Google Play",
+            "summary": "גרסה 1.19 בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
             "images": [
               "/assets/updates/119/sound-fx.jpg",
               "/assets/updates/119/drums.jpg",
@@ -3694,9 +3973,9 @@
           {
             "id": "app-1-18",
             "status": "shipped",
-            "title": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם עד 88 מקצבים ושמירת סשנים במשקל נמוך",
-            "ticker": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים, ושמירת סשנים במשקל נמוך",
-            "summary": "גרסה 1.18 זמינה עכשיו בחנות Google Play, ועודכנה ביום 30 בנובמבר 2026.",
+            "title": "גרסה 1.18 עם עד 88 מקצבים ושמירת סשנים במשקל נמוך",
+            "ticker": "גרסה 1.18 עם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים, ושמירת סשנים במשקל נמוך",
+            "summary": "גרסה 1.18 בחנות Google Play, ועודכנה ביום 30 בנובמבר 2026.",
             "sections": [
               {
                 "title": "מה חדש ב 1.18",
@@ -3712,9 +3991,9 @@
           {
             "id": "app-1-17",
             "status": "shipped",
-            "title": "גרסה 1.17 זמינה עכשיו בחנות Google Play, עם עיצוב חדש",
-            "ticker": "גרסה 1.17 זמינה עכשיו בחנות Google Play, עם כפתורים ריאליסטיים, לוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם",
-            "summary": "גרסה 1.17 זמינה עכשיו בחנות Google Play, ועודכנה ביום 24 בנובמבר 2026.",
+            "title": "גרסה 1.17 עם עיצוב חדש",
+            "ticker": "גרסה 1.17 עם כפתורים ריאליסטיים, לוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם",
+            "summary": "גרסה 1.17 בחנות Google Play, ועודכנה ביום 24 בנובמבר 2026.",
             "sections": [
               {
                 "title": "מה חדש ב 1.17",
@@ -4404,9 +4683,9 @@
             "alt": "6/8: מערכת תופים חכמה. 16 סגנונות וכפתור רנדומלי שבונה מקצבים לפי הז'אנר"
           },
           "home-samples": {
-            "title": "3696 סמפלים אופליין.",
+            "title": "סמפלים של תופים, אופליין.",
             "text": "דגימות לפי סגנונות לכל ערוץ, כולל חבילות תופים מוכנות מראש.",
-            "alt": "7/8: 3696 סמפלים אופליין. דגימות לפי סגנונות לכל ערוץ, כולל חבילות תופים מוכנות מראש."
+            "alt": "7/8: סמפלים של תופים, אופליין. דגימות לפי סגנונות לכל ערוץ, כולל חבילות תופים מוכנות מראש."
           },
           "home-mix-mastering": {
             "title": "מיקס ומאסטרינג.",
@@ -4521,7 +4800,7 @@
         "updates": "Updates"
       },
       "hero": {
-        "kicker": "Android music app · Version 1.19, on Google Play now",
+        "kicker": "Android music app · Version 1.20, on Google Play now",
         "title": "Make music on your phone.",
         "body": "L Studio is a music-making app for your Android phone. Record loops, add drums, sing with the lyrics in front of you, and if you want to go beyond the usual notes, tune every key to its own frequency.",
         "ctaPrimary": "Watch the short",
@@ -4740,7 +5019,7 @@
           {
             "id": "drums",
             "title": "Drums",
-            "body": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing. The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles, grouped as Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell, so the Genre bank holds 3,696 unique samples. Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone and available offline.",
+            "body": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing. The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles, grouped as Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell. There are 4,754 drum samples on the device. Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone and available offline.",
             "lead": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit and 8 kits in every pack. Each channel has its own Pan and Pitch, Humanize and Ratchet loosen the groove, and kits switch while the drums keep playing.",
             "stylesLead": "The Random button writes a fresh rhythm on every tap, by the rules of one of 16 styles. With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. The styles are grouped as:",
             "styleGroups": [
@@ -4781,7 +5060,7 @@
                 ]
               }
             ],
-            "channels": "For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell, so the Genre bank holds 3,696 unique samples.",
+            "channels": "For each style you can choose Genre samples per channel: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice, 33 samples in each cell. FX 1 and FX 2 share one Genre cell. There are 4,754 drum samples on the device.",
             "channelsLead": "For each style you can choose Genre samples per channel:",
             "channelNames": [
               "Kick",
@@ -4793,7 +5072,7 @@
               "FX 2",
               "Voice"
             ],
-            "channelsNote": "33 samples in each cell. FX 1 and FX 2 share one Genre cell, so the Genre bank holds 3,696 unique samples.",
+            "channelsNote": "33 samples in each cell. FX 1 and FX 2 share one Genre cell. There are 4,754 drum samples on the device.",
             "packs": "Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone and available offline."
           },
           {
@@ -4875,7 +5154,7 @@
           {
             "question": "Is L Studio on Google Play yet?",
             "answer": [
-              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.19. It adds four Sound FX worlds (Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb), drum EQ and gain from minus 18 dB to plus 18 dB, and 128 Exclusive presets. It has Sound FX SYNC that stays on and follows the kit BPM, Looper L/R on all pages saved in the session, up to 88 rhythms per kit, and much smaller session saves, with older sessions loading unchanged. It also has the new look from 1.17, with realistic knobs and brushed metal panels, and builds on 1.16, which brought four new Sound FX worlds (Analog Delay, Bitcrusher, Ring Mod and Granular), chains of up to four effects, and the redesigned Factory 64 presets with a Custom bank. New versions arrive as automatic updates through Google Play once they are approved.",
+              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.20. It has twenty Sound FX worlds, up to four in a chain, each with its own EQ, eight drum channels (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice) with 4,754 drum samples on the device in 16 styles, up to 88 rhythms per kit, 64 Factory and 128 Exclusive presets, the Analog Mixer, and Mastering. It has no ads, needs no account, and asks for no internet permission, so everything runs offline on your phone. New versions arrive as automatic updates through Google Play once they are approved.",
               "You buy it through Google Play. This website does not sell the app and has no download button."
             ]
           },
@@ -4890,7 +5169,7 @@
           {
             "question": "Which devices does it run on, and in which languages?",
             "answer": [
-              "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.19. There is no iPhone version for now.",
+              "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.20. There is no iPhone version for now.",
               "It was tested on various Android phones. It was not tested on tablets, so tablet support is not promised.",
               "On a phone the app stays upright, in portrait.",
               "The app comes in four languages: English, Hebrew, Russian, and Arabic. You switch in Settings, on the Language row."
@@ -4900,7 +5179,7 @@
             "question": "Does it work offline? Does anyone see my music?",
             "answer": [
               "Yes, it works without an internet connection. The app does not ask for internet access at all.",
-              "The only permission it asks for is the microphone, the first time you tap Rec. You can take it back at any time in your phone's settings.",
+              "The permissions it declares are the microphone, notifications, and a foreground audio playback service. It asks for the microphone the first time you tap Rec, and you can take that back at any time in your phone's settings.",
               "Your recordings, presets, and sessions stay on your phone, or wherever you choose to save them. The app has no ads and no analytics."
             ]
           },
@@ -4908,7 +5187,7 @@
             "question": "I'm new to this. Where do I start?",
             "answer": [
               "Open the app and touch things. You don't need a course.",
-              "In Settings, Show tutorial starts a short tour. The tour has a menu of stations: you can skip, resume where you left off, or finish from the menu.",
+              "In Settings, Show tutorial starts a short guided tour.",
               "The user guide on this site has nine topics, including the Analog Mixer and Mastering. Each one ends with three tips for beginners and one tip for advanced users."
             ]
           },
@@ -4927,7 +5206,7 @@
             "answer": [
               "The Analog Mixer opens with a tap on LIVE SCOPE at the top of the screen. Drums, Looper, and Mic each have a strip with Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S, and a fader. The Master strip works on the whole mix. SPECTRUM and MIX MAP show where the channels sit and where they clash. There are 8 presets.",
               "The Mastering window finishes a WAV recording or an imported song for streaming. In Beginner, pick one of 8 styles, listen to A (before) and B (the style), then tap Start mastering and export. Advanced opens Tone, Dynamics, Stereo and Loudness, with your own LUFS target. It opens after a WAV recording (Master this take) or from MASTERING in Settings.",
-              "Both are part of version 1.19 on Google Play."
+              "Both are part of version 1.20 on Google Play."
             ]
           },
           {
@@ -5787,6 +6066,238 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "carousel": true,
+                "title": "Carousel 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. One octave down, warmed on tape.",
+                    "img": "assets/fx-worlds/en/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Sub Forge slide: One octave down, warmed on tape."
+                  },
+                  {
+                    "text": "Depth Drop. The pitch dives on every second beat.",
+                    "img": "assets/fx-worlds/en/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Depth Drop slide: The pitch dives on every second beat."
+                  },
+                  {
+                    "text": "Bass Clamp. Three bands, pulled to one level.",
+                    "img": "assets/fx-worlds/en/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Bass Clamp slide: Three bands, pulled to one level."
+                  },
+                  {
+                    "text": "Floor Pump. A duck on the beat, then a bright swell.",
+                    "img": "assets/fx-worlds/en/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Floor Pump slide: A duck on the beat, then a bright swell."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "carousel": true,
+                "title": "Carousel 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. A folded wave with a vowel in it.",
+                    "img": "assets/fx-worlds/en/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Iron Growl slide: A folded wave with a vowel in it."
+                  },
+                  {
+                    "text": "Psy Orbit. A resonant sweep and a beat echo.",
+                    "img": "assets/fx-worlds/en/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Psy Orbit slide: A resonant sweep and a beat echo."
+                  },
+                  {
+                    "text": "Thick Vein. Six drifting copies, wide.",
+                    "img": "assets/fx-worlds/en/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Thick Vein slide: Six drifting copies, wide."
+                  },
+                  {
+                    "text": "Kick Bond. A kick tuned to your lowest note.",
+                    "img": "assets/fx-worlds/en/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Kick Bond slide: A kick tuned to your lowest note."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "carousel": true,
+                "title": "Carousel 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. Sixteen steps of filter.",
+                    "img": "assets/fx-worlds/en/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Step Ladder slide: Sixteen steps of filter."
+                  },
+                  {
+                    "text": "Velvet Rotor. A spinning speaker cabinet.",
+                    "img": "assets/fx-worlds/en/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Velvet Rotor slide: A spinning speaker cabinet."
+                  },
+                  {
+                    "text": "Mirror Tape. The slice, played backwards.",
+                    "img": "assets/fx-worlds/en/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Mirror Tape slide: The slice, played backwards."
+                  },
+                  {
+                    "text": "FM. Four operators on your notes.",
+                    "img": "assets/fx-worlds/en/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "FM slide: Four operators on your notes."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "carousel": true,
+                "title": "Carousel 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. Echoes that get darker.",
+                    "img": "assets/fx-worlds/en/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Analog Delay slide: Echoes that get darker."
+                  },
+                  {
+                    "text": "Bitcrusher. Fewer bits, on purpose.",
+                    "img": "assets/fx-worlds/en/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Bitcrusher slide: Fewer bits, on purpose."
+                  },
+                  {
+                    "text": "Ring Mod. A second pitch, multiplied in.",
+                    "img": "assets/fx-worlds/en/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Ring Mod slide: A second pitch, multiplied in."
+                  },
+                  {
+                    "text": "Granular. The note, cut into grains.",
+                    "img": "assets/fx-worlds/en/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Granular slide: The note, cut into grains."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "carousel": true,
+                "title": "Carousel 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. A vowel that moves on the beat.",
+                    "img": "assets/fx-worlds/en/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Vowel Morph slide: A vowel that moves on the beat."
+                  },
+                  {
+                    "text": "Worn Tape. Wow, flutter, hiss and crackle.",
+                    "img": "assets/fx-worlds/en/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Worn Tape slide: Wow, flutter, hiss and crackle."
+                  },
+                  {
+                    "text": "Trance Gate. Sixteen steps of volume.",
+                    "img": "assets/fx-worlds/en/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Trance Gate slide: Sixteen steps of volume."
+                  },
+                  {
+                    "text": "Shimmer Reverb. A reverb that climbs.",
+                    "img": "assets/fx-worlds/en/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Shimmer Reverb slide: A reverb that climbs."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "A gold ring means the effect is on. A green ring is a suggestion, and it is not on until you tap.",
+              "Turn-on order is the order the sound passes through. Up to four effects can be on at once.",
+              "On Amount, 0% is the dry note. The effect is fully on at 72%, and past that it stays on and pushes harder."
+            ],
+            "tipAdvanced": "Two time effects is the limit: Mirror Tape, Analog Delay, Granular, and Shimmer. A third time effect is refused.",
+            "steps": [
+              {
+                "text": "Twenty worlds. Up to four are on at once, in the order you turn them on. Five carousels, four effects in each. The letter on the slide sits on the control, the chain is the turn-on order, and the EQ tip is a starting point for that effect only."
               }
             ]
           },
@@ -7333,7 +7844,7 @@
             ],
             "tipsBeginner": [
               "A Preset keeps one sound. A session keeps the whole project: the loops, the Mic channels, the drums, and the presets.",
-              "The tour has a menu of stations. You can skip, resume where you left off, or finish from the menu.",
+              "Not sure where to start? Open Settings and tap Show tutorial for a short guided tour.",
               "Export all makes one file with every session. Keep it as a backup, or use it to move to another phone with Import all."
             ],
             "tipAdvanced": "Restore Factory 64 overwrites any changes you made in the Factory presets and in the Style and Exclusive drum packs. Take the offer to copy your presets into Custom, or save a session first: it keeps your presets and drum banks, so you can load your version back.",
@@ -7870,7 +8381,7 @@
           {
             "id": "experimental",
             "name": "EXPERIMENTAL",
-            "body": "The most complex kit in the collection. 8 channels, including Kick, Snare, High, Perc, Bass, Texture, FX, and Vocal, with built-in rhythms and automatic transitions.",
+            "body": "The most complex kit in the collection. 8 channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice, with built-in rhythms and automatic transitions.",
             "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
             "styles": [
               "Seed Lab",
@@ -8092,7 +8603,7 @@
         "titleLead": "Get L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro for Android is available now on Google Play. Purchases are not available on this website right now.",
-        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.19. It adds four Sound FX worlds, Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, drum EQ and gain from minus 18 dB to plus 18 dB, and 128 Exclusive sound presets. It also keeps Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms per kit, smaller session saves, the Analog Mixer and the Mastering window. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive drum packs at no extra cost, and there is no download button. This website is not taking payment for it right now.",
+        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.20. It has twenty Sound FX worlds, up to four at once, eight drum channels with 4,754 drum samples on the device in 16 styles, drum GAIN from minus 18 dB to plus 18 dB on every channel, and 128 Exclusive sound presets. It also has up to 88 rhythms per kit, the Analog Mixer and the Mastering window. There are no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive drum packs at no extra cost, and there is no download button. This website is not taking payment for it right now.",
         "priceNote": "Not for sale on this site",
         "includes": [
           "L Studio Pro for Android on Google Play",
@@ -8127,7 +8638,7 @@
         "navLabel": "Updates",
         "pageTitle": "What's new in L Studio?",
         "pageKicker": "L-STUDIO / UPDATES",
-        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.19. It adds four Sound FX worlds, Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, so there are twenty worlds, still up to four at once. Every drum sample has EQ, a low-pass cutoff, and gain that can also lower the hit, and a shaped sample can be copied into Custom or a genre. There are 128 Exclusive presets, sixteen styles with eight presets each. It keeps Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms per kit, and smaller session saves. New versions arrive as automatic updates through Google Play once they are approved.",
+        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.20. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
         "tickerLabel": "Updates",
         "statusLabels": {
           "in_progress": "In progress",
@@ -8141,11 +8652,58 @@
         },
         "items": [
           {
+            "id": "app-1-20",
+            "status": "shipped",
+            "title": "On Google Play now: version 1.20, one purchase with 20 Sound FX worlds and 4,754 drum samples",
+            "ticker": "Version 1.20 is on Google Play now",
+            "summary": "Version 1.20 is on Google Play now. One purchase: no subscription, no ads, no in-app purchases, no account, and no internet permission, so everything runs offline on your phone.",
+            "sections": [
+              {
+                "title": "Sound FX",
+                "bullets": [
+                  "Twenty effects, up to four in a chain, each with its own EQ (LOW, MID, HIGH, TILT) and, on most, RATE and SYNC to the drum tempo.",
+                  "Clashing pairs are blocked, good partners glow green, and heavy chains warn you."
+                ]
+              },
+              {
+                "title": "Drums",
+                "bullets": [
+                  "Eight channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice. 16 steps, BPM 1 to 240, Swing, Humanize and Ratchet, with up to 88 rhythms per kit.",
+                  "4,754 drum samples on the device, in 16 styles with 33 samples in each cell for Kick, Snare, Hi-Hat, Perc, Bass, FX and Voice.",
+                  "64 Factory kits in 8 packs and 88 Exclusive kits in 11 packs, up to 33 custom pages, and up to 88 of your own samples per channel."
+                ]
+              },
+              {
+                "title": "Looper, Mixer and Mastering",
+                "bullets": [
+                  "The Looper records exactly what you hear: Sound FX, echo, PAN, the Pad's roll, STOP and wobble go into the take.",
+                  "The Analog Mixer has DRUMS, LOOPER, MIC and MASTER strips, and 8 presets.",
+                  "Mastering imports WAV, MP3, AAC, FLAC and M4A, and exports WAV (24 or 16-bit), FLAC or MP3 320."
+                ]
+              },
+              {
+                "title": "Sound",
+                "bullets": [
+                  "Eight keys, each set in Hz to two decimals, with five black keys tuned between them, eight ready scales, and eight slots for your own tunings.",
+                  "64 Factory and 128 Exclusive presets."
+                ]
+              }
+            ],
+            "tickerMore": [
+              "Twenty Sound FX worlds, up to four in a chain, each with its own EQ",
+              "4,754 drum samples on the device, in 16 styles",
+              "Eight drum channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice",
+              "The Looper records exactly what you hear",
+              "Mastering exports WAV, FLAC and MP3 320",
+              "One purchase: no ads, no in-app purchases, no account, no internet permission"
+            ]
+          },
+          {
             "id": "app-1-19",
             "status": "shipped",
-            "title": "On Google Play now: version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
+            "title": "Version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
             "ticker": "Version 1.19 is on Google Play now",
-            "summary": "Version 1.19 is on Google Play now. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
+            "summary": "Version 1.19 came to Google Play. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
             "images": [
               "/assets/updates/119/sound-fx.jpg",
               "/assets/updates/119/drums.jpg",
@@ -8200,9 +8758,9 @@
           {
             "id": "app-1-18",
             "status": "shipped",
-            "title": "On Google Play now: version 1.18 with 88 rhythms and smaller session saves",
-            "ticker": "On Google Play now: version 1.18, Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms, and much smaller session saves",
-            "summary": "Version 1.18 is on Google Play now (updated Nov 30, 2026).",
+            "title": "Version 1.18 with 88 rhythms and smaller session saves",
+            "ticker": "Version 1.18, Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms, and much smaller session saves",
+            "summary": "Version 1.18 came to Google Play (updated Nov 30, 2026).",
             "sections": [
               {
                 "title": "What's new in 1.18",
@@ -8218,9 +8776,9 @@
           {
             "id": "app-1-17",
             "status": "shipped",
-            "title": "On Google Play now: version 1.17 with a new look",
-            "ticker": "On Google Play now: version 1.17, realistic knobs, brushed metal panels, and Factory restore for drum kits, presets, or both",
-            "summary": "Version 1.17 is on Google Play now (updated Nov 24, 2026).",
+            "title": "Version 1.17 with a new look",
+            "ticker": "Version 1.17, realistic knobs, brushed metal panels, and Factory restore for drum kits, presets, or both",
+            "summary": "Version 1.17 came to Google Play (updated Nov 24, 2026).",
             "sections": [
               {
                 "title": "What's new in 1.17",
@@ -8910,9 +9468,9 @@
             "alt": "6/8: A smart drum system. 16 styles and a RANDOM button that builds beats by genre."
           },
           "home-samples": {
-            "title": "3696 samples, offline.",
+            "title": "Drum samples, offline.",
             "text": "Samples by style for every channel, including prebuilt drum packs.",
-            "alt": "7/8: 3696 samples, offline. Samples by style for every channel, including prebuilt drum packs."
+            "alt": "7/8: Drum samples, offline. Samples by style for every channel, including prebuilt drum packs."
           },
           "home-mix-mastering": {
             "title": "Mixing and mastering.",
@@ -9027,7 +9585,7 @@
         "updates": "Обновления"
       },
       "hero": {
-        "kicker": "Музыкальное приложение для Android · Версия 1.19, уже в Google Play",
+        "kicker": "Музыкальное приложение для Android · Версия 1.20, уже в Google Play",
         "title": "Создавай музыку на телефоне.",
         "body": "L Studio это приложение для создания музыки на телефоне с Android. Записывай лупы, добавляй барабаны, пой, глядя на текст песни, а если хочется выйти за привычные ноты, настрой для каждой клавиши свою частоту.",
         "ctaPrimary": "Смотреть короткое видео",
@@ -9246,7 +9804,7 @@
           {
             "id": "drums",
             "title": "Ударные",
-            "body": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют. Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей, в четырёх группах: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre, поэтому банк Genre содержит 3696 уникальных семплов. В Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне и доступны офлайн.",
+            "body": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют. Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей, в четырёх группах: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre. На устройстве 4754 сэмпла ударных. В Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне и доступны офлайн.",
             "lead": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе и по 8 наборов в каждом паке. У каждого канала свои Pan и Pitch, Humanize и Ratchet оживляют грув, а наборы переключаются, пока ударные играют.",
             "stylesLead": "Кнопка Random пишет новый ритм при каждом нажатии, по правилам одного из 16 стилей. Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. Стили сгруппированы так:",
             "styleGroups": [
@@ -9287,7 +9845,7 @@
                 ]
               }
             ],
-            "channels": "В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre, поэтому банк Genre содержит 3696 уникальных семплов.",
+            "channels": "В каждом стиле можно выбрать семплы Genre для каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, по 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre. На устройстве 4754 сэмпла ударных.",
             "channelsLead": "В каждом стиле можно выбрать семплы Genre для каналов:",
             "channelNames": [
               "Kick",
@@ -9299,7 +9857,7 @@
               "FX 2",
               "Voice"
             ],
-            "channelsNote": "По 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre, поэтому банк Genre содержит 3696 уникальных семплов.",
+            "channelsNote": "По 33 семпла в ячейке. FX 1 и FX 2 делят одну ячейку Genre. На устройстве 4754 сэмпла ударных.",
             "packs": "В Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне и доступны офлайн."
           },
           {
@@ -9381,7 +9939,7 @@
           {
             "question": "L Studio уже в Google Play?",
             "answer": [
-              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.19. В ней четыре новых мира Sound FX (Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb), EQ и gain ударных от минус 18 дБ до плюс 18 дБ, и 128 пресетов Exclusive. В ней SYNC в Sound FX сохраняется и следует BPM набора, L/R в Looper на всех страницах сохраняется в сессии, до 88 ритмов в каждом наборе, и гораздо более лёгкое сохранение сессий, а старые сессии загружаются без изменений. В ней также новый вид из версии 1.17 с реалистичными ручками и панелями из шлифованного металла, а из версии 1.16 в ней четыре мира Sound FX (Analog Delay, Bitcrusher, Ring Mod и Granular), цепочки до четырёх эффектов и обновлённые пресеты Factory 64 с банком Custom. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
+              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.20. В ней двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ, восемь каналов ударных (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice) и 4754 сэмпла ударных на устройстве в шестнадцати стилях, до 88 ритмов в каждом наборе, 64 пресета Factory и 128 пресетов Exclusive, Analog Mixer и мастеринг. В ней нет рекламы, не нужен аккаунт, и она не запрашивает разрешение на интернет, поэтому всё работает офлайн на телефоне. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
               "Купить приложение можно через Google Play. Этот сайт не продаёт приложение, и кнопки скачивания здесь нет."
             ]
           },
@@ -9396,7 +9954,7 @@
           {
             "question": "На каких устройствах работает и на каких языках?",
             "answer": [
-              "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.19. Версии для iPhone пока нет.",
+              "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.20. Версии для iPhone пока нет.",
               "Приложение проверялось на разных телефонах с Android. На планшетах оно не проверялось, поэтому поддержка планшетов не обещается.",
               "На телефоне приложение остаётся вертикальным, в портретной ориентации.",
               "Приложение на четырёх языках: английском, иврите, русском и арабском. Язык меняется в Settings, в строке Language."
@@ -9406,7 +9964,7 @@
             "question": "Работает без интернета? Кто-нибудь видит мою музыку?",
             "answer": [
               "Да, оно работает без подключения к интернету. Приложение вообще не запрашивает доступ в интернет.",
-              "Единственное разрешение, которое оно просит, это микрофон, при первом нажатии на Rec. Его можно отозвать в любой момент в настройках телефона.",
+              "Оно объявляет разрешения на микрофон, уведомления и фоновую службу воспроизведения звука. Микрофон оно просит при первом нажатии на Rec, и его можно отозвать в любой момент в настройках телефона.",
               "Ваши записи, пресеты и сессии остаются на телефоне или там, куда вы сами их сохранили. В приложении нет рекламы и нет сбора данных об использовании."
             ]
           },
@@ -9414,7 +9972,7 @@
             "question": "Я новичок. С чего начать?",
             "answer": [
               "Откройте приложение и трогайте всё подряд. Курс не нужен.",
-              "В Settings пункт Show tutorial запускает короткий тур. У тура есть меню станций: можно пропустить, продолжить с того места, где остановились, или закончить из меню.",
+              "В Settings пункт Show tutorial запускает короткий тур по приложению.",
               "В руководстве на этом сайте девять тем, в том числе аналоговый микшер и мастеринг. В конце каждой темы три совета новичкам и один совет для продвинутых."
             ]
           },
@@ -9433,7 +9991,7 @@
             "answer": [
               "Аналоговый микшер открывается нажатием на LIVE SCOPE вверху экрана. У Drums, Looper и Mic есть канал с Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S и фейдером. Канал Master работает со всем миксом. SPECTRUM и MIX MAP показывают, где звучат каналы и где они мешают друг другу. Есть 8 пресетов.",
               "Окно мастеринга доводит запись WAV или импортированную песню до стриминга. В Beginner выберите один из 8 стилей, послушайте A (до) и B (стиль), затем нажмите Start mastering и экспортируйте. Advanced открывает Tone, Dynamics, Stereo и Loudness со своей целью LUFS. Окно открывается после записи WAV (Master this take) или из MASTERING в Settings.",
-              "Оба входят в версию 1.19 в Google Play."
+              "Оба входят в версию 1.20 в Google Play."
             ]
           },
           {
@@ -10293,6 +10851,238 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "carousel": true,
+                "title": "Карусель 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. Октава ниже, с теплом плёнки.",
+                    "img": "assets/fx-worlds/ru/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Sub Forge: Октава ниже, с теплом плёнки."
+                  },
+                  {
+                    "text": "Depth Drop. Высота ныряет на каждую вторую долю.",
+                    "img": "assets/fx-worlds/ru/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Depth Drop: Высота ныряет на каждую вторую долю."
+                  },
+                  {
+                    "text": "Bass Clamp. Три полосы, к одному уровню.",
+                    "img": "assets/fx-worlds/ru/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Bass Clamp: Три полосы, к одному уровню."
+                  },
+                  {
+                    "text": "Floor Pump. Присед на долю, затем яркий подъём.",
+                    "img": "assets/fx-worlds/ru/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Floor Pump: Присед на долю, затем яркий подъём."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "carousel": true,
+                "title": "Карусель 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. Сложенная волна, с гласной внутри.",
+                    "img": "assets/fx-worlds/ru/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Iron Growl: Сложенная волна, с гласной внутри."
+                  },
+                  {
+                    "text": "Psy Orbit. Резонансный свип и эхо на долю.",
+                    "img": "assets/fx-worlds/ru/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Psy Orbit: Резонансный свип и эхо на долю."
+                  },
+                  {
+                    "text": "Thick Vein. Шесть плывущих копий, широко.",
+                    "img": "assets/fx-worlds/ru/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Thick Vein: Шесть плывущих копий, широко."
+                  },
+                  {
+                    "text": "Kick Bond. Кик, настроенный на нижнюю ноту.",
+                    "img": "assets/fx-worlds/ru/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Kick Bond: Кик, настроенный на нижнюю ноту."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "carousel": true,
+                "title": "Карусель 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. Шестнадцать шагов фильтра.",
+                    "img": "assets/fx-worlds/ru/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Step Ladder: Шестнадцать шагов фильтра."
+                  },
+                  {
+                    "text": "Velvet Rotor. Вращающийся кабинет.",
+                    "img": "assets/fx-worlds/ru/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Velvet Rotor: Вращающийся кабинет."
+                  },
+                  {
+                    "text": "Mirror Tape. Кусок, сыгранный назад.",
+                    "img": "assets/fx-worlds/ru/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Mirror Tape: Кусок, сыгранный назад."
+                  },
+                  {
+                    "text": "FM. Четыре оператора на ваших нотах.",
+                    "img": "assets/fx-worlds/ru/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд FM: Четыре оператора на ваших нотах."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "carousel": true,
+                "title": "Карусель 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. Эхо, которое темнеет.",
+                    "img": "assets/fx-worlds/ru/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Analog Delay: Эхо, которое темнеет."
+                  },
+                  {
+                    "text": "Bitcrusher. Меньше бит, нарочно.",
+                    "img": "assets/fx-worlds/ru/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Bitcrusher: Меньше бит, нарочно."
+                  },
+                  {
+                    "text": "Ring Mod. Вторая высота, умноженная внутрь.",
+                    "img": "assets/fx-worlds/ru/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Ring Mod: Вторая высота, умноженная внутрь."
+                  },
+                  {
+                    "text": "Granular. Нота, нарезанная на зёрна.",
+                    "img": "assets/fx-worlds/ru/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Granular: Нота, нарезанная на зёрна."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "carousel": true,
+                "title": "Карусель 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. Гласная, которая движется на доле.",
+                    "img": "assets/fx-worlds/ru/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Vowel Morph: Гласная, которая движется на доле."
+                  },
+                  {
+                    "text": "Worn Tape. Вау, флаттер, шипение и треск.",
+                    "img": "assets/fx-worlds/ru/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Worn Tape: Вау, флаттер, шипение и треск."
+                  },
+                  {
+                    "text": "Trance Gate. Шестнадцать шагов громкости.",
+                    "img": "assets/fx-worlds/ru/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Trance Gate: Шестнадцать шагов громкости."
+                  },
+                  {
+                    "text": "Shimmer Reverb. Реверберация, которая поднимается.",
+                    "img": "assets/fx-worlds/ru/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "Слайд Shimmer Reverb: Реверберация, которая поднимается."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "Золотое кольцо значит, что эффект включён. Зелёное кольцо это подсказка, и оно не включено, пока не коснётесь.",
+              "Порядок включения это порядок, которым проходит звук. Вместе можно включить до четырёх эффектов.",
+              "На Amount 0% это сухая нота. Эффект полностью включён на 72%, а дальше он остаётся включён и давит сильнее."
+            ],
+            "tipAdvanced": "Два эффекта времени это предел: Mirror Tape, Analog Delay, Granular и Shimmer. Третий эффект времени отклоняется.",
+            "steps": [
+              {
+                "text": "Двадцать миров. До четырёх включены сразу, в том порядке, в котором их включают. Пять каруселей, по четыре эффекта. Буква на слайде сидит на ручке, цепочка это порядок включения, а совет EQ это точка старта только для этого эффекта."
               }
             ]
           },
@@ -11839,7 +12629,7 @@
             ],
             "tipsBeginner": [
               "Preset хранит один звук. Сессия хранит весь проект: лупы, каналы Mic, ударные и пресеты.",
-              "У тура есть меню станций. Из него можно пропустить шаг, продолжить с того места, где остановились, или закончить.",
+              "Не знаете, с чего начать? Откройте Settings и нажмите Show tutorial, чтобы пройти короткий тур.",
               "Export all создаёт один файл со всеми сессиями. Храните его как резервную копию или перенесите всё на другой телефон через Import all."
             ],
             "tipAdvanced": "Restore Factory 64 перезаписывает все изменения в пресетах Factory и в наборах ударных Style и Exclusive. Примите предложение скопировать пресеты в Custom или сначала сохраните сессию: она хранит ваши пресеты и банки ударных, и вашу версию можно загрузить обратно.",
@@ -12376,7 +13166,7 @@
           {
             "id": "experimental",
             "name": "EXPERIMENTAL",
-            "body": "Самый сложный набор в коллекции. 8 каналов: Kick, Snare, High, Perc, Bass, Texture, FX и Vocal, со встроенными ритмами и автоматическими переходами.",
+            "body": "Самый сложный набор в коллекции. 8 каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, со встроенными ритмами и автоматическими переходами.",
             "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
             "styles": [
               "Seed Lab",
@@ -12598,7 +13388,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro для Android уже доступен в Google Play. Покупки на этом сайте сейчас недоступны.",
-        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.19. В ней четыре новых мира Sound FX (Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb), EQ и gain ударных от минус 18 дБ до плюс 18 дБ, и 128 звуковых пресетов Exclusive. Остаются также SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов в наборе, более лёгкое сохранение сессий, Analog Mixer и окно мастеринга. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и ударные паки Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
+        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, восемь каналов ударных с 4754 сэмплами ударных на устройстве в шестнадцати стилях, gain каждого канала ударных от минус 18 дБ до плюс 18 дБ и 128 звуковых пресетов Exclusive. Есть также до 88 ритмов в наборе, Analog Mixer и окно мастеринга. Без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и ударные паки Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
         "priceNote": "На сайте сейчас не продаётся",
         "includes": [
           "L Studio Pro для Android в Google Play",
@@ -12633,7 +13423,7 @@
         "navLabel": "Обновления",
         "pageTitle": "Что нового в L Studio?",
         "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.19. В ней четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, так что миров теперь двадцать, и по-прежнему до четырёх сразу. У каждого сэмпла ударных есть EQ, низкочастотный cutoff и gain, который может и снизить удар, а оформленный сэмпл можно скопировать в Custom или в жанр. Есть 128 пресетов Exclusive, шестнадцать стилей по восемь пресетов. Остаются SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов в наборе и более лёгкое сохранение сессий. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
         "tickerLabel": "Обновления",
         "statusLabels": {
           "in_progress": "В работе",
@@ -12647,11 +13437,58 @@
         },
         "items": [
           {
+            "id": "app-1-20",
+            "status": "shipped",
+            "title": "Теперь в Google Play: версия 1.20, одна покупка, 20 миров Sound FX и 4754 сэмпла ударных",
+            "ticker": "Версия 1.20 уже в Google Play",
+            "summary": "Версия 1.20 уже в Google Play. Одна покупка: без подписки, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет, поэтому всё работает офлайн на телефоне.",
+            "sections": [
+              {
+                "title": "Sound FX",
+                "bullets": [
+                  "20 эффектов, до четырёх в цепочке, у каждого свой EQ (LOW, MID, HIGH, TILT), а у большинства ещё RATE и SYNC с темпом ударных.",
+                  "Конфликтующие пары заблокированы, хорошие партнёры подсвечиваются зелёным, а тяжёлая цепочка предупреждает."
+                ]
+              },
+              {
+                "title": "Ударные",
+                "bullets": [
+                  "Восемь каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice. 16 шагов, BPM от 1 до 240, Swing, Humanize и Ratchet, до 88 ритмов в каждом наборе.",
+                  "4754 сэмпла ударных на устройстве, в 16 стилях по 33 сэмпла в каждой ячейке для Kick, Snare, Hi-Hat, Perc, Bass, FX и Voice.",
+                  "64 набора Factory в 8 паках, 88 наборов Exclusive в 11 паках, до 33 собственных страниц и до 88 ваших сэмплов на канал."
+                ]
+              },
+              {
+                "title": "Лупер, микшер и мастеринг",
+                "bullets": [
+                  "Лупер записывает ровно то, что вы слышите: Sound FX, эхо, PAN, ролл Pad, STOP и wobble попадают в дубль.",
+                  "В Analog Mixer есть каналы DRUMS, LOOPER, MIC и MASTER и 8 пресетов.",
+                  "Мастеринг импортирует WAV, MP3, AAC, FLAC и M4A и экспортирует WAV (24 или 16 бит), FLAC или MP3 320."
+                ]
+              },
+              {
+                "title": "Звук",
+                "bullets": [
+                  "Восемь клавиш, у каждой частота в Гц до двух знаков после запятой, пять чёрных клавиш между ними, восемь готовых гамм и восемь ячеек для ваших строев.",
+                  "64 пресета Factory и 128 пресетов Exclusive."
+                ]
+              }
+            ],
+            "tickerMore": [
+              "Двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ",
+              "4754 сэмпла ударных на устройстве, в 16 стилях",
+              "Восемь каналов ударных: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice",
+              "Лупер записывает ровно то, что вы слышите",
+              "Мастеринг экспортирует WAV, FLAC и MP3 320",
+              "Одна покупка: без рекламы, без встроенных покупок, без аккаунта, без разрешения на интернет"
+            ]
+          },
+          {
             "id": "app-1-19",
             "status": "shipped",
-            "title": "Теперь в Google Play: версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
-            "ticker": "Версия 1.19 уже в Google Play",
-            "summary": "Версия 1.19 уже в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
+            "title": "Версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
+            "ticker": "Версия 1.19 в Google Play",
+            "summary": "Версия 1.19 в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
             "images": [
               "/assets/updates/119/sound-fx.jpg",
               "/assets/updates/119/drums.jpg",
@@ -12706,9 +13543,9 @@
           {
             "id": "app-1-18",
             "status": "shipped",
-            "title": "Теперь в Google Play: версия 1.18 с 88 ритмами и более лёгким сохранением сессий",
-            "ticker": "Теперь в Google Play: версия 1.18, SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов и гораздо более лёгкое сохранение сессий",
-            "summary": "Версия 1.18 уже в Google Play (обновлена 30 ноября 2026).",
+            "title": "Версия 1.18 с 88 ритмами и более лёгким сохранением сессий",
+            "ticker": "Версия 1.18, SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов и гораздо более лёгкое сохранение сессий",
+            "summary": "Версия 1.18 в Google Play (обновлена 30 ноября 2026).",
             "sections": [
               {
                 "title": "Что нового в 1.18",
@@ -12724,9 +13561,9 @@
           {
             "id": "app-1-17",
             "status": "shipped",
-            "title": "Теперь в Google Play: версия 1.17 с новым видом",
-            "ticker": "Теперь в Google Play: версия 1.17, реалистичные ручки, панели из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих",
-            "summary": "Версия 1.17 уже в Google Play (обновлена 24 ноября 2026).",
+            "title": "Версия 1.17 с новым видом",
+            "ticker": "Версия 1.17, реалистичные ручки, панели из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих",
+            "summary": "Версия 1.17 в Google Play (обновлена 24 ноября 2026).",
             "sections": [
               {
                 "title": "Что нового в 1.17",
@@ -13416,9 +14253,9 @@
             "alt": "6/8: Умная система ударных. 16 стилей и кнопка RANDOM, которая собирает биты по жанру."
           },
           "home-samples": {
-            "title": "3696 сэмплов, офлайн.",
+            "title": "Сэмплы ударных, офлайн.",
             "text": "Сэмплы по стилям для каждого канала, включая готовые наборы ударных.",
-            "alt": "7/8: 3696 сэмплов, офлайн. Сэмплы по стилям для каждого канала, включая готовые наборы ударных."
+            "alt": "7/8: Сэмплы ударных, офлайн. Сэмплы по стилям для каждого канала, включая готовые наборы ударных."
           },
           "home-mix-mastering": {
             "title": "Сведение и мастеринг.",
@@ -13533,7 +14370,7 @@
         "updates": "التحديثات"
       },
       "hero": {
-        "kicker": "تطبيق موسيقى لأندرويد · الإصدار 1.19، متاح الآن على Google Play",
+        "kicker": "تطبيق موسيقى لأندرويد · الإصدار 1.20، متاح الآن على Google Play",
         "title": "اصنع الموسيقى على هاتفك.",
         "body": "L Studio تطبيق لصنع الموسيقى على هاتف أندرويد. سجّل لوبات، أضف طبولاً، غنِّ وكلمات الأغنية أمام عينيك، وإن أردت الخروج عن النوتات المعتادة، اضبط لكل مفتاح تردده الخاص.",
         "ctaPrimary": "شاهد الفيديو القصير",
@@ -13752,7 +14589,7 @@
           {
             "id": "drums",
             "title": "الطبول",
-            "body": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً، في أربع مجموعات: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة، لذلك يضم بنك Genre 3696 عيّنة فريدة. يشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف ومتاحة دون اتصال.",
+            "body": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً، في أربع مجموعات: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة. على الجهاز 4754 عيّنة طبول. يشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف ومتاحة دون اتصال.",
             "lead": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة و8 مجموعات في كل حزمة. لكل قناة Pan وPitch خاصان، وHumanize وRatchet يحرران الإيقاع، وتتبدل المجموعات بينما تواصل الطبول العزف.",
             "stylesLead": "زر Random يكتب إيقاعاً جديداً مع كل ضغطة، وفق قواعد أحد 16 أسلوباً. عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. الأساليب مقسّمة هكذا:",
             "styleGroups": [
@@ -13793,7 +14630,7 @@
                 ]
               }
             ],
-            "channels": "في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة، لذلك يضم بنك Genre 3696 عيّنة فريدة.",
+            "channels": "في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، و33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة. على الجهاز 4754 عيّنة طبول.",
             "channelsLead": "في كل أسلوب يمكن اختيار عيّنات Genre لكل قناة:",
             "channelNames": [
               "Kick",
@@ -13805,7 +14642,7 @@
               "FX 2",
               "Voice"
             ],
-            "channelsNote": "33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة، لذلك يضم بنك Genre 3696 عيّنة فريدة.",
+            "channelsNote": "33 عيّنة في كل خلية. يشترك FX 1 وFX 2 في خلية Genre واحدة. على الجهاز 4754 عيّنة طبول.",
             "packs": "يشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف ومتاحة دون اتصال."
           },
           {
@@ -13887,7 +14724,7 @@
           {
             "question": "هل L Studio على Google Play الآن؟",
             "answer": [
-              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.19. يضيف أربعة عوالم Sound FX (Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb)، وEQ وGain للطبول من ناقص 18 ديسيبل إلى زائد 18، و128 إعداد Exclusive. فيه SYNC في Sound FX يبقى شغّالاً ويتبع BPM للطقم، وL/R في Looper على كل الصفحات ويُحفظ في الجلسة، وحتى 88 إيقاعاً في كل طقم، وحفظ جلسات أخف بكثير، مع تحميل الجلسات القديمة دون تغيير. وفيه أيضاً المظهر الجديد من الإصدار 1.17 مع مقابض واقعية وألواح من المعدن المصقول، ويضم من الإصدار 1.16 أربعة عوالم في Sound FX ‏(Analog Delay وBitcrusher وRing Mod وGranular)، وسلاسل حتى أربعة مؤثرات، وإعدادات Factory 64 المجددة مع بنك Custom. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة في سلسلة ولكل واحد EQ خاص به، وثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وحتى 88 إيقاعاً في كل طقم، و64 إعداد Factory و128 إعداد Exclusive، والميكسر التناظري والماسترنغ. بلا إعلانات وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
               "تشتريه عبر Google Play. هذا الموقع لا يبيع التطبيق وليس فيه زر تنزيل."
             ]
           },
@@ -13902,7 +14739,7 @@
           {
             "question": "على أي أجهزة يعمل وبأي لغات؟",
             "answer": [
-              "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.19. لا توجد حالياً نسخة لآيفون.",
+              "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.20. لا توجد حالياً نسخة لآيفون.",
               "جُرّب التطبيق على هواتف أندرويد مختلفة. ولم يُجرَّب على التابلت، لذلك لا نَعِد بدعم التابلت.",
               "على الهاتف يبقى التطبيق قائماً، بوضع طولي.",
               "التطبيق بأربع لغات: الإنجليزية والعبرية والروسية والعربية. تبدّل اللغة من Settings، في صف Language."
@@ -13912,7 +14749,7 @@
             "question": "هل يعمل دون إنترنت؟ هل يرى أحد موسيقاي؟",
             "answer": [
               "نعم، يعمل دون اتصال بالإنترنت. التطبيق لا يطلب إذن الإنترنت أصلاً.",
-              "الإذن الوحيد الذي يطلبه هو الميكروفون، عند أول ضغطة على Rec. يمكنك سحبه في أي وقت من إعدادات الهاتف.",
+              "الأذونات التي يعلنها هي الميكروفون والإشعارات وخدمة تشغيل صوت في الخلفية. يطلب الميكروفون عند أول ضغطة على Rec، ويمكنك سحبه في أي وقت من إعدادات الهاتف.",
               "تسجيلاتك وPresets وجلساتك تبقى على هاتفك، أو في المكان الذي تختاره للحفظ. لا توجد إعلانات ولا جمع لبيانات الاستخدام في التطبيق."
             ]
           },
@@ -13920,7 +14757,7 @@
             "question": "أنا مبتدئ. من أين أبدأ؟",
             "answer": [
               "افتح التطبيق والمس الأزرار. لا حاجة إلى دورة.",
-              "في Settings يبدأ Show tutorial جولة قصيرة. للجولة قائمة محطات: يمكنك التخطي، أو المتابعة من حيث توقفت، أو الإنهاء من القائمة.",
+              "في Settings يبدأ Show tutorial جولة قصيرة في التطبيق.",
               "في دليل المستخدم على هذا الموقع تسعة مواضيع، منها الميكسر التناظري والماسترنغ. ينتهي كل موضوع بثلاث نصائح للمبتدئين ونصيحة واحدة للمتقدمين."
             ]
           },
@@ -13939,7 +14776,7 @@
             "answer": [
               "يُفتح الميكسر التناظري بالنقر على LIVE SCOPE في أعلى الشاشة. لكل من Drums وLooper وMic قناة فيها Drive وHPF وHigh وMid وLow وComp وPan وWidth وM وS ومنزلق. قناة Master تعمل على المزيج كله. يُظهر SPECTRUM وMIX MAP أين تقع القنوات وأين تتصادم. وفيه 8 إعدادات.",
               "تُنهي نافذة الماسترنغ تسجيل WAV أو أغنية مستوردة لخدمات البث. في Beginner اختر أحد 8 أساليب، واستمع إلى A (قبل) وB (الأسلوب)، ثم المس Start mastering وصدّر. يفتح Advanced كلاً من Tone وDynamics وStereo وLoudness مع هدف LUFS خاص بك. تُفتح النافذة بعد تسجيل WAV ‏(Master this take) أو من MASTERING في Settings.",
-              "كلاهما جزء من الإصدار 1.19 على Google Play."
+              "كلاهما جزء من الإصدار 1.20 على Google Play."
             ]
           },
           {
@@ -14799,6 +15636,238 @@
                   360,
                   73
                 ]
+              }
+            ]
+          },
+          {
+            "id": "fx",
+            "title": "Sound FX",
+            "sections": [
+              {
+                "id": "fx-carousel-1",
+                "carousel": true,
+                "title": "شريط 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+                "steps": [
+                  {
+                    "text": "Sub Forge. أوكتاف إلى الأسفل، مع دفء الشريط.",
+                    "img": "assets/fx-worlds/ar/01-sub-forge.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Sub Forge: أوكتاف إلى الأسفل، مع دفء الشريط."
+                  },
+                  {
+                    "text": "Depth Drop. الطبقة تغوص في كل ضربة ثانية.",
+                    "img": "assets/fx-worlds/ar/02-depth-drop.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Depth Drop: الطبقة تغوص في كل ضربة ثانية."
+                  },
+                  {
+                    "text": "Bass Clamp. ثلاثة نطاقات، تُسحب إلى مستوى واحد.",
+                    "img": "assets/fx-worlds/ar/03-bass-clamp.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Bass Clamp: ثلاثة نطاقات، تُسحب إلى مستوى واحد."
+                  },
+                  {
+                    "text": "Floor Pump. انخفاض على الضربة، ثم انتفاخ ساطع.",
+                    "img": "assets/fx-worlds/ar/04-floor-pump.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Floor Pump: انخفاض على الضربة، ثم انتفاخ ساطع."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-2",
+                "carousel": true,
+                "title": "شريط 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+                "steps": [
+                  {
+                    "text": "Iron Growl. موجة مطوية، وفيها حركة.",
+                    "img": "assets/fx-worlds/ar/05-iron-growl.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Iron Growl: موجة مطوية، وفيها حركة."
+                  },
+                  {
+                    "text": "Psy Orbit. مسح رنيني وصدى على الضربة.",
+                    "img": "assets/fx-worlds/ar/06-psy-orbit.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Psy Orbit: مسح رنيني وصدى على الضربة."
+                  },
+                  {
+                    "text": "Thick Vein. ست نسخ منجرفة، واسعة.",
+                    "img": "assets/fx-worlds/ar/07-thick-vein.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Thick Vein: ست نسخ منجرفة، واسعة."
+                  },
+                  {
+                    "text": "Kick Bond. ركلة مضبوطة على أخفض نغمة.",
+                    "img": "assets/fx-worlds/ar/08-kick-bond.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Kick Bond: ركلة مضبوطة على أخفض نغمة."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-3",
+                "carousel": true,
+                "title": "شريط 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+                "steps": [
+                  {
+                    "text": "Step Ladder. ست عشرة خطوة من المرشح.",
+                    "img": "assets/fx-worlds/ar/09-step-ladder.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Step Ladder: ست عشرة خطوة من المرشح."
+                  },
+                  {
+                    "text": "Velvet Rotor. خزانة تدور.",
+                    "img": "assets/fx-worlds/ar/10-velvet-rotor.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Velvet Rotor: خزانة تدور."
+                  },
+                  {
+                    "text": "Mirror Tape. الشريحة، تُعزف إلى الوراء.",
+                    "img": "assets/fx-worlds/ar/11-mirror-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Mirror Tape: الشريحة، تُعزف إلى الوراء."
+                  },
+                  {
+                    "text": "FM. أربعة مشغّلات على نغماتك.",
+                    "img": "assets/fx-worlds/ar/12-fm.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة FM: أربعة مشغّلات على نغماتك."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-4",
+                "carousel": true,
+                "title": "شريط 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+                "steps": [
+                  {
+                    "text": "Analog Delay. أصداء تزداد عتمة.",
+                    "img": "assets/fx-worlds/ar/13-analog-delay.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Analog Delay: أصداء تزداد عتمة."
+                  },
+                  {
+                    "text": "Bitcrusher. بتات أقل، عن قصد.",
+                    "img": "assets/fx-worlds/ar/14-bitcrusher.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Bitcrusher: بتات أقل، عن قصد."
+                  },
+                  {
+                    "text": "Ring Mod. طبقة ثانية، مضروبة إلى الداخل.",
+                    "img": "assets/fx-worlds/ar/15-ring-mod.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Ring Mod: طبقة ثانية، مضروبة إلى الداخل."
+                  },
+                  {
+                    "text": "Granular. النغمة، مقطّعة إلى حبيبات.",
+                    "img": "assets/fx-worlds/ar/16-granular.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Granular: النغمة، مقطّعة إلى حبيبات."
+                  }
+                ]
+              },
+              {
+                "id": "fx-carousel-5",
+                "carousel": true,
+                "title": "شريط 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+                "steps": [
+                  {
+                    "text": "Vowel Morph. حركة تتحرك على الضربة.",
+                    "img": "assets/fx-worlds/ar/17-vowel-morph.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Vowel Morph: حركة تتحرك على الضربة."
+                  },
+                  {
+                    "text": "Worn Tape. واو، رفرفة، فحيح وطقطقة.",
+                    "img": "assets/fx-worlds/ar/18-worn-tape.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Worn Tape: واو، رفرفة، فحيح وطقطقة."
+                  },
+                  {
+                    "text": "Trance Gate. ست عشرة خطوة من العلو.",
+                    "img": "assets/fx-worlds/ar/19-trance-gate.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Trance Gate: ست عشرة خطوة من العلو."
+                  },
+                  {
+                    "text": "Shimmer Reverb. صدى يرتقي.",
+                    "img": "assets/fx-worlds/ar/20-shimmer.jpg",
+                    "size": [
+                      630,
+                      1120
+                    ],
+                    "alt": "شريحة Shimmer Reverb: صدى يرتقي."
+                  }
+                ]
+              }
+            ],
+            "tipsBeginner": [
+              "الحلقة الذهبية تعني أن المؤثر يعمل. الحلقة الخضراء اقتراح، ولا يعمل حتى تضغط.",
+              "ترتيب التشغيل هو ترتيب مرور الصوت. يمكن تشغيل حتى أربعة مؤثرات معًا.",
+              "في Amount، ‏0% هي النغمة الجافة. المؤثر يعمل كاملًا عند 72%، وبعد ذلك يبقى يعمل ويدفع أكثر."
+            ],
+            "tipAdvanced": "مؤثرا زمن هما الحد: Mirror Tape و Analog Delay و Granular و Shimmer. مؤثر زمن ثالث يُرفض.",
+            "steps": [
+              {
+                "text": "عشرون عالمًا. حتى أربعة تعمل معًا، بترتيب تشغيلها. خمسة أشرطة، أربعة مؤثرات في كل واحد. الحرف على الشريحة يجلس على الزر، والسلسلة هي ترتيب التشغيل، ونصيحة EQ نقطة بداية لهذا المؤثر فقط."
               }
             ]
           },
@@ -16345,7 +17414,7 @@
             ],
             "tipsBeginner": [
               "الـ Preset يحفظ صوتاً واحداً. الجلسة تحفظ المشروع كله: اللوبات وقنوات Mic والطبول والـ Presets.",
-              "للجولة قائمة محطات. يمكنك التخطي أو المتابعة من حيث توقفت أو الإنهاء من القائمة.",
+              "لا تعرف من أين تبدأ؟ افتح Settings واضغط Show tutorial لجولة قصيرة في التطبيق.",
               "Export all ينشئ ملفاً واحداً بكل الجلسات. احتفظ به كنسخة احتياطية، أو استخدمه للانتقال إلى هاتف آخر عبر Import all."
             ],
             "tipAdvanced": "Restore Factory 64 يكتب فوق أي تغييرات أجريتها في إعدادات Factory وفي حزم طبول Style وExclusive. اقبل عرض نسخ إعداداتك إلى Custom، أو احفظ جلسة أولاً: فهي تحفظ إعداداتك وبنوك الطبول، فيمكنك تحميل نسختك من جديد.",
@@ -16882,7 +17951,7 @@
           {
             "id": "experimental",
             "name": "EXPERIMENTAL",
-            "body": "الحزمة الأكثر تعقيداً في المجموعة. 8 قنوات تشمل Kick وSnare وHigh وPerc وBass وTexture وFX وVocal، مع إيقاعات مدمجة وانتقالات تلقائية.",
+            "body": "الحزمة الأكثر تعقيداً في المجموعة. 8 قنوات: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، مع إيقاعات مدمجة وانتقالات تلقائية.",
             "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
             "styles": [
               "Seed Lab",
@@ -17104,7 +18173,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro لأندرويد متاح الآن على Google Play. المشتريات غير متاحة على هذا الموقع حالياً.",
-        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.19. يضيف أربعة عوالم Sound FX (Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb)، وEQ وGain للطبول من ناقص 18 ديسيبل إلى زائد 18، و128 إعداد صوت Exclusive. يبقى أيضاً SYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً في الطقم، وحفظ جلسات أخف، والميكسر التناظري ونافذة الماسترنغ. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزم طبول Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
+        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، وثماني قنوات طبول مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وGain لكل قناة طبول من ناقص 18 ديسيبل إلى زائد 18، و128 إعداد صوت Exclusive. وفيه أيضاً حتى 88 إيقاعاً في الطقم، والميكسر التناظري ونافذة الماسترنغ. بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزم طبول Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
         "priceNote": "غير معروض للبيع على هذا الموقع",
         "includes": [
           "L Studio Pro لأندرويد على Google Play",
@@ -17139,7 +18208,7 @@
         "navLabel": "التحديثات",
         "pageTitle": "ما الجديد في L Studio؟",
         "pageKicker": "L-STUDIO / التحديثات",
-        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.19. يضيف أربعة عوالم Sound FX، وهي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، فيصير هناك عشرون عالماً، وما زال حتى أربعة معاً. لكل عيّنة طبل EQ وcutoff من نوع low-pass وGain يمكنه أيضاً خفض الضربة، ويمكن نسخ عيّنة مشكّلة إلى Custom أو إلى نوع. هناك 128 إعداد Exclusive، ستة عشر أسلوباً بثمانية إعدادات في كل واحد. يبقى SYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً في الطقم، وحفظ جلسات أخف. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
         "tickerLabel": "التحديثات",
         "statusLabels": {
           "in_progress": "قيد العمل",
@@ -17153,11 +18222,58 @@
         },
         "items": [
           {
+            "id": "app-1-20",
+            "status": "shipped",
+            "title": "الآن على Google Play: الإصدار 1.20، شراء واحد مع 20 عالماً في Sound FX و4754 عيّنة طبول",
+            "ticker": "الإصدار 1.20 متاح الآن على Google Play",
+            "summary": "الإصدار 1.20 متاح الآن على Google Play. شراء بدفعة واحدة: بلا اشتراك وبلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال.",
+            "sections": [
+              {
+                "title": "Sound FX",
+                "bullets": [
+                  "20 مؤثراً، حتى أربعة في سلسلة، ولكل واحد EQ خاص به (LOW, MID, HIGH, TILT)، ومعظمها فيها أيضاً RATE وكذلك SYNC مع إيقاع الطبول.",
+                  "الأزواج المتعارضة محظورة، والشركاء الجيدون يضيئون بالأخضر، والسلسلة الثقيلة تحذّرك."
+                ]
+              },
+              {
+                "title": "الطبول",
+                "bullets": [
+                  "16 خطوة، ومدى BPM من 1 إلى 240، مع Swing, Humanize, Ratchet، وحتى 88 إيقاعاً في كل طقم، وثماني قنوات: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
+                  "4754 عيّنة طبول على الجهاز، في 16 أسلوباً مع 33 عيّنة في كل خلية لكل من Kick, Snare, Hi-Hat, Perc, Bass, FX, Voice.",
+                  "64 طقم Factory في 8 حزم، و88 طقم Exclusive في 11 حزمة، وحتى 33 صفحة خاصة بك، وحتى 88 عيّنة من عيّناتك لكل قناة."
+                ]
+              },
+              {
+                "title": "اللوبر والميكسر والماسترنغ",
+                "bullets": [
+                  "اللوبر يسجّل بالضبط ما تسمعه: الصدى، تدحرج Pad، التذبذب، STOP، PAN، Sound FX، كلها تدخل في التسجيل.",
+                  "في الميكسر التناظري قنوات DRUMS, LOOPER, MIC, MASTER، و8 إعدادات مسبقة.",
+                  "الماسترنغ يستورد WAV, MP3, AAC, FLAC, M4A، ويصدّر WAV (24 أو 16 بت) أو FLAC أو MP3 320."
+                ]
+              },
+              {
+                "title": "الصوت",
+                "bullets": [
+                  "ثمانية مفاتيح، لكل منها تردد بالهرتز حتى منزلتين عشريتين، وخمسة مفاتيح سوداء مضبوطة بينها، وثمانية سلالم جاهزة، وثماني خانات لضبطاتك الخاصة.",
+                  "64 إعداد Factory و128 إعداد Exclusive."
+                ]
+              }
+            ],
+            "tickerMore": [
+              "عشرون عالماً في Sound FX، حتى أربعة في سلسلة، ولكل واحد EQ خاص به",
+              "4754 عيّنة طبول على الجهاز، في 16 أسلوباً",
+              "ثماني قنوات طبول: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
+              "اللوبر يسجّل بالضبط ما تسمعه",
+              "الماسترنغ يصدّر WAV, FLAC, MP3 320",
+              "شراء واحد: بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت"
+            ]
+          },
+          {
             "id": "app-1-19",
             "status": "shipped",
-            "title": "الآن على Google Play: الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
-            "ticker": "الإصدار 1.19 متاح الآن على Google Play",
-            "summary": "الإصدار 1.19 متاح الآن على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
+            "title": "الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
+            "ticker": "الإصدار 1.19 على Google Play",
+            "summary": "الإصدار 1.19 على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
             "images": [
               "/assets/updates/119/sound-fx.jpg",
               "/assets/updates/119/drums.jpg",
@@ -17212,9 +18328,9 @@
           {
             "id": "app-1-18",
             "status": "shipped",
-            "title": "الآن على Google Play: الإصدار 1.18 مع 88 إيقاعاً وحفظ جلسات أخف",
-            "ticker": "الآن على Google Play: الإصدار 1.18، وSYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً، وحفظ جلسات أخف بكثير",
-            "summary": "الإصدار 1.18 متاح الآن على Google Play (حُدّث في 30 نوفمبر 2026).",
+            "title": "الإصدار 1.18 مع 88 إيقاعاً وحفظ جلسات أخف",
+            "ticker": "الإصدار 1.18، وSYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً، وحفظ جلسات أخف بكثير",
+            "summary": "الإصدار 1.18 على Google Play (حُدّث في 30 نوفمبر 2026).",
             "sections": [
               {
                 "title": "ما الجديد في 1.18",
@@ -17230,9 +18346,9 @@
           {
             "id": "app-1-17",
             "status": "shipped",
-            "title": "الآن على Google Play: الإصدار 1.17 بمظهر جديد",
-            "ticker": "الآن على Google Play: الإصدار 1.17، مقابض واقعية، وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما",
-            "summary": "الإصدار 1.17 متاح الآن على Google Play (حُدّث في 24 نوفمبر 2026).",
+            "title": "الإصدار 1.17 بمظهر جديد",
+            "ticker": "الإصدار 1.17، مقابض واقعية، وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما",
+            "summary": "الإصدار 1.17 على Google Play (حُدّث في 24 نوفمبر 2026).",
             "sections": [
               {
                 "title": "ما الجديد في 1.17",
@@ -17922,9 +19038,9 @@
             "alt": "6/8: نظام طبول ذكي. 16 أسلوباً وزر RANDOM يبني الإيقاعات حسب النوع الموسيقي."
           },
           "home-samples": {
-            "title": "3696 عيّنة، بدون إنترنت.",
+            "title": "عيّنات الطبول، بدون إنترنت.",
             "text": "عيّنات حسب الأسلوب لكل قناة، بما فيها حزم طبول جاهزة.",
-            "alt": "7/8: 3696 عيّنة، بدون إنترنت. عيّنات حسب الأسلوب لكل قناة، بما فيها حزم طبول جاهزة."
+            "alt": "7/8: عيّنات الطبول، بدون إنترنت. عيّنات حسب الأسلوب لكل قناة، بما فيها حزم طبول جاهزة."
           },
           "home-mix-mastering": {
             "title": "مكساج وماسترينغ.",

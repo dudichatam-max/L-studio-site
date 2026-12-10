@@ -229,20 +229,20 @@ const COPY: Record<SeoPageId, Record<Language, SeoCopy>> = {
     en: {
       title: "Updates | L Studio",
       description:
-        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.19. It adds four Sound FX worlds, Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, so there are twenty worlds, still up to four at once. Every drum sample has EQ, a low-pass cutoff, and gain that can also lower the hit, and a shaped sample can be copied into Custom or a genre. There are 128 Exclusive presets, sixteen styles with eight presets each. It keeps Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms per kit, and smaller session saves. New versions arrive as automatic updates through Google Play once they are approved.",
+        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.20. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
     },
     he: {
       title: "עדכונים | L Studio",
-      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.19. היא מוסיפה ארבעה עולמות Sound FX, בשם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כך שיש עשרים עולמות, ועדיין עד ארבעה יחד. לכל דגימת תוף יש EQ, cutoff של low-pass, וגם Gain שיכול גם להנמיך את המכה, ואפשר להעתיק דגימה מעוצבת אל Custom או אל ז'אנר. יש 128 פריסטי Exclusive, שישה עשר סגנונות עם שמונה פריסטים בכל אחד. נשמרים SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     },
     ru: {
       title: "Обновления | L Studio",
       description:
-        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.19. В ней четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, так что миров теперь двадцать, и по-прежнему до четырёх сразу. У каждого сэмпла ударных есть EQ, низкочастотный cutoff и gain, который может и снизить удар, а оформленный сэмпл можно скопировать в Custom или в жанр. Есть 128 пресетов Exclusive, шестнадцать стилей по восемь пресетов. Остаются SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов в наборе и более лёгкое сохранение сессий. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     },
     ar: {
       title: "التحديثات | L Studio",
-      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.19. يضيف أربعة عوالم Sound FX، وهي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، فيصير هناك عشرون عالماً، وما زال حتى أربعة معاً. لكل عيّنة طبل EQ وcutoff من نوع low-pass وGain يمكنه أيضاً خفض الضربة، ويمكن نسخ عيّنة مشكّلة إلى Custom أو إلى نوع. هناك 128 إعداد Exclusive، ستة عشر أسلوباً بثمانية إعدادات في كل واحد. يبقى SYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً في الطقم، وحفظ جلسات أخف. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     },
   },
   buy: {
@@ -357,15 +357,15 @@ type SeoMobileApplication = {
  * App facts for structured data, and the ONE Play-version constant for site badges.
  * Change softwareVersion here when the current Google Play version changes (then
  * update Privacy/Terms/hero fallbacks automatically, and the matching sentences
- * in content.json). Source: Google Play listing, version 1.19
- * (previous: 1.18, updated 2026-11-30; 1.17, updated 2026-11-24),
+ * in content.json). Source: Google Play listing, version 1.20 (versionCode 21)
+ * (previous: 1.19; 1.18, updated 2026-11-30; 1.17, updated 2026-11-24),
  * minSdk 24 = Android 7.0. Size: see the fileSize line below.
  * No price on the site or in JSON-LD (David, 2026-11-27): the price lives on Google Play only.
  */
 export const APP_FACTS = {
   operatingSystem: "Android 7.0+",
-  softwareVersion: "1.19",
-  fileSize: "160.5MB", // last measured signed Play APK is still the 1.18 universal build, 168,285,166 bytes = 160.5 MiB. The 1.19 APK size is not remeasured here.
+  softwareVersion: "1.20",
+  fileSize: "160.5MB", // last measured signed Play APK is still the 1.18 universal build, 168,285,166 bytes = 160.5 MiB. The 1.19 and 1.20 APK sizes are not remeasured here.
 } as const;
 
 const APP_SCREENSHOTS = [
