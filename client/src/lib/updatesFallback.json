@@ -3,7 +3,7 @@
     "navLabel": "עדכונים",
     "pageTitle": "מה חדש בתוכנת L Studio?",
     "pageKicker": "L-STUDIO / עדכונים",
-    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.19. היא מוסיפה ארבעה עולמות Sound FX, בשם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כך שיש עשרים עולמות, ועדיין עד ארבעה יחד. לכל דגימת תוף יש EQ, cutoff של low-pass, וגם Gain שיכול גם להנמיך את המכה, ואפשר להעתיק דגימה מעוצבת אל Custom או אל ז'אנר. יש 128 פריסטי Exclusive, שישה עשר סגנונות עם שמונה פריסטים בכל אחד. נשמרים SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים לערכה, ושמירת סשנים במשקל נמוך. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     "tickerLabel": "עדכונים",
     "statusLabels": {
       "in_progress": "בעבודה",
@@ -17,11 +17,58 @@
     },
     "items": [
       {
+        "id": "app-1-20",
+        "status": "shipped",
+        "title": "גרסה 1.20 זמינה עכשיו בחנות Google Play, רכישה אחת עם 20 עולמות Sound FX וגם 4,754 סאמפלים של תופים",
+        "ticker": "גרסה 1.20 זמינה עכשיו בחנות Google Play",
+        "summary": "גרסה 1.20 זמינה עכשיו בחנות Google Play. רכישה אחת: בלי מנוי, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון, והיא לא מבקשת הרשאת אינטרנט, אז הכול רץ בטלפון, אופליין.",
+        "sections": [
+          {
+            "title": "Sound FX",
+            "bullets": [
+              "20 אפקטים, עד ארבעה בשרשרת, לכל אחד EQ משלו (LOW, MID, HIGH, TILT), וברובם גם RATE וגם SYNC לטמפו של התופים.",
+              "זוגות שמתנגשים חסומים, שותפים טובים נדלקים בירוק, ושרשרת כבדה מזהירה."
+            ]
+          },
+          {
+            "title": "תופים",
+            "bullets": [
+              "שמונה ערוצים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice. 16 צעדים, BPM מ 1 עד 240, Swing, Humanize וגם Ratchet, ועד 88 מקצבים לערכה.",
+              "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות עם 33 סאמפלים בכל תא של Kick, Snare, Hi-Hat, Perc, Bass, FX וגם Voice.",
+              "64 ערכות Factory ב 8 חבילות, 88 ערכות Exclusive ב 11 חבילות, עד 33 דפים משלכם, ועד 88 סאמפלים שלכם לכל ערוץ."
+            ]
+          },
+          {
+            "title": "לופר, מיקסר ומאסטרינג",
+            "bullets": [
+              "הלופר מקליט בדיוק מה ששומעים: Sound FX, אקו, PAN, הרול של הפד, STOP והוואבל נכנסים להקלטה.",
+              "במיקסר האנלוגי יש ערוצים לתופים, ללופר, למיקרופון ולמאסטר, וגם 8 פריסטים.",
+              "המאסטרינג מייבא WAV, MP3, AAC, FLAC וגם M4A, ומייצא WAV (24 או 16 ביט), FLAC או MP3 320."
+            ]
+          },
+          {
+            "title": "סאונד",
+            "bullets": [
+              "שמונה קלידים, כל אחד נקבע ב Hz עם שתי ספרות אחרי הנקודה, חמישה קלידים שחורים מכוונים ביניהם, שמונה סולמות מוכנים ושמונה חריצים לכיוונים משלכם.",
+              "64 פריסטי Factory וגם 128 פריסטי Exclusive."
+            ]
+          }
+        ],
+        "tickerMore": [
+          "עשרים עולמות Sound FX, עד ארבעה בשרשרת, ולכל אחד EQ משלו",
+          "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות",
+          "שמונה ערוצי תופים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice",
+          "הלופר מקליט בדיוק מה ששומעים",
+          "המאסטרינג מייצא WAV, FLAC וגם MP3 320",
+          "רכישה אחת: בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט"
+        ]
+      },
+      {
         "id": "app-1-19",
         "status": "shipped",
-        "title": "גרסה 1.19 זמינה עכשיו בחנות Google Play, עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
-        "ticker": "גרסה 1.19 זמינה עכשיו בחנות Google Play",
-        "summary": "גרסה 1.19 זמינה עכשיו בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
+        "title": "גרסה 1.19 עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
+        "ticker": "גרסה 1.19 בחנות Google Play",
+        "summary": "גרסה 1.19 בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
           "/assets/updates/119/drums.jpg",
@@ -76,9 +123,9 @@
       {
         "id": "app-1-18",
         "status": "shipped",
-        "title": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם עד 88 מקצבים ושמירת סשנים במשקל נמוך",
-        "ticker": "גרסה 1.18 זמינה עכשיו בחנות Google Play, עם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים, ושמירת סשנים במשקל נמוך",
-        "summary": "גרסה 1.18 זמינה עכשיו בחנות Google Play, ועודכנה ביום 30 בנובמבר 2026.",
+        "title": "גרסה 1.18 עם עד 88 מקצבים ושמירת סשנים במשקל נמוך",
+        "ticker": "גרסה 1.18 עם SYNC ב Sound FX, L/R ב Looper בכל העמודים, עד 88 מקצבים, ושמירת סשנים במשקל נמוך",
+        "summary": "גרסה 1.18 בחנות Google Play, ועודכנה ביום 30 בנובמבר 2026.",
         "sections": [
           {
             "title": "מה חדש ב 1.18",
@@ -94,9 +141,9 @@
       {
         "id": "app-1-17",
         "status": "shipped",
-        "title": "גרסה 1.17 זמינה עכשיו בחנות Google Play, עם עיצוב חדש",
-        "ticker": "גרסה 1.17 זמינה עכשיו בחנות Google Play, עם כפתורים ריאליסטיים, לוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם",
-        "summary": "גרסה 1.17 זמינה עכשיו בחנות Google Play, ועודכנה ביום 24 בנובמבר 2026.",
+        "title": "גרסה 1.17 עם עיצוב חדש",
+        "ticker": "גרסה 1.17 עם כפתורים ריאליסטיים, לוחות מתכת מוברשת, ושחזור יצרן לערכות תופים, לפריסטים או לשניהם",
+        "summary": "גרסה 1.17 בחנות Google Play, ועודכנה ביום 24 בנובמבר 2026.",
         "sections": [
           {
             "title": "מה חדש ב 1.17",
@@ -659,7 +706,7 @@
     "navLabel": "Updates",
     "pageTitle": "What's new in L Studio?",
     "pageKicker": "L-STUDIO / UPDATES",
-    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.19. It adds four Sound FX worlds, Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, so there are twenty worlds, still up to four at once. Every drum sample has EQ, a low-pass cutoff, and gain that can also lower the hit, and a shaped sample can be copied into Custom or a genre. There are 128 Exclusive presets, sixteen styles with eight presets each. It keeps Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms per kit, and smaller session saves. New versions arrive as automatic updates through Google Play once they are approved.",
+    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.20. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
     "tickerLabel": "Updates",
     "statusLabels": {
       "in_progress": "In progress",
@@ -673,11 +720,58 @@
     },
     "items": [
       {
+        "id": "app-1-20",
+        "status": "shipped",
+        "title": "On Google Play now: version 1.20, one purchase with 20 Sound FX worlds and 4,754 drum samples",
+        "ticker": "Version 1.20 is on Google Play now",
+        "summary": "Version 1.20 is on Google Play now. One purchase: no subscription, no ads, no in-app purchases, no account, and no internet permission, so everything runs offline on your phone.",
+        "sections": [
+          {
+            "title": "Sound FX",
+            "bullets": [
+              "Twenty effects, up to four in a chain, each with its own EQ (LOW, MID, HIGH, TILT) and, on most, RATE and SYNC to the drum tempo.",
+              "Clashing pairs are blocked, good partners glow green, and heavy chains warn you."
+            ]
+          },
+          {
+            "title": "Drums",
+            "bullets": [
+              "Eight channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice. 16 steps, BPM 1 to 240, Swing, Humanize and Ratchet, with up to 88 rhythms per kit.",
+              "4,754 drum samples on the device, in 16 styles with 33 samples in each cell for Kick, Snare, Hi-Hat, Perc, Bass, FX and Voice.",
+              "64 Factory kits in 8 packs and 88 Exclusive kits in 11 packs, up to 33 custom pages, and up to 88 of your own samples per channel."
+            ]
+          },
+          {
+            "title": "Looper, Mixer and Mastering",
+            "bullets": [
+              "The Looper records exactly what you hear: Sound FX, echo, PAN, the Pad's roll, STOP and wobble go into the take.",
+              "The Analog Mixer has DRUMS, LOOPER, MIC and MASTER strips, and 8 presets.",
+              "Mastering imports WAV, MP3, AAC, FLAC and M4A, and exports WAV (24 or 16-bit), FLAC or MP3 320."
+            ]
+          },
+          {
+            "title": "Sound",
+            "bullets": [
+              "Eight keys, each set in Hz to two decimals, with five black keys tuned between them, eight ready scales, and eight slots for your own tunings.",
+              "64 Factory and 128 Exclusive presets."
+            ]
+          }
+        ],
+        "tickerMore": [
+          "Twenty Sound FX worlds, up to four in a chain, each with its own EQ",
+          "4,754 drum samples on the device, in 16 styles",
+          "Eight drum channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice",
+          "The Looper records exactly what you hear",
+          "Mastering exports WAV, FLAC and MP3 320",
+          "One purchase: no ads, no in-app purchases, no account, no internet permission"
+        ]
+      },
+      {
         "id": "app-1-19",
         "status": "shipped",
-        "title": "On Google Play now: version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
+        "title": "Version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
         "ticker": "Version 1.19 is on Google Play now",
-        "summary": "Version 1.19 is on Google Play now. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
+        "summary": "Version 1.19 came to Google Play. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
           "/assets/updates/119/drums.jpg",
@@ -732,9 +826,9 @@
       {
         "id": "app-1-18",
         "status": "shipped",
-        "title": "On Google Play now: version 1.18 with 88 rhythms and smaller session saves",
-        "ticker": "On Google Play now: version 1.18, Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms, and much smaller session saves",
-        "summary": "Version 1.18 is on Google Play now (updated Nov 30, 2026).",
+        "title": "Version 1.18 with 88 rhythms and smaller session saves",
+        "ticker": "Version 1.18, Sound FX SYNC, Looper L/R on all pages, up to 88 rhythms, and much smaller session saves",
+        "summary": "Version 1.18 came to Google Play (updated Nov 30, 2026).",
         "sections": [
           {
             "title": "What's new in 1.18",
@@ -750,9 +844,9 @@
       {
         "id": "app-1-17",
         "status": "shipped",
-        "title": "On Google Play now: version 1.17 with a new look",
-        "ticker": "On Google Play now: version 1.17, realistic knobs, brushed metal panels, and Factory restore for drum kits, presets, or both",
-        "summary": "Version 1.17 is on Google Play now (updated Nov 24, 2026).",
+        "title": "Version 1.17 with a new look",
+        "ticker": "Version 1.17, realistic knobs, brushed metal panels, and Factory restore for drum kits, presets, or both",
+        "summary": "Version 1.17 came to Google Play (updated Nov 24, 2026).",
         "sections": [
           {
             "title": "What's new in 1.17",
@@ -1315,7 +1409,7 @@
     "navLabel": "Обновления",
     "pageTitle": "Что нового в L Studio?",
     "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.19. В ней четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, так что миров теперь двадцать, и по-прежнему до четырёх сразу. У каждого сэмпла ударных есть EQ, низкочастотный cutoff и gain, который может и снизить удар, а оформленный сэмпл можно скопировать в Custom или в жанр. Есть 128 пресетов Exclusive, шестнадцать стилей по восемь пресетов. Остаются SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов в наборе и более лёгкое сохранение сессий. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     "tickerLabel": "Обновления",
     "statusLabels": {
       "in_progress": "В работе",
@@ -1329,11 +1423,58 @@
     },
     "items": [
       {
+        "id": "app-1-20",
+        "status": "shipped",
+        "title": "Теперь в Google Play: версия 1.20, одна покупка, 20 миров Sound FX и 4754 сэмпла ударных",
+        "ticker": "Версия 1.20 уже в Google Play",
+        "summary": "Версия 1.20 уже в Google Play. Одна покупка: без подписки, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет, поэтому всё работает офлайн на телефоне.",
+        "sections": [
+          {
+            "title": "Sound FX",
+            "bullets": [
+              "20 эффектов, до четырёх в цепочке, у каждого свой EQ (LOW, MID, HIGH, TILT), а у большинства ещё RATE и SYNC с темпом ударных.",
+              "Конфликтующие пары заблокированы, хорошие партнёры подсвечиваются зелёным, а тяжёлая цепочка предупреждает."
+            ]
+          },
+          {
+            "title": "Ударные",
+            "bullets": [
+              "Восемь каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice. 16 шагов, BPM от 1 до 240, Swing, Humanize и Ratchet, до 88 ритмов в каждом наборе.",
+              "4754 сэмпла ударных на устройстве, в 16 стилях по 33 сэмпла в каждой ячейке для Kick, Snare, Hi-Hat, Perc, Bass, FX и Voice.",
+              "64 набора Factory в 8 паках, 88 наборов Exclusive в 11 паках, до 33 собственных страниц и до 88 ваших сэмплов на канал."
+            ]
+          },
+          {
+            "title": "Лупер, микшер и мастеринг",
+            "bullets": [
+              "Лупер записывает ровно то, что вы слышите: Sound FX, эхо, PAN, ролл Pad, STOP и wobble попадают в дубль.",
+              "В Analog Mixer есть каналы DRUMS, LOOPER, MIC и MASTER и 8 пресетов.",
+              "Мастеринг импортирует WAV, MP3, AAC, FLAC и M4A и экспортирует WAV (24 или 16 бит), FLAC или MP3 320."
+            ]
+          },
+          {
+            "title": "Звук",
+            "bullets": [
+              "Восемь клавиш, у каждой частота в Гц до двух знаков после запятой, пять чёрных клавиш между ними, восемь готовых гамм и восемь ячеек для ваших строев.",
+              "64 пресета Factory и 128 пресетов Exclusive."
+            ]
+          }
+        ],
+        "tickerMore": [
+          "Двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ",
+          "4754 сэмпла ударных на устройстве, в 16 стилях",
+          "Восемь каналов ударных: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice",
+          "Лупер записывает ровно то, что вы слышите",
+          "Мастеринг экспортирует WAV, FLAC и MP3 320",
+          "Одна покупка: без рекламы, без встроенных покупок, без аккаунта, без разрешения на интернет"
+        ]
+      },
+      {
         "id": "app-1-19",
         "status": "shipped",
-        "title": "Теперь в Google Play: версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
-        "ticker": "Версия 1.19 уже в Google Play",
-        "summary": "Версия 1.19 уже в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
+        "title": "Версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
+        "ticker": "Версия 1.19 в Google Play",
+        "summary": "Версия 1.19 в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
           "/assets/updates/119/drums.jpg",
@@ -1388,9 +1529,9 @@
       {
         "id": "app-1-18",
         "status": "shipped",
-        "title": "Теперь в Google Play: версия 1.18 с 88 ритмами и более лёгким сохранением сессий",
-        "ticker": "Теперь в Google Play: версия 1.18, SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов и гораздо более лёгкое сохранение сессий",
-        "summary": "Версия 1.18 уже в Google Play (обновлена 30 ноября 2026).",
+        "title": "Версия 1.18 с 88 ритмами и более лёгким сохранением сессий",
+        "ticker": "Версия 1.18, SYNC в Sound FX, L/R в Looper на всех страницах, до 88 ритмов и гораздо более лёгкое сохранение сессий",
+        "summary": "Версия 1.18 в Google Play (обновлена 30 ноября 2026).",
         "sections": [
           {
             "title": "Что нового в 1.18",
@@ -1406,9 +1547,9 @@
       {
         "id": "app-1-17",
         "status": "shipped",
-        "title": "Теперь в Google Play: версия 1.17 с новым видом",
-        "ticker": "Теперь в Google Play: версия 1.17, реалистичные ручки, панели из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих",
-        "summary": "Версия 1.17 уже в Google Play (обновлена 24 ноября 2026).",
+        "title": "Версия 1.17 с новым видом",
+        "ticker": "Версия 1.17, реалистичные ручки, панели из шлифованного металла и восстановление Factory для наборов ударных, пресетов или обоих",
+        "summary": "Версия 1.17 в Google Play (обновлена 24 ноября 2026).",
         "sections": [
           {
             "title": "Что нового в 1.17",
@@ -1971,7 +2112,7 @@
     "navLabel": "التحديثات",
     "pageTitle": "ما الجديد في L Studio؟",
     "pageKicker": "L-STUDIO / التحديثات",
-    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.19. يضيف أربعة عوالم Sound FX، وهي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، فيصير هناك عشرون عالماً، وما زال حتى أربعة معاً. لكل عيّنة طبل EQ وcutoff من نوع low-pass وGain يمكنه أيضاً خفض الضربة، ويمكن نسخ عيّنة مشكّلة إلى Custom أو إلى نوع. هناك 128 إعداد Exclusive، ستة عشر أسلوباً بثمانية إعدادات في كل واحد. يبقى SYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً في الطقم، وحفظ جلسات أخف. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     "tickerLabel": "التحديثات",
     "statusLabels": {
       "in_progress": "قيد العمل",
@@ -1985,11 +2126,58 @@
     },
     "items": [
       {
+        "id": "app-1-20",
+        "status": "shipped",
+        "title": "الآن على Google Play: الإصدار 1.20، شراء واحد مع 20 عالماً في Sound FX و4754 عيّنة طبول",
+        "ticker": "الإصدار 1.20 متاح الآن على Google Play",
+        "summary": "الإصدار 1.20 متاح الآن على Google Play. شراء بدفعة واحدة: بلا اشتراك وبلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال.",
+        "sections": [
+          {
+            "title": "Sound FX",
+            "bullets": [
+              "20 مؤثراً، حتى أربعة في سلسلة، ولكل واحد EQ خاص به (LOW, MID, HIGH, TILT)، ومعظمها فيها أيضاً RATE وكذلك SYNC مع إيقاع الطبول.",
+              "الأزواج المتعارضة محظورة، والشركاء الجيدون يضيئون بالأخضر، والسلسلة الثقيلة تحذّرك."
+            ]
+          },
+          {
+            "title": "الطبول",
+            "bullets": [
+              "16 خطوة، ومدى BPM من 1 إلى 240، مع Swing, Humanize, Ratchet، وحتى 88 إيقاعاً في كل طقم، وثماني قنوات: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
+              "4754 عيّنة طبول على الجهاز، في 16 أسلوباً مع 33 عيّنة في كل خلية لكل من Kick, Snare, Hi-Hat, Perc, Bass, FX, Voice.",
+              "64 طقم Factory في 8 حزم، و88 طقم Exclusive في 11 حزمة، وحتى 33 صفحة خاصة بك، وحتى 88 عيّنة من عيّناتك لكل قناة."
+            ]
+          },
+          {
+            "title": "اللوبر والميكسر والماسترنغ",
+            "bullets": [
+              "اللوبر يسجّل بالضبط ما تسمعه: الصدى، تدحرج Pad، التذبذب، STOP، PAN، Sound FX، كلها تدخل في التسجيل.",
+              "في الميكسر التناظري قنوات DRUMS, LOOPER, MIC, MASTER، و8 إعدادات مسبقة.",
+              "الماسترنغ يستورد WAV, MP3, AAC, FLAC, M4A، ويصدّر WAV (24 أو 16 بت) أو FLAC أو MP3 320."
+            ]
+          },
+          {
+            "title": "الصوت",
+            "bullets": [
+              "ثمانية مفاتيح، لكل منها تردد بالهرتز حتى منزلتين عشريتين، وخمسة مفاتيح سوداء مضبوطة بينها، وثمانية سلالم جاهزة، وثماني خانات لضبطاتك الخاصة.",
+              "64 إعداد Factory و128 إعداد Exclusive."
+            ]
+          }
+        ],
+        "tickerMore": [
+          "عشرون عالماً في Sound FX، حتى أربعة في سلسلة، ولكل واحد EQ خاص به",
+          "4754 عيّنة طبول على الجهاز، في 16 أسلوباً",
+          "ثماني قنوات طبول: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
+          "اللوبر يسجّل بالضبط ما تسمعه",
+          "الماسترنغ يصدّر WAV, FLAC, MP3 320",
+          "شراء واحد: بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت"
+        ]
+      },
+      {
         "id": "app-1-19",
         "status": "shipped",
-        "title": "الآن على Google Play: الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
-        "ticker": "الإصدار 1.19 متاح الآن على Google Play",
-        "summary": "الإصدار 1.19 متاح الآن على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
+        "title": "الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
+        "ticker": "الإصدار 1.19 على Google Play",
+        "summary": "الإصدار 1.19 على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
         "images": [
           "/assets/updates/119/sound-fx.jpg",
           "/assets/updates/119/drums.jpg",
@@ -2044,9 +2232,9 @@
       {
         "id": "app-1-18",
         "status": "shipped",
-        "title": "الآن على Google Play: الإصدار 1.18 مع 88 إيقاعاً وحفظ جلسات أخف",
-        "ticker": "الآن على Google Play: الإصدار 1.18، وSYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً، وحفظ جلسات أخف بكثير",
-        "summary": "الإصدار 1.18 متاح الآن على Google Play (حُدّث في 30 نوفمبر 2026).",
+        "title": "الإصدار 1.18 مع 88 إيقاعاً وحفظ جلسات أخف",
+        "ticker": "الإصدار 1.18، وSYNC في Sound FX، وL/R في Looper على كل الصفحات، وحتى 88 إيقاعاً، وحفظ جلسات أخف بكثير",
+        "summary": "الإصدار 1.18 على Google Play (حُدّث في 30 نوفمبر 2026).",
         "sections": [
           {
             "title": "ما الجديد في 1.18",
@@ -2062,9 +2250,9 @@
       {
         "id": "app-1-17",
         "status": "shipped",
-        "title": "الآن على Google Play: الإصدار 1.17 بمظهر جديد",
-        "ticker": "الآن على Google Play: الإصدار 1.17، مقابض واقعية، وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما",
-        "summary": "الإصدار 1.17 متاح الآن على Google Play (حُدّث في 24 نوفمبر 2026).",
+        "title": "الإصدار 1.17 بمظهر جديد",
+        "ticker": "الإصدار 1.17، مقابض واقعية، وألواح من المعدن المصقول، واستعادة Factory لأطقم الطبول أو الإعدادات المسبقة أو كليهما",
+        "summary": "الإصدار 1.17 على Google Play (حُدّث في 24 نوفمبر 2026).",
         "sections": [
           {
             "title": "ما الجديد في 1.17",

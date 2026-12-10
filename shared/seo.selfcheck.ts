@@ -416,7 +416,7 @@ assert(
 );
 assert(heHome.includes("Performance Pad"), "Hebrew prerender isolates Performance Pad");
 assert(heHome.includes('class="bdi-list"'), "Hebrew prerender marks Latin lists");
-assert(heHome.includes('<bdi dir="ltr">3,696</bdi>'), "Hebrew prerender isolates 3,696");
+assert(heHome.includes('<bdi dir="ltr">4,754</bdi>'), "Hebrew prerender isolates 4,754");
 assert(
   !heHome.includes("Rap Techno"),
   "Hebrew prerender does not glue Rap and Techno together"
