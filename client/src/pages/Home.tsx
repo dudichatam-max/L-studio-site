@@ -18,8 +18,6 @@ import { isStructuredDrums, type FeatureBlock } from "@shared/prerender";
 import { BidiText } from "@/components/BidiText";
 import { DrumsCopy } from "@/components/DrumsCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
-import SoundGuide, { soundGuideDefaults, type SoundGuideCopy } from "@/components/SoundGuide";
-
 const factoryHero = {
   webp800: `${import.meta.env.BASE_URL}assets/factory-pack-hero-v4-800.webp`,
   webp1254: `${import.meta.env.BASE_URL}assets/factory-pack-hero-v4-1254.webp`,
@@ -373,7 +371,6 @@ export default function Home() {
   const finalCta = copy.finalCta ?? finalCtaDefault;
   const tester: TesterCopy = { ...testerDefaults[language], ...(copy.tester ?? {}) };
   const footer = copy.footer ?? footerDefault;
-  const soundGuide: SoundGuideCopy = { ...soundGuideDefaults[language], ...(copy.soundGuide ?? {}) };
   const chrome = chromeUi[language];
 
   const features = featureData[language];
@@ -462,9 +459,6 @@ export default function Home() {
           </div>
         </div>
       </div>
-
-      {/* 1.19 Sound guide: the nine Sound windows, three carousels of three (David, 2026-12-07). */}
-      <SoundGuide copy={soundGuide} language={language} isRtl={isRtl} />
 
       <main>
         {/* 1. The vision: first on the page (David, 2026-11-25) */}

@@ -380,6 +380,8 @@ for (const language of LANGUAGES) {
   );
   const updatesInner = renderPrerenderInner("updates", "/updates/", language, siteContent) ?? "";
   assert(updatesInner.includes("<h1>"), `${language} updates prerender h1`);
+  assert(updatesInner.includes('id="sound-guide"'), `${language} sound guide prerender is on updates`);
+  assert(!inner.includes('id="sound-guide"'), `${language} sound guide prerender is not on home`);
   const guideInner = renderPrerenderInner("guide", "/guide/", language, siteContent) ?? "";
   assert(guideInner.includes("<h1>"), `${language} guide prerender h1`);
 }

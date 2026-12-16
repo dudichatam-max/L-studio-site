@@ -12,6 +12,7 @@ import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { groupUpdates, mergeUpdates, updateScreenshots, type UpdatesCopy } from "@/lib/updatesCopy";
 import { BidiText } from "@/components/BidiText";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
+import SoundGuide, { soundGuideDefaults, type SoundGuideCopy } from "@/components/SoundGuide";
 
 type ChromeCopy = {
   back: string;
@@ -90,15 +91,20 @@ const emptyChrome = (language: Language): ChromeCopy => ({
   onThisPage: language === "he" ? "בעמוד הזה" : language === "ru" ? "На этой странице" : language === "ar" ? "في هذه الصفحة" : "On this page",
 });
 
+/** The three Sound-window carousels belong on the previous shipped note, 1.19. */
+const SOUND_GUIDE_UPDATE_ID = "app-1-19";
+
 export default function Updates() {
   const { language, isRtl } = useLanguage();
   const [copy, setCopy] = useState<UpdatesCopy>(() => mergeUpdates(language));
   const [chrome, setChrome] = useState<ChromeCopy>(() => emptyChrome(language));
+  const [soundGuide, setSoundGuide] = useState<SoundGuideCopy>(() => soundGuideDefaults[language]);
 
   useEffect(() => {
     let cancelled = false;
     setCopy(mergeUpdates(language));
     setChrome(emptyChrome(language));
+    setSoundGuide(soundGuideDefaults[language]);
     fetchSiteContent()
       .then((response) => (response.ok ? response.json() : null))
       .then((data) => {
@@ -106,6 +112,7 @@ export default function Updates() {
         const lang = data.languages?.[language];
         const guide = lang?.guide as GuideChrome | undefined;
         setCopy(mergeUpdates(language, lang?.updates));
+        setSoundGuide({ ...soundGuideDefaults[language], ...(lang?.soundGuide ?? {}) });
         if (guide) {
           const base = emptyChrome(language);
           setChrome({
@@ -291,6 +298,9 @@ export default function Updates() {
                             </figure>
                           ))}
                         </div>
+                      ) : null}
+                      {item.id === SOUND_GUIDE_UPDATE_ID ? (
+                        <SoundGuide copy={soundGuide} language={language} isRtl={isRtl} embedded />
                       ) : null}
                     </article>
                   );

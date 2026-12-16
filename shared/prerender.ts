@@ -42,7 +42,7 @@ export type FeatureBlock = {
 
 type LangCopy = {
   underHood?: { identity?: string; features?: FeatureBlock[] };
-  updates?: { pageIntro?: string; items?: Array<{ title?: string }> };
+  updates?: { pageIntro?: string; items?: Array<{ id?: string; title?: string }> };
   guide?: { groups?: Array<{ title?: string }> };
   soundGuide?: {
     title?: string;
@@ -192,16 +192,19 @@ function renderFeatureArticle(feature: FeatureBlock, language: Language): string
   return parts.join("\n");
 }
 
+/** The three Sound-window carousels live on the 1.19 update, the note before 1.20. */
+const SOUND_GUIDE_UPDATE_ID = "app-1-19";
+
 function renderSoundGuide(content: SiteContent, language: Language, isolate: boolean): string {
   const guide = langCopy(content, language).soundGuide;
   if (!guide?.title) return "";
   const slides = (guide.carousels ?? []).flatMap(group => group.slides ?? []);
   return [
     `      <section id="sound-guide">`,
-    `        <h2>${bidiHtml(guide.title, isolate)}</h2>`,
+    `        <h3>${bidiHtml(guide.title, isolate)}</h3>`,
     guide.body ? `        <p>${bidiHtml(guide.body, isolate)}</p>` : "",
     ...slides.map(slide =>
-      `        <h3>${escapeHtml(slide.title ?? "")}</h3>\n        <p>${bidiHtml(`${slide.text ?? ""} ${slide.open ?? ""}`.trim(), isolate)}</p>`
+      `        <h4>${escapeHtml(slide.title ?? "")}</h4>\n        <p>${bidiHtml(`${slide.text ?? ""} ${slide.open ?? ""}`.trim(), isolate)}</p>`
     ),
     `      </section>`,
   ]
@@ -222,7 +225,6 @@ function renderHome(content: SiteContent, language: Language): string {
     `      <h1>${escapeHtml(doc.title)}</h1>`,
     identity ? `      <p>${bidiHtml(identity, isolate)}</p>` : "",
     `      <p>${bidiHtml(doc.description, isolate)}</p>`,
-    renderSoundGuide(content, language, isolate),
     articles,
     `    </main>`,
   ]
@@ -237,7 +239,12 @@ function renderUpdates(content: SiteContent, language: Language): string {
   const intro = updates?.pageIntro ?? doc.description;
   const items = (updates?.items ?? [])
     .filter(item => item.title)
-    .map(item => `      <h2>${bidiHtml(item.title as string, isolate)}</h2>`)
+    .map(item => {
+      const heading = `      <h2>${bidiHtml(item.title as string, isolate)}</h2>`;
+      if (item.id !== SOUND_GUIDE_UPDATE_ID) return heading;
+      const guide = renderSoundGuide(content, language, isolate);
+      return guide ? `${heading}\n${guide}` : heading;
+    })
     .join("\n");
   return [
     `    <main class="seo-prerender" hidden>`,

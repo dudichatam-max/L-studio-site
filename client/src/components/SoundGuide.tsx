@@ -34,7 +34,18 @@ function Headline({ text }: { text: string }) {
   );
 }
 
-export default function SoundGuide({ copy, language, isRtl }: { copy: SoundGuideCopy; language: Language; isRtl: boolean }) {
+export default function SoundGuide({
+  copy,
+  language,
+  isRtl,
+  embedded = false,
+}: {
+  copy: SoundGuideCopy;
+  language: Language;
+  isRtl: boolean;
+  /** Inside an update card the guide sits under that card's heading, so its titles step down. */
+  embedded?: boolean;
+}) {
   const slides = copy.carousels.flatMap((group) => group.slides);
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -68,55 +79,61 @@ export default function SoundGuide({ copy, language, isRtl }: { copy: SoundGuide
 
   const active = openIndex === null ? null : slides[openIndex];
   let position = 0;
+  const TitleTag = embedded ? "h4" : "h2";
+  const GroupTag = embedded ? "h5" : "h3";
+  const WindowTag = embedded ? "h6" : "h4";
+  const guide = (
+    <>
+      <div className="sound-guide-head">
+        <span className="kicker">{copy.kicker}</span>
+        <TitleTag id="sound-guide-title" className="sound-guide-title"><Headline text={copy.title} /></TitleTag>
+        <p><BidiText text={copy.body} language={language} rtl={isRtl} /></p>
+      </div>
+      {copy.carousels.map((group) => (
+        <div className="sound-guide-group" key={group.title}>
+          <GroupTag className="sound-guide-group-title">{group.title}</GroupTag>
+          <ol className="sound-guide-row">
+            {group.slides.map((slide) => {
+              const index = position++;
+              return (
+                <li className="sound-guide-card" key={slide.id}>
+                  <button
+                    type="button"
+                    className="sound-guide-shot"
+                    aria-label={`${copy.enlarge}: ${slide.title}`}
+                    onClick={(event) => {
+                      lastTrigger.current = event.currentTarget;
+                      setOpenIndex(index);
+                    }}
+                  >
+                    <picture>
+                      <source
+                        type="image/webp"
+                        srcSet={`${slideUrl(language, slide.id, "w540", "webp")} 540w, ${slideUrl(language, slide.id, "w1080", "webp")} 1080w`}
+                        sizes="(max-width: 760px) 84vw, (max-width: 1280px) 31vw, 400px"
+                      />
+                      <img src={slideUrl(language, slide.id, "w1080", "jpg")} alt={slide.alt} width={1080} height={1350} loading="lazy" decoding="async" />
+                    </picture>
+                  </button>
+                  <div className="sound-guide-caption">
+                    <WindowTag className="sound-guide-window" dir="ltr">{slide.title}</WindowTag>
+                    <p><BidiText text={slide.text} language={language} rtl={isRtl} /></p>
+                    <p className="sound-guide-open">
+                      <span>{copy.openLabel}:</span> <BidiText text={slide.open} language={language} rtl={isRtl} />
+                    </p>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      ))}
+    </>
+  );
 
   return (
-    <section className="sound-guide-section" id="sound-guide" dir={isRtl ? "rtl" : "ltr"} aria-labelledby="sound-guide-title">
-      <div className="container">
-        <div className="sound-guide-head">
-          <span className="kicker">{copy.kicker}</span>
-          <h2 id="sound-guide-title"><Headline text={copy.title} /></h2>
-          <p><BidiText text={copy.body} language={language} rtl={isRtl} /></p>
-        </div>
-        {copy.carousels.map((group) => (
-          <div className="sound-guide-group" key={group.title}>
-            <h3>{group.title}</h3>
-            <ol className="sound-guide-row">
-              {group.slides.map((slide) => {
-                const index = position++;
-                return (
-                  <li className="sound-guide-card" key={slide.id}>
-                    <button
-                      type="button"
-                      className="sound-guide-shot"
-                      aria-label={`${copy.enlarge}: ${slide.title}`}
-                      onClick={(event) => {
-                        lastTrigger.current = event.currentTarget;
-                        setOpenIndex(index);
-                      }}
-                    >
-                      <picture>
-                        <source
-                          type="image/webp"
-                          srcSet={`${slideUrl(language, slide.id, "w540", "webp")} 540w, ${slideUrl(language, slide.id, "w1080", "webp")} 1080w`}
-                          sizes="(max-width: 760px) 84vw, (max-width: 1280px) 31vw, 400px"
-                        />
-                        <img src={slideUrl(language, slide.id, "w1080", "jpg")} alt={slide.alt} width={1080} height={1350} loading="lazy" decoding="async" />
-                      </picture>
-                    </button>
-                    <div className="sound-guide-caption">
-                      <h4 dir="ltr">{slide.title}</h4>
-                      <p><BidiText text={slide.text} language={language} rtl={isRtl} /></p>
-                      <p className="sound-guide-open">
-                        <span>{copy.openLabel}:</span> <BidiText text={slide.open} language={language} rtl={isRtl} />
-                      </p>
-                    </div>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
-        ))}
-      </div>
+    <section className={`sound-guide-section${embedded ? " sound-guide-section--embed" : ""}`} id="sound-guide" dir={isRtl ? "rtl" : "ltr"} aria-labelledby="sound-guide-title">
+      {embedded ? guide : <div className="container">{guide}</div>}
 
       {active && (
         <div className="sound-guide-lightbox" role="dialog" aria-modal="true" aria-label={active.title} onClick={close}>
