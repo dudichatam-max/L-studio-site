@@ -1,7 +1,5 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { Link } from "wouter";
-import { playStoreUrl } from "@/components/PlayStoreBadge";
-import { useLanguage, type Language } from "@/contexts/LanguageContext";
 
 /** English for every language. The posters are the English set. */
 const SLIDES: { src: string; alt: string }[] = [
@@ -39,12 +37,7 @@ const SLIDES: { src: string; alt: string }[] = [
   },
 ];
 
-const CAPTION: Record<Language, { soon: string; now: string }> = {
-  he: { soon: "בקרוב: גרסה 1.21", now: "גרסה 1.20 זמינה עכשיו בחנות" },
-  en: { soon: "Coming soon: version 1.21", now: "Version 1.20 is available now in the store" },
-  ru: { soon: "Скоро: версия 1.21", now: "Версия 1.20 уже доступна в магазине" },
-  ar: { soon: "قريباً: الإصدار 1.21", now: "الإصدار 1.20 متاح الآن في المتجر" },
-};
+const CAPTION = "AVAILABLE ON GOOGLE PLAY";
 const UPDATE_HREF = "/updates#app-1-21";
 const DRAG_THRESHOLD = 6;
 
@@ -76,8 +69,6 @@ function UpdateLink({
 }
 
 export default function UpdatesFilmstrip({ href = UPDATE_HREF }: { href?: string }) {
-  const { language, isRtl } = useLanguage();
-  const caption = CAPTION[language];
   const viewportRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -137,15 +128,8 @@ export default function UpdatesFilmstrip({ href = UPDATE_HREF }: { href?: string
   }, []);
 
   return (
-    <section className="updates-filmstrip" dir="ltr" aria-label={`${caption.soon}. ${caption.now}`}>
-      <p className="updates-filmstrip__caption" dir={isRtl ? "rtl" : "ltr"}>
-        <UpdateLink className="updates-filmstrip__caption-link" href={href}>
-          {caption.soon}
-        </UpdateLink>
-        <a className="updates-filmstrip__caption-link updates-filmstrip__store" href={playStoreUrl(language)} target="_blank" rel="noopener">
-          {caption.now}
-        </a>
-      </p>
+    <section className="updates-filmstrip" dir="ltr" aria-label={CAPTION}>
+      <p className="updates-filmstrip__caption">{CAPTION}</p>
       <div className="updates-filmstrip__viewport" ref={viewportRef}>
         <div className="updates-filmstrip__track">
           {SLIDES.map((slide) => (

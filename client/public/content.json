@@ -15,7 +15,7 @@
         "updates": "עדכונים"
       },
       "hero": {
-        "kicker": "אפליקציית מוזיקה לאנדרואיד · גרסה 1.20, זמינה עכשיו בחנות Google Play",
+        "kicker": "אפליקציית מוזיקה לאנדרואיד · גרסה 1.21, זמינה עכשיו בחנות Google Play",
         "title": "יוצרים מוזיקה בפלאפון.",
         "body": "L Studio היא אפליקציה ליצירת מוזיקה בפלאפון האנדרואיד. מקליטים לופים, מוסיפים תופים, שרים עם המילים מול העיניים, ואם בא לכם לצאת מהתווים הרגילים, מכוונים כל קליד לתדר משלו.",
         "ctaPrimary": "לצפייה בסרטון הקצר",
@@ -3868,10 +3868,10 @@
         "items": [
                     {
             "id": "app-1-21",
-            "status": "upcoming",
-            "title": "גרסה 1.21 בקרוב בחנות Google Play",
-            "ticker": "גרסה 1.21 בקרוב בחנות Google Play",
-            "summary": "גרסה 1.21 בדרך. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
+            "status": "shipped",
+            "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+            "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+            "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
             "tickerMore": [
               "פד הופעה ותקליט ויניל, שני עמודים",
               "יוניסון עד שבעה קולות, מעטפת ו EQ לכל גל",
@@ -4867,7 +4867,7 @@
         "updates": "Updates"
       },
       "hero": {
-        "kicker": "Android music app · Version 1.20, on Google Play now",
+        "kicker": "Android music app · Version 1.21, on Google Play now",
         "title": "Make music on your phone.",
         "body": "L Studio is a music-making app for your Android phone. Record loops, add drums, sing with the lyrics in front of you, and if you want to go beyond the usual notes, tune every key to its own frequency.",
         "ctaPrimary": "Watch the short",
@@ -8720,10 +8720,10 @@
         "items": [
                     {
             "id": "app-1-21",
-            "status": "upcoming",
-            "title": "Version 1.21, coming soon on Google Play",
-            "ticker": "Version 1.21 is coming soon on Google Play",
-            "summary": "Version 1.21 is on the way. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
+            "status": "shipped",
+            "title": "Version 1.21 is on Google Play now",
+            "ticker": "Version 1.21 is on Google Play now",
+            "summary": "Version 1.21 is on Google Play now. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
             "tickerMore": [
               "A performance pad and a vinyl record, on two pages",
               "Unison up to seven voices, an envelope, and EQ on each wave",
@@ -9719,7 +9719,7 @@
         "updates": "Обновления"
       },
       "hero": {
-        "kicker": "Музыкальное приложение для Android · Версия 1.20, уже в Google Play",
+        "kicker": "Музыкальное приложение для Android · Версия 1.21, уже в Google Play",
         "title": "Создавай музыку на телефоне.",
         "body": "L Studio это приложение для создания музыки на телефоне с Android. Записывай лупы, добавляй барабаны, пой, глядя на текст песни, а если хочется выйти за привычные ноты, настрой для каждой клавиши свою частоту.",
         "ctaPrimary": "Смотреть короткое видео",
@@ -13572,10 +13572,10 @@
         "items": [
                     {
             "id": "app-1-21",
-            "status": "upcoming",
-            "title": "Версия 1.21 скоро в Google Play",
-            "ticker": "Версия 1.21 скоро в Google Play",
-            "summary": "Версия 1.21 уже в пути. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
+            "status": "shipped",
+            "title": "Версия 1.21 уже в Google Play",
+            "ticker": "Версия 1.21 уже в Google Play",
+            "summary": "Версия 1.21 уже в Google Play. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
             "tickerMore": [
               "Пэд для игры и виниловая пластинка, две страницы",
               "Унисон до семи голосов, огибающая и EQ на каждой волне",
@@ -14571,7 +14571,7 @@
         "updates": "التحديثات"
       },
       "hero": {
-        "kicker": "تطبيق موسيقى لأندرويد · الإصدار 1.20، متاح الآن على Google Play",
+        "kicker": "تطبيق موسيقى لأندرويد · الإصدار 1.21، متاح الآن على Google Play",
         "title": "اصنع الموسيقى على هاتفك.",
         "body": "L Studio تطبيق لصنع الموسيقى على هاتف أندرويد. سجّل لوبات، أضف طبولاً، غنِّ وكلمات الأغنية أمام عينيك، وإن أردت الخروج عن النوتات المعتادة، اضبط لكل مفتاح تردده الخاص.",
         "ctaPrimary": "شاهد الفيديو القصير",
@@ -18424,10 +18424,10 @@
         "items": [
                     {
             "id": "app-1-21",
-            "status": "upcoming",
-            "title": "الإصدار 1.21 قريباً على Google Play",
-            "ticker": "الإصدار 1.21 قريباً على Google Play",
-            "summary": "الإصدار 1.21 في الطريق. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
+            "status": "shipped",
+            "title": "الإصدار 1.21 متاح الآن على Google Play",
+            "ticker": "الإصدار 1.21 متاح الآن على Google Play",
+            "summary": "الإصدار 1.21 متاح الآن على Google Play. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
             "tickerMore": [
               "لوح عزف وأسطوانة فينيل، في صفحتين",
               "يونيسون حتى سبعة أصوات، غلاف و EQ لكل موجة",

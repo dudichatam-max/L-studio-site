@@ -18,10 +18,10 @@
     "items": [
             {
         "id": "app-1-21",
-        "status": "upcoming",
-        "title": "גרסה 1.21 בקרוב בחנות Google Play",
-        "ticker": "גרסה 1.21 בקרוב בחנות Google Play",
-        "summary": "גרסה 1.21 בדרך. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
+        "status": "shipped",
+        "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+        "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+        "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
         "tickerMore": [
           "פד הופעה ותקליט ויניל, שני עמודים",
           "יוניסון עד שבעה קולות, מעטפת ו EQ לכל גל",
@@ -788,10 +788,10 @@
     "items": [
             {
         "id": "app-1-21",
-        "status": "upcoming",
-        "title": "Version 1.21, coming soon on Google Play",
-        "ticker": "Version 1.21 is coming soon on Google Play",
-        "summary": "Version 1.21 is on the way. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
+        "status": "shipped",
+        "title": "Version 1.21 is on Google Play now",
+        "ticker": "Version 1.21 is on Google Play now",
+        "summary": "Version 1.21 is on Google Play now. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
         "tickerMore": [
           "A performance pad and a vinyl record, on two pages",
           "Unison up to seven voices, an envelope, and EQ on each wave",
@@ -1558,10 +1558,10 @@
     "items": [
             {
         "id": "app-1-21",
-        "status": "upcoming",
-        "title": "Версия 1.21 скоро в Google Play",
-        "ticker": "Версия 1.21 скоро в Google Play",
-        "summary": "Версия 1.21 уже в пути. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
+        "status": "shipped",
+        "title": "Версия 1.21 уже в Google Play",
+        "ticker": "Версия 1.21 уже в Google Play",
+        "summary": "Версия 1.21 уже в Google Play. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
         "tickerMore": [
           "Пэд для игры и виниловая пластинка, две страницы",
           "Унисон до семи голосов, огибающая и EQ на каждой волне",
@@ -2328,10 +2328,10 @@
     "items": [
             {
         "id": "app-1-21",
-        "status": "upcoming",
-        "title": "الإصدار 1.21 قريباً على Google Play",
-        "ticker": "الإصدار 1.21 قريباً على Google Play",
-        "summary": "الإصدار 1.21 في الطريق. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
+        "status": "shipped",
+        "title": "الإصدار 1.21 متاح الآن على Google Play",
+        "ticker": "الإصدار 1.21 متاح الآن على Google Play",
+        "summary": "الإصدار 1.21 متاح الآن على Google Play. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
         "tickerMore": [
           "لوح عزف وأسطوانة فينيل، في صفحتين",
           "يونيسون حتى سبعة أصوات، غلاف و EQ لكل موجة",

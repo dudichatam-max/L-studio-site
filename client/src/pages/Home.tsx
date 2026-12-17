@@ -150,14 +150,6 @@ const featureData = {
 
 // Fallback copy, used only if content.json fails to load.
 const navDefault = { features: "What's inside", architecture: "How it works", vision: "Vision", faq: "FAQ", guide: "User guide", privacy: "Privacy", terms: "Terms", pro: "Pro", cta: "Meet L-Studio", exclusive: "Exclusive", updates: "Updates" };
-// Official Google Play badge, localized (David 2026-10-21: the one store link on the site).
-const PLAY_HL: Record<Language, string> = { he: "iw", en: "en", ru: "ru", ar: "ar" };
-const PLAY_ALT: Record<Language, string> = {
-  he: "כעת ב Google Play",
-  en: "Get it on Google Play",
-  ru: "Скачать из Google Play",
-  ar: "احصل عليه من Google Play",
-};
 
 const heroDefault = { kicker: `Android music app · Version ${APP_FACTS.softwareVersion}, on Google Play now`, title: "Make music on your phone.", body: "L Studio is a music-making app for your Android phone. Record loops, add drums, sing with the lyrics in front of you, and if you want to go beyond the usual notes, tune every key to its own frequency.", ctaPrimary: "Watch the short", ctaSecondary: "How it started", stat1: "160.5 MB", stat2: "Android 7.0+", stat3: "No ads" };
 const launchDefaults: Record<Language, { headline: string; price: string; note: string }> = {
@@ -435,7 +427,6 @@ export default function Home() {
         </picture>
       </figure>
       </div>
-      <UpdatesFilmstrip />
       {/* Demo video toggle (David, 2026-10-11): same tab style as the windows menu, starts closed. */}
       <div className="container demo-video-wrap" dir={dir}>
         <div className="interface-feature-list demo-video-list">
@@ -464,7 +455,37 @@ export default function Home() {
       </div>
 
       <main>
-        {/* 1. The vision: first on the page (David, 2026-11-25) */}
+        <section className="home-lead" aria-labelledby="hero-title">
+          <div className="hero container hero--solo home-lead__head">
+            <div className="hero-copy">
+              <h1 id="hero-title"><Headline text={hero.title} /></h1>
+            </div>
+          </div>
+          <UpdatesFilmstrip />
+          <div className={`hero container${SHOW_HERO_SHOT ? "" : " hero--solo"} home-lead__body`}>
+            <div className="hero-copy">
+              <PlayStoreBadge language={language} className="home-lead__badge" />
+              <div className="eyebrow"><span className="eyebrow-dot" /> {hero.kicker}</div>
+              <p className="hero-lede">{hero.body}</p>
+              <div className="hero-actions">
+                {SHOW_MEET_VIDEO && <a className="button button--primary" href="#meet">{hero.ctaPrimary} <ArrowUpRight size={17} /></a>}
+                <a className="text-link" href="#story">{hero.ctaSecondary} <ChevronRight size={16} /></a>
+              </div>
+              <div className="hero-proof">
+                <span><b>{hero.stat1}</b></span>
+                <span><b>{hero.stat2}</b></span>
+                <span><b>{hero.stat3}</b></span>
+              </div>
+            </div>
+            {SHOW_HERO_SHOT && <figure className="hero-shot">
+              <picture>
+                <source srcSet={`${heroShot.webp420} 420w, ${heroShot.webp720} 720w`} sizes="(max-width: 1000px) min(78vw, 340px), 360px" type="image/webp" />
+                <img src={heroShot.jpg720} alt={heroShotAlt[language]} width={720} height={1478} fetchPriority="high" decoding="async" />
+              </picture>
+            </figure>}
+          </div>
+        </section>
+
         <section className="vision-section" id="vision" dir={dir}>
           <div className="container vision-grid">
             <div className="vision-copy">
@@ -495,39 +516,6 @@ export default function Home() {
           </div>
         </section>
 
-
-        {/* 2. Hero: title "Make music on your phone", then the Google Play 1.17 slides 01-08, directly under the vision */}
-        <section className={`hero container${SHOW_HERO_SHOT ? "" : " hero--solo"}`} aria-labelledby="hero-title">
-          <div className="hero-copy">
-            <h1 id="hero-title"><Headline text={hero.title} /></h1>
-            {/* Google Play 1.17 store images 01-08 (Drive "1.17 Smoked"), FIG. 01-08 baked into each image. */}
-            <PlayCarousel tab="home112" language={language} isRtl={isRtl} copy={copy.carousel} className="hero-store-carousel" />
-            <div className="eyebrow"><span className="eyebrow-dot" /> {hero.kicker}</div>
-            <div className="hero-offer hero-offer--static">
-              <strong>{launch.headline}</strong>
-              <span>{launch.price}</span>
-              <a className="play-badge" href={`https://play.google.com/store/apps/details?id=com.microtonal.synth&hl=${PLAY_HL[language]}`} target="_blank" rel="noopener">
-                <img src={`/assets/badges/google-play-${language}.png`} alt={PLAY_ALT[language]} width={202} height={60} decoding="async" />
-              </a>
-            </div>
-            <p className="hero-lede">{hero.body}</p>
-            <div className="hero-actions">
-              {SHOW_MEET_VIDEO && <a className="button button--primary" href="#meet">{hero.ctaPrimary} <ArrowUpRight size={17} /></a>}
-              <a className="text-link" href="#story">{hero.ctaSecondary} <ChevronRight size={16} /></a>
-            </div>
-            <div className="hero-proof">
-              <span><b>{hero.stat1}</b></span>
-              <span><b>{hero.stat2}</b></span>
-              <span><b>{hero.stat3}</b></span>
-            </div>
-          </div>
-          {SHOW_HERO_SHOT && <figure className="hero-shot">
-            <picture>
-              <source srcSet={`${heroShot.webp420} 420w, ${heroShot.webp720} 720w`} sizes="(max-width: 1000px) min(78vw, 340px), 360px" type="image/webp" />
-              <img src={heroShot.jpg720} alt={heroShotAlt[language]} width={720} height={1478} fetchPriority="high" decoding="async" />
-            </picture>
-          </figure>}
-        </section>
 
         {SHOW_MEET_VIDEO && <section className="meet-section container" id="meet" dir={dir} aria-labelledby="meet-title">
           <div className="meet-copy">
