@@ -862,21 +862,14 @@ html[dir="rtl"] .faq-heading, html[dir="rtl"] .faq-trigger, html[dir="rtl"] .faq
 .updates-filmstrip__caption { display: block; margin: 0 auto 14px; max-width: 1120px; padding-inline: 22px; color: var(--acid); font: 600 13px/1.4 var(--mono); letter-spacing: .16em; text-align: center; text-decoration: none; text-transform: uppercase; }
 .updates-filmstrip__caption:hover { color: var(--paper); }
 .updates-filmstrip__caption:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
-.updates-filmstrip__viewport { overflow: hidden; direction: ltr; }
-.updates-filmstrip__track { display: flex; width: max-content; direction: ltr; }
-.updates-filmstrip--ready .updates-filmstrip__track { animation: updates-filmstrip-scroll var(--updates-filmstrip-duration, 48s) linear infinite; will-change: transform; }
-.updates-filmstrip__group { display: flex; flex: 0 0 auto; gap: 14px; padding-inline-end: 14px; }
+.updates-filmstrip__viewport { overflow-x: auto; direction: ltr; overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: rgba(227,197,101,.55) transparent; cursor: grab; }
+.updates-filmstrip__viewport.is-dragging { cursor: grabbing; }
+.updates-filmstrip__viewport::-webkit-scrollbar { height: 8px; }
+.updates-filmstrip__viewport::-webkit-scrollbar-thumb { background: rgba(227,197,101,.55); border-radius: 999px; }
+.updates-filmstrip__track { display: flex; width: max-content; gap: 14px; padding-inline: 22px; direction: ltr; }
 .updates-filmstrip__slide { flex: 0 0 auto; width: clamp(220px, 70vw, 260px); margin: 0; border: 1px solid rgba(227,197,101,.35); border-radius: 12px; overflow: hidden; background: #e8e8e4; }
-.updates-filmstrip__slide img { display: block; width: 100%; height: auto; }
+.updates-filmstrip__slide img { display: block; width: 100%; height: auto; -webkit-user-drag: none; user-select: none; }
 .updates-filmstrip__slide:focus-visible { outline: 2px solid var(--acid); outline-offset: 3px; }
-.updates-filmstrip:hover .updates-filmstrip__track,
-.updates-filmstrip:focus-within .updates-filmstrip__track { animation-play-state: paused; }
-@keyframes updates-filmstrip-scroll { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(calc(-1 * var(--updates-filmstrip-shift, 0px)), 0, 0); } }
-@media (prefers-reduced-motion: reduce) {
-  .updates-filmstrip__viewport { overflow-x: auto; }
-  .updates-filmstrip__track { animation: none !important; transform: none !important; will-change: auto; }
-  .updates-filmstrip__group--clone { display: none !important; }
-}
 @media (min-width: 900px) {
   .updates-filmstrip__slide { width: 280px; }
 }
