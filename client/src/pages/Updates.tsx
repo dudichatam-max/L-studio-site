@@ -4,6 +4,7 @@ import { Link } from "wouter";
 import SiteLogo from "@/components/SiteLogo";
 import PlayCarousel from "@/components/PlayCarousel";
 import UpdateStillsCarousel from "@/components/UpdateStillsCarousel";
+import UpdatesFilmstrip from "@/components/UpdatesFilmstrip";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLanguage, type Language } from "@/contexts/LanguageContext";
 import { POSTER_VER } from "@/lib/posters";
@@ -176,6 +177,8 @@ export default function Updates() {
             ))}
           </nav>
         </section>
+
+        <UpdatesFilmstrip />
 
         <div className="container updates-groups" dir={dir}>
           {groups.map((group, index) => (

@@ -16,6 +16,73 @@
       "shipped": "עלה לאחרונה"
     },
     "items": [
+            {
+        "id": "app-1-21",
+        "status": "upcoming",
+        "title": "גרסה 1.21 בקרוב בחנות Google Play",
+        "ticker": "גרסה 1.21 בקרוב בחנות Google Play",
+        "summary": "גרסה 1.21 בדרך. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
+        "tickerMore": [
+          "פד הופעה ותקליט ויניל, שני עמודים",
+          "יוניסון עד שבעה קולות, מעטפת ו EQ לכל גל",
+          "כל תדר מצייר צורה משלו",
+          "16 סגנונות תופים, ו Random בונה ביט",
+          "לופר, מיקרופון, והמילים רצות על המסך",
+          "מיקסר לארבעה ערוצים, ומאסטרינג עם לפני ואחרי"
+        ],
+        "sections": [
+          {
+            "title": "פד",
+            "bullets": [
+              "שני עמודים. בפד ההופעה גוררים תוך כדי נגינה, והווליום מנדנד: HIGH מהיר וחזק, BASS איטי וכהה, ושמאל וימין מזיזים בין הרמקולים.",
+              "בתקליט הויניל גוררים קדימה ואחורה כמו DJ, ומשנים מהירות וכיוון לקלידים, למיקרופון, ללופר או לתופים.",
+              "Wah מבהיר, Oct מוסיף אוקטבה, Vibrato מנדנד בעדינות. לחיצה ארוכה על SUB, WARM או VIBE פותחת בס, חום או ויברטו איטי. 1/4, 1/8, 1/16 ו 1/32 חוזרים בזמן, ו STOP משתיק."
+            ]
+          },
+          {
+            "title": "סאונד",
+            "bullets": [
+              "מעטפת עם DECAY, SUSTAIN, RELEASE ו CURVE. לכל גל יש EQ משלו, עם עמודי אוקטבות ממינוס 2 עד פלוס 2.",
+              "יוניסון מערם עד שבעה קולות, עם SPREAD ו WIDTH. לחיצה ארוכה על גל פותחת את ההגדרות שלו."
+            ]
+          },
+          {
+            "title": "לראות את הצליל",
+            "bullets": [
+              "כל תדר שמנגנים מצייר צורה אחרת, בזמן אמת. זו התגובה של התדר, לא ציור שהוכן מראש.",
+              "בתפריט, Custom Frequency משנה ביד את התדר של כל קליד."
+            ]
+          },
+          {
+            "title": "תופים",
+            "bullets": [
+              "16 סגנונות. Random בונה ביט חדש שמתאים לסגנון, וקובע גם BPM, Swing, Ratchet ו Humanize.",
+              "לכל סמפל אפשר לעצב אורך, גובה וטון. Drum FX מחליף את האופי של כל הערכה, מחדר ואבק ויניל עד דרייב ושער."
+            ]
+          },
+          {
+            "title": "לופר ומיקרופון",
+            "bullets": [
+              "32 ערוצי לופר בשמונה עמודים, עם טעינה, שמירה, ייבוא וייצוא, ושמונה פריסטי אפקט.",
+              "עורך המיקרופון גוזר ומעצב את הטייק. המילים רצות על המסך בזמן השירה, במהירות ובגודל שאפשר לשנות."
+            ]
+          },
+          {
+            "title": "מיקסר ומאסטרינג",
+            "bullets": [
+              "ארבעה ערוצים: תופים, לופר, מיקרופון וקלידים. לכל אחד טון, דינמיקה ועוצמה.",
+              "בוחרים סגנון מאסטרינג ושומעים את השיר לפני ואחרי. יש דרך קצרה, ויש חלון מתקדם לטון, לדינמיקה, לסטריאו ולעוצמה."
+            ]
+          },
+          {
+            "title": "סולמות ופריסטים",
+            "bullets": [
+              "כל קליד אפשר לכוון ב Hz, או לבחור סולם מוכן. בירוק מסומנים סולמות שיושבים טוב עם הסולם שנבחר.",
+              "64 פריסטי Factory ו 128 פריסטי Exclusive."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -719,6 +786,73 @@
       "shipped": "Recently shipped"
     },
     "items": [
+            {
+        "id": "app-1-21",
+        "status": "upcoming",
+        "title": "Version 1.21, coming soon on Google Play",
+        "ticker": "Version 1.21 is coming soon on Google Play",
+        "summary": "Version 1.21 is on the way. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
+        "tickerMore": [
+          "A performance pad and a vinyl record, on two pages",
+          "Unison up to seven voices, an envelope, and EQ on each wave",
+          "Every frequency draws its own shape",
+          "16 drum styles, and Random builds a beat",
+          "Looper, mic, and lyrics that scroll while you sing",
+          "A four channel mixer, and mastering with before and after"
+        ],
+        "sections": [
+          {
+            "title": "Pad",
+            "bullets": [
+              "Two pages. On the performance pad, drag while you play and the volume wobbles: HIGH is faster and stronger, BASS is slower and darker, and left and right move the keys between the speakers.",
+              "On the vinyl record, drag forward or back like a DJ, and change the speed and direction of the keys, the mic, the looper or the drums.",
+              "Wah brightens, Oct adds an octave, Vibrato wobbles the pitch gently. Hold SUB, WARM or VIBE for bass, warmth or a slow vibrato. Hold 1/4, 1/8, 1/16 or 1/32 to repeat in time, and STOP to silence it."
+            ]
+          },
+          {
+            "title": "Sound",
+            "bullets": [
+              "An amp envelope with DECAY, SUSTAIN, RELEASE and CURVE. Each wave has its own EQ, with octave pages from minus 2 to plus 2.",
+              "Unison stacks up to seven voices, with SPREAD and WIDTH. Hold a wave to open its settings."
+            ]
+          },
+          {
+            "title": "See the sound",
+            "bullets": [
+              "Every frequency you play draws a different shape, live. It is the frequency's response, not a picture drawn ahead of time.",
+              "In the menu, Custom Frequency changes the frequency of each key by hand."
+            ]
+          },
+          {
+            "title": "Drums",
+            "bullets": [
+              "16 styles. Random builds a new beat that fits the style, and sets BPM, Swing, Ratchet and Humanize.",
+              "Shape the length, pitch and tone of each sample. Drum FX changes the character of the whole kit, from a room and vinyl dust to drive and a gate."
+            ]
+          },
+          {
+            "title": "Looper and mic",
+            "bullets": [
+              "32 looper channels on eight pages, with load, save, import and export, and eight effect presets.",
+              "The mic editor trims and shapes a take. Lyrics scroll on screen while you sing, at a speed and a text size you set."
+            ]
+          },
+          {
+            "title": "Mixer and mastering",
+            "bullets": [
+              "Four channels: drums, looper, mic and keys. Each one has its own tone, dynamics and level.",
+              "Pick a mastering style and hear the song before and after. There is a short way in, and an advanced window for tone, dynamics, stereo and loudness."
+            ]
+          },
+          {
+            "title": "Scales and presets",
+            "bullets": [
+              "Tune each key in Hz, or pick a ready scale. Green marks the scales that sit well with the one you chose.",
+              "64 Factory presets and 128 Exclusive presets."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -1422,6 +1556,73 @@
       "shipped": "Недавно вышло"
     },
     "items": [
+            {
+        "id": "app-1-21",
+        "status": "upcoming",
+        "title": "Версия 1.21 скоро в Google Play",
+        "ticker": "Версия 1.21 скоро в Google Play",
+        "summary": "Версия 1.21 уже в пути. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
+        "tickerMore": [
+          "Пэд для игры и виниловая пластинка, две страницы",
+          "Унисон до семи голосов, огибающая и EQ на каждой волне",
+          "Каждая частота рисует свою форму",
+          "16 стилей ударных, и Random собирает бит",
+          "Лупер, микрофон, и текст бежит по экрану",
+          "Микшер на четыре канала и мастеринг до и после"
+        ],
+        "sections": [
+          {
+            "title": "Пэд",
+            "bullets": [
+              "Две страницы. На пэде для игры ведёте пальцем во время игры, и громкость качается: HIGH быстрее и сильнее, BASS медленнее и темнее, влево и вправо разводят клавиши по динамикам.",
+              "На виниле ведёте вперёд или назад, как диджей, и меняете скорость и направление клавиш, микрофона, лупера или ударных.",
+              "Wah высветляет, Oct добавляет октаву, Vibrato мягко качает высоту. Удержание SUB, WARM или VIBE открывает бас, тепло или медленное вибрато. Удержание 1/4, 1/8, 1/16 или 1/32 повторяет в ритме, STOP глушит."
+            ]
+          },
+          {
+            "title": "Звук",
+            "bullets": [
+              "Огибающая с DECAY, SUSTAIN, RELEASE и CURVE. У каждой волны свой EQ, со страницами октав от минус 2 до плюс 2.",
+              "Унисон складывает до семи голосов, с SPREAD и WIDTH. Удержание волны открывает её настройки."
+            ]
+          },
+          {
+            "title": "Увидеть звук",
+            "bullets": [
+              "Каждая частота, которую играете, рисует свою форму, вживую. Это отклик частоты, не картинка, нарисованная заранее.",
+              "В меню Custom Frequency меняет частоту каждой клавиши вручную."
+            ]
+          },
+          {
+            "title": "Ударные",
+            "bullets": [
+              "16 стилей. Random собирает новый бит под стиль и ставит BPM, Swing, Ratchet и Humanize.",
+              "У каждого сэмпла можно менять длину, высоту и тон. Drum FX меняет характер всего набора, от комнаты и пыли винила до драйва и гейта."
+            ]
+          },
+          {
+            "title": "Лупер и микрофон",
+            "bullets": [
+              "32 канала лупера на восьми страницах, с загрузкой, сохранением, импортом и экспортом, и восемью пресетами эффектов.",
+              "Редактор микрофона обрезает и формирует тейк. Текст бежит по экрану, пока поёте, со скоростью и размером, которые задаёте."
+            ]
+          },
+          {
+            "title": "Микшер и мастеринг",
+            "bullets": [
+              "Четыре канала: ударные, лупер, микрофон и клавиши. У каждого свой тон, динамика и уровень.",
+              "Выбираете стиль мастеринга и слышите песню до и после. Есть короткий вход и продвинутое окно для тона, динамики, стерео и громкости."
+            ]
+          },
+          {
+            "title": "Гамы и пресеты",
+            "bullets": [
+              "Каждую клавишу можно настроить в Гц или взять готовую гамму. Зелёным отмечены гаммы, которые хорошо сидят с выбранной.",
+              "64 пресета Factory и 128 пресетов Exclusive."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -2125,6 +2326,73 @@
       "shipped": "صدر مؤخراً"
     },
     "items": [
+            {
+        "id": "app-1-21",
+        "status": "upcoming",
+        "title": "الإصدار 1.21 قريباً على Google Play",
+        "ticker": "الإصدار 1.21 قريباً على Google Play",
+        "summary": "الإصدار 1.21 في الطريق. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
+        "tickerMore": [
+          "لوح عزف وأسطوانة فينيل، في صفحتين",
+          "يونيسون حتى سبعة أصوات، غلاف و EQ لكل موجة",
+          "كل تردد يرسم شكلاً خاصاً به",
+          "16 أسلوباً للطبول، و Random يبني الإيقاع",
+          "لوبر وميكروفون، والكلمات تجري على الشاشة",
+          "ميكسر بأربع قنوات، وماسترنغ قبل وبعد"
+        ],
+        "sections": [
+          {
+            "title": "اللوح",
+            "bullets": [
+              "صفحتان. في لوح العزف تسحب أثناء العزف فيتمايل مستوى الصوت: HIGH أسرع وأقوى، BASS أبطأ وأغمق، واليسار واليمين ينقلان المفاتيح بين السماعات.",
+              "في أسطوانة الفينيل تسحب إلى الأمام أو إلى الخلف كما يفعل دي جي، وتغيّر السرعة والاتجاه للمفاتيح أو الميكروفون أو اللوبر أو الطبول.",
+              "Wah يفتح اللون، Oct يضيف أوكتافاً، Vibrato يهز الطبقة بلطف. الضغط المطوّل على SUB أو WARM أو VIBE يفتح الباص أو الدفء أو اهتزازاً بطيئاً. 1/4 و 1/8 و 1/16 و 1/32 تعيد الصوت على الإيقاع، و STOP يسكته."
+            ]
+          },
+          {
+            "title": "الصوت",
+            "bullets": [
+              "غلاف مع DECAY و SUSTAIN و RELEASE و CURVE. لكل موجة EQ خاص بها، مع صفحات أوكتاف من ناقص 2 إلى زائد 2.",
+              "اليونيسون يكدّس حتى سبعة أصوات، مع SPREAD و WIDTH. الضغط المطوّل على موجة يفتح إعداداتها."
+            ]
+          },
+          {
+            "title": "رؤية الصوت",
+            "bullets": [
+              "كل تردد تعزفه يرسم شكلاً مختلفاً، في اللحظة نفسها. هذا تجاوب التردد، وليس رسماً جهّز مسبقاً.",
+              "من القائمة، Custom Frequency يغيّر تردد كل مفتاح بيدك."
+            ]
+          },
+          {
+            "title": "الطبول",
+            "bullets": [
+              "16 أسلوباً. Random يبني إيقاعاً جديداً يناسب الأسلوب، ويضبط BPM و Swing و Ratchet و Humanize.",
+              "لكل عيّنة يمكن تشكيل الطول والطبقة واللون. Drum FX يبدّل طابع الطقم كله، من الغرفة وغبار الفينيل إلى الدرايف والبوابة."
+            ]
+          },
+          {
+            "title": "اللوبر والميكروفون",
+            "bullets": [
+              "32 قناة لوبر في ثماني صفحات، مع تحميل وحفظ واستيراد وتصدير، وثمانية إعدادات مؤثرات.",
+              "محرر الميكروفون يقص التسجيل ويشكّله. الكلمات تجري على الشاشة وأنت تغني، بسرعة وحجم تختارهما."
+            ]
+          },
+          {
+            "title": "الميكسر والماسترنغ",
+            "bullets": [
+              "أربع قنوات: طبول ولوبر وميكروفون ومفاتيح. لكل واحدة طابعها وديناميكيتها ومستواها.",
+              "تختار أسلوب الماسترنغ وتسمع الأغنية قبل وبعد. هناك طريق قصير، ونافذة متقدمة للطابع والديناميكية والستيريو والعلو."
+            ]
+          },
+          {
+            "title": "السلالم والإعدادات",
+            "bullets": [
+              "كل مفتاح يمكن ضبطه بالهرتز، أو اختيار سلّم جاهز. الأخضر يعلّم السلالم التي تجلس جيداً مع السلّم الذي اخترته.",
+              "64 إعداد Factory و 128 إعداد Exclusive."
+            ]
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
