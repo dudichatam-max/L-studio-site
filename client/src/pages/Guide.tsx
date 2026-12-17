@@ -149,7 +149,15 @@ function GuideSteps({ steps }: { steps: GuideStep[] }) {
 /** Copy and screenshots of one topic or subtopic. */
 function GuideBlock({ item, language, isRtl }: { item: GuideSection; language: Language; isRtl: boolean }) {
   if (item.carousel && item.steps?.length) {
-    return <GuideCarousel slides={item.steps} label={item.title} language={language} isRtl={isRtl} />;
+    return (
+      <GuideCarousel
+        slides={item.steps}
+        label={item.title}
+        language={language}
+        isRtl={isRtl}
+        className={item.id.startsWith("fx-") ? "guide-carousel--worlds" : undefined}
+      />
+    );
   }
   if (item.steps?.length) return <GuideSteps steps={item.steps} />;
   const shots = sectionShots(item);

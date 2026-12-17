@@ -300,18 +300,20 @@ function FeatureLineList({
   lines,
   language,
   rtl,
+  worlds = false,
 }: {
   lines: { name: string; text: string }[];
   language: Language;
   rtl: boolean;
+  worlds?: boolean;
 }) {
   return (
-    <ul className="fx-lines">
+    <ul className={worlds ? "fx-lines fx-lines--worlds" : "fx-lines"}>
       {lines.map(line => (
         <li key={line.name}>
           <b><BidiText text={line.name} language={language} rtl={rtl} /></b>
-          {" "}
-          <BidiText text={line.text} language={language} rtl={rtl} />
+          {worlds ? null : " "}
+          <span><BidiText text={line.text} language={language} rtl={rtl} /></span>
         </li>
       ))}
     </ul>
@@ -327,10 +329,11 @@ function FeatureLines({
   language: Language;
   rtl: boolean;
 }) {
+  const worlds = feature.id === "sound-fx";
   return (
     <>
       <p><BidiText text={feature.body} language={language} rtl={rtl} /></p>
-      {feature.lines?.length ? <FeatureLineList lines={feature.lines} language={language} rtl={rtl} /> : null}
+      {feature.lines?.length ? <FeatureLineList lines={feature.lines} language={language} rtl={rtl} worlds={worlds} /> : null}
       {feature.soonLabel && feature.soonLines?.length ? (
         <>
           <p className="fx-soon"><BidiText text={feature.soonLabel} language={language} rtl={rtl} /></p>

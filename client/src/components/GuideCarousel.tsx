@@ -28,11 +28,13 @@ export default function GuideCarousel({
   label,
   language,
   isRtl,
+  className,
 }: {
   slides: GuideCarouselSlide[];
   label: string;
   language: Language;
   isRtl: boolean;
+  className?: string;
 }) {
   const total = slides.length;
   const labels = chrome[language];
@@ -87,7 +89,7 @@ export default function GuideCarousel({
   const current = slides[index];
 
   return (
-    <div className="guide-carousel" dir={isRtl ? "rtl" : "ltr"}>
+    <div className={className ? `guide-carousel ${className}` : "guide-carousel"} dir={isRtl ? "rtl" : "ltr"}>
       {total > 1 ? (
         <div className="guide-carousel__nav">
           <button
