@@ -26,8 +26,9 @@ const factoryHero = {
 const factoryBoxJpg = `${import.meta.env.BASE_URL}assets/factory-pack-box.jpg?v=108-packs`;
 const factoryBoxWebp = `${import.meta.env.BASE_URL}assets/factory-pack-box.webp?v=108-packs`;
 const factoryBoxWebp800 = `${import.meta.env.BASE_URL}assets/factory-pack-box-800.webp?v=108-packs`;
-// Feature graphic (1024x500, the Google Play 1.17 header "00-header-1024x500.png", Drive "1.17 Smoked") from Google Play store assets (Drive, HE+EN). HE uses Hebrew; EN/RU/AR use English.
-const FEATURE_GRAPHIC_VER = "fg-117";
+// Feature graphic (1024x500). The Play header: L logo and "For analog people in a digital world".
+// Same artwork for every language. HE and EN files are identical.
+const FEATURE_GRAPHIC_VER = "fg-118";
 function featureGraphicUrl(language: Language, width: 640 | 800 | 1024, ext: "jpg" | "webp") {
   return `${import.meta.env.BASE_URL}assets/feature-graphic-${language === "he" ? "he" : "en"}-${width}.${ext}?v=${FEATURE_GRAPHIC_VER}`;
 }
@@ -44,10 +45,10 @@ const demoCopy = {
   ar: { label: "فيديو", title: "L Studio لأندرويد" },
 } satisfies Record<Language, { label: string; title: string }>;
 const featureGraphicAlt = {
-  he: "L Studio, לאנשים אנלוגיים בעולם דיגיטלי. סינתיסייזר מיקרוטונאלי: עיצוב סאונד, אפקטים, לופר, פאד, תופים, הקלטה, מיקסר אנלוגי ומאסטרינג. שלושה מסכי טלפון: Sound, Pad וגם Drums. l-studio.studio",
-  en: "L Studio, for analog people in a digital world. Microtonal synthesizer: sound design, effects, looper, drum pad, drums, recording, analog mixer and mastering. Three phone screens: Sound, Pad and Drums. l-studio.studio",
-  ru: "L Studio, для аналоговых людей в цифровом мире. Микротональный синтезатор: дизайн звука, эффекты, лупер, драм пэд, ударные, запись, аналоговый микшер и мастеринг. Три экрана телефона: Sound, Pad и Drums. l-studio.studio",
-  ar: "L Studio، للأشخاص التناظريين في عالم رقمي. مُركِّب صوت ميكروتوني: تصميم الصوت، المؤثرات، اللوبر، باد الطبول، الطبول، التسجيل، المكسر التناظري والماسترينغ. ثلاث شاشات هاتف: Sound وPad وDrums. l-studio.studio",
+  he: "הלוגו של L Studio והסלוגן For analog people in a digital world. המילה ANALOG במג'נטה.",
+  en: "The L Studio logo and the slogan For analog people in a digital world. The word ANALOG is magenta.",
+  ru: "Логотип L Studio и слоган For analog people in a digital world. Слово ANALOG выделено пурпурным.",
+  ar: "شعار L Studio والعبارة For analog people in a digital world. كلمة ANALOG باللون الأرجواني.",
 } satisfies Record<Language, string>;
 const developerImage = {
   webp: `${import.meta.env.BASE_URL}assets/Developer-720.webp`,

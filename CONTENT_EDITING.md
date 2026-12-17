@@ -476,3 +476,7 @@ David (via the team lead, 2026-12-10): L Studio 1.20 (versionCode 21) is uploade
 - Selfcheck: the Hebrew prerender test now isolates 4,754.
 - `client/public/content.json` was behind `content.json` (the deploy workflow copies it). It is the same file again.
 - Left on purpose, to decide: the Mic input row (GAIN, HPF, GATE, LOW, PRES, COMP) is in the Play description and on the site, but FACTS.md has no grep for Gate or Comp. "Two keyboards" captions (baked into the sound-03 and home-sound images) describe a second keyboard one octave higher, which FACTS supports; the old "two sounds at once" claim is not on the site. "Sound guide 1.19" and the "4 NEW IN 1.19" tag are baked into images. Factory and Exclusive pages still call a pack a "kit" in places while the Play description says 64 Factory kits in 8 packs and 88 Exclusive kits in 11 packs.
+
+## Homepage header (2026-12-17)
+
+David (2026-12-17): the homepage header is the Play feature graphic with the L logo and the slogan "For analog people in a digital world" (ANALOG in magenta), on cream paper. Same artwork for every language: the HE and EN files are identical. Files: `assets/feature-graphic-{he,en}-{640,1024}.{jpg,webp}` and `-800.webp`, also in `client/public/assets/`. `FEATURE_GRAPHIC_VER` is `fg-118`. Alt text describes the logo and the slogan only. The master is `assets/play-store/google-play-header-1024x500.png`.
