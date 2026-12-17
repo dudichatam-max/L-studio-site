@@ -229,20 +229,20 @@ const COPY: Record<SeoPageId, Record<Language, SeoCopy>> = {
     en: {
       title: "Updates | L Studio",
       description:
-        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.20. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
+        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.21. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
     },
     he: {
       title: "עדכונים | L Studio",
-      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     },
     ru: {
       title: "Обновления | L Studio",
       description:
-        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
     },
     ar: {
       title: "التحديثات | L Studio",
-      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
     },
   },
   buy: {
@@ -357,15 +357,15 @@ type SeoMobileApplication = {
  * App facts for structured data, and the ONE Play-version constant for site badges.
  * Change softwareVersion here when the current Google Play version changes (then
  * update Privacy/Terms/hero fallbacks automatically, and the matching sentences
- * in content.json). Source: Google Play listing, version 1.20 (versionCode 21)
+ * in content.json). Source: Google Play listing, version 1.21 (versionCode 25)
  * (previous: 1.19; 1.18, updated 2026-11-30; 1.17, updated 2026-11-24),
  * minSdk 24 = Android 7.0. Size: see the fileSize line below.
  * No price on the site or in JSON-LD (David, 2026-11-27): the price lives on Google Play only.
  */
 export const APP_FACTS = {
   operatingSystem: "Android 7.0+",
-  softwareVersion: "1.20",
-  fileSize: "160.5MB", // last measured signed Play APK is still the 1.18 universal build, 168,285,166 bytes = 160.5 MiB. The 1.19 and 1.20 APK sizes are not remeasured here.
+  softwareVersion: "1.21",
+  fileSize: "160.5MB", // last measured signed Play APK is still the 1.18 universal build, 168,285,166 bytes = 160.5 MiB. The 1.19, 1.20 and 1.21 APK sizes are not remeasured here.
 } as const;
 
 const APP_SCREENSHOTS = [

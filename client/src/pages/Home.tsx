@@ -159,6 +159,12 @@ const launchDefaults: Record<Language, { headline: string; price: string; note: 
   ar: {headline: "متاح الآن على Google Play.", price: "L Studio Pro.", note: "متاح الآن على Google Play. L Studio Pro."},
 };
 const signalDefault = { text: "From key to sound to loop to recording", note: "All inside L-Studio" };
+const eighthNoteAlt: Record<Language, string> = {
+  he: "ויזואלייזר החלקיקים ב L Studio: צורת הספרה שמונה בתדר 477 הרץ",
+  en: "L Studio particle visualizer: a figure eight at 477 Hz",
+  ru: "Визуализатор частиц L Studio: восьмёрка на частоте 477 Гц",
+  ar: "عارض الجزيئات في L Studio: شكل الرقم ثمانية على تردد 477 هرتز",
+};
 const INTRO_SHORT_ID = "a2CGFDQkZ80";
 const meetDefaults = {
   he: {
@@ -535,6 +541,12 @@ export default function Home() {
         <section className="story-section container" id="story" dir={dir}>
           <div className="editorial-copy">
             <span className="kicker">{story.kicker}</span>
+            <figure className="story-visual">
+              <picture>
+                <source srcSet="/assets/story/eighth-note-477.webp" type="image/webp" />
+                <img src="/assets/story/eighth-note-477.jpg" alt={eighthNoteAlt[language]} width={676} height={414} loading="lazy" decoding="async" />
+              </picture>
+            </figure>
             <h2><Headline text={story.title} /></h2>
             <div className="story-body">{story.body.map((paragraph: string, index: number) => <p key={index}>{paragraph}</p>)}</div>
             <p className="lead-line">{story.closing}</p>

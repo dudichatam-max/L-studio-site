@@ -1,0 +1,17 @@
+# L Studio
+
+> L Studio is a music app for Android phones, by David Chatam. It is not a desktop DAW. Pro is the only version: one purchase on Google Play, no ads, no in-app purchases, no account, and no internet permission. It runs offline on the phone. This website does not take payment.
+
+Current version named on the site: 1.21
+Google Play: https://play.google.com/store/apps/details?id=com.microtonal.synth
+
+## Read these
+
+- [Home](https://l-studio.studio/): English
+- [Home, Hebrew](https://l-studio.studio/he/)
+- [Home, Russian](https://l-studio.studio/ru/)
+- [Home, Arabic](https://l-studio.studio/ar/)
+- [User guide](https://l-studio.studio/guide/)
+- [Updates](https://l-studio.studio/updates/)
+- [Factory 64](https://l-studio.studio/factory-64/)
+- [Exclusive](https://l-studio.studio/exclusive/)

@@ -68,6 +68,8 @@ function stillSizeFor(src: string) {
   if (/\/assets\/updates\/115\//.test(src)) return { width: 1080, height: 1920 };
   // 1.19 feed posters, 4:5.
   if (/\/assets\/updates\/119\//.test(src)) return { width: 1080, height: 1350 };
+  if (/\/assets\/updates\/121\/phone\/visualizer\.jpg$/.test(src)) return { width: 676, height: 414 };
+  if (/\/assets\/updates\/121\/phone\//.test(src)) return { width: 720, height: 1464 };
   // 1.16 Sound FX posters, full 4:5 frame resized to the -w630 variant (630 x 788).
   if (/\/assets\/updates\/116\//.test(src)) return { width: 630, height: 788 };
   return /^\/?assets\/posters\//.test(src) ? { width: 630, height: 1120 } : STILL_SIZE[src] ?? { width: 720, height: 1348 };

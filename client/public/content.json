@@ -369,7 +369,7 @@
           {
             "question": "האפליקציה כבר בגוגל פליי?",
             "answer": [
-              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה בשרשרת ולכל אחד EQ משלו, שמונה ערוצי תופים (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice) עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עד 88 מקצבים לערכה, 64 פריסטי Factory וגם 128 פריסטי Exclusive, המיקסר האנלוגי והמאסטרינג. אין בה פרסומות, היא לא דורשת חשבון והיא לא מבקשת הרשאת אינטרנט, ולכן הכול רץ בטלפון, אופליין. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+              "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה בשרשרת ולכל אחד EQ משלו, שמונה ערוצי תופים (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice) עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עד 88 מקצבים לערכה, 64 פריסטי Factory וגם 128 פריסטי Exclusive, המיקסר האנלוגי והמאסטרינג. אין בה פרסומות, היא לא דורשת חשבון והיא לא מבקשת הרשאת אינטרנט, ולכן הכול רץ בטלפון, אופליין. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
               "קונים אותה דרך Google Play. האתר הזה לא מוכר את האפליקציה ואין בו כפתור הורדה."
             ]
           },
@@ -384,7 +384,7 @@
           {
             "question": "על אילו מכשירים זה רץ, ובאילו שפות?",
             "answer": [
-              "L Studio היא אפליקציה לאנדרואיד. היא דורשת Android 7.0 ומעלה. הגרסה הנוכחית היא 1.20. אין כרגע גרסה לאייפון.",
+              "L Studio היא אפליקציה לאנדרואיד. היא דורשת Android 7.0 ומעלה. הגרסה הנוכחית היא 1.21. אין כרגע גרסה לאייפון.",
               "האפליקציה נבדקה על טלפוני אנדרואיד שונים. היא לא נבדקה על טאבלטים, ולכן אין הבטחה לתמיכה בטאבלט.",
               "בפלאפון האפליקציה נשארת זקופה, לאורך.",
               "האפליקציה בארבע שפות: עברית, אנגלית, רוסית וערבית. מחליפים ב Settings, בשורה Language."
@@ -421,7 +421,7 @@
             "answer": [
               "המיקסר האנלוגי נפתח בהקשה על LIVE SCOPE בראש המסך. לתופים, ללופר ולמיק יש ערוץ עם Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S ופיידר. ערוץ Master עובד על כל המיקס. SPECTRUM וגם MIX MAP מראים איפה הערוצים יושבים ואיפה הם מתנגשים. יש 8 פריסטים.",
               "חלון המאסטרינג מסיים הקלטת WAV או שיר מיובא לקראת שירותי הסטרימינג. במצב Beginner בוחרים אחד משמונה סגנונות, מאזינים לגרסה A (לפני) ולגרסה B (הסגנון), ואז מקישים Start mastering ומייצאים. מצב Advanced פותח את Tone, Dynamics, Stereo וגם Loudness, עם יעד LUFS משלכם. החלון נפתח אחרי הקלטת WAV, עם Master this take, או מהשורה MASTERING בהגדרות.",
-              "שניהם חלק מגרסה 1.20 שנמצאת בחנות Google Play."
+              "שניהם חלק מגרסה 1.21 שנמצאת בחנות Google Play."
             ]
           },
           {
@@ -1526,7 +1526,23 @@
             ],
             "tipAdvanced": "מדליקים גם LOOP וגם DRUM בנוסף ל KEY. החזקת חלוקה חוזרת אז על התופים ועל הלופים יחד, בקצב BPM של התופים, והחזקת STOP מנמיכה גם אותם.",
             "steps": [
-              {
+                            {
+                "text": "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין LIVE PERFORMANCE PAD ל VINYL RECORD. האפליקציה נפתחת על פד ההופעה.",
+                "img": "assets/guide/c/pad121-live.jpg",
+                "size": [
+                  720,
+                  1464
+                ]
+              },
+{
+  "text": "ב VINYL RECORD גוררים את התקליט קדימה ואחורה. SYNC מעביר את התופים לטמפו של המקצב הבא. פיידר הפיץ' משנה מהירות וגובה יחד, והוא לא פועל יחד עם SYNC.",
+  "img": "assets/guide/c/pad121-vinyl.jpg",
+  "size": [
+    720,
+    1464
+  ]
+},
+{
                 "text": "KEY, MIC, LOOP וגם DRUM הם היעדים: הם קובעים איזה סאונד הפד מזיז. הקשה מדליקה או מכבה יעד, ואפשר להדליק כמה יחד. KEY מתחיל דולק.",
                 "img": "assets/guide/c/pad-targets.jpg",
                 "size": [
@@ -1885,6 +1901,15 @@
                     ]
                   },
                   {
+                    "text": "במקצב האחרון, Pattern repeats מוסיף KEEP PLAYING. כשהוא דולק, התופים ממשיכים מההתחלה אחרי החזרה האחרונה. כשהוא כבוי, הם נעצרים בסיום החזרה, וה PLAY הבא מתחיל במקצב 1.",
+                    "img": "assets/guide/c/kp121.jpg",
+                    "size": [
+                      652,
+                      1008
+                    ]
+                  },
+
+                  {
                     "text": "הקשה על 1 עד 10 קובעת את המספר.",
                     "img": "assets/guide/c/rep-nums.jpg",
                     "size": [
@@ -1942,7 +1967,15 @@
             ],
             "tipAdvanced": "אפשר לשרשר מקצבים לשיר. נותנים למקצבים 1, 2 וגם 3 מספר חזרות, למשל 4. התופים מנגנים את מקצב 1 ארבע פעמים, אחר כך 2, אחר כך 3, ואז חוזרים ל 1. מקצבים שנשארו ב Default מדולגים כשהתופים ממשיכים הלאה, ואינסוף נשאר על המקצב עד שמשנים.",
             "steps": [
-              {
+                            {
+                "text": "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות. בזמן הקלטת WAV או MIDI השעון הזהוב של ההקלטה תופס את מקומו.",
+                "img": "assets/guide/c/drum121-clock.jpg",
+                "size": [
+                  720,
+                  86
+                ]
+              },
+{
                 "text": "הקשה על PLAY מתחילה את התופים מההתחלה. הקשה נוספת עוצרת וחוזרת להתחלה.",
                 "img": "assets/guide/c/drum-stop.jpg",
                 "size": [
@@ -2566,11 +2599,11 @@
                 "title": "SPECTRUM וגם MIX MAP",
                 "steps": [
                   {
-                    "text": "SPECTRUM מראה את הצליל של כל ערוץ לפי תדר: אדום לתופים, זהב ללופר וכחול למיק.",
+                    "text": "SPECTRUM מראה כל ערוץ לפי תדר: אדום לתופים, זהב ללופר, כחול למיקרופון, וורוד לקלידים.",
                     "img": "assets/guide/c/mx-view.jpg",
                     "size": [
-                      720,
-                      270
+                      712,
+                      293
                     ]
                   },
                   {
@@ -2638,11 +2671,11 @@
                 ]
               },
               {
-                "text": "יש ארבעה ערוצים: DRUMS, ‏LOOPER, ‏MIC וגם MASTER. הם נשארים בסדר הזה בכל שפה.",
+                "text": "יש ארבעה ערוצים: DRUMS, LOOPER, MIC וגם KEY. הם נשארים בסדר הזה בכל שפה. MASTER הוא שורה אופקית מתחתיהם.",
                 "img": "assets/guide/c/mx-heads.jpg",
                 "size": [
-                  720,
-                  125
+                  704,
+                  132
                 ]
               },
               {
@@ -2673,16 +2706,16 @@
                 "text": "מתחת לכפתורים יש מד GR, ‏M וגם S, ופיידר עד ‎+10 dB. הקשה כפולה על פיידר מחזירה אותו ל 0 dB.",
                 "img": "assets/guide/c/mx-faders.jpg",
                 "size": [
-                  720,
-                  430
+                  700,
+                  394
                 ]
               },
               {
-                "text": "ערוץ MASTER עובד על כל המיקס, כולל הקלידים, לפני הלימיטר הסופי. יש בו BUS, ‏WIDTH, מקש BUS ON או OFF עם 2:1, ‏4:1 או 10:1, ‏BAL, ‏TRIM מ ‎-12 עד ‎+12 dB, ופיידר עד ‎+6 dB.",
+                "text": "MASTER הוא שורה אופקית מתחת לארבעת הערוצים. הוא עובד על כל המיקס, כולל הקלידים, לפני הלימיטר הסופי. יש בו BUS, WIDTH, מקש BUS ON או OFF עם 2:1, 4:1 או 10:1, BAL, TRIM, ופיידר משלו.",
                 "img": "assets/guide/c/mx-master.jpg",
                 "size": [
-                  180,
-                  520
+                  720,
+                  174
                 ]
               },
               {
@@ -3818,7 +3851,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play. רכישה באתר אינה זמינה כרגע.",
-        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, שמונה ערוצי תופים עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, Gain לכל ערוץ תופים ממינוס 18 דציבל עד פלוס 18, וגם 128 פריסטי סאונד של Exclusive. יש בה גם עד 88 מקצבים לערכה, המיקסר האנלוגי וחלון המאסטרינג. אין בה פרסומות, אין בה רכישות בתוך האפליקציה, אין בה חשבון, והיא לא מבקשת הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילות התופים של Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
+        "body": "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, שמונה ערוצי תופים עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, Gain לכל ערוץ תופים ממינוס 18 דציבל עד פלוס 18, וגם 128 פריסטי סאונד של Exclusive. יש בה גם עד 88 מקצבים לערכה, המיקסר האנלוגי וחלון המאסטרינג. אין בה פרסומות, אין בה רכישות בתוך האפליקציה, אין בה חשבון, והיא לא מבקשת הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות. מי שקונה Pro מקבל גם את חבילות התופים של Exclusive בלי עלות נוספת, ואין כפתור הורדה. האתר הזה אינו גובה תשלום עבורו כרגע.",
         "priceNote": "אין רכישה באתר כרגע",
         "includes": [
           "L Studio Pro לאנדרואיד ב Google Play",
@@ -3853,7 +3886,7 @@
         "navLabel": "עדכונים",
         "pageTitle": "מה חדש בתוכנת L Studio?",
         "pageKicker": "L-STUDIO / עדכונים",
-        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.20. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+        "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
         "tickerLabel": "עדכונים",
         "statusLabels": {
           "in_progress": "בעבודה",
@@ -3866,73 +3899,69 @@
           "shipped": "עלה לאחרונה"
         },
         "items": [
-                    {
-            "id": "app-1-21",
-            "status": "shipped",
-            "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
-            "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
-            "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. פד להופעה ותקליט ויניל, סאונד עם יוניסון ומעטפת, תופים לפי סגנון, לופר עם מילים על המסך, ומיקסר עם מאסטרינג של לפני ואחרי.",
-            "tickerMore": [
-              "פד הופעה ותקליט ויניל, שני עמודים",
-              "יוניסון עד שבעה קולות, מעטפת ו EQ לכל גל",
-              "כל תדר מצייר צורה משלו",
-              "16 סגנונות תופים, ו Random בונה ביט",
-              "לופר, מיקרופון, והמילים רצות על המסך",
-              "מיקסר לארבעה ערוצים, ומאסטרינג עם לפני ואחרי"
-            ],
-            "sections": [
-              {
-                "title": "פד",
-                "bullets": [
-                  "שני עמודים. בפד ההופעה גוררים תוך כדי נגינה, והווליום מנדנד: HIGH מהיר וחזק, BASS איטי וכהה, ושמאל וימין מזיזים בין הרמקולים.",
-                  "בתקליט הויניל גוררים קדימה ואחורה כמו DJ, ומשנים מהירות וכיוון לקלידים, למיקרופון, ללופר או לתופים.",
-                  "Wah מבהיר, Oct מוסיף אוקטבה, Vibrato מנדנד בעדינות. לחיצה ארוכה על SUB, WARM או VIBE פותחת בס, חום או ויברטו איטי. 1/4, 1/8, 1/16 ו 1/32 חוזרים בזמן, ו STOP משתיק."
-                ]
-              },
-              {
-                "title": "סאונד",
-                "bullets": [
-                  "מעטפת עם DECAY, SUSTAIN, RELEASE ו CURVE. לכל גל יש EQ משלו, עם עמודי אוקטבות ממינוס 2 עד פלוס 2.",
-                  "יוניסון מערם עד שבעה קולות, עם SPREAD ו WIDTH. לחיצה ארוכה על גל פותחת את ההגדרות שלו."
-                ]
-              },
-              {
-                "title": "לראות את הצליל",
-                "bullets": [
-                  "כל תדר שמנגנים מצייר צורה אחרת, בזמן אמת. זו התגובה של התדר, לא ציור שהוכן מראש.",
-                  "בתפריט, Custom Frequency משנה ביד את התדר של כל קליד."
-                ]
-              },
-              {
-                "title": "תופים",
-                "bullets": [
-                  "16 סגנונות. Random בונה ביט חדש שמתאים לסגנון, וקובע גם BPM, Swing, Ratchet ו Humanize.",
-                  "לכל סמפל אפשר לעצב אורך, גובה וטון. Drum FX מחליף את האופי של כל הערכה, מחדר ואבק ויניל עד דרייב ושער."
-                ]
-              },
-              {
-                "title": "לופר ומיקרופון",
-                "bullets": [
-                  "32 ערוצי לופר בשמונה עמודים, עם טעינה, שמירה, ייבוא וייצוא, ושמונה פריסטי אפקט.",
-                  "עורך המיקרופון גוזר ומעצב את הטייק. המילים רצות על המסך בזמן השירה, במהירות ובגודל שאפשר לשנות."
-                ]
-              },
-              {
-                "title": "מיקסר ומאסטרינג",
-                "bullets": [
-                  "ארבעה ערוצים: תופים, לופר, מיקרופון וקלידים. לכל אחד טון, דינמיקה ועוצמה.",
-                  "בוחרים סגנון מאסטרינג ושומעים את השיר לפני ואחרי. יש דרך קצרה, ויש חלון מתקדם לטון, לדינמיקה, לסטריאו ולעוצמה."
-                ]
-              },
-              {
-                "title": "סולמות ופריסטים",
-                "bullets": [
-                  "כל קליד אפשר לכוון ב Hz, או לבחור סולם מוכן. בירוק מסומנים סולמות שיושבים טוב עם הסולם שנבחר.",
-                  "64 פריסטי Factory ו 128 פריסטי Exclusive."
-                ]
-              }
-            ]
-          },
+                                        {
+                      "id": "app-1-21",
+                      "status": "shipped",
+                      "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+                      "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+                      "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. עמוד שני בפד עם תקליט ויניל, KEEP PLAYING במקצב האחרון, שעון לתופים, וערוץ מיקסר לקלידים.",
+                      "images": [
+                        "/assets/updates/121/phone/visualizer.jpg",
+                        "/assets/updates/121/phone/pad.jpg",
+                        "/assets/updates/121/phone/vinyl.jpg",
+                        "/assets/updates/121/phone/mixer.jpg",
+                        "/assets/updates/121/phone/keep-playing.jpg"
+                      ],
+                      "imagesCarousel": true,
+                      "imageAlts": [
+                        "ויזואלייזר החלקיקים: צורת הספרה שמונה בתדר 477 הרץ.",
+                        "פד ההופעה בגרסה 1.21, עם חצים על שורת הכותרת.",
+                        "עמוד תקליט הויניל בגרסה 1.21.",
+                        "המיקסר האנלוגי: DRUMS, LOOPER, MIC ו KEY, ו MASTER בשורה אופקית.",
+                        "Pattern repeats במקצב האחרון, עם KEEP PLAYING."
+                      ],
+                      "tickerMore": [
+                        "תקליט ויניל בעמוד השני של הפד",
+                        "KEEP PLAYING במקצב האחרון",
+                        "שעון תופים בשורת הכותרת",
+                        "לקלידים יש ערוץ משלהם במיקסר",
+                        "פאנל החלקיקים מצייר את התו שמנגנים"
+                      ],
+                      "sections": [
+                        {
+                          "title": "פד",
+                          "bullets": [
+                            "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין פד ההופעה לתקליט הויניל. האפליקציה נפתחת על פד ההופעה.",
+                            "בתקליט גוררים קדימה ואחורה. SYNC מעביר את התופים לטמפו של המקצב הבא. פיידר הפיץ' משנה מהירות וגובה יחד, והוא לא פועל יחד עם SYNC."
+                          ]
+                        },
+                        {
+                          "title": "תופים",
+                          "bullets": [
+                            "במקצב האחרון, Pattern repeats מוסיף KEEP PLAYING. כשהוא דולק, התופים ממשיכים אחרי החזרה האחרונה. כשהוא כבוי, הם נעצרים, וה PLAY הבא מתחיל במקצב 1.",
+                            "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות."
+                          ]
+                        },
+                        {
+                          "title": "מיקסר",
+                          "bullets": [
+                            "ארבעה ערוצים אנכיים: DRUMS, LOOPER, MIC וגם KEY. MASTER הוא שורה אופקית מתחתיהם."
+                          ]
+                        },
+                        {
+                          "title": "התו",
+                          "bullets": [
+                            "פאנל החלקיקים מצייר צורה לתו שמנגנים. ב 477 הרץ הוא מצייר את הספרה שמונה."
+                          ]
+                        },
+                        {
+                          "title": "סשנים",
+                          "bullets": [
+                            "טעינת סשן שומרת פריסטי Factory ו Exclusive שכבר ערכת. סשן חדש מרענן רק פריסטי Factory שלא נערכו."
+                          ]
+                        }
+                      ]
+                    },
           {
             "id": "app-1-20",
             "status": "shipped",
@@ -5221,7 +5250,7 @@
           {
             "question": "Is L Studio on Google Play yet?",
             "answer": [
-              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.20. It has twenty Sound FX worlds, up to four in a chain, each with its own EQ, eight drum channels (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice) with 4,754 drum samples on the device in 16 styles, up to 88 rhythms per kit, 64 Factory and 128 Exclusive presets, the Analog Mixer, and Mastering. It has no ads, needs no account, and asks for no internet permission, so everything runs offline on your phone. New versions arrive as automatic updates through Google Play once they are approved.",
+              "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.21. It has twenty Sound FX worlds, up to four in a chain, each with its own EQ, eight drum channels (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice) with 4,754 drum samples on the device in 16 styles, up to 88 rhythms per kit, 64 Factory and 128 Exclusive presets, the Analog Mixer, and Mastering. It has no ads, needs no account, and asks for no internet permission, so everything runs offline on your phone. New versions arrive as automatic updates through Google Play once they are approved.",
               "You buy it through Google Play. This website does not sell the app and has no download button."
             ]
           },
@@ -5236,7 +5265,7 @@
           {
             "question": "Which devices does it run on, and in which languages?",
             "answer": [
-              "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.20. There is no iPhone version for now.",
+              "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.21. There is no iPhone version for now.",
               "It was tested on various Android phones. It was not tested on tablets, so tablet support is not promised.",
               "On a phone the app stays upright, in portrait.",
               "The app comes in four languages: English, Hebrew, Russian, and Arabic. You switch in Settings, on the Language row."
@@ -5273,7 +5302,7 @@
             "answer": [
               "The Analog Mixer opens with a tap on LIVE SCOPE at the top of the screen. Drums, Looper, and Mic each have a strip with Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S, and a fader. The Master strip works on the whole mix. SPECTRUM and MIX MAP show where the channels sit and where they clash. There are 8 presets.",
               "The Mastering window finishes a WAV recording or an imported song for streaming. In Beginner, pick one of 8 styles, listen to A (before) and B (the style), then tap Start mastering and export. Advanced opens Tone, Dynamics, Stereo and Loudness, with your own LUFS target. It opens after a WAV recording (Master this take) or from MASTERING in Settings.",
-              "Both are part of version 1.20 on Google Play."
+              "Both are part of version 1.21 on Google Play."
             ]
           },
           {
@@ -6378,7 +6407,23 @@
             ],
             "tipAdvanced": "Turn on LOOP and DRUM as well as KEY. Holding a division then stutters the drums and your loops together, in time with the drum BPM, and holding STOP drops them out too.",
             "steps": [
-              {
+                            {
+                "text": "Two pages. The arrows on the title, or a swipe of the title row, move between LIVE PERFORMANCE PAD and VINYL RECORD. The app opens on the live pad.",
+                "img": "assets/guide/c/pad121-live.jpg",
+                "size": [
+                  720,
+                  1464
+                ]
+              },
+{
+  "text": "On VINYL RECORD, drag the record forward or back. SYNC moves the drums to the next rhythm's tempo. The pitch fader changes speed and pitch together, and it does not run together with SYNC.",
+  "img": "assets/guide/c/pad121-vinyl.jpg",
+  "size": [
+    720,
+    1464
+  ]
+},
+{
                 "text": "KEY, MIC, LOOP, and DRUM are the targets: they choose which sounds the pad moves. A tap turns a target on or off, and several can be on. KEY starts on.",
                 "img": "assets/guide/c/pad-targets.jpg",
                 "size": [
@@ -6737,6 +6782,15 @@
                     ]
                   },
                   {
+                    "text": "On the last rhythm, Pattern repeats adds KEEP PLAYING. When it is on, the drums continue from the start after the last repeat. When it is off, they stop at the end of that repeat, and the next PLAY starts at rhythm 1.",
+                    "img": "assets/guide/c/kp121.jpg",
+                    "size": [
+                      652,
+                      1008
+                    ]
+                  },
+
+                  {
                     "text": "A tap on 1 through 10 sets that count.",
                     "img": "assets/guide/c/rep-nums.jpg",
                     "size": [
@@ -6794,7 +6848,15 @@
             ],
             "tipAdvanced": "Chain rhythms into a song. Give rhythms 1, 2, and 3 a repeat count, such as 4. The drums play rhythm 1 four times, then 2, then 3, then back to 1. Rhythms left on Default are skipped when the drums move on, and infinity stays on a rhythm until you change it.",
             "steps": [
-              {
+                            {
+                "text": "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed. While WAV or MIDI is recording, the gold recording clock takes its place.",
+                "img": "assets/guide/c/drum121-clock.jpg",
+                "size": [
+                  720,
+                  86
+                ]
+              },
+{
                 "text": "A tap on PLAY starts the drums from the beginning. Another tap stops and returns to the start.",
                 "img": "assets/guide/c/drum-stop.jpg",
                 "size": [
@@ -7418,11 +7480,11 @@
                 "title": "SPECTRUM and MIX MAP",
                 "steps": [
                   {
-                    "text": "SPECTRUM shows the sound of each channel by frequency: red for the drums, gold for the looper, and blue for the mic.",
+                    "text": "SPECTRUM shows each channel by frequency: red for the drums, gold for the looper, blue for the mic, and pink for the keys.",
                     "img": "assets/guide/c/mx-view.jpg",
                     "size": [
-                      720,
-                      270
+                      712,
+                      293
                     ]
                   },
                   {
@@ -7490,11 +7552,11 @@
                 ]
               },
               {
-                "text": "There are four strips: DRUMS, LOOPER, MIC, and MASTER. They stay in this order in every language.",
+                "text": "There are four channels: DRUMS, LOOPER, MIC, and KEY. They stay in this order in every language. MASTER is a horizontal row under them.",
                 "img": "assets/guide/c/mx-heads.jpg",
                 "size": [
-                  720,
-                  125
+                  704,
+                  132
                 ]
               },
               {
@@ -7525,16 +7587,16 @@
                 "text": "Under the knobs are a GR meter, M and S, and a fader up to +10 dB. A double-tap on a fader sets it to 0 dB.",
                 "img": "assets/guide/c/mx-faders.jpg",
                 "size": [
-                  720,
-                  430
+                  700,
+                  394
                 ]
               },
               {
-                "text": "The MASTER strip works on the whole mix, keys included, before the final limiter. It has BUS, WIDTH, a BUS ON or OFF key with 2:1, 4:1, or 10:1, BAL, TRIM from -12 to +12 dB, and a fader up to +6 dB.",
+                "text": "MASTER is a horizontal row under the four channels. It works on the whole mix, keys included, before the final limiter. It has BUS, WIDTH, a BUS ON or OFF key with 2:1, 4:1, or 10:1, BAL, TRIM, and its own fader.",
                 "img": "assets/guide/c/mx-master.jpg",
                 "size": [
-                  180,
-                  520
+                  720,
+                  174
                 ]
               },
               {
@@ -8670,7 +8732,7 @@
         "titleLead": "Get L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro for Android is available now on Google Play. Purchases are not available on this website right now.",
-        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.20. It has twenty Sound FX worlds, up to four at once, eight drum channels with 4,754 drum samples on the device in 16 styles, drum GAIN from minus 18 dB to plus 18 dB on every channel, and 128 Exclusive sound presets. It also has up to 88 rhythms per kit, the Analog Mixer and the Mastering window. There are no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive drum packs at no extra cost, and there is no download button. This website is not taking payment for it right now.",
+        "body": "L Studio Pro for Android is available now on Google Play as a one time purchase, with version 1.21. It has twenty Sound FX worlds, up to four at once, eight drum channels with 4,754 drum samples on the device in 16 styles, drum GAIN from minus 18 dB to plus 18 dB on every channel, and 128 Exclusive sound presets. It also has up to 88 rhythms per kit, the Analog Mixer and the Mastering window. There are no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved. Whoever buys Pro also gets the Exclusive drum packs at no extra cost, and there is no download button. This website is not taking payment for it right now.",
         "priceNote": "Not for sale on this site",
         "includes": [
           "L Studio Pro for Android on Google Play",
@@ -8705,7 +8767,7 @@
         "navLabel": "Updates",
         "pageTitle": "What's new in L Studio?",
         "pageKicker": "L-STUDIO / UPDATES",
-        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.20. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
+        "pageIntro": "L Studio Pro is available now on Google Play, with version 1.21. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
         "tickerLabel": "Updates",
         "statusLabels": {
           "in_progress": "In progress",
@@ -8718,73 +8780,69 @@
           "shipped": "Recently shipped"
         },
         "items": [
-                    {
-            "id": "app-1-21",
-            "status": "shipped",
-            "title": "Version 1.21 is on Google Play now",
-            "ticker": "Version 1.21 is on Google Play now",
-            "summary": "Version 1.21 is on Google Play now. A performance pad and a vinyl record, sound with unison and an envelope, drums by style, a looper with lyrics on screen, and a mixer with before and after mastering.",
-            "tickerMore": [
-              "A performance pad and a vinyl record, on two pages",
-              "Unison up to seven voices, an envelope, and EQ on each wave",
-              "Every frequency draws its own shape",
-              "16 drum styles, and Random builds a beat",
-              "Looper, mic, and lyrics that scroll while you sing",
-              "A four channel mixer, and mastering with before and after"
-            ],
-            "sections": [
-              {
-                "title": "Pad",
-                "bullets": [
-                  "Two pages. On the performance pad, drag while you play and the volume wobbles: HIGH is faster and stronger, BASS is slower and darker, and left and right move the keys between the speakers.",
-                  "On the vinyl record, drag forward or back like a DJ, and change the speed and direction of the keys, the mic, the looper or the drums.",
-                  "Wah brightens, Oct adds an octave, Vibrato wobbles the pitch gently. Hold SUB, WARM or VIBE for bass, warmth or a slow vibrato. Hold 1/4, 1/8, 1/16 or 1/32 to repeat in time, and STOP to silence it."
-                ]
-              },
-              {
-                "title": "Sound",
-                "bullets": [
-                  "An amp envelope with DECAY, SUSTAIN, RELEASE and CURVE. Each wave has its own EQ, with octave pages from minus 2 to plus 2.",
-                  "Unison stacks up to seven voices, with SPREAD and WIDTH. Hold a wave to open its settings."
-                ]
-              },
-              {
-                "title": "See the sound",
-                "bullets": [
-                  "Every frequency you play draws a different shape, live. It is the frequency's response, not a picture drawn ahead of time.",
-                  "In the menu, Custom Frequency changes the frequency of each key by hand."
-                ]
-              },
-              {
-                "title": "Drums",
-                "bullets": [
-                  "16 styles. Random builds a new beat that fits the style, and sets BPM, Swing, Ratchet and Humanize.",
-                  "Shape the length, pitch and tone of each sample. Drum FX changes the character of the whole kit, from a room and vinyl dust to drive and a gate."
-                ]
-              },
-              {
-                "title": "Looper and mic",
-                "bullets": [
-                  "32 looper channels on eight pages, with load, save, import and export, and eight effect presets.",
-                  "The mic editor trims and shapes a take. Lyrics scroll on screen while you sing, at a speed and a text size you set."
-                ]
-              },
-              {
-                "title": "Mixer and mastering",
-                "bullets": [
-                  "Four channels: drums, looper, mic and keys. Each one has its own tone, dynamics and level.",
-                  "Pick a mastering style and hear the song before and after. There is a short way in, and an advanced window for tone, dynamics, stereo and loudness."
-                ]
-              },
-              {
-                "title": "Scales and presets",
-                "bullets": [
-                  "Tune each key in Hz, or pick a ready scale. Green marks the scales that sit well with the one you chose.",
-                  "64 Factory presets and 128 Exclusive presets."
-                ]
-              }
-            ]
-          },
+                                        {
+                      "id": "app-1-21",
+                      "status": "shipped",
+                      "title": "Version 1.21 is on Google Play now",
+                      "ticker": "Version 1.21 is on Google Play now",
+                      "summary": "Version 1.21 is on Google Play now. A second pad page with a vinyl record, Keep Playing on the last rhythm, a drum clock, and a mixer channel for the keys.",
+                      "images": [
+                        "/assets/updates/121/phone/visualizer.jpg",
+                        "/assets/updates/121/phone/pad.jpg",
+                        "/assets/updates/121/phone/vinyl.jpg",
+                        "/assets/updates/121/phone/mixer.jpg",
+                        "/assets/updates/121/phone/keep-playing.jpg"
+                      ],
+                      "imagesCarousel": true,
+                      "imageAlts": [
+                        "The particle visualizer: a figure eight at 477 Hz.",
+                        "The live performance pad in version 1.21, with arrows on the title row.",
+                        "The vinyl record page in version 1.21.",
+                        "The analog mixer: DRUMS, LOOPER, MIC and KEY, with MASTER in a horizontal row.",
+                        "Pattern repeats on the last rhythm, with KEEP PLAYING."
+                      ],
+                      "tickerMore": [
+                        "A vinyl record on the second pad page",
+                        "Keep Playing on the last rhythm",
+                        "A drum clock in the top bar",
+                        "The keys have their own mixer channel",
+                        "The particle panel draws the note you play"
+                      ],
+                      "sections": [
+                        {
+                          "title": "Pad",
+                          "bullets": [
+                            "Two pages. The arrows on the title, or a swipe of the title row, move between the live pad and the vinyl record. The app opens on the live pad.",
+                            "On the record, drag forward or back. SYNC moves the drums to the next rhythm's tempo. The pitch fader changes speed and pitch together, and it does not run together with SYNC."
+                          ]
+                        },
+                        {
+                          "title": "Drums",
+                          "bullets": [
+                            "On the last rhythm, Pattern repeats adds Keep Playing. When it is on, the drums continue after the last repeat. When it is off, they stop, and the next PLAY starts at rhythm 1.",
+                            "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed."
+                          ]
+                        },
+                        {
+                          "title": "Mixer",
+                          "bullets": [
+                            "Four vertical channels: DRUMS, LOOPER, MIC, and KEY. MASTER is a horizontal row under them."
+                          ]
+                        },
+                        {
+                          "title": "The note",
+                          "bullets": [
+                            "The particle panel draws a shape for the note you play. At 477 Hz it draws a figure eight."
+                          ]
+                        },
+                        {
+                          "title": "Sessions",
+                          "bullets": [
+                            "Loading a session keeps Factory and Exclusive slots you already edited. A new session refreshes only the Factory slots you have not edited."
+                          ]
+                        }
+                      ]
+                    },
           {
             "id": "app-1-20",
             "status": "shipped",
@@ -10073,7 +10131,7 @@
           {
             "question": "L Studio уже в Google Play?",
             "answer": [
-              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.20. В ней двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ, восемь каналов ударных (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice) и 4754 сэмпла ударных на устройстве в шестнадцати стилях, до 88 ритмов в каждом наборе, 64 пресета Factory и 128 пресетов Exclusive, Analog Mixer и мастеринг. В ней нет рекламы, не нужен аккаунт, и она не запрашивает разрешение на интернет, поэтому всё работает офлайн на телефоне. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
+              "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.21. В ней двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ, восемь каналов ударных (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice) и 4754 сэмпла ударных на устройстве в шестнадцати стилях, до 88 ритмов в каждом наборе, 64 пресета Factory и 128 пресетов Exclusive, Analog Mixer и мастеринг. В ней нет рекламы, не нужен аккаунт, и она не запрашивает разрешение на интернет, поэтому всё работает офлайн на телефоне. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
               "Купить приложение можно через Google Play. Этот сайт не продаёт приложение, и кнопки скачивания здесь нет."
             ]
           },
@@ -10088,7 +10146,7 @@
           {
             "question": "На каких устройствах работает и на каких языках?",
             "answer": [
-              "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.20. Версии для iPhone пока нет.",
+              "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.21. Версии для iPhone пока нет.",
               "Приложение проверялось на разных телефонах с Android. На планшетах оно не проверялось, поэтому поддержка планшетов не обещается.",
               "На телефоне приложение остаётся вертикальным, в портретной ориентации.",
               "Приложение на четырёх языках: английском, иврите, русском и арабском. Язык меняется в Settings, в строке Language."
@@ -10125,7 +10183,7 @@
             "answer": [
               "Аналоговый микшер открывается нажатием на LIVE SCOPE вверху экрана. У Drums, Looper и Mic есть канал с Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S и фейдером. Канал Master работает со всем миксом. SPECTRUM и MIX MAP показывают, где звучат каналы и где они мешают друг другу. Есть 8 пресетов.",
               "Окно мастеринга доводит запись WAV или импортированную песню до стриминга. В Beginner выберите один из 8 стилей, послушайте A (до) и B (стиль), затем нажмите Start mastering и экспортируйте. Advanced открывает Tone, Dynamics, Stereo и Loudness со своей целью LUFS. Окно открывается после записи WAV (Master this take) или из MASTERING в Settings.",
-              "Оба входят в версию 1.20 в Google Play."
+              "Оба входят в версию 1.21 в Google Play."
             ]
           },
           {
@@ -11230,7 +11288,23 @@
             ],
             "tipAdvanced": "Включите LOOP и DRUM вместе с KEY. Тогда удержание деления повторяет ударные и лупы вместе, в темпе BPM ударных, а удержание STOP заглушает и их.",
             "steps": [
-              {
+                            {
+                "text": "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают LIVE PERFORMANCE PAD и VINYL RECORD. Приложение открывается на живом пэде.",
+                "img": "assets/guide/c/pad121-live.jpg",
+                "size": [
+                  720,
+                  1464
+                ]
+              },
+{
+  "text": "На VINYL RECORD тяните пластинку вперёд или назад. SYNC переводит ударные на темп следующего ритма. Фейдер pitch меняет скорость и высоту вместе, и он не работает вместе с SYNC.",
+  "img": "assets/guide/c/pad121-vinyl.jpg",
+  "size": [
+    720,
+    1464
+  ]
+},
+{
                 "text": "KEY, MIC, LOOP и DRUM это цели: они выбирают, какой звук двигает пад. Нажатие включает или выключает цель, можно включить несколько. KEY начинает включённым.",
                 "img": "assets/guide/c/pad-targets.jpg",
                 "size": [
@@ -11589,6 +11663,15 @@
                     ]
                   },
                   {
+                    "text": "На последнем ритме в Pattern repeats есть KEEP PLAYING. Когда он включён, ударные продолжают с начала после последнего повтора. Когда он выключен, они останавливаются в конце этого повтора, и следующий PLAY начинает с ритма 1.",
+                    "img": "assets/guide/c/kp121.jpg",
+                    "size": [
+                      652,
+                      1008
+                    ]
+                  },
+
+                  {
                     "text": "Нажатие от 1 до 10 задаёт это число.",
                     "img": "assets/guide/c/rep-nums.jpg",
                     "size": [
@@ -11646,7 +11729,15 @@
             ],
             "tipAdvanced": "Соедините ритмы в песню. Задайте ритмам 1, 2 и 3 число повторов, например 4. Ударные сыграют ритм 1 четыре раза, потом 2, потом 3 и вернутся к 1. Ритмы с Default пропускаются, когда ударные идут дальше, а бесконечность остаётся на ритме, пока вы его не смените.",
             "steps": [
-              {
+                            {
+                "text": "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы. Во время записи WAV или MIDI их место занимают золотые часы записи.",
+                "img": "assets/guide/c/drum121-clock.jpg",
+                "size": [
+                  720,
+                  86
+                ]
+              },
+{
                 "text": "Нажатие на PLAY запускает ударные с начала. Повторное нажатие останавливает и возвращает в начало.",
                 "img": "assets/guide/c/drum-stop.jpg",
                 "size": [
@@ -12270,11 +12361,11 @@
                 "title": "SPECTRUM и MIX MAP",
                 "steps": [
                   {
-                    "text": "SPECTRUM показывает звук каждого канала по частотам: красный для ударных, золотой для лупера и синий для микрофона.",
+                    "text": "SPECTRUM показывает каждый канал по частоте: красный для ударных, золотой для лупера, синий для микрофона и розовый для клавиш.",
                     "img": "assets/guide/c/mx-view.jpg",
                     "size": [
-                      720,
-                      270
+                      712,
+                      293
                     ]
                   },
                   {
@@ -12342,11 +12433,11 @@
                 ]
               },
               {
-                "text": "Есть четыре канала: DRUMS, LOOPER, MIC и MASTER. Они стоят в этом порядке на любом языке.",
+                "text": "Четыре канала: DRUMS, LOOPER, MIC и KEY. Они стоят в этом порядке на любом языке. MASTER это горизонтальный ряд под ними.",
                 "img": "assets/guide/c/mx-heads.jpg",
                 "size": [
-                  720,
-                  125
+                  704,
+                  132
                 ]
               },
               {
@@ -12377,16 +12468,16 @@
                 "text": "Под ручками есть индикатор GR, M и S и фейдер до +10 dB. Двойное нажатие на фейдер ставит его на 0 dB.",
                 "img": "assets/guide/c/mx-faders.jpg",
                 "size": [
-                  720,
-                  430
+                  700,
+                  394
                 ]
               },
               {
-                "text": "Канал MASTER работает со всем миксом, включая клавиши, до финального лимитера. В нём BUS, WIDTH, клавиша BUS ON или OFF с 2:1, 4:1 или 10:1, BAL, TRIM от -12 до +12 dB и фейдер до +6 dB.",
+                "text": "MASTER это горизонтальный ряд под четырьмя каналами. Он работает на весь микс, включая клавиши, до финального лимитера. В нём BUS, WIDTH, клавиша BUS ON или OFF с 2:1, 4:1 или 10:1, BAL, TRIM и свой фейдер.",
                 "img": "assets/guide/c/mx-master.jpg",
                 "size": [
-                  180,
-                  520
+                  720,
+                  174
                 ]
               },
               {
@@ -13522,7 +13613,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro для Android уже доступен в Google Play. Покупки на этом сайте сейчас недоступны.",
-        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, восемь каналов ударных с 4754 сэмплами ударных на устройстве в шестнадцати стилях, gain каждого канала ударных от минус 18 дБ до плюс 18 дБ и 128 звуковых пресетов Exclusive. Есть также до 88 ритмов в наборе, Analog Mixer и окно мастеринга. Без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и ударные паки Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
+        "body": "L Studio Pro для Android уже доступен в Google Play, одной покупкой, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, восемь каналов ударных с 4754 сэмплами ударных на устройстве в шестнадцати стилях, gain каждого канала ударных от минус 18 дБ до плюс 18 дБ и 128 звуковых пресетов Exclusive. Есть также до 88 ритмов в наборе, Analog Mixer и окно мастеринга. Без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят автоматическими обновлениями через Google Play после одобрения. Кто покупает Pro, получает и ударные паки Exclusive без доплаты, и кнопки скачивания нет. Этот сайт сейчас не принимает оплату.",
         "priceNote": "На сайте сейчас не продаётся",
         "includes": [
           "L Studio Pro для Android в Google Play",
@@ -13557,7 +13648,7 @@
         "navLabel": "Обновления",
         "pageTitle": "Что нового в L Studio?",
         "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.20. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+        "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
         "tickerLabel": "Обновления",
         "statusLabels": {
           "in_progress": "В работе",
@@ -13570,73 +13661,69 @@
           "shipped": "Недавно вышло"
         },
         "items": [
-                    {
-            "id": "app-1-21",
-            "status": "shipped",
-            "title": "Версия 1.21 уже в Google Play",
-            "ticker": "Версия 1.21 уже в Google Play",
-            "summary": "Версия 1.21 уже в Google Play. Пэд для игры и виниловая пластинка, звук с унисоном и огибающей, ударные по стилю, лупер с текстом на экране и микшер с мастерингом до и после.",
-            "tickerMore": [
-              "Пэд для игры и виниловая пластинка, две страницы",
-              "Унисон до семи голосов, огибающая и EQ на каждой волне",
-              "Каждая частота рисует свою форму",
-              "16 стилей ударных, и Random собирает бит",
-              "Лупер, микрофон, и текст бежит по экрану",
-              "Микшер на четыре канала и мастеринг до и после"
-            ],
-            "sections": [
-              {
-                "title": "Пэд",
-                "bullets": [
-                  "Две страницы. На пэде для игры ведёте пальцем во время игры, и громкость качается: HIGH быстрее и сильнее, BASS медленнее и темнее, влево и вправо разводят клавиши по динамикам.",
-                  "На виниле ведёте вперёд или назад, как диджей, и меняете скорость и направление клавиш, микрофона, лупера или ударных.",
-                  "Wah высветляет, Oct добавляет октаву, Vibrato мягко качает высоту. Удержание SUB, WARM или VIBE открывает бас, тепло или медленное вибрато. Удержание 1/4, 1/8, 1/16 или 1/32 повторяет в ритме, STOP глушит."
-                ]
-              },
-              {
-                "title": "Звук",
-                "bullets": [
-                  "Огибающая с DECAY, SUSTAIN, RELEASE и CURVE. У каждой волны свой EQ, со страницами октав от минус 2 до плюс 2.",
-                  "Унисон складывает до семи голосов, с SPREAD и WIDTH. Удержание волны открывает её настройки."
-                ]
-              },
-              {
-                "title": "Увидеть звук",
-                "bullets": [
-                  "Каждая частота, которую играете, рисует свою форму, вживую. Это отклик частоты, не картинка, нарисованная заранее.",
-                  "В меню Custom Frequency меняет частоту каждой клавиши вручную."
-                ]
-              },
-              {
-                "title": "Ударные",
-                "bullets": [
-                  "16 стилей. Random собирает новый бит под стиль и ставит BPM, Swing, Ratchet и Humanize.",
-                  "У каждого сэмпла можно менять длину, высоту и тон. Drum FX меняет характер всего набора, от комнаты и пыли винила до драйва и гейта."
-                ]
-              },
-              {
-                "title": "Лупер и микрофон",
-                "bullets": [
-                  "32 канала лупера на восьми страницах, с загрузкой, сохранением, импортом и экспортом, и восемью пресетами эффектов.",
-                  "Редактор микрофона обрезает и формирует тейк. Текст бежит по экрану, пока поёте, со скоростью и размером, которые задаёте."
-                ]
-              },
-              {
-                "title": "Микшер и мастеринг",
-                "bullets": [
-                  "Четыре канала: ударные, лупер, микрофон и клавиши. У каждого свой тон, динамика и уровень.",
-                  "Выбираете стиль мастеринга и слышите песню до и после. Есть короткий вход и продвинутое окно для тона, динамики, стерео и громкости."
-                ]
-              },
-              {
-                "title": "Гамы и пресеты",
-                "bullets": [
-                  "Каждую клавишу можно настроить в Гц или взять готовую гамму. Зелёным отмечены гаммы, которые хорошо сидят с выбранной.",
-                  "64 пресета Factory и 128 пресетов Exclusive."
-                ]
-              }
-            ]
-          },
+                                        {
+                      "id": "app-1-21",
+                      "status": "shipped",
+                      "title": "Версия 1.21 уже в Google Play",
+                      "ticker": "Версия 1.21 уже в Google Play",
+                      "summary": "Версия 1.21 уже в Google Play. Вторая страница пэда с виниловой пластинкой, Keep Playing на последнем ритме, часы ударных и канал микшера для клавиш.",
+                      "images": [
+                        "/assets/updates/121/phone/visualizer.jpg",
+                        "/assets/updates/121/phone/pad.jpg",
+                        "/assets/updates/121/phone/vinyl.jpg",
+                        "/assets/updates/121/phone/mixer.jpg",
+                        "/assets/updates/121/phone/keep-playing.jpg"
+                      ],
+                      "imagesCarousel": true,
+                      "imageAlts": [
+                        "Визуализатор частиц: восьмёрка на частоте 477 Гц.",
+                        "Живой пэд в версии 1.21, со стрелками в строке заголовка.",
+                        "Страница виниловой пластинки в версии 1.21.",
+                        "Аналоговый микшер: DRUMS, LOOPER, MIC и KEY, MASTER горизонтальным рядом.",
+                        "Pattern repeats на последнем ритме, с KEEP PLAYING."
+                      ],
+                      "tickerMore": [
+                        "Виниловая пластинка на второй странице пэда",
+                        "Keep Playing на последнем ритме",
+                        "Часы ударных в верхней строке",
+                        "У клавиш свой канал в микшере",
+                        "Панель частиц рисует ноту, которую вы играете"
+                      ],
+                      "sections": [
+                        {
+                          "title": "Пэд",
+                          "bullets": [
+                            "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают живой пэд и виниловую пластинку. Приложение открывается на живом пэде.",
+                            "На пластинке тяните вперёд или назад. SYNC переводит ударные на темп следующего ритма. Фейдер pitch меняет скорость и высоту вместе, и он не работает вместе с SYNC."
+                          ]
+                        },
+                        {
+                          "title": "Ударные",
+                          "bullets": [
+                            "На последнем ритме в Pattern repeats есть Keep Playing. Когда он включён, ударные продолжают после последнего повтора. Когда он выключен, они останавливаются, и следующий PLAY начинает с ритма 1.",
+                            "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы."
+                          ]
+                        },
+                        {
+                          "title": "Микшер",
+                          "bullets": [
+                            "Четыре вертикальных канала: DRUMS, LOOPER, MIC и KEY. MASTER это горизонтальный ряд под ними."
+                          ]
+                        },
+                        {
+                          "title": "Нота",
+                          "bullets": [
+                            "Панель частиц рисует форму ноты, которую вы играете. На 477 Гц она рисует восьмёрку."
+                          ]
+                        },
+                        {
+                          "title": "Сессии",
+                          "bullets": [
+                            "Загрузка сессии сохраняет слоты Factory и Exclusive, которые вы уже правили. Новая сессия обновляет только слоты Factory, которые вы не правили."
+                          ]
+                        }
+                      ]
+                    },
           {
             "id": "app-1-20",
             "status": "shipped",
@@ -14925,7 +15012,7 @@
           {
             "question": "هل L Studio على Google Play الآن؟",
             "answer": [
-              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة في سلسلة ولكل واحد EQ خاص به، وثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وحتى 88 إيقاعاً في كل طقم، و64 إعداد Factory و128 إعداد Exclusive، والميكسر التناظري والماسترنغ. بلا إعلانات وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+              "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة في سلسلة ولكل واحد EQ خاص به، وثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وحتى 88 إيقاعاً في كل طقم، و64 إعداد Factory و128 إعداد Exclusive، والميكسر التناظري والماسترنغ. بلا إعلانات وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
               "تشتريه عبر Google Play. هذا الموقع لا يبيع التطبيق وليس فيه زر تنزيل."
             ]
           },
@@ -14940,7 +15027,7 @@
           {
             "question": "على أي أجهزة يعمل وبأي لغات؟",
             "answer": [
-              "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.20. لا توجد حالياً نسخة لآيفون.",
+              "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.21. لا توجد حالياً نسخة لآيفون.",
               "جُرّب التطبيق على هواتف أندرويد مختلفة. ولم يُجرَّب على التابلت، لذلك لا نَعِد بدعم التابلت.",
               "على الهاتف يبقى التطبيق قائماً، بوضع طولي.",
               "التطبيق بأربع لغات: الإنجليزية والعبرية والروسية والعربية. تبدّل اللغة من Settings، في صف Language."
@@ -14977,7 +15064,7 @@
             "answer": [
               "يُفتح الميكسر التناظري بالنقر على LIVE SCOPE في أعلى الشاشة. لكل من Drums وLooper وMic قناة فيها Drive وHPF وHigh وMid وLow وComp وPan وWidth وM وS ومنزلق. قناة Master تعمل على المزيج كله. يُظهر SPECTRUM وMIX MAP أين تقع القنوات وأين تتصادم. وفيه 8 إعدادات.",
               "تُنهي نافذة الماسترنغ تسجيل WAV أو أغنية مستوردة لخدمات البث. في Beginner اختر أحد 8 أساليب، واستمع إلى A (قبل) وB (الأسلوب)، ثم المس Start mastering وصدّر. يفتح Advanced كلاً من Tone وDynamics وStereo وLoudness مع هدف LUFS خاص بك. تُفتح النافذة بعد تسجيل WAV ‏(Master this take) أو من MASTERING في Settings.",
-              "كلاهما جزء من الإصدار 1.20 على Google Play."
+              "كلاهما جزء من الإصدار 1.21 على Google Play."
             ]
           },
           {
@@ -16082,7 +16169,23 @@
             ],
             "tipAdvanced": "شغّل LOOP وDRUM مع KEY. عندها يكرّر إمساك أحد التقسيمات الطبول واللوبات معاً، بحسب BPM الطبول، وإمساك STOP يخفتها أيضاً.",
             "steps": [
-              {
+                            {
+                "text": "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين LIVE PERFORMANCE PAD وVINYL RECORD. يفتح التطبيق على لوح العزف.",
+                "img": "assets/guide/c/pad121-live.jpg",
+                "size": [
+                  720,
+                  1464
+                ]
+              },
+{
+  "text": "في VINYL RECORD اسحب الأسطوانة إلى الأمام أو إلى الخلف. SYNC ينقل الطبول إلى سرعة الإيقاع التالي. فييدر الحدة يغيّر السرعة والطبقة معاً، ولا يعمل مع SYNC.",
+  "img": "assets/guide/c/pad121-vinyl.jpg",
+  "size": [
+    720,
+    1464
+  ]
+},
+{
                 "text": "KEY وMIC وLOOP وDRUM هي الأهداف: تحدد أي صوت تحرّكه اللوحة. الضغط يشغّل الهدف أو يوقفه، ويمكن تشغيل عدة أهداف معاً. KEY يبدأ شغّالاً.",
                 "img": "assets/guide/c/pad-targets.jpg",
                 "size": [
@@ -16441,6 +16544,15 @@
                     ]
                   },
                   {
+                    "text": "في الإيقاع الأخير يضيف Pattern repeats زر KEEP PLAYING. حين يكون مشغّلاً، تواصل الطبول من البداية بعد التكرار الأخير. حين يكون متوقفاً، تتوقف في نهاية ذلك التكرار، وPLAY التالي يبدأ من الإيقاع 1.",
+                    "img": "assets/guide/c/kp121.jpg",
+                    "size": [
+                      652,
+                      1008
+                    ]
+                  },
+
+                  {
                     "text": "الضغط من 1 إلى 10 يحدد هذا العدد.",
                     "img": "assets/guide/c/rep-nums.jpg",
                     "size": [
@@ -16498,7 +16610,15 @@
             ],
             "tipAdvanced": "اربط الإيقاعات في أغنية. أعطِ الإيقاعات 1 و2 و3 عدد تكرار، مثل 4. تعزف الطبول الإيقاع 1 أربع مرات، ثم 2، ثم 3، ثم تعود إلى 1. الإيقاعات على Default تُتجاوز عندما تنتقل الطبول، واللانهاية تبقى على الإيقاع حتى تغيّره.",
             "steps": [
-              {
+                            {
+                "text": "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة. أثناء تسجيل WAV أو MIDI تأخذ ساعة التسجيل الذهبية مكانها.",
+                "img": "assets/guide/c/drum121-clock.jpg",
+                "size": [
+                  720,
+                  86
+                ]
+              },
+{
                 "text": "النقر على PLAY يبدأ الطبول من البداية. نقرة أخرى توقفها وتعود إلى البداية.",
                 "img": "assets/guide/c/drum-stop.jpg",
                 "size": [
@@ -17122,11 +17242,11 @@
                 "title": "SPECTRUM وMIX MAP",
                 "steps": [
                   {
-                    "text": "يُظهر SPECTRUM صوت كل قناة حسب التردد: الأحمر للطبول، والذهبي للوبر، والأزرق للميكروفون.",
+                    "text": "يعرض SPECTRUM كل قناة حسب التردد: أحمر للطبول، وذهبي للوبر، وأزرق للميكروفون، ووردي للمفاتيح.",
                     "img": "assets/guide/c/mx-view.jpg",
                     "size": [
-                      720,
-                      270
+                      712,
+                      293
                     ]
                   },
                   {
@@ -17194,11 +17314,11 @@
                 ]
               },
               {
-                "text": "هناك أربع قنوات: DRUMS وLOOPER وMIC وMASTER. تبقى بهذا الترتيب في كل لغة.",
+                "text": "هناك أربع قنوات: DRUMS وLOOPER وMIC وKEY. تبقى بهذا الترتيب في كل لغة. MASTER صف أفقي تحتها.",
                 "img": "assets/guide/c/mx-heads.jpg",
                 "size": [
-                  720,
-                  125
+                  704,
+                  132
                 ]
               },
               {
@@ -17229,16 +17349,16 @@
                 "text": "تحت المقابض مقياس GR وM وS ومنزلق حتى ‎+10 dB. النقر المزدوج على المنزلق يعيده إلى 0 dB.",
                 "img": "assets/guide/c/mx-faders.jpg",
                 "size": [
-                  720,
-                  430
+                  700,
+                  394
                 ]
               },
               {
-                "text": "قناة MASTER تعمل على المزيج كله، والمفاتيح ضمنه، قبل المحدد النهائي. فيها BUS وWIDTH ومفتاح BUS ON أو OFF مع 2:1 أو 4:1 أو 10:1 وBAL وTRIM من ‎-12 إلى ‎+12 dB ومنزلق حتى ‎+6 dB.",
+                "text": "MASTER صف أفقي تحت القنوات الأربع. يعمل على المزيج كله، بما فيه المفاتيح، قبل المحدد النهائي. فيه BUS وWIDTH ومفتاح BUS ON أو OFF مع 2:1 أو 4:1 أو 10:1، وBAL وTRIM وفييدر خاص به.",
                 "img": "assets/guide/c/mx-master.jpg",
                 "size": [
-                  180,
-                  520
+                  720,
+                  174
                 ]
               },
               {
@@ -18374,7 +18494,7 @@
         "titleLead": "L Studio",
         "titleEm": "Pro.",
         "lede": "L Studio Pro لأندرويد متاح الآن على Google Play. المشتريات غير متاحة على هذا الموقع حالياً.",
-        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، وثماني قنوات طبول مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وGain لكل قناة طبول من ناقص 18 ديسيبل إلى زائد 18، و128 إعداد صوت Exclusive. وفيه أيضاً حتى 88 إيقاعاً في الطقم، والميكسر التناظري ونافذة الماسترنغ. بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزم طبول Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
+        "body": "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، وثماني قنوات طبول مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وGain لكل قناة طبول من ناقص 18 ديسيبل إلى زائد 18، و128 إعداد صوت Exclusive. وفيه أيضاً حتى 88 إيقاعاً في الطقم، والميكسر التناظري ونافذة الماسترنغ. بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها. من يشتري Pro يحصل أيضاً على حزم طبول Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل. هذا الموقع لا يقبض مقابله حالياً.",
         "priceNote": "غير معروض للبيع على هذا الموقع",
         "includes": [
           "L Studio Pro لأندرويد على Google Play",
@@ -18409,7 +18529,7 @@
         "navLabel": "التحديثات",
         "pageTitle": "ما الجديد في L Studio؟",
         "pageKicker": "L-STUDIO / التحديثات",
-        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.20. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+        "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
         "tickerLabel": "التحديثات",
         "statusLabels": {
           "in_progress": "قيد العمل",
@@ -18422,73 +18542,69 @@
           "shipped": "صدر مؤخراً"
         },
         "items": [
-                    {
-            "id": "app-1-21",
-            "status": "shipped",
-            "title": "الإصدار 1.21 متاح الآن على Google Play",
-            "ticker": "الإصدار 1.21 متاح الآن على Google Play",
-            "summary": "الإصدار 1.21 متاح الآن على Google Play. لوح عزف وأسطوانة فينيل، صوت مع يونيسون وغلاف، طبول حسب الأسلوب، لوبر مع كلمات على الشاشة، وميكسر مع ماسترنغ قبل وبعد.",
-            "tickerMore": [
-              "لوح عزف وأسطوانة فينيل، في صفحتين",
-              "يونيسون حتى سبعة أصوات، غلاف و EQ لكل موجة",
-              "كل تردد يرسم شكلاً خاصاً به",
-              "16 أسلوباً للطبول، و Random يبني الإيقاع",
-              "لوبر وميكروفون، والكلمات تجري على الشاشة",
-              "ميكسر بأربع قنوات، وماسترنغ قبل وبعد"
-            ],
-            "sections": [
-              {
-                "title": "اللوح",
-                "bullets": [
-                  "صفحتان. في لوح العزف تسحب أثناء العزف فيتمايل مستوى الصوت: HIGH أسرع وأقوى، BASS أبطأ وأغمق، واليسار واليمين ينقلان المفاتيح بين السماعات.",
-                  "في أسطوانة الفينيل تسحب إلى الأمام أو إلى الخلف كما يفعل دي جي، وتغيّر السرعة والاتجاه للمفاتيح أو الميكروفون أو اللوبر أو الطبول.",
-                  "Wah يفتح اللون، Oct يضيف أوكتافاً، Vibrato يهز الطبقة بلطف. الضغط المطوّل على SUB أو WARM أو VIBE يفتح الباص أو الدفء أو اهتزازاً بطيئاً. 1/4 و 1/8 و 1/16 و 1/32 تعيد الصوت على الإيقاع، و STOP يسكته."
-                ]
-              },
-              {
-                "title": "الصوت",
-                "bullets": [
-                  "غلاف مع DECAY و SUSTAIN و RELEASE و CURVE. لكل موجة EQ خاص بها، مع صفحات أوكتاف من ناقص 2 إلى زائد 2.",
-                  "اليونيسون يكدّس حتى سبعة أصوات، مع SPREAD و WIDTH. الضغط المطوّل على موجة يفتح إعداداتها."
-                ]
-              },
-              {
-                "title": "رؤية الصوت",
-                "bullets": [
-                  "كل تردد تعزفه يرسم شكلاً مختلفاً، في اللحظة نفسها. هذا تجاوب التردد، وليس رسماً جهّز مسبقاً.",
-                  "من القائمة، Custom Frequency يغيّر تردد كل مفتاح بيدك."
-                ]
-              },
-              {
-                "title": "الطبول",
-                "bullets": [
-                  "16 أسلوباً. Random يبني إيقاعاً جديداً يناسب الأسلوب، ويضبط BPM و Swing و Ratchet و Humanize.",
-                  "لكل عيّنة يمكن تشكيل الطول والطبقة واللون. Drum FX يبدّل طابع الطقم كله، من الغرفة وغبار الفينيل إلى الدرايف والبوابة."
-                ]
-              },
-              {
-                "title": "اللوبر والميكروفون",
-                "bullets": [
-                  "32 قناة لوبر في ثماني صفحات، مع تحميل وحفظ واستيراد وتصدير، وثمانية إعدادات مؤثرات.",
-                  "محرر الميكروفون يقص التسجيل ويشكّله. الكلمات تجري على الشاشة وأنت تغني، بسرعة وحجم تختارهما."
-                ]
-              },
-              {
-                "title": "الميكسر والماسترنغ",
-                "bullets": [
-                  "أربع قنوات: طبول ولوبر وميكروفون ومفاتيح. لكل واحدة طابعها وديناميكيتها ومستواها.",
-                  "تختار أسلوب الماسترنغ وتسمع الأغنية قبل وبعد. هناك طريق قصير، ونافذة متقدمة للطابع والديناميكية والستيريو والعلو."
-                ]
-              },
-              {
-                "title": "السلالم والإعدادات",
-                "bullets": [
-                  "كل مفتاح يمكن ضبطه بالهرتز، أو اختيار سلّم جاهز. الأخضر يعلّم السلالم التي تجلس جيداً مع السلّم الذي اخترته.",
-                  "64 إعداد Factory و 128 إعداد Exclusive."
-                ]
-              }
-            ]
-          },
+                                        {
+                      "id": "app-1-21",
+                      "status": "shipped",
+                      "title": "الإصدار 1.21 متاح الآن على Google Play",
+                      "ticker": "الإصدار 1.21 متاح الآن على Google Play",
+                      "summary": "الإصدار 1.21 متاح الآن على Google Play. صفحة ثانية في اللوح مع أسطوانة فينيل، وKEEP PLAYING في الإيقاع الأخير، وساعة للطبول، وقناة ميكسر للمفاتيح.",
+                      "images": [
+                        "/assets/updates/121/phone/visualizer.jpg",
+                        "/assets/updates/121/phone/pad.jpg",
+                        "/assets/updates/121/phone/vinyl.jpg",
+                        "/assets/updates/121/phone/mixer.jpg",
+                        "/assets/updates/121/phone/keep-playing.jpg"
+                      ],
+                      "imagesCarousel": true,
+                      "imageAlts": [
+                        "عارض الجزيئات: شكل الرقم ثمانية على تردد 477 هرتز.",
+                        "لوح العزف في الإصدار 1.21، مع أسهم في صف العنوان.",
+                        "صفحة أسطوانة الفينيل في الإصدار 1.21.",
+                        "الميكسر التناظري: DRUMS وLOOPER وMIC وKEY، وMASTER في صف أفقي.",
+                        "Pattern repeats في الإيقاع الأخير، مع KEEP PLAYING."
+                      ],
+                      "tickerMore": [
+                        "أسطوانة فينيل في الصفحة الثانية من اللوح",
+                        "KEEP PLAYING في الإيقاع الأخير",
+                        "ساعة طبول في الشريط العلوي",
+                        "للمفاتيح قناتها في الميكسر",
+                        "لوحة الجزيئات ترسم النوتة التي تعزفها"
+                      ],
+                      "sections": [
+                        {
+                          "title": "اللوح",
+                          "bullets": [
+                            "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين لوح العزف وأسطوانة الفينيل. يفتح التطبيق على لوح العزف.",
+                            "على الأسطوانة اسحب إلى الأمام أو إلى الخلف. SYNC ينقل الطبول إلى سرعة الإيقاع التالي. فييدر الحدة يغيّر السرعة والطبقة معاً، ولا يعمل مع SYNC."
+                          ]
+                        },
+                        {
+                          "title": "الطبول",
+                          "bullets": [
+                            "في الإيقاع الأخير يضيف Pattern repeats زر Keep Playing. حين يكون مشغّلاً، تواصل الطبول بعد التكرار الأخير. حين يكون متوقفاً، تتوقف، وPLAY التالي يبدأ من الإيقاع 1.",
+                            "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة."
+                          ]
+                        },
+                        {
+                          "title": "الميكسر",
+                          "bullets": [
+                            "أربع قنوات عمودية: DRUMS وLOOPER وMIC وKEY. MASTER صف أفقي تحتها."
+                          ]
+                        },
+                        {
+                          "title": "النوتة",
+                          "bullets": [
+                            "لوحة الجزيئات ترسم شكلاً للنوتة التي تعزفها. على 477 هرتز ترسم الرقم ثمانية."
+                          ]
+                        },
+                        {
+                          "title": "الجلسات",
+                          "bullets": [
+                            "تحميل جلسة يُبقي إعدادات Factory وExclusive التي عدّلتها. جلسة جديدة تجدّد فقط إعدادات Factory التي لم تُعدَّل."
+                          ]
+                        }
+                      ]
+                    },
           {
             "id": "app-1-20",
             "status": "shipped",
