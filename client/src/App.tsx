@@ -23,23 +23,36 @@ function ScrollToTop() {
   const [location] = useLocation();
   useEffect(() => {
     const raw = window.location.hash.replace(/^#/, "");
-    if (raw) {
-      let id = raw;
-      try {
-        id = decodeURIComponent(raw);
-      } catch {
-        id = raw;
-      }
-      const target = document.getElementById(id);
-      if (target) {
-        target.scrollIntoView();
-        return;
-      }
+    if (!raw) {
+      // Path-only: keep same-page hash jumps (TOC) intact.
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+      return;
     }
-    // Path-only: keep same-page hash jumps (TOC) intact.
-    window.scrollTo(0, 0);
-    document.documentElement.scrollTop = 0;
-    document.body.scrollTop = 0;
+    let id = raw;
+    try {
+      id = decodeURIComponent(raw);
+    } catch {
+      id = raw;
+    }
+    const scroll = () => {
+      const target = document.getElementById(id);
+      if (!target) return false;
+      target.scrollIntoView();
+      return true;
+    };
+    if (scroll()) return;
+    // The updates page loads after this effect, so the card may not exist yet.
+    const observer = new MutationObserver(() => {
+      if (scroll()) observer.disconnect();
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+    const stop = window.setTimeout(() => observer.disconnect(), 4000);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(stop);
+    };
   }, [location]);
   return null;
 }

@@ -178,7 +178,7 @@ export default function Updates() {
           </nav>
         </section>
 
-        <UpdatesFilmstrip />
+        <UpdatesFilmstrip href="#app-1-21" />
 
         <div className="container updates-groups" dir={dir}>
           {groups.map((group, index) => (

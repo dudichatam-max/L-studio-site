@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState, type CSSProperties, type Ref } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode, type Ref } from "react";
+import { Link } from "wouter";
 
 /** English for every language. The posters are the English set. */
 const SLIDES: { src: string; alt: string }[] = [
@@ -48,7 +49,34 @@ function assetUrl(path: string) {
   return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
 }
 
-function SlideGroup({ clone, groupRef }: { clone?: boolean; groupRef?: Ref<HTMLDivElement> }) {
+const UPDATE_HREF = "/updates#app-1-21";
+
+function UpdateLink({
+  className,
+  href,
+  tabIndex,
+  children,
+}: {
+  className: string;
+  href: string;
+  tabIndex?: number;
+  children: ReactNode;
+}) {
+  if (href.startsWith("#")) {
+    return (
+      <a className={className} href={href} tabIndex={tabIndex}>
+        {children}
+      </a>
+    );
+  }
+  return (
+    <Link className={className} href={href} tabIndex={tabIndex}>
+      {children}
+    </Link>
+  );
+}
+
+function SlideGroup({ clone, groupRef, href }: { clone?: boolean; groupRef?: Ref<HTMLDivElement>; href: string }) {
   return (
     <div
       className={`updates-filmstrip__group${clone ? " updates-filmstrip__group--clone" : ""}`}
@@ -56,18 +84,18 @@ function SlideGroup({ clone, groupRef }: { clone?: boolean; groupRef?: Ref<HTMLD
       ref={groupRef}
     >
       {SLIDES.map((slide) => (
-        <a className="updates-filmstrip__slide" href="#app-1-21" key={slide.src} tabIndex={clone ? -1 : undefined}>
+        <UpdateLink className="updates-filmstrip__slide" href={href} key={slide.src} tabIndex={clone ? -1 : undefined}>
           <picture>
             <source srcSet={assetUrl(slide.src.replace(/\.jpe?g$/i, ".webp"))} type="image/webp" />
             <img src={assetUrl(slide.src)} alt={slide.alt} width={1080} height={1920} draggable={false} decoding="async" />
           </picture>
-        </a>
+        </UpdateLink>
       ))}
     </div>
   );
 }
 
-export default function UpdatesFilmstrip() {
+export default function UpdatesFilmstrip({ href = UPDATE_HREF }: { href?: string }) {
   const viewportRef = useRef<HTMLDivElement>(null);
   const groupRef = useRef<HTMLDivElement>(null);
   const [loop, setLoop] = useState({ shift: 0, copies: 2 });
@@ -108,13 +136,13 @@ export default function UpdatesFilmstrip() {
       style={style}
       aria-label={CAPTION}
     >
-      <a className="updates-filmstrip__caption" href="#app-1-21">
+      <UpdateLink className="updates-filmstrip__caption" href={href}>
         {CAPTION}
-      </a>
+      </UpdateLink>
       <div className="updates-filmstrip__viewport" ref={viewportRef}>
         <div className="updates-filmstrip__track">
           {Array.from({ length: ready ? loop.copies : 2 }, (_, index) => (
-            <SlideGroup key={index} clone={index > 0} groupRef={index === 0 ? groupRef : undefined} />
+            <SlideGroup key={index} clone={index > 0} href={href} groupRef={index === 0 ? groupRef : undefined} />
           ))}
         </div>
       </div>

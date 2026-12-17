@@ -10,6 +10,7 @@ import type { PlayId } from "@/lib/carousel";
 import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import UpdatesTicker from "@/components/UpdatesTicker";
+import UpdatesFilmstrip from "@/components/UpdatesFilmstrip";
 import { mergeUpdates, updatesNavLabel } from "@/lib/updatesCopy";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import YouTubeFacade from "@/components/YouTubeFacade";
@@ -434,6 +435,7 @@ export default function Home() {
         </picture>
       </figure>
       </div>
+      <UpdatesFilmstrip />
       {/* Demo video toggle (David, 2026-10-11): same tab style as the windows menu, starts closed. */}
       <div className="container demo-video-wrap" dir={dir}>
         <div className="interface-feature-list demo-video-list">

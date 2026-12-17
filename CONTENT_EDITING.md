@@ -480,3 +480,5 @@ David (via the team lead, 2026-12-10): L Studio 1.20 (versionCode 21) is uploade
 ## Homepage header (2026-12-17)
 
 David (2026-12-17): the homepage header is the Play feature graphic with the L logo and the slogan "For analog people in a digital world" (ANALOG in magenta), on cream paper. Same artwork for every language: the HE and EN files are identical. Files: `assets/feature-graphic-{he,en}-{640,1024}.{jpg,webp}` and `-800.webp`, also in `client/public/assets/`. `FEATURE_GRAPHIC_VER` is `fg-118`. Alt text describes the logo and the slogan only. The master is `assets/play-store/google-play-header-1024x500.png`.
+
+Under that header, the homepage shows the same scrolling poster strip as Updates (`UpdatesFilmstrip`): the eight English 1.21 posters and the "Coming soon on Google Play" line. A poster or the line opens `/updates#app-1-21` (with the language prefix). The Updates page uses the same component.
