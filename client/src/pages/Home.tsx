@@ -33,11 +33,11 @@ const FEATURE_GRAPHIC_VER = "fg-118";
 function featureGraphicUrl(language: Language, width: 640 | 800 | 1024, ext: "jpg" | "webp") {
   return `${import.meta.env.BASE_URL}assets/feature-graphic-${language === "he" ? "he" : "en"}-${width}.${ext}?v=${FEATURE_GRAPHIC_VER}`;
 }
-// YouTube Short "L STUDIO FOR ANDROID" (David, 2026-10-23). Poster = the Short's YouTube cover (oardefault).
-const DEMO_SHORT_ID = "H-IkJ1yFadA";
+// YouTube Short "L STUDIO// Microtonal Studio" (David, 2026-12-20). Poster = the Short's YouTube cover (oardefault).
+const DEMO_SHORT_ID = "d6O47DD9LoQ";
 const demoPoster = {
-  webp: `${import.meta.env.BASE_URL}assets/demo-short-poster.webp`,
-  jpg: `${import.meta.env.BASE_URL}assets/demo-short-poster.jpg`,
+  webp: `${import.meta.env.BASE_URL}assets/demo-short-poster.webp?v=d6O47DD9LoQ`,
+  jpg: `${import.meta.env.BASE_URL}assets/demo-short-poster.jpg?v=d6O47DD9LoQ`,
 };
 const demoCopy = {
   he: { label: "סרטון", title: "L Studio לאנדרואיד" },
