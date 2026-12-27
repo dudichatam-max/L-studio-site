@@ -1,0 +1,18 @@
+{
+  "he": {
+    "image": "/assets/badges/google-play-he.png",
+    "alt": "כעת ב Google Play"
+  },
+  "en": {
+    "image": "/assets/badges/google-play-en.png",
+    "alt": "Get it on Google Play"
+  },
+  "ru": {
+    "image": "/assets/badges/google-play-ru.png",
+    "alt": "Скачать из Google Play"
+  },
+  "ar": {
+    "image": "/assets/badges/google-play-ar.png",
+    "alt": "احصل عليه من Google Play"
+  }
+}

@@ -43,7 +43,12 @@ function writePage(file: string, path: string, language: typeof LANGUAGES[number
   mkdirSync(dirname(dest), { recursive: true });
   const doc = seoDocument(path, language);
   let html = applySeoToHtml(template, doc);
-  html = injectPrerender(html, pageIdFromPath(path), path, language, siteContent);
+  try {
+    html = injectPrerender(html, pageIdFromPath(path), path, language, siteContent);
+  } catch (error) {
+    // A content edit must not block the deploy; the page still renders in the browser without the SEO snapshot.
+    console.warn(`::warning::No prerender for ${file}: ${error instanceof Error ? error.message : error}`);
+  }
   writeFileSync(dest, html);
   console.log(`Prepared ${dest}`);
 }

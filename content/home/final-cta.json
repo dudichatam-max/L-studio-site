@@ -1,0 +1,30 @@
+{
+  "he": {
+    "kicker": "07 / הצליל שלך",
+    "title": "אולי הגיע הזמן למצוא את הצליל שלך.",
+    "body": "אתה יכול להתחיל מסאונד אחד, מקצב, לופ או רעיון קטן. אתה לא באמת יודע מה ייצא עד שאתה מתחיל לשחק.",
+    "video": "/assets/teaser.mp4",
+    "videoAlt": "L Studio Factory Pack teaser"
+  },
+  "en": {
+    "kicker": "07 / YOUR SOUND",
+    "title": "Maybe it's time to find your sound.",
+    "body": "You can start from one sound, a beat, a loop, or a small idea. You never really know what will come out until you start playing.",
+    "video": "/assets/teaser.mp4",
+    "videoAlt": "L Studio Factory Pack teaser"
+  },
+  "ru": {
+    "kicker": "07 / ТВОЙ ЗВУК",
+    "title": "Может, пора найти свой звук.",
+    "body": "Можно начать с одного звука, ритма, лупа или маленькой идеи. Ты никогда не узнаешь, что получится, пока не начнёшь играть.",
+    "video": "/assets/teaser.mp4",
+    "videoAlt": "L Studio Factory Pack teaser"
+  },
+  "ar": {
+    "kicker": "07 / صوتك",
+    "title": "ربما حان الوقت لتجد صوتك.",
+    "body": "يمكنك البدء من صوت واحد، إيقاع، لوب أو فكرة صغيرة. أنت لا تعرف حقاً ماذا سيخرج حتى تبدأ باللعب.",
+    "video": "/assets/teaser.mp4",
+    "videoAlt": "L Studio Factory Pack teaser"
+  }
+}

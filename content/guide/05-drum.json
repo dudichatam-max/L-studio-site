@@ -1,0 +1,1034 @@
+{
+  "he": {
+    "id": "drum",
+    "title": "Drum",
+    "sections": [
+      {
+        "id": "drum-rows",
+        "title": "שורות וסאמפלים",
+        "steps": [
+          {
+            "text": "השורות הן Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "הקשה על שם שורה פותחת רשימת סאונדים לשורה הזאת. הלשוניות הן Factory, Exclusive, Genre וגם Custom, וב Voice יש גם Authentic. Factory וגם Exclusive באים מהקיטים שבאפליקציה. כל שורה מציגה רק את סוג הסאונד שלה: FX 1 וגם FX 2 חולקים רשימה אחת, ו Voice מציג שירה בלבד.",
+            "img": "/assets/guide/c/pick-head.jpg"
+          },
+          {
+            "text": "הקשה על סאונד שמה אותו בשורה והרשימה נשארת פתוחה. כשהתופים מנגנים שומעים אותו במכה הבאה."
+          },
+          {
+            "text": "כשהתופים עצורים, הסאמפל החדש מתנגן פעם אחת. החצים ליד השורה עוברים לסאונד הקודם או הבא, ואפשר להחליק בין עמודים או להחזיק חץ כדי לזוז מהר יותר. הקשה על Load בוחרת קובץ אודיו מהטלפון, מוסיפה אותו לבנק Custom של השורה, ושמה אותו על הקצב הנוכחי.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "גרירה על הסליידר של השורה קובעת את הווליום שלה. גרירה על L/R מזיזה את השורה בין L ל R.",
+            "img": "/assets/guide/c/drum-rowslider.jpg"
+          },
+          {
+            "text": "SAMPLES נמצא ליד DRUM KIT ומציג את הסאמפל של השורה האחרונה שהשתמשתם בה. החצים שלו מעבירים את השורה לסאמפל הקודם או הבא.",
+            "img": "/assets/guide/c/drum-samples.jpg"
+          },
+          {
+            "text": "ברשימת הסאונדים של כל שורה יש צורת גל של הסאמפל הנוכחי, ומתחתיה שנים עשר כפתורים בשלוש שורות: GAIN, SQUEEZE, ATTACK וגם RELEASE, אחריהם REVERB, SUSTAIN, PAN וגם PITCH, ואחריהם LOW, MID, HIGH וגם CUTOFF. CUTOFF הוא low-pass מ 100 Hz עד 20 kHz, וגם OPEN אומר שהפילטר כבוי.",
+            "img": "/assets/guide/c/pick19.jpg",
+            "alt": "רשימת סאמפלים עם שנים עשר כפתורים בשלוש שורות, ורשת של 2 על 2."
+          },
+          {
+            "text": "GAIN נע מ ‎-18 dB עד ‎+18 dB, עם 0 באמצע, בצעדים של 0.5 dB. SQUEEZE נע בין 0 ל 100 ומשטיח את הדינמיקה. ATTACK מכניס כל מכה בהדרגה במשך 0 עד 200 ms."
+          },
+          {
+            "text": "COPY מעתיק את הסאמפל הנבחר עם החיתוך ועם כפתורי הסאונד שלו. הוא לא מעתיק את ווליום השורה ולא את שמאל וימין. PASTE מוסיף את הסאמפל בסוף Custom או Genre. הוא כבוי ב Factory, ב Exclusive וגם ב Authentic. LIVE נועל את PASTE. אותו אודיו עם חיתוך אחר הוא סאמפל נפרד. אותו חיתוך מעדכן את הכפתורים."
+          },
+          {
+            "text": "הכפתור PAN מזיז את השורה בין שמאל לימין, והכפתור PITCH משנה את גובה הסאמפל בין 12 חצאי טונים למטה ל 12 למעלה. הקשה כפולה מחזירה כל אחד מהם לאמצע. שניהם נשמרים לכל שורה."
+          },
+          {
+            "text": "SUSTAIN קובע כמה מהסאמפל מוחזק, מ 0% עד 100%. RELEASE מוציא את הצליל בהדרגה במשך 0 עד 2000 ms, והדעיכה נגמרת בדיוק בסוף החלק שנשמר, גם כש SUSTAIN על 100%. REVERB שולח 0% עד 100% לריוורב של התופים."
+          },
+          {
+            "text": "כל שורה בכל קצב שומרת סאמפל וכפתורים משלה, והם נשמרים עם הקצב בקיט.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-loaded",
+        "title": "הסאמפלים שלכם (Custom)",
+        "steps": [
+          {
+            "text": "Custom היא הלשונית האחרונה ברשימת הסאונדים של כל שורה, אחרי Factory, Exclusive וגם Genre, וב Voice גם אחרי Authentic. לכל אחת מ 8 השורות יש בנק משלה של עד 88 סאמפלים. Genre מחזיק עד 120. הסאמפלים מסודרים 4 בעמוד, ברשת של 2 על 2, עם חצים, החלקה, והחזקה על חץ כדי לזוז מהר יותר.",
+            "img": "/assets/guide/c/pick19-custom.jpg",
+            "alt": "לשונית הסאמפלים Custom, עם COPY וגם PASTE ושלוש שורות כפתורים."
+          },
+          {
+            "text": "LOAD בראש הלשונית Custom בוחר קובץ אחד או כמה קבצים בבת אחת, ומציג כמה סאמפלים יש בבנק, מתוך 88. קובץ שכבר נמצא בבנק לא נוסף פעמיים, הוא נבחר."
+          },
+          {
+            "text": "מקובץ ארוך מ 30 שניות נשמרות 30 השניות הראשונות. הקובץ האחרון שנוסף נכנס לקצב הנוכחי.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "הפס מתחת לצורת הגל קובע איפה הסאמפל מתחיל ואיפה הוא נגמר, והחלק שנשאר מוצג בשניות. הקובץ המקורי לא משתנה אף פעם. החיתוך עובד על הסאמפלים שברשימה, גם Factory, Exclusive וגם Authentic.",
+            "img": "/assets/guide/c/pick-wave.jpg"
+          },
+          {
+            "text": "SAVE שומר את החיתוך ואת כפתורי הסאונד עם הסאמפל, וכל קצב בקיט הטעון שמשתמש בו באותה שורה מקבל אותם. RESET מחזיר את האורך המלא וכפתורים ניטרליים: SAVE שומר את זה, וגם Close מבטל.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Close בלי SAVE מחזיר את מה שהיה לסאמפל. בחירת סאמפל מביאה לשורה את החיתוך והכפתורים השמורים שלו.",
+            "img": "/assets/guide/c/pick-close.jpg"
+          },
+          {
+            "text": "RENAME וגם DELETE עובדים רק על סאמפלים של Custom. שם יכול להיות עד 24 תווים.",
+            "img": "/assets/guide/c/loaded-rename.jpg"
+          },
+          {
+            "text": "DELETE שואל קודם, וכל קצב שהשתמש בסאמפל חוזר לסאמפל של הקיט עצמו. LIVE נועל את LOAD, RENAME וגם DELETE.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "סשנים וקובץ הקיט שמייצאים מ Drum styles לוקחים איתם את סאמפלי Custom שהקצבים שלכם משתמשים בהם, עם השמות, החיתוכים והכפתורים שלהם, כך שהם נפתחים גם בפלאפון אחר.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-kits",
+        "title": "קיטים וסגנונות",
+        "steps": [
+          {
+            "text": "החצים ליד DRUM KIT טוענים את הקיט הבא או הקודם. הם עובדים גם ב LIVE.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "הקשה על Drum Kits פותחת את Drum styles. לחיצה ארוכה פותחת את Random genre, וזה מה ש HOLD אומר.",
+            "img": "/assets/guide/c/drum-kits-key.jpg"
+          },
+          {
+            "text": "החלון Random genre מציג את 16 הסגנונות תחת Rock, Trance, Rap וגם Techno. הסגנון שבוחרים הוא זה שהכפתור RANDOM משתמש בו. כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. החלון עצמו לא בונה מקצב.",
+            "img": "/assets/guide/c/random16-genre.jpg"
+          },
+          {
+            "text": "מקשים למעלה עוברים בין עמודי Factory, עמודי Exclusive וגם Custom. Custom מתחיל בעמוד אחד. + מוסיף עמוד, עד 33, וגם Delete page מוחק את העמוד הפתוח. ב Custom אפשר להחזיק קיט ולגרור אותו למקום חדש.",
+            "img": "/assets/guide/c/kits19-custom.jpg",
+            "alt": "קיטי תופים Custom, עם הוספת עמוד וגם Delete page."
+          },
+          {
+            "text": "יש 8 עמודי factory וגם 11 עמודי Exclusive. לכל עמוד יש 8 קיטים.",
+            "img": "/assets/guide/c/styles-pages.jpg"
+          },
+          {
+            "text": "הקשה על מספר עמוד רק מראה את העמוד. הקיט נטען כשמקישים על השם שלו."
+          },
+          {
+            "text": "הקשה על שם קיט טוענת אותו. Options בשורה פותח את Save, Edit, Copy וגם Paste. Copy לוקח את כל הקיט. Paste שואל לפני שהוא דורס. בשורה ריקה של Custom המקש הוא New, וגם X מנקה קיט שמור.",
+            "img": "/assets/guide/c/kits19.jpg",
+            "alt": "קיטי תופים עם Options פתוח: Save, Edit, Copy וגם Paste."
+          },
+          {
+            "text": "הקשה על Edit page name משנה את שם העמוד. הקשה על Import בוחרת קובץ סגנון. הקשה על Export מבקשת מהטלפון איפה לשמור את העמוד.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          },
+          {
+            "text": "אפשר לטעון ערכה בזמן שהתופים מנגנים. הערכה מתחלפת בצעד הבא: התופים נשארים באותו צעד ובאותו מקצב, ועוברים לטמפו של הערכה החדשה. צלילים שעדיין מצלצלים דועכים תוך כעשרים מילישניות, כך שאין קליקים, והעוצמה והפאן גולשים לערכים החדשים תוך כעשר מילישניות."
+          },
+          {
+            "text": "מכות חדשות משתמשות בקיט החדש מיד. הקלטת WAV שומעת את אותו מעבר נקי.",
+            "img": "/assets/guide/c/drum-head.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-fx",
+        "title": "Drum FX",
+        "steps": [
+          {
+            "text": "הקשה על Drum FX פותחת את Drum FX. הקשה על פריסט בוחרת אותו. הקשה על הפריסט שכבר נבחר מכבה אותו.",
+            "img": "/assets/guide/c/drum-fx-key.jpg"
+          },
+          {
+            "text": "הפריסטים הם Street Boom, Vinyl Dust, Soft Chamber, Psy Drive, Techno Crush, Tribal Bloom, Goa Gate, וגם Wire Glitch.",
+            "img": "/assets/guide/c/dfx13-grid.jpg",
+            "alt": "Drum FX עם 8 הפריסטים שלו, וגם Tribal Bloom נבחר"
+          },
+          {
+            "text": "לחיצה ארוכה פותחת את הכפתורים של הפריסט: AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB, ומתחתם סרגל Transpose. ‏LOW, ‏MID וגם HIGH מוצגים ב dB. ‏Transpose נע מ 12 חצאי טונים למטה עד 12 למעלה. ההגדרות נשארות רק כל עוד הפריסט נשאר נבחר.",
+            "img": "/assets/guide/c/dfx16-knobs.jpg",
+            "alt": "הכפתורים של Street Boom: ‏AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB, וסרגל Transpose על אפס חצאי טונים"
+          }
+        ]
+      },
+      {
+        "id": "pattern-repeat",
+        "title": "Pattern repeats",
+        "steps": [
+          {
+            "text": "לחיצה ארוכה על מספר פטרן פותחת את Pattern repeats. השורה מתחת לכותרת אומרת: How many times the pattern repeats before the next.",
+            "img": "/assets/guide/c/rep-title.jpg"
+          },
+          {
+            "text": "במקצב האחרון, Pattern repeats מוסיף KEEP PLAYING. כשהוא דולק, התופים ממשיכים מההתחלה אחרי החזרה האחרונה. כשהוא כבוי, הם נעצרים בסיום החזרה, וה PLAY הבא מתחיל במקצב 1.",
+            "img": "/assets/guide/c/kp121.jpg"
+          },
+          {
+            "text": "הקשה על 1 עד 10 קובעת את המספר.",
+            "img": "/assets/guide/c/rep-nums.jpg"
+          },
+          {
+            "text": "למספר גבוה יותר מקלידים 1 עד 88 בשדה שליד סימן האינסוף ומאשרים במקלדת של הטלפון. מספר מעל 88 הופך ל 88.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "הקשה על סימן האינסוף משאירה את החזרה. הקשה על Default מנקה את החזרה. כל בחירה סוגרת את החלון.",
+            "img": "/assets/guide/c/rep-infdef.jpg"
+          },
+          {
+            "text": "RHYTHM, עם COPY וגם PASTE, מופיע רק כשפותחים את החלון ממסך Drum. COPY מעתיק את הקצב שלחצתם על המספר שלו לחיצה ארוכה. PASTE מדביק את ההעתק לקצב הזה ומחליף את הצעדים, הסאמפלים, העוצמות, שמאל וימין וכפתורי הסאונד שלו.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          },
+          {
+            "text": "הקצב הזה שומר את מספר החזרות, BPM והסווינג שלו. REDO יכול לבטל הדבקה.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          },
+          {
+            "text": "PASTE כבוי עד שמעתיקים. COPY וגם PASTE סוגרים את החלון.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות. בזמן הקלטת WAV או MIDI השעון הזהוב של ההקלטה תופס את מקומו.",
+        "img": "/assets/guide/c/drum121-clock.jpg"
+      },
+      {
+        "text": "הקשה על PLAY מתחילה את התופים מההתחלה. הקשה נוספת עוצרת וחוזרת להתחלה.",
+        "img": "/assets/guide/c/drum-stop.jpg"
+      },
+      {
+        "text": "הקשה על +4 מציגה את Bass, FX 1, FX 2 וגם Voice ומסתירה את המקלדת. המקש מתחלף ל ‎-4. הקשה נוספת מסתירה את השורות ומחזירה את המקלדת.",
+        "img": "/assets/guide/c/drum16-fxrows.jpg"
+      },
+      {
+        "text": "גרירה על Drum Vol קובעת את ווליום התופים מ 0% עד 100%. הקשה על המספר נותנת להקליד ערך.",
+        "img": "/assets/guide/c/drum-vol.jpg"
+      },
+      {
+        "text": "גרירה על Swing קובעת סווינג בין 0% ל 100%. גרירה על BPM קובעת טמפו בין 1 ל 240. ביניהם נמצאים Humanize וגם Ratchet: הכפתור Humanize מוסיף הדגשות ותחושה משוחררת יותר, והכפתור Ratchet מוסיף מכות חוזרות מהירות, רק על Kick, Snare, Hi-Hat וגם Perc. הכפתורים האלה חיים: שינוי שעושים בזמן שהתופים מנגנים נשאר גם כשהמקצב הבא מתחיל.",
+        "img": "/assets/guide/c/drum16-knobs.jpg"
+      },
+      {
+        "text": "מחזיקים 1/4, 1/8, 1/16 או 1/32 כדי לחזור על התופים בחלוקה הזאת כל עוד מחזיקים. עוזבים, והחזרה נעצרת. מחזיקים STOP כדי להשתיק את התופים כל עוד מחזיקים.",
+        "img": "/assets/guide/c/drum-stutter.jpg"
+      },
+      {
+        "text": "הקשה על מספר מקצב טוענת אותו, כולל הטמפו, הסווינג, הסאמפל בכל שורה, כפתורי הסאונד, העוצמות ושמאל וימין. בכל ערכה יש עד 88 מקצבים: השורה נגללת, הכפתור + מוסיף מקצב כהעתק של האחרון, ואפשר למחוק את המקצבים 9 עד 88. מעבר למקצב אחר שומר את המקצב שעזבתם בערכה הנוכחית.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "אם הקצב שעוברים אליו ריק, הוא מתחיל כהעתק מלא של הקצב שבאתם ממנו, וגם REDO יכול לבטל את ההעתקה. לחיצה ארוכה על מספר קצב פותחת את Pattern repeats.",
+        "img": "/assets/guide/c/rep-title.jpg"
+      },
+      {
+        "text": "הקשה על CLEAR, ליד RANDOM, מנקה את הצעדים של הקצב הנוכחי, מחזירה את מספר החזרות שלו ל Default ושומרת אותו. הסאמפלים, העוצמות ושמאל וימין נשארים.",
+        "img": "/assets/guide/c/drum-clear.jpg"
+      },
+      {
+        "text": "REDO יכול להחזיר את הצעדים ואת מספר החזרות. הקשה על RANDOM בונה תבנית חדשה בז'אנר שנבחר.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "לכל שורה יש 16 צעדים. הקשה מדליקה או מכבה צעד.",
+        "img": "/assets/guide/c/drum-rows.jpg"
+      },
+      {
+        "text": "REDO, בשורה העליונה של התופים, חוזר אחורה בשינויים שעשיתם בתופים: צעדים, סאמפלים, עוצמות, שמאל וימין, כפתורי הסאונד והקצב. כל הקשה חוזרת צעד אחד.",
+        "img": "/assets/guide/c/drum-head.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "אפשר לשנות צעדים בזמן שהתבנית מנגנת. אין צורך לעצור. מתחילים לנגן ואז מתקנים מה שלא מרגיש נכון.",
+      "עבודת התופים נשמרת מעצמה: כשעוברים למקצב או לקיט אחר, יוצאים ממסך Drum, שולחים את האפליקציה לרקע או שומרים סשן.",
+      "Random בונה תבנית לפי הכללים של הז'אנר שנבחר, לא סתם רעש. בוחרים ז'אנר בלחיצה ארוכה על Drum Kits, מקישים RANDOM ומתקנים רק מה שלא מרגיש נכון."
+    ],
+    "tipAdvanced": "אפשר לשרשר מקצבים לשיר. נותנים למקצבים 1, 2 וגם 3 מספר חזרות, למשל 4. התופים מנגנים את מקצב 1 ארבע פעמים, אחר כך 2, אחר כך 3, ואז חוזרים ל 1. מקצבים שנשארו ב Default מדולגים כשהתופים ממשיכים הלאה, ואינסוף נשאר על המקצב עד שמשנים."
+  },
+  "en": {
+    "id": "drum",
+    "title": "Drum",
+    "sections": [
+      {
+        "id": "drum-rows",
+        "title": "Rows and samples",
+        "steps": [
+          {
+            "text": "The rows are Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "A tap on a row name opens a sound list for that row. The tabs are Factory, Exclusive, Genre, and Custom, and Voice also has Authentic. Factory and Exclusive come from the kits in the app. Each row lists only its own kind of sound: FX 1 and FX 2 share one list, and Voice lists vocals only.",
+            "img": "/assets/guide/c/pick-head.jpg"
+          },
+          {
+            "text": "A tap on a sound puts it on the row and the list stays open. While the drums play you hear it on the next hit."
+          },
+          {
+            "text": "When the drums are stopped, the new sample plays once. The arrows next to the row step to the previous or next sound, and you can swipe the pages or hold an arrow to move faster. A tap on Load picks an audio file from the phone, adds it to that row's Custom bank, and puts it on the current rhythm.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "A drag on the row slider sets that row's volume. A drag on L/R moves the row between L and R.",
+            "img": "/assets/guide/c/drum-rowslider.jpg"
+          },
+          {
+            "text": "SAMPLES sits next to DRUM KIT and shows the sample of the last row you used. Its arrows step that row to the previous or next sample.",
+            "img": "/assets/guide/c/drum-samples.jpg"
+          },
+          {
+            "text": "The sound list of each row has a waveform of the current sample and twelve knobs in three rows: GAIN, SQUEEZE, ATTACK, and RELEASE, then REVERB, SUSTAIN, PAN, and PITCH, then LOW, MID, HIGH, and CUTOFF. CUTOFF is a low-pass from 100 Hz to 20 kHz, and OPEN means the filter is skipped.",
+            "img": "/assets/guide/c/pick19.jpg",
+            "alt": "Drum sample list with twelve knobs in three rows, and a 2 by 2 grid."
+          },
+          {
+            "text": "GAIN runs from -18 dB to +18 dB, with 0 in the middle, in steps of 0.5 dB. SQUEEZE runs from 0 to 100 and flattens the dynamics. ATTACK fades each hit in over 0 to 200 ms."
+          },
+          {
+            "text": "COPY copies the chosen sample with its trim and its sound knobs. It does not copy the row volume or the row pan. PASTE adds the sample at the end of Custom or Genre. It is off on Factory, Exclusive, and Authentic. LIVE locks PASTE. The same audio with a different trim is a separate sample. The same trim updates the knobs."
+          },
+          {
+            "text": "PAN moves the row between left and right, and PITCH moves the sample from 12 semitones down to 12 up. A double-tap sets either one back to the center. Both are saved per row."
+          },
+          {
+            "text": "SUSTAIN sets how much of the sample is held, from 0% to 100%. RELEASE fades the sound out over 0 to 2000 ms, and the fade ends exactly where the kept part ends, also with SUSTAIN at 100%. REVERB sends 0% to 100% into the drum reverb."
+          },
+          {
+            "text": "Each row of each rhythm keeps its own sample and knobs, and they are saved with the rhythm into the kit.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-loaded",
+        "title": "Your own samples (Custom)",
+        "steps": [
+          {
+            "text": "Custom is the last tab in each row's sound list, after Factory, Exclusive, and Genre, and after Authentic on Voice. Each of the 8 rows has its own bank of up to 88 samples. Genre holds up to 120. The samples sit 4 to a page, in a grid of 2 by 2, with arrows, a swipe, and a hold on an arrow to move faster.",
+            "img": "/assets/guide/c/pick19-custom.jpg",
+            "alt": "The Custom sample tab, with COPY and PASTE and three rows of knobs."
+          },
+          {
+            "text": "LOAD at the top of the Custom tab picks one file or several at once, and shows how many samples the bank holds, out of 88. A file that is already in the bank is not added twice, it is selected."
+          },
+          {
+            "text": "A file longer than 30 seconds keeps its first 30 seconds. The last file added goes on the current rhythm.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "The bar under the waveform sets where the sample starts and ends, and the part that is kept is shown in seconds. The original file never changes. Trim works on the samples in the list, also Factory, Exclusive, and Authentic.",
+            "img": "/assets/guide/c/pick-wave.jpg"
+          },
+          {
+            "text": "SAVE keeps the trim and the sound knobs with the sample, and every rhythm of the loaded kit that uses it on that row gets them. RESET puts back the full length and neutral knobs: SAVE keeps that, Close undoes it.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Close without SAVE goes back to what the sample had. Picking a sample brings its saved trim and knobs to the row.",
+            "img": "/assets/guide/c/pick-close.jpg"
+          },
+          {
+            "text": "RENAME and DELETE work on Custom samples only. A name has up to 24 characters.",
+            "img": "/assets/guide/c/loaded-rename.jpg"
+          },
+          {
+            "text": "DELETE asks first, and every rhythm that used the sample goes back to the kit's own sample. LIVE locks LOAD, RENAME, and DELETE.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Sessions and the kit file you export from Drum styles carry the Custom samples your rhythms use, with their names, trims, and knobs, so they open on another phone.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-kits",
+        "title": "Kits and styles",
+        "steps": [
+          {
+            "text": "The arrows beside DRUM KIT load the next or previous kit. They work in LIVE too.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "A tap on Drum Kits opens Drum styles. A long-press opens Random genre, and that is what HOLD says.",
+            "img": "/assets/guide/c/drum-kits-key.jpg"
+          },
+          {
+            "text": "Random genre shows the 16 styles under Rock, Trance, Rap, and Techno. The style you pick is the one RANDOM uses. With Auto on, the style also sets BPM, Swing, Ratchet, and Humanize. The window does not build a pattern by itself.",
+            "img": "/assets/guide/c/random16-genre.jpg"
+          },
+          {
+            "text": "Keys at the top move between the Factory pages, the Exclusive pages, and Custom. Custom starts at one page. + adds a page, up to 33, and Delete page removes the open page. On Custom you can hold a kit and drag it to a new place.",
+            "img": "/assets/guide/c/kits19-custom.jpg",
+            "alt": "Custom drum kits, with add page and Delete page."
+          },
+          {
+            "text": "There are 8 factory pages and 11 Exclusive pages. Each page has 8 kits.",
+            "img": "/assets/guide/c/styles-pages.jpg"
+          },
+          {
+            "text": "A tap on a page number only shows that page. The kit loads when you tap its name."
+          },
+          {
+            "text": "A tap on a kit name loads it. Options on the row opens Save, Edit, Copy, and Paste. Copy takes the whole kit. Paste asks before it overwrites. On an empty Custom row the key is New, and X clears a saved kit.",
+            "img": "/assets/guide/c/kits19.jpg",
+            "alt": "Drum kits with Options open: Save, Edit, Copy, and Paste."
+          },
+          {
+            "text": "A tap on Edit page name changes the page name. A tap on Import picks a style file. A tap on Export asks the phone where to store the page.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          },
+          {
+            "text": "You can load a kit while the drums play. The kit changes on the next step: the drums keep the same step and rhythm, and take the new kit's own BPM. Sounds that still ring fade out in about 20 ms, so there are no clicks, and volume and pan glide to the new values in about 10 ms."
+          },
+          {
+            "text": "New hits use the new kit at once. A WAV recording hears the same clean change.",
+            "img": "/assets/guide/c/drum-head.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-fx",
+        "title": "Drum FX",
+        "steps": [
+          {
+            "text": "A tap on Drum FX opens Drum FX. A tap on a preset selects it. A tap on the selected preset turns it off.",
+            "img": "/assets/guide/c/drum-fx-key.jpg"
+          },
+          {
+            "text": "The presets are Street Boom, Vinyl Dust, Soft Chamber, Psy Drive, Techno Crush, Tribal Bloom, Goa Gate, and Wire Glitch.",
+            "img": "/assets/guide/c/dfx13-grid.jpg",
+            "alt": "Drum FX with its 8 presets, Tribal Bloom selected"
+          },
+          {
+            "text": "A long-press opens the knobs of that preset: AMOUNT, LOW, MID, HIGH, TILT, and REVERB, with the Transpose ruler below. LOW, MID, and HIGH are in dB. Transpose runs from 12 semitones down to 12 up. The settings stay only while that preset stays selected.",
+            "img": "/assets/guide/c/dfx16-knobs.jpg",
+            "alt": "Street Boom knobs: AMOUNT, LOW, MID, HIGH, TILT and REVERB, with the Transpose ruler at 0 semitones"
+          }
+        ]
+      },
+      {
+        "id": "pattern-repeat",
+        "title": "Pattern repeats",
+        "steps": [
+          {
+            "text": "A long-press on a pattern number opens Pattern repeats. The line under the title reads: How many times the pattern repeats before the next.",
+            "img": "/assets/guide/c/rep-title.jpg"
+          },
+          {
+            "text": "On the last rhythm, Pattern repeats adds KEEP PLAYING. When it is on, the drums continue from the start after the last repeat. When it is off, they stop at the end of that repeat, and the next PLAY starts at rhythm 1.",
+            "img": "/assets/guide/c/kp121.jpg"
+          },
+          {
+            "text": "A tap on 1 through 10 sets that count.",
+            "img": "/assets/guide/c/rep-nums.jpg"
+          },
+          {
+            "text": "For a higher count, type 1 to 88 in the field beside the infinity mark and confirm on the phone keyboard. A number above 88 becomes 88.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "A tap on the infinity mark keeps it repeating. A tap on Default clears the repeat. Any pick closes the window.",
+            "img": "/assets/guide/c/rep-infdef.jpg"
+          },
+          {
+            "text": "RHYTHM, with COPY and PASTE, shows only when you open this window from the Drum screen. COPY copies the rhythm whose number you long-pressed. PASTE puts the copy into that rhythm and replaces its steps, samples, volumes, left and right, and sound knobs.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          },
+          {
+            "text": "That rhythm keeps its own repeat count, BPM, and swing. REDO can undo a paste.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          },
+          {
+            "text": "PASTE is off until you copy. COPY and PASTE close the window.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed. While WAV or MIDI is recording, the gold recording clock takes its place.",
+        "img": "/assets/guide/c/drum121-clock.jpg"
+      },
+      {
+        "text": "A tap on PLAY starts the drums from the beginning. Another tap stops and returns to the start.",
+        "img": "/assets/guide/c/drum-stop.jpg"
+      },
+      {
+        "text": "A tap on +4 shows Bass, FX 1, FX 2, and Voice and hides the keyboard. The key then reads -4. Another tap hides those rows and brings the keyboard back.",
+        "img": "/assets/guide/c/drum16-fxrows.jpg"
+      },
+      {
+        "text": "A drag on Drum Vol sets the drum volume from 0% to 100%. A tap on the number lets you type a value.",
+        "img": "/assets/guide/c/drum-vol.jpg"
+      },
+      {
+        "text": "A drag on Swing sets swing from 0% to 100%. A drag on BPM sets the tempo from 1 to 240. Humanize and Ratchet sit between them: Humanize adds accents and a looser feel, and Ratchet adds quick repeated hits, on Kick, Snare, Hi-Hat, and Perc only. These knobs are live: a change you make while the drums play stays when the next pattern starts.",
+        "img": "/assets/guide/c/drum16-knobs.jpg"
+      },
+      {
+        "text": "Hold 1/4, 1/8, 1/16, or 1/32 to repeat the drums at that division while you hold it. Release, and that repeat stops. Hold STOP to silence the drums for as long as you hold it.",
+        "img": "/assets/guide/c/drum-stutter.jpg"
+      },
+      {
+        "text": "A tap on a rhythm number loads that rhythm, including its tempo, swing, the sample on each row, the sound knobs, the volumes, and left and right. A kit holds up to 88 rhythms: the row scrolls, + adds a rhythm as a copy of the last one, and rhythms 9 to 88 can be deleted. Switching to another rhythm saves the one you leave into the current kit.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "If the rhythm you switch to is empty, it starts as a full copy of the one you came from, and REDO can undo the copy. A long-press on a rhythm number opens Pattern repeats.",
+        "img": "/assets/guide/c/rep-title.jpg"
+      },
+      {
+        "text": "A tap on CLEAR, next to RANDOM, clears the steps of the current rhythm, sets its repeat count back to Default, and saves it. Its samples, volumes, and left and right stay.",
+        "img": "/assets/guide/c/drum-clear.jpg"
+      },
+      {
+        "text": "REDO can bring back the steps and the count. A tap on RANDOM builds a new pattern in the chosen genre.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "Each row has 16 steps. A tap turns a step on or off.",
+        "img": "/assets/guide/c/drum-rows.jpg"
+      },
+      {
+        "text": "REDO, in the drum header, steps back through your drum changes: steps, samples, volumes, left and right, the sound knobs, and the rhythm. Each tap goes back one step.",
+        "img": "/assets/guide/c/drum-head.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "You can change steps while the pattern plays. You do not need to stop. Start the drums, then fix what feels off.",
+      "Your drum work saves itself: when you switch rhythm or kit, leave the Drum screen, send the app to the background, or save a session.",
+      "Random builds a pattern from the rules of the chosen genre. It is not pure noise. Pick a genre with a long-press on Drum Kits, tap RANDOM, and edit only what feels off."
+    ],
+    "tipAdvanced": "Chain rhythms into a song. Give rhythms 1, 2, and 3 a repeat count, such as 4. The drums play rhythm 1 four times, then 2, then 3, then back to 1. Rhythms left on Default are skipped when the drums move on, and infinity stays on a rhythm until you change it."
+  },
+  "ru": {
+    "id": "drum",
+    "title": "Drum",
+    "sections": [
+      {
+        "id": "drum-rows",
+        "title": "Ряды и сэмплы",
+        "steps": [
+          {
+            "text": "Ряды: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "Нажатие на название ряда открывает список звуков этого ряда. Вкладки: Factory, Exclusive, Genre и Custom, а у Voice есть ещё Authentic. Factory и Exclusive берутся из наборов в приложении. Каждый ряд показывает только свой вид звука: FX 1 и FX 2 делят один список, а Voice показывает только вокал.",
+            "img": "/assets/guide/c/pick-head.jpg"
+          },
+          {
+            "text": "Нажатие на звук ставит его на ряд, и список остаётся открытым. Пока играют ударные, его слышно на следующем ударе."
+          },
+          {
+            "text": "Когда ударные остановлены, новый сэмпл играет один раз. Стрелки у ряда переходят к предыдущему или следующему звуку, страницы можно листать, а удержание стрелки двигает быстрее. Нажатие на Load выбирает аудиофайл с телефона, добавляет его в банк Custom этого ряда и ставит на текущий ритм.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "Перетаскивание слайдера ряда задаёт громкость ряда. Перетаскивание L/R двигает ряд между L и R.",
+            "img": "/assets/guide/c/drum-rowslider.jpg"
+          },
+          {
+            "text": "SAMPLES находится рядом с DRUM KIT и показывает сэмпл последнего ряда, которым вы пользовались. Его стрелки переключают этот ряд на предыдущий или следующий сэмпл.",
+            "img": "/assets/guide/c/drum-samples.jpg"
+          },
+          {
+            "text": "В списке звуков каждого ряда есть форма волны текущего сэмпла и двенадцать ручек в трёх рядах: GAIN, SQUEEZE, ATTACK и RELEASE, затем REVERB, SUSTAIN, PAN и PITCH, затем LOW, MID, HIGH и CUTOFF. CUTOFF это фильтр низких частот от 100 Гц до 20 кГц, а OPEN значит, что фильтр выключен.",
+            "img": "/assets/guide/c/pick19.jpg",
+            "alt": "Список сэмплов с двенадцатью ручками в трёх рядах и сеткой 2 на 2."
+          },
+          {
+            "text": "GAIN идёт от -18 дБ до +18 дБ, с 0 посередине, шагом 0.5 дБ. SQUEEZE идёт от 0 до 100 и сглаживает динамику. ATTACK вводит каждый удар за 0 до 200 мс."
+          },
+          {
+            "text": "COPY копирует выбранный сэмпл вместе с обрезкой и ручками звука. Громкость ряда и панораму ряда он не копирует. PASTE добавляет сэмпл в конец Custom или Genre. На Factory, Exclusive и Authentic он выключен. LIVE блокирует PASTE. То же аудио с другой обрезкой это отдельный сэмпл. Та же обрезка обновляет ручки."
+          },
+          {
+            "text": "PAN двигает ряд между левым и правым каналом, а PITCH меняет высоту сэмпла от 12 полутонов вниз до 12 вверх. Двойное нажатие возвращает любую из них в центр. Обе сохраняются для каждого ряда."
+          },
+          {
+            "text": "SUSTAIN задаёт, какая часть сэмпла удерживается, от 0% до 100%. RELEASE плавно гасит звук за 0-2000 ms, и затухание заканчивается ровно там, где кончается сохранённая часть, даже при SUSTAIN 100%. REVERB отправляет от 0% до 100% в реверб ударных."
+          },
+          {
+            "text": "Каждый ряд каждого ритма хранит свой сэмпл и свои ручки, и они сохраняются вместе с ритмом в кит.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-loaded",
+        "title": "Свои сэмплы (Custom)",
+        "steps": [
+          {
+            "text": "Custom это последняя вкладка в списке звуков каждого ряда, после Factory, Exclusive и Genre, а у Voice ещё и после Authentic. У каждого из 8 рядов свой банк до 88 сэмплов. Genre вмещает до 120. Сэмплы стоят по 4 на странице, сеткой 2 на 2, со стрелками, листанием и удержанием стрелки, чтобы двигаться быстрее.",
+            "img": "/assets/guide/c/pick19-custom.jpg",
+            "alt": "Вкладка сэмплов Custom, с COPY и PASTE и тремя рядами ручек."
+          },
+          {
+            "text": "LOAD вверху вкладки Custom выбирает один файл или сразу несколько и показывает, сколько сэмплов в банке, из 88. Файл, который уже есть в банке, не добавляется второй раз, а выбирается."
+          },
+          {
+            "text": "У файла длиннее 30 секунд остаются первые 30 секунд. Последний добавленный файл ставится в текущий ритм.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "Полоса под формой волны задаёт, где сэмпл начинается и заканчивается, а оставленная часть показана в секундах. Исходный файл никогда не меняется. Обрезка работает для сэмплов из списка, и для Factory, Exclusive и Authentic.",
+            "img": "/assets/guide/c/pick-wave.jpg"
+          },
+          {
+            "text": "SAVE хранит обрезку и ручки звука вместе со сэмплом, и каждый ритм загруженного набора, который использует его в этом ряду, получает их. RESET возвращает полную длину и нейтральные ручки: SAVE это сохраняет, Close отменяет.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Close без SAVE возвращает то, что было у сэмпла. Выбор сэмпла приносит в ряд его сохранённую обрезку и регуляторы.",
+            "img": "/assets/guide/c/pick-close.jpg"
+          },
+          {
+            "text": "RENAME и DELETE работают только с сэмплами Custom. Имя до 24 символов.",
+            "img": "/assets/guide/c/loaded-rename.jpg"
+          },
+          {
+            "text": "DELETE сначала спрашивает, и каждый ритм, где был этот сэмпл, возвращается к собственному сэмплу набора. LIVE блокирует LOAD, RENAME и DELETE.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Сессии и файл набора, который вы экспортируете из Drum styles, несут сэмплы Custom, которые используют ваши ритмы, с именами, обрезкой и регуляторами, так что они открываются и на другом телефоне.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-kits",
+        "title": "Наборы и стили",
+        "steps": [
+          {
+            "text": "Стрелки рядом с DRUM KIT загружают следующий или предыдущий набор. Они работают и в LIVE.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "Нажатие на Drum Kits открывает Drum styles. Долгое нажатие открывает Random genre, об этом и говорит HOLD.",
+            "img": "/assets/guide/c/drum-kits-key.jpg"
+          },
+          {
+            "text": "Random genre показывает 16 стилей под Rock, Trance, Rap и Techno. Выбранный стиль использует RANDOM. Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. Само окно паттерн не строит.",
+            "img": "/assets/guide/c/random16-genre.jpg"
+          },
+          {
+            "text": "Клавиши сверху переключают страницы Factory, страницы Exclusive и Custom. Custom начинается с одной страницы. + добавляет страницу, до 33, а Delete page удаляет открытую страницу. В Custom набор можно удерживать и перетащить на новое место.",
+            "img": "/assets/guide/c/kits19-custom.jpg",
+            "alt": "Наборы ударных Custom, с добавлением страницы и Delete page."
+          },
+          {
+            "text": "Есть 8 страниц factory и 11 страниц Exclusive. На каждой странице 8 наборов.",
+            "img": "/assets/guide/c/styles-pages.jpg"
+          },
+          {
+            "text": "Нажатие на номер страницы только показывает страницу. Набор загружается, когда нажимаешь его имя."
+          },
+          {
+            "text": "Нажатие на имя набора загружает его. Options в строке открывает Save, Edit, Copy и Paste. Copy берёт набор целиком. Paste спрашивает, прежде чем заменить. В пустой строке Custom клавиша называется New, а X очищает сохранённый набор.",
+            "img": "/assets/guide/c/kits19.jpg",
+            "alt": "Наборы ударных с открытым Options: Save, Edit, Copy и Paste."
+          },
+          {
+            "text": "Нажатие на Edit page name меняет имя страницы. Нажатие на Import выбирает файл стиля. Нажатие на Export спрашивает телефон, куда сохранить страницу.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          },
+          {
+            "text": "Набор можно загрузить, пока играют ударные. Набор меняется на следующем шаге: ударные остаются на том же шаге и ритме и берут собственный BPM нового набора. Звучащие звуки затухают примерно за 20 ms, поэтому щелчков нет, а громкость и панорама плавно переходят к новым значениям примерно за 10 ms."
+          },
+          {
+            "text": "Новые удары сразу берут новый набор. Запись WAV слышит тот же чистый переход.",
+            "img": "/assets/guide/c/drum-head.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-fx",
+        "title": "Drum FX",
+        "steps": [
+          {
+            "text": "Нажатие на Drum FX открывает Drum FX. Нажатие на пресет выбирает его. Нажатие на уже выбранный пресет выключает его.",
+            "img": "/assets/guide/c/drum-fx-key.jpg"
+          },
+          {
+            "text": "Пресеты: Street Boom, Vinyl Dust, Soft Chamber, Psy Drive, Techno Crush, Tribal Bloom, Goa Gate и Wire Glitch.",
+            "img": "/assets/guide/c/dfx13-grid.jpg",
+            "alt": "Drum FX с 8 пресетами, выбран Tribal Bloom"
+          },
+          {
+            "text": "Долгое нажатие открывает ручки пресета: AMOUNT, LOW, MID, HIGH, TILT и REVERB, а под ними линейку Transpose. LOW, MID и HIGH в dB. Transpose идёт от 12 полутонов вниз до 12 вверх. Настройки остаются, только пока пресет остаётся выбранным.",
+            "img": "/assets/guide/c/dfx16-knobs.jpg",
+            "alt": "Ручки Street Boom: AMOUNT, LOW, MID, HIGH, TILT и REVERB, линейка Transpose на нуле полутонов"
+          }
+        ]
+      },
+      {
+        "id": "pattern-repeat",
+        "title": "Pattern repeats",
+        "steps": [
+          {
+            "text": "Долгое нажатие на номер паттерна открывает Pattern repeats. Строка под заголовком говорит: How many times the pattern repeats before the next.",
+            "img": "/assets/guide/c/rep-title.jpg"
+          },
+          {
+            "text": "На последнем ритме в Pattern repeats есть KEEP PLAYING. Когда он включён, ударные продолжают с начала после последнего повтора. Когда он выключен, они останавливаются в конце этого повтора, и следующий PLAY начинает с ритма 1.",
+            "img": "/assets/guide/c/kp121.jpg"
+          },
+          {
+            "text": "Нажатие от 1 до 10 задаёт это число.",
+            "img": "/assets/guide/c/rep-nums.jpg"
+          },
+          {
+            "text": "Для большего числа введите от 1 до 88 в поле рядом со знаком бесконечности и подтвердите на клавиатуре телефона. Число больше 88 становится 88.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "Нажатие на знак бесконечности оставляет повтор. Нажатие на Default снимает повтор. Любой выбор закрывает окно.",
+            "img": "/assets/guide/c/rep-infdef.jpg"
+          },
+          {
+            "text": "RHYTHM с COPY и PASTE показывается, только когда окно открыто с экрана Drum. COPY копирует ритм, на номере которого вы сделали долгое нажатие. PASTE вставляет копию в этот ритм и заменяет его шаги, сэмплы, громкости, левое и правое и ручки звука.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          },
+          {
+            "text": "Этот ритм сохраняет своё число повторов, BPM и свинг. REDO может отменить вставку.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          },
+          {
+            "text": "PASTE выключена, пока вы ничего не скопировали. COPY и PASTE закрывают окно.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы. Во время записи WAV или MIDI их место занимают золотые часы записи.",
+        "img": "/assets/guide/c/drum121-clock.jpg"
+      },
+      {
+        "text": "Нажатие на PLAY запускает ударные с начала. Повторное нажатие останавливает и возвращает в начало.",
+        "img": "/assets/guide/c/drum-stop.jpg"
+      },
+      {
+        "text": "Нажатие на +4 показывает Bass, FX 1, FX 2 и Voice и скрывает клавиатуру. Клавиша меняется на -4. Повторное нажатие скрывает эти ряды и возвращает клавиатуру.",
+        "img": "/assets/guide/c/drum16-fxrows.jpg"
+      },
+      {
+        "text": "Перетаскивание Drum Vol задаёт громкость ударных от 0% до 100%. Нажатие на число даёт ввести значение.",
+        "img": "/assets/guide/c/drum-vol.jpg"
+      },
+      {
+        "text": "Перетаскивание Swing задаёт свинг от 0% до 100%. Перетаскивание BPM задаёт темп от 1 до 240. Между ними Humanize и Ratchet: Humanize добавляет акценты и более живое ощущение, а Ratchet добавляет быстрые повторные удары, только на Kick, Snare, Hi-Hat и Perc. Эти ручки работают вживую: изменение во время игры остаётся, когда начинается следующий паттерн.",
+        "img": "/assets/guide/c/drum16-knobs.jpg"
+      },
+      {
+        "text": "Удерживайте 1/4, 1/8, 1/16 или 1/32, чтобы повторять ударные в этом делении, пока держите. Отпустите, и повтор остановится. Удерживайте STOP, чтобы заглушить ударные, пока держите.",
+        "img": "/assets/guide/c/drum-stutter.jpg"
+      },
+      {
+        "text": "Нажатие на номер ритма загружает этот ритм вместе с темпом, свингом, сэмплом каждого ряда, ручками звука, громкостями и панорамой. В наборе до 88 ритмов: ряд прокручивается, + добавляет ритм как копию последнего, а ритмы с 9 по 88 можно удалить. При переходе на другой ритм тот, который вы покидаете, сохраняется в текущий набор.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "Если ритм, на который вы переходите, пуст, он начинается как полная копия ритма, с которого вы пришли, и REDO может отменить копию. Долгое нажатие на номер ритма открывает Pattern repeats.",
+        "img": "/assets/guide/c/rep-title.jpg"
+      },
+      {
+        "text": "Нажатие на CLEAR, рядом с RANDOM, очищает шаги текущего ритма, возвращает его число повторов к Default и сохраняет его. Сэмплы, громкости и панорама остаются.",
+        "img": "/assets/guide/c/drum-clear.jpg"
+      },
+      {
+        "text": "REDO может вернуть шаги и число повторов. Нажатие на RANDOM создаёт новый паттерн в выбранном жанре.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "В каждом ряду 16 шагов. Нажатие включает или выключает шаг.",
+        "img": "/assets/guide/c/drum-rows.jpg"
+      },
+      {
+        "text": "REDO в верхней строке ударных возвращает назад ваши изменения: шаги, сэмплы, громкости, панораму, ручки звука и ритм. Каждое нажатие возвращает один шаг.",
+        "img": "/assets/guide/c/drum-head.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Шаги можно менять, пока паттерн играет. Останавливать не нужно. Запустите ударные и поправьте то, что звучит не так.",
+      "Работа с ударными сохраняется сама: когда вы меняете ритм или набор, уходите с экрана Drum, сворачиваете приложение или сохраняете сессию.",
+      "Random строит паттерн по правилам выбранного жанра, а не просто шум. Выберите жанр долгим нажатием на Drum Kits, нажмите RANDOM и правьте только то, что не нравится."
+    ],
+    "tipAdvanced": "Соедините ритмы в песню. Задайте ритмам 1, 2 и 3 число повторов, например 4. Ударные сыграют ритм 1 четыре раза, потом 2, потом 3 и вернутся к 1. Ритмы с Default пропускаются, когда ударные идут дальше, а бесконечность остаётся на ритме, пока вы его не смените."
+  },
+  "ar": {
+    "id": "drum",
+    "title": "Drum",
+    "sections": [
+      {
+        "id": "drum-rows",
+        "title": "الصفوف والعينات",
+        "steps": [
+          {
+            "text": "الصفوف هي Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "الضغط على اسم صف يفتح قائمة أصوات لذلك الصف. التبويبات هي Factory وExclusive وGenre وCustom، وفي Voice يوجد أيضاً Authentic. تأتي Factory وExclusive من الأطقم في التطبيق. يعرض كل صف نوع صوته فقط: يتشارك FX 1 وFX 2 قائمة واحدة، ويعرض Voice غناءً فقط.",
+            "img": "/assets/guide/c/pick-head.jpg"
+          },
+          {
+            "text": "الضغط على صوت يضعه على الصف وتبقى القائمة مفتوحة. أثناء عزف الطبول تسمعه في الضربة التالية."
+          },
+          {
+            "text": "عندما تتوقف الطبول، تعزف العينة الجديدة مرة واحدة. الأسهم بجانب الصف تنتقل إلى الصوت السابق أو التالي، ويمكن سحب الصفحات أو إمساك سهم للتحرك أسرع. الضغط على Load يختار ملفاً صوتياً من الهاتف، ويضيفه إلى بنك Custom لذلك الصف، ويضعه على الإيقاع الحالي.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "السحب على منزلق الصف يحدد حجم الصف. السحب على L/R يحرّك الصف بين L وR.",
+            "img": "/assets/guide/c/drum-rowslider.jpg"
+          },
+          {
+            "text": "SAMPLES بجانب DRUM KIT ويعرض عينة آخر صف استخدمته. أسهمه تنقل ذلك الصف إلى العينة السابقة أو التالية.",
+            "img": "/assets/guide/c/drum-samples.jpg"
+          },
+          {
+            "text": "في قائمة أصوات كل صف شكل موجة للعينة الحالية واثنا عشر مقبضاً في ثلاثة صفوف: GAIN وSQUEEZE وATTACK وRELEASE، ثم REVERB وSUSTAIN وPAN وPITCH، ثم LOW وMID وHIGH وCUTOFF. ‏CUTOFF مرشح تمرير منخفض من 100 Hz إلى 20 kHz، وOPEN يعني أن المرشح متوقف.",
+            "img": "/assets/guide/c/pick19.jpg",
+            "alt": "قائمة عينات باثني عشر مقبضاً في ثلاثة صفوف وشبكة 2 في 2."
+          },
+          {
+            "text": "يجري GAIN من ‎-18 dB إلى ‎+18 dB، والصفر في الوسط، بخطوات 0.5 dB. يجري SQUEEZE من 0 إلى 100 ويسطّح الديناميكية. يُدخل ATTACK كل ضربة تدريجياً خلال 0 إلى 200 ms."
+          },
+          {
+            "text": "ينسخ COPY العينة المختارة مع قصّها ومقابض صوتها. لا ينسخ مستوى الصف ولا توازنه يميناً ويساراً. يضيف PASTE العينة في نهاية Custom أو Genre. هو متوقف في Factory وفي Exclusive وفي Authentic. يقفل LIVE الزر PASTE. الصوت نفسه بقص مختلف هو عينة منفصلة. القص نفسه يحدّث المقابض."
+          },
+          {
+            "text": "يحرّك PAN الصف بين اليسار واليمين، ويغيّر PITCH طبقة العيّنة من 12 نصف تون للأسفل حتى 12 للأعلى. النقر المزدوج يعيد أياً منهما إلى المنتصف. ويُحفظ كلاهما لكل صف."
+          },
+          {
+            "text": "SUSTAIN يحدد كم من العينة يُمسك، من 0% إلى 100%. RELEASE يُخفت الصوت خلال 0 إلى 2000 ms، وينتهي الخفوت تماماً عند نهاية الجزء المحفوظ، حتى مع SUSTAIN على 100%. REVERB يرسل من 0% إلى 100% إلى صدى الطبول."
+          },
+          {
+            "text": "كل صف في كل إيقاع يحتفظ بعينته ومقابضه، وتُحفظ مع الإيقاع في الطقم.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-loaded",
+        "title": "عيناتك الخاصة (Custom)",
+        "steps": [
+          {
+            "text": "Custom هو التبويب الأخير في قائمة أصوات كل صف، بعد Factory وExclusive وGenre، وفي Voice أيضاً بعد Authentic. لكل صف من الصفوف الثمانية بنكه حتى 88 عينة. يسع Genre حتى 120. تُرتَّب العينات 4 في الصفحة، في شبكة 2 في 2، مع أسهم وسحب وإمساك سهم للتحرك أسرع.",
+            "img": "/assets/guide/c/pick19-custom.jpg",
+            "alt": "تبويب العينات Custom، مع COPY وPASTE وثلاثة صفوف مقابض."
+          },
+          {
+            "text": "LOAD في أعلى تبويب Custom يختار ملفاً واحداً أو عدة ملفات دفعة واحدة، ويعرض عدد العينات في البنك من أصل 88. الملف الموجود في البنك لا يُضاف مرتين، بل يُختار."
+          },
+          {
+            "text": "ومن الملف الأطول من 30 ثانية تبقى أول 30 ثانية. وآخر ملف أُضيف يدخل الإيقاع الحالي.",
+            "img": "/assets/guide/c/drum-rowload.jpg"
+          },
+          {
+            "text": "الشريط تحت شكل الموجة يحدد أين تبدأ العينة وأين تنتهي، ويظهر الجزء المتبقي بالثواني. الملف الأصلي لا يتغير أبداً. والقص يعمل على العينات في القائمة، ومنها Factory وExclusive وAuthentic.",
+            "img": "/assets/guide/c/pick-wave.jpg"
+          },
+          {
+            "text": "يحفظ SAVE القص ومقابض الصوت مع العينة، وكل إيقاع في المجموعة المحمّلة يستخدمها في ذلك الصف يحصل عليها. يعيد RESET الطول الكامل والمقابض المحايدة: SAVE يُبقي ذلك، وClose يتراجع عنه.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Close دون SAVE يعيد ما كان للعينة. واختيار عينة يجلب إلى الصف القص والمقابض المحفوظة لها.",
+            "img": "/assets/guide/c/pick-close.jpg"
+          },
+          {
+            "text": "RENAME وDELETE يعملان على عينات Custom فقط. الاسم حتى 24 حرفاً.",
+            "img": "/assets/guide/c/loaded-rename.jpg"
+          },
+          {
+            "text": "DELETE يسأل أولاً، وكل إيقاع استخدم العينة يعود إلى عينة الطقم نفسه. LIVE يقفل LOAD وRENAME وDELETE.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "الجلسات وملف الطقم الذي تصدّره من Drum styles تحمل عينات Custom التي تستخدمها إيقاعاتك، بأسمائها وقصّها ومقابضها، فتُفتح على هاتف آخر أيضاً.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-kits",
+        "title": "الأطقم والأنماط",
+        "steps": [
+          {
+            "text": "الأسهم بجانب DRUM KIT تحمّل الطقم التالي أو السابق. وهي تعمل في LIVE أيضاً.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "الضغط على Drum Kits يفتح Drum styles. الضغط المطول يفتح Random genre، وهذا ما تقوله HOLD.",
+            "img": "/assets/guide/c/drum-kits-key.jpg"
+          },
+          {
+            "text": "تعرض نافذة Random genre الأساليب الستة عشر تحت Rock وTrance وRap وTechno. الأسلوب الذي تختاره هو الذي يستخدمه RANDOM. عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. النافذة لا تبني إيقاعاً بنفسها.",
+            "img": "/assets/guide/c/random16-genre.jpg"
+          },
+          {
+            "text": "مفاتيح في الأعلى تنتقل بين صفحات Factory وصفحات Exclusive وCustom. يبدأ Custom بصفحة واحدة. يضيف + صفحة، حتى 33، وDelete page يحذف الصفحة المفتوحة. في Custom يمكنك إمساك طقم وسحبه إلى مكان جديد.",
+            "img": "/assets/guide/c/kits19-custom.jpg",
+            "alt": "أطقم طبول Custom، مع إضافة صفحة وDelete page."
+          },
+          {
+            "text": "هناك 8 صفحات factory و11 صفحة Exclusive. لكل صفحة 8 أطقم.",
+            "img": "/assets/guide/c/styles-pages.jpg"
+          },
+          {
+            "text": "الضغط على رقم صفحة يعرض الصفحة فقط. يُحمَّل الطقم عند الضغط على اسمه."
+          },
+          {
+            "text": "الضغط على اسم الطقم يحمّله. يفتح Options في الصف Save وEdit وCopy وPaste. يأخذ Copy الطقم كاملاً. يسأل Paste قبل أن يستبدل. في صف Custom فارغ المفتاح هو New، وX يمسح طقماً محفوظاً.",
+            "img": "/assets/guide/c/kits19.jpg",
+            "alt": "أطقم الطبول مع Options مفتوح: Save وEdit وCopy وPaste."
+          },
+          {
+            "text": "الضغط على Edit page name يغيّر اسم الصفحة. الضغط على Import يختار ملف أسلوب. الضغط على Export يسأل الهاتف أين يحفظ الصفحة.",
+            "img": "/assets/guide/c/styles-name.jpg"
+          },
+          {
+            "text": "يمكنك تحميل مجموعة أثناء عزف الطبول. يتبدّل الطقم في الخطوة التالية: تبقى الطبول على الخطوة والإيقاع نفسيهما، وتأخذ BPM المجموعة الجديدة. الأصوات التي ما زالت ترن تتلاشى خلال نحو 20 ms، فلا نقرات، وينتقل المستوى والبان بسلاسة إلى القيم الجديدة خلال نحو 10 ms."
+          },
+          {
+            "text": "الضربات الجديدة تستخدم الطقم الجديد فوراً. تسجيل WAV يسمع الانتقال النظيف نفسه.",
+            "img": "/assets/guide/c/drum-head.jpg"
+          }
+        ]
+      },
+      {
+        "id": "drum-fx",
+        "title": "Drum FX",
+        "steps": [
+          {
+            "text": "الضغط على Drum FX يفتح Drum FX. الضغط على إعداد يختاره. الضغط على الإعداد المختار يوقفه.",
+            "img": "/assets/guide/c/drum-fx-key.jpg"
+          },
+          {
+            "text": "الإعدادات هي Street Boom وVinyl Dust وSoft Chamber وPsy Drive وTechno Crush وTribal Bloom وGoa Gate وWire Glitch.",
+            "img": "/assets/guide/c/dfx13-grid.jpg",
+            "alt": "نافذة Drum FX بإعداداتها الثمانية، وTribal Bloom محدد"
+          },
+          {
+            "text": "الضغط المطوّل يفتح مقابض الإعداد: AMOUNT وLOW وMID وHIGH وTILT وREVERB، وتحتها مسطرة Transpose. تظهر LOW وMID وHIGH بوحدة dB. يجري Transpose من 12 نصف درجة إلى الأسفل حتى 12 إلى الأعلى. تبقى الإعدادات فقط ما دام الإعداد مختاراً.",
+            "img": "/assets/guide/c/dfx16-knobs.jpg",
+            "alt": "مقابض Street Boom: ‏AMOUNT وLOW وMID وHIGH وTILT وREVERB، ومسطرة Transpose على صفر نصف درجة"
+          }
+        ]
+      },
+      {
+        "id": "pattern-repeat",
+        "title": "Pattern repeats",
+        "steps": [
+          {
+            "text": "الضغط المطوّل على رقم نمط يفتح Pattern repeats. السطر تحت العنوان يقول: How many times the pattern repeats before the next.",
+            "img": "/assets/guide/c/rep-title.jpg"
+          },
+          {
+            "text": "في الإيقاع الأخير يضيف Pattern repeats زر KEEP PLAYING. حين يكون مشغّلاً، تواصل الطبول من البداية بعد التكرار الأخير. حين يكون متوقفاً، تتوقف في نهاية ذلك التكرار، وPLAY التالي يبدأ من الإيقاع 1.",
+            "img": "/assets/guide/c/kp121.jpg"
+          },
+          {
+            "text": "الضغط من 1 إلى 10 يحدد هذا العدد.",
+            "img": "/assets/guide/c/rep-nums.jpg"
+          },
+          {
+            "text": "لعدد أكبر، اكتب من 1 إلى 88 في الخانة بجانب علامة اللانهاية ثم أكّد من لوحة مفاتيح الهاتف. العدد الأكبر من 88 يصبح 88.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "الضغط على علامة اللانهاية يبقي التكرار. الضغط على Default يمسح التكرار. أي اختيار يغلق النافذة.",
+            "img": "/assets/guide/c/rep-infdef.jpg"
+          },
+          {
+            "text": "يظهر RHYTHM مع COPY وPASTE فقط عند فتح النافذة من شاشة Drum. COPY ينسخ الإيقاع الذي ضغطت على رقمه ضغطاً مطوّلاً. PASTE يضع النسخة في ذلك الإيقاع ويستبدل خطواته وعيناته وأحجامه واليسار واليمين ومقابض الصوت فيه.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          },
+          {
+            "text": "يحتفظ ذلك الإيقاع بعدد تكراره وBPM والسوينغ الخاصة به. يستطيع REDO التراجع عن اللصق.",
+            "img": "/assets/guide/c/drum16-rhythms.jpg"
+          },
+          {
+            "text": "يبقى PASTE معطلاً حتى تنسخ. COPY وPASTE يغلقان النافذة.",
+            "img": "/assets/guide/c/rep-rhythm.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة. أثناء تسجيل WAV أو MIDI تأخذ ساعة التسجيل الذهبية مكانها.",
+        "img": "/assets/guide/c/drum121-clock.jpg"
+      },
+      {
+        "text": "النقر على PLAY يبدأ الطبول من البداية. نقرة أخرى توقفها وتعود إلى البداية.",
+        "img": "/assets/guide/c/drum-stop.jpg"
+      },
+      {
+        "text": "النقر على +4 يُظهر Bass وFX 1 وFX 2 وVoice ويخفي لوحة المفاتيح. يصبح المفتاح -4. نقرة أخرى تخفي هذه الصفوف وتعيد لوحة المفاتيح.",
+        "img": "/assets/guide/c/drum16-fxrows.jpg"
+      },
+      {
+        "text": "السحب على Drum Vol يحدد حجم الطبول من 0% إلى 100%. الضغط على الرقم يتيح كتابة قيمة.",
+        "img": "/assets/guide/c/drum-vol.jpg"
+      },
+      {
+        "text": "السحب على Swing يضبط السوينغ من 0% إلى 100%. السحب على BPM يضبط الإيقاع من 1 إلى 240. بينهما Humanize وRatchet: يضيف Humanize نبرات وإحساساً أكثر حرية، ويضيف Ratchet ضربات متكررة سريعة، على Kick وSnare وHi-Hat وPerc فقط. هذه المقابض حية: التغيير أثناء العزف يبقى عند بدء النمط التالي.",
+        "img": "/assets/guide/c/drum16-knobs.jpg"
+      },
+      {
+        "text": "أمسك 1/4 أو 1/8 أو 1/16 أو 1/32 لتكرار الطبول على ذلك التقسيم ما دمت ممسكاً. اترك، فيتوقف التكرار. أمسك STOP لإسكات الطبول ما دمت ممسكاً.",
+        "img": "/assets/guide/c/drum-stutter.jpg"
+      },
+      {
+        "text": "الضغط على رقم إيقاع يحمّله مع الإيقاع الزمني والسوينغ وعيّنة كل صف ومقابض الصوت ومستويات الصوت واليسار واليمين. تضم المجموعة حتى 88 إيقاعاً: الصف قابل للتمرير، ويضيف + إيقاعاً كنسخة من الأخير، ويمكن حذف الإيقاعات من 9 إلى 88. الانتقال إلى إيقاع آخر يحفظ الإيقاع الذي تتركه في المجموعة الحالية.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "إذا كان الإيقاع الذي تنتقل إليه فارغًا، يبدأ كنسخة كاملة من الإيقاع الذي جئت منه، ويمكن لـ REDO التراجع عن النسخ. الضغط المطول على رقم إيقاع يفتح Pattern repeats.",
+        "img": "/assets/guide/c/rep-title.jpg"
+      },
+      {
+        "text": "النقر على CLEAR، بجانب RANDOM، يمسح خطوات الإيقاع الحالي ويعيد عدد تكراره إلى Default ويحفظه. تبقى العينات ومستويات الصوت واليسار واليمين.",
+        "img": "/assets/guide/c/drum-clear.jpg"
+      },
+      {
+        "text": "يمكن لـ REDO إعادة الخطوات وعدد التكرار. النقر على RANDOM يبني نمطًا جديدًا في النوع المختار.",
+        "img": "/assets/guide/c/drum16-rhythms.jpg"
+      },
+      {
+        "text": "لكل صف 16 خطوة. الضغط يشغّل خطوة أو يوقفها.",
+        "img": "/assets/guide/c/drum-rows.jpg"
+      },
+      {
+        "text": "REDO، في الصف العلوي للطبول، يعود خطوة إلى الوراء في تغييرات الطبول: الخطوات والعينات ومستويات الصوت واليسار واليمين ومقابض الصوت والإيقاع. كل نقرة تعود خطوة واحدة.",
+        "img": "/assets/guide/c/drum-head.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "يمكنك تغيير الخطوات أثناء عزف النمط. لا حاجة للإيقاف. شغّل الطبول ثم صحّح ما لا يبدو مناسباً.",
+      "عملك على الطبول يُحفظ تلقائياً: عند تبديل الإيقاع أو الطقم، أو مغادرة شاشة Drum، أو إرسال التطبيق إلى الخلفية، أو حفظ جلسة.",
+      "Random يبني نمطاً وفق قواعد النوع المختار، وليس ضوضاء عشوائية. اختر النوع بضغط مطوّل على Drum Kits، ثم اضغط RANDOM وعدّل فقط ما لا يعجبك."
+    ],
+    "tipAdvanced": "اربط الإيقاعات في أغنية. أعطِ الإيقاعات 1 و2 و3 عدد تكرار، مثل 4. تعزف الطبول الإيقاع 1 أربع مرات، ثم 2، ثم 3، ثم تعود إلى 1. الإيقاعات على Default تُتجاوز عندما تنتقل الطبول، واللانهاية تبقى على الإيقاع حتى تغيّره."
+  }
+}

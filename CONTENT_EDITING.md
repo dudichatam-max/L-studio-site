@@ -1,10 +1,18 @@
 # Editing L Studio from your phone
 
-## Text
+## The editor
 
-Open the root file `content.json` in GitHub and edit the values under `languages.en`, `languages.he`, `languages.ru`, or `languages.ar`. Commit the change. The GitHub Action copies this file into the published site and deploys it automatically.
+Open <https://l-studio.studio/admin/> (Sveltia CMS). The interface follows the phone's language.
 
-Do not change the JSON punctuation, keys, or braces. Change only the text between quotation marks.
+Sign in once per device with **Sign In with Token**: create a [fine-grained GitHub token](https://github.com/settings/personal-access-tokens/new) with access to `dudichatam-max/L-studio-site` only and the repository permission **Contents: Read and write**, then paste it. It stays in that browser. Do not send it to anyone or commit it.
+
+Saving commits to `main`, and the GitHub Action publishes the site. A language picker at the top of each form switches between Hebrew, English, Russian and Arabic. Cards in a list (an update, a question, a guide step) are added, removed and reordered in Hebrew, and the change applies to all four languages. An image changed in Hebrew follows in every language that used the same file.
+
+## Where the content lives
+
+`content/` is the only source for site copy and image choices. `content.json`, `client/public/content.json` and `client/src/generated/images.json` are built from it by `pnpm content` and are not committed. Older sections below that mention `content.json`, `languages.*`, `updatesFallback.json`, `shared/pro-copy.json`, `shared/sound-guide.json`, `shared/seo.ts` copy, or image paths and video ids written inside `.tsx` files describe the previous layout: edit the matching file in `content/` instead.
+
+When you add or rename a key in `content/`, declare it in `scripts/cms-schema.ts`, run `pnpm cms:config`, and run `pnpm check:cms`. A key the editor does not declare can be lost on save.
 
 ### User guide (`/guide`)
 

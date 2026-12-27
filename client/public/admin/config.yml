@@ -1,0 +1,3759 @@
+# Generated from scripts/cms-schema.ts by `pnpm cms:config`. Do not edit by hand.
+backend:
+  name: github
+  repo: dudichatam-max/L-studio-site
+  branch: main
+  auth_methods:
+    - token
+app_title: ניהול האתר L Studio
+site_url: https://l-studio.studio
+display_url: https://l-studio.studio
+logo:
+  src: /assets/logo-160.png
+media_folder: assets
+public_folder: /assets
+media_libraries:
+  default:
+    config:
+      max_file_size: 26214400
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2048
+          height: 2048
+output:
+  omit_empty_optional_fields: true
+  json:
+    indent_style: space
+    indent_size: 2
+editor:
+  preview: false
+i18n:
+  structure: single_file
+  locales:
+    - he
+    - en
+    - ru
+    - ar
+  default_locale: he
+collections:
+  - name: home
+    label: דף הבית
+    icon: home
+    description: כל האזורים בדף הבית, לפי סדר ההופעה באתר.
+    i18n: true
+    files:
+      - name: banner
+        label: באנר עליון וסרטון
+        file: content/home/banner.json
+        fields:
+          - name: image
+            label: תמונת הבאנר
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: imageAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+          - name: videoLabel
+            label: כפתור הסרטון
+            widget: string
+            i18n: true
+          - name: videoTitle
+            label: כותרת הסרטון
+            widget: string
+            i18n: true
+          - name: videoId
+            label: מזהה סרטון YouTube
+            widget: string
+            i18n: duplicate_if_empty
+            hint: רק הקוד שמופיע בקישור אחרי shorts/ או v=, למשל d6O47DD9LoQ
+          - name: videoPoster
+            label: תמונת פתיחה לסרטון
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+        format: json
+        preview_path: /he/
+        i18n: true
+      - name: hero
+        label: כותרת ראשית
+        file: content/home/hero.json
+        fields:
+          - name: kicker
+            label: שורה קטנה מעל הכותרת
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: ctaPrimary
+            label: כפתור ראשי
+            widget: string
+            i18n: true
+          - name: ctaSecondary
+            label: כפתור משני
+            widget: string
+            i18n: true
+          - name: stat1
+            label: נתון 1
+            widget: string
+            i18n: true
+          - name: stat2
+            label: נתון 2
+            widget: string
+            i18n: true
+          - name: stat3
+            label: נתון 3
+            widget: string
+            i18n: true
+          - name: showShot
+            label: להציג צילום מסך ליד הכותרת
+            widget: boolean
+            i18n: duplicate
+            required: false
+          - name: shotImage
+            label: צילום המסך
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: shotAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/
+        i18n: true
+      - name: filmstrip
+        label: רצועת תמונות העדכון
+        file: content/home/filmstrip.json
+        fields:
+          - name: caption
+            label: כיתוב
+            widget: string
+            i18n: true
+          - name: href
+            label: קישור בלחיצה
+            widget: string
+            i18n: duplicate_if_empty
+            hint: למשל /updates#app-1-21
+          - name: slides
+            label: תמונות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{alt}}"
+            thumbnail: image
+            label_singular: תמונה
+        format: json
+        preview_path: /he/
+        i18n: true
+      - name: vision
+        label: החזון והמפתח
+        file: content/home/vision.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: author
+            label: חתימה
+            widget: string
+            i18n: true
+          - name: body
+            label: פסקאות
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: mainLine
+            label: משפט מרכזי
+            widget: string
+            i18n: true
+          - name: cards
+            label: כרטיסים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: no
+                label: מספר
+                widget: string
+                i18n: true
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: body
+                label: טקסט
+                widget: text
+                i18n: true
+            summary: "{{no}} {{title}}"
+            label_singular: כרטיס
+          - name: portrait
+            label: תמונת המפתח
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: portraitAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+          - name: instagramLabel
+            label: כפתור אינסטגרם
+            widget: string
+            i18n: true
+          - name: facebookLabel
+            label: כפתור פייסבוק
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/#vision
+        i18n: true
+      - name: meet
+        label: סרטון היכרות
+        file: content/home/meet.json
+        fields:
+          - name: show
+            label: להציג את האזור
+            widget: boolean
+            i18n: duplicate
+            required: false
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: videoTitle
+            label: כותרת הסרטון
+            widget: string
+            i18n: true
+          - name: videoId
+            label: מזהה סרטון YouTube
+            widget: string
+            i18n: duplicate_if_empty
+            hint: רק הקוד שמופיע בקישור אחרי shorts/ או v=, למשל d6O47DD9LoQ
+          - name: videoPoster
+            label: תמונת פתיחה לסרטון
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+        format: json
+        preview_path: /he/#meet
+        i18n: true
+      - name: signal
+        label: פס הסיגנל
+        file: content/home/signal.json
+        fields:
+          - name: text
+            label: טקסט
+            widget: string
+            i18n: true
+          - name: note
+            label: הערה
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/
+        i18n: true
+      - name: story
+        label: הסיפור
+        file: content/home/story.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: פסקאות
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: closing
+            label: משפט סיום
+            widget: string
+            i18n: true
+          - name: image
+            label: תמונה
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: imageAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+          - name: frequencyLabel
+            label: כיתוב התדר
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/#story
+        i18n: true
+      - name: features-intro
+        label: פתיח אזור היכולות
+        file: content/home/features-intro.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: tab-sound
+        label: לשונית SOUND
+        file: content/home/tab-sound.json
+        fields:
+          - name: label
+            label: שם הלשונית
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: meta
+            label: שורת מידע
+            widget: string
+            i18n: true
+          - name: slides
+            label: צילומי מסך
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{title}}"
+            thumbnail: image
+            label_singular: צילום מסך
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: tab-mic
+        label: לשונית MIC
+        file: content/home/tab-mic.json
+        fields:
+          - name: label
+            label: שם הלשונית
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: meta
+            label: שורת מידע
+            widget: string
+            i18n: true
+          - name: slides
+            label: צילומי מסך
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{title}}"
+            thumbnail: image
+            label_singular: צילום מסך
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: tab-loop
+        label: לשונית LOOP
+        file: content/home/tab-loop.json
+        fields:
+          - name: label
+            label: שם הלשונית
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: meta
+            label: שורת מידע
+            widget: string
+            i18n: true
+          - name: slides
+            label: צילומי מסך
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{title}}"
+            thumbnail: image
+            label_singular: צילום מסך
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: tab-pad
+        label: לשונית PAD
+        file: content/home/tab-pad.json
+        fields:
+          - name: label
+            label: שם הלשונית
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: meta
+            label: שורת מידע
+            widget: string
+            i18n: true
+          - name: slides
+            label: צילומי מסך
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{title}}"
+            thumbnail: image
+            label_singular: צילום מסך
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: tab-drum
+        label: לשונית DRUM
+        file: content/home/tab-drum.json
+        fields:
+          - name: label
+            label: שם הלשונית
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: meta
+            label: שורת מידע
+            widget: string
+            i18n: true
+          - name: slides
+            label: צילומי מסך
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+            summary: "{{title}}"
+            thumbnail: image
+            label_singular: צילום מסך
+        format: json
+        preview_path: /he/#features
+        i18n: true
+      - name: architecture
+        label: מתחת למכסה המנוע
+        file: content/home/architecture.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: closing
+            label: משפט סיום
+            widget: text
+            i18n: true
+          - name: details
+            label: שורות מפרט
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: label
+                label: שם
+                widget: string
+                i18n: true
+              - name: value
+                label: ערך
+                widget: text
+                i18n: true
+            summary: "{{label}}"
+            label_singular: שורה
+          - name: pipeline
+            label: שלבי זרימת הקול
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+          - name: specsTitle
+            label: כותרת המפרט
+            widget: string
+            i18n: true
+          - name: specsBody
+            label: טקסט המפרט
+            widget: text
+            i18n: true
+          - name: identity
+            label: משפט זהות
+            widget: text
+            i18n: true
+          - name: features
+            label: יכולות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+              - name: title
+                label: שם
+                widget: string
+                i18n: true
+              - name: body
+                label: תיאור
+                widget: text
+                i18n: true
+              - name: lines
+                label: שורות פירוט
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: name
+                    label: שם
+                    widget: string
+                    i18n: true
+                  - name: text
+                    label: תיאור
+                    widget: text
+                    i18n: true
+                summary: "{{name}}"
+                required: false
+              - name: lead
+                label: פתיח
+                widget: text
+                i18n: true
+                required: false
+              - name: stylesLead
+                label: פתיח לסגנונות
+                widget: text
+                i18n: true
+                required: false
+              - name: styleGroups
+                label: קבוצות סגנונות
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: genre
+                    label: ז׳אנר
+                    widget: string
+                    i18n: true
+                  - name: styles
+                    label: סגנונות
+                    widget: list
+                    i18n: true
+                    collapsed: false
+                    field:
+                      name: value
+                      label: טקסט
+                      widget: string
+                      i18n: true
+                summary: "{{genre}}"
+                min: 4
+                max: 4
+                required: false
+              - name: channels
+                label: על הערוצים
+                widget: text
+                i18n: true
+                required: false
+              - name: channelsLead
+                label: פתיח לערוצים
+                widget: string
+                i18n: true
+                required: false
+              - name: channelNames
+                label: שמות הערוצים
+                widget: list
+                i18n: true
+                collapsed: false
+                field:
+                  name: value
+                  label: טקסט
+                  widget: string
+                  i18n: true
+                min: 8
+                max: 8
+                required: false
+              - name: channelsNote
+                label: הערה על הערוצים
+                widget: text
+                i18n: true
+                required: false
+              - name: packs
+                label: על החבילות
+                widget: text
+                i18n: true
+                required: false
+            summary: "{{title}}"
+            allow_add: false
+            allow_remove: false
+            allow_duplicate: false
+            allow_reorder: false
+          - name: coreTop
+            label: מרכז השרטוט, שורה עליונה
+            widget: string
+            i18n: true
+          - name: coreLabel
+            label: מרכז השרטוט, שורה אמצעית
+            widget: string
+            i18n: true
+          - name: coreBottom
+            label: מרכז השרטוט, שורה תחתונה
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/#architecture
+        i18n: true
+      - name: just-start
+        label: פשוט להתחיל
+        file: content/home/just-start.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: פסקאות
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: closing
+            label: משפט סיום
+            widget: string
+            i18n: true
+          - name: flow
+            label: שלבים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+        format: json
+        preview_path: /he/#just-start
+        i18n: true
+      - name: factory
+        label: Factory Pack
+        file: content/home/factory.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: lede
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: shortText
+            label: טקסט קצר
+            widget: string
+            i18n: true
+          - name: description
+            label: תיאור
+            widget: text
+            i18n: true
+          - name: detailCta
+            label: כפתור לפריסטים
+            widget: string
+            i18n: true
+          - name: drumsCta
+            label: כפתור לתופים
+            widget: string
+            i18n: true
+          - name: presetsCta
+            label: כפתור לפריסטים בלעדיים
+            widget: string
+            i18n: true
+          - name: image
+            label: תמונה
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: coverAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+          - name: scales
+            label: סולמות
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+        format: json
+        preview_path: /he/#factory-pack
+        i18n: true
+      - name: exclusive
+        label: אזור Exclusive
+        file: content/home/exclusive.json
+        fields:
+          - name: homeKicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: homeTitle
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: homeBody
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: homeCta
+            label: כפתור
+            widget: string
+            i18n: true
+          - name: presetsCta
+            label: כפתור לפריסטים
+            widget: string
+            i18n: true
+          - name: homeImage
+            label: תמונה
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: homeImageAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/#exclusive
+        i18n: true
+      - name: faq
+        label: שאלות ותשובות
+        file: content/home/faq.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: items
+            label: שאלות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: question
+                label: שאלה
+                widget: string
+                i18n: true
+              - name: answer
+                label: פסקאות התשובה
+                widget: list
+                i18n: true
+                collapsed: false
+                field:
+                  name: value
+                  label: טקסט
+                  widget: text
+                  i18n: true
+            summary: "{{question}}"
+            label_singular: שאלה
+        format: json
+        preview_path: /he/#faq
+        i18n: true
+      - name: final-cta
+        label: קריאה אחרונה לפעולה
+        file: content/home/final-cta.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: video
+            label: סרטון (MP4)
+            widget: file
+            i18n: duplicate_if_empty
+            choose_url: false
+            accept: .mp4,.webm
+          - name: videoAlt
+            label: תיאור הסרטון (לנגישות)
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/
+        i18n: true
+      - name: launch
+        label: שורת ההשקה
+        file: content/home/launch.json
+        fields:
+          - name: headline
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: price
+            label: שם המוצר
+            widget: string
+            i18n: true
+          - name: note
+            label: הערה
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/
+        i18n: true
+  - name: updates
+    label: עדכונים
+    icon: campaign
+    description: חדשות וגרסאות, וגם מדריך הצלילים שבעמוד העדכונים.
+    i18n: true
+    files:
+      - name: items
+        label: רשימת העדכונים
+        file: content/updates/items.json
+        fields:
+          - name: items
+            label: עדכונים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: upd-{{uuid_short}}
+              - name: status
+                label: מצב
+                widget: select
+                i18n: duplicate
+                default: shipped
+                options:
+                  - label: מוכן
+                    value: shipped
+                  - label: בעבודה
+                    value: in_progress
+                  - label: בקרוב
+                    value: upcoming
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: ticker
+                label: שורה לרצועה הרצה
+                widget: string
+                i18n: true
+              - name: tickerMore
+                label: שורות נוספות לרצועה
+                widget: list
+                i18n: true
+                collapsed: false
+                field:
+                  name: value
+                  label: טקסט
+                  widget: string
+                  i18n: true
+                required: false
+              - name: summary
+                label: טקסט פתיחה
+                widget: text
+                i18n: true
+                required: false
+              - name: sections
+                label: חלקים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: title
+                    label: כותרת
+                    widget: string
+                    i18n: true
+                  - name: bullets
+                    label: נקודות
+                    widget: list
+                    i18n: true
+                    collapsed: false
+                    field:
+                      name: value
+                      label: טקסט
+                      widget: text
+                      i18n: true
+                summary: "{{title}}"
+                label_singular: חלק
+                required: false
+              - name: stills
+                label: תמונות
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: image
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{alt}}"
+                thumbnail: image
+                label_singular: תמונה
+                required: false
+              - name: imagesCarousel
+                label: להציג את התמונות כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: banner
+                label: באנר רחב
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: bannerAlt
+                label: תיאור הבאנר
+                widget: string
+                i18n: true
+                required: false
+              - name: videoId
+                label: מזהה סרטון YouTube
+                widget: string
+                i18n: duplicate_if_empty
+                hint: רק הקוד שמופיע בקישור אחרי shorts/ או v=, למשל d6O47DD9LoQ
+                required: false
+              - name: videoTitle
+                label: כותרת הסרטון
+                widget: string
+                i18n: true
+                required: false
+              - name: carousel
+                label: קרוסלה עם הסברים
+                widget: object
+                i18n: true
+                collapsed: true
+                fields:
+                  - name: label
+                    label: שם הקרוסלה
+                    widget: string
+                    i18n: true
+                  - name: slides
+                    label: שקופיות
+                    widget: list
+                    i18n: duplicate
+                    collapsed: true
+                    minimize_collapsed: false
+                    fields:
+                      - name: id
+                        label: מזהה
+                        widget: hidden
+                        i18n: duplicate
+                        default: "{{uuid_short}}"
+                      - name: image
+                        label: תמונה
+                        widget: image
+                        i18n: duplicate_if_empty
+                        choose_url: false
+                      - name: title
+                        label: כותרת
+                        widget: string
+                        i18n: true
+                      - name: text
+                        label: טקסט
+                        widget: text
+                        i18n: true
+                      - name: alt
+                        label: תיאור התמונה (לנגישות)
+                        widget: string
+                        i18n: true
+                    summary: "{{title}}"
+                    thumbnail: image
+                    label_singular: שקופית
+                required: false
+              - name: href
+                label: קישור
+                widget: string
+                i18n: duplicate_if_empty
+                hint: כתובת פנימית כמו /guide או קישור מלא
+                required: false
+              - name: cta
+                label: טקסט כפתור הקישור
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{title}}"
+            label_singular: עדכון
+            add_to_top: true
+        format: json
+        preview_path: /he/updates
+        i18n: true
+      - name: page
+        label: כותרות עמוד העדכונים
+        file: content/updates/page.json
+        fields:
+          - name: navLabel
+            label: שם בתפריט
+            widget: string
+            i18n: true
+          - name: pageKicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: pageTitle
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: pageIntro
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: tickerLabel
+            label: כיתוב הרצועה הרצה
+            widget: string
+            i18n: true
+          - name: statusLabels
+            label: שמות המצבים
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: in_progress
+                label: בעבודה
+                widget: string
+                i18n: true
+              - name: upcoming
+                label: בקרוב
+                widget: string
+                i18n: true
+              - name: shipped
+                label: מוכן
+                widget: string
+                i18n: true
+          - name: sections
+            label: כותרות הקבוצות
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: in_progress
+                label: בעבודה
+                widget: string
+                i18n: true
+              - name: upcoming
+                label: בקרוב
+                widget: string
+                i18n: true
+              - name: shipped
+                label: מוכן
+                widget: string
+                i18n: true
+        format: json
+        preview_path: /he/updates
+        i18n: true
+      - name: sound-guide
+        label: מדריך הצלילים
+        file: content/updates/sound-guide.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: carousels
+            label: קרוסלות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: slides
+                label: שקופיות
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: id
+                    label: מזהה
+                    widget: hidden
+                    i18n: duplicate
+                    default: "{{uuid_short}}"
+                  - name: title
+                    label: כותרת
+                    widget: string
+                    i18n: true
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: open
+                    label: כיתוב פתיחה
+                    widget: string
+                    i18n: true
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                  - name: image
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                summary: "{{title}}"
+                thumbnail: image
+                label_singular: שקופית
+            summary: "{{title}}"
+            label_singular: קרוסלה
+          - name: openLabel
+            label: כפתור פתיחה
+            widget: string
+            i18n: true
+          - name: enlarge
+            label: כפתור הגדלה
+            widget: string
+            i18n: true
+          - name: close
+            label: כפתור סגירה
+            widget: string
+            i18n: true
+          - name: prev
+            label: הקודם
+            widget: string
+            i18n: true
+          - name: next
+            label: הבא
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/updates
+        i18n: true
+  - name: guide
+    label: מדריך למשתמש
+    icon: menu_book
+    i18n: true
+    files:
+      - name: page
+        label: כותרות המדריך
+        file: content/guide/page.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: intro
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: onThisPage
+            label: כיתוב תוכן העניינים
+            widget: string
+            i18n: true
+          - name: topicsLabel
+            label: כיתוב נושאים
+            widget: string
+            i18n: true
+          - name: levelsLabel
+            label: כיתוב רמות
+            widget: string
+            i18n: true
+          - name: screens
+            label: כיתוב מסכים
+            widget: string
+            i18n: true
+          - name: tipBeginner
+            label: כיתוב טיפ למתחילים
+            widget: string
+            i18n: true
+          - name: tipAdvanced
+            label: כיתוב טיפ למתקדמים
+            widget: string
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: privacy
+            label: קישור פרטיות
+            widget: string
+            i18n: true
+          - name: terms
+            label: קישור תנאים
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 01-getting-started
+        label: 1. התחלה
+        file: content/guide/01-getting-started.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 02-sound
+        label: 2. SOUND
+        file: content/guide/02-sound.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 03-fx
+        label: 3. Sound FX
+        file: content/guide/03-fx.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 04-pad
+        label: 4. PAD
+        file: content/guide/04-pad.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 05-drum
+        label: 5. DRUM
+        file: content/guide/05-drum.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 06-loop
+        label: 6. LOOP
+        file: content/guide/06-loop.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 07-mic
+        label: 7. MIC
+        file: content/guide/07-mic.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 08-mixer
+        label: 8. מיקסר
+        file: content/guide/08-mixer.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 09-mastering
+        label: 9. מאסטרינג
+        file: content/guide/09-mastering.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+      - name: 10-settings-topic
+        label: 10. הגדרות
+        file: content/guide/10-settings-topic.json
+        fields:
+          - name: id
+            label: מזהה
+            widget: hidden
+            i18n: duplicate
+            default: "{{uuid_short}}"
+          - name: title
+            label: שם הנושא
+            widget: string
+            i18n: true
+          - name: sections
+            label: חלקים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: carousel
+                label: להציג כקרוסלה
+                widget: boolean
+                i18n: duplicate
+                required: false
+              - name: steps
+                label: צעדים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: text
+                    label: טקסט
+                    widget: text
+                    i18n: true
+                  - name: img
+                    label: תמונה
+                    widget: image
+                    i18n: duplicate_if_empty
+                    choose_url: false
+                    required: false
+                  - name: alt
+                    label: תיאור התמונה (לנגישות)
+                    widget: string
+                    i18n: true
+                    required: false
+                summary: "{{text}}"
+                thumbnail: img
+                label_singular: צעד
+            summary: "{{title}}"
+            label_singular: חלק
+            required: false
+          - name: steps
+            label: צעדים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: text
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: img
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+                required: false
+              - name: alt
+                label: תיאור התמונה (לנגישות)
+                widget: string
+                i18n: true
+                required: false
+            summary: "{{text}}"
+            thumbnail: img
+            label_singular: צעד
+            required: false
+          - name: tipsBeginner
+            label: טיפים למתחילים
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: tipAdvanced
+            label: טיפ למתקדמים
+            widget: text
+            i18n: true
+        format: json
+        preview_path: /he/guide
+        i18n: true
+  - name: packs
+    label: חבילות ופריסטים
+    icon: library_music
+    i18n: true
+    files:
+      - name: factory64
+        label: Factory 64
+        file: content/packs/factory64.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: subtitle
+            label: כותרת משנה
+            widget: string
+            i18n: true
+          - name: intro
+            label: פסקאות פתיחה
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: text
+              i18n: true
+          - name: includes
+            label: שורת תכולה
+            widget: string
+            i18n: true
+          - name: coverImage
+            label: תמונת העטיפה
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: coverAlt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+          - name: pages
+            label: עמודי פריסטים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: name
+                label: שם
+                widget: string
+                i18n: true
+              - name: tagline
+                label: תת כותרת
+                widget: string
+                i18n: true
+              - name: body
+                label: תיאור
+                widget: text
+                i18n: true
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: presets
+                label: פריסטים
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: name
+                    label: שם
+                    widget: string
+                    i18n: true
+                  - name: blurb
+                    label: תיאור
+                    widget: string
+                    i18n: true
+                summary: "{{name}}"
+            summary: "{{name}}"
+            thumbnail: image
+            label_singular: עמוד
+          - name: presetsHeading
+            label: כותרת הפריסטים
+            widget: string
+            i18n: true
+          - name: presetsButton
+            label: כפתור לפריסטים
+            widget: string
+            i18n: true
+          - name: pagesMeta
+            label: כיתוב עמודים
+            widget: string
+            i18n: true
+          - name: voicesMeta
+            label: כיתוב קולות
+            widget: string
+            i18n: true
+          - name: oneLineList
+            label: רשימה בשורה אחת
+            widget: text
+            i18n: true
+          - name: storeBlurb
+            label: טקסט לחנות
+            widget: text
+            i18n: true
+          - name: listenNote
+            label: הערת האזנה
+            widget: text
+            i18n: true
+          - name: synthsHeading
+            label: כותרת הסינתים
+            widget: string
+            i18n: true
+          - name: synthsIntro
+            label: פתיח הסינתים
+            widget: text
+            i18n: true
+          - name: launchNote
+            label: הערת השקה
+            widget: string
+            i18n: true
+          - name: navLabel
+            label: שם בתפריט
+            widget: string
+            i18n: true
+          - name: onThisPage
+            label: כיתוב תוכן העניינים
+            widget: string
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: guide
+            label: קישור מדריך
+            widget: string
+            i18n: true
+          - name: privacy
+            label: קישור פרטיות
+            widget: string
+            i18n: true
+          - name: terms
+            label: קישור תנאים
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/factory-64
+        i18n: true
+      - name: drums
+        label: ערכות תופים
+        file: content/packs/drums.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: intro
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: imageAlt
+            label: תיאור תמונות הערכות
+            widget: string
+            i18n: true
+          - name: kits
+            label: ערכות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: name
+                label: שם
+                widget: string
+                i18n: true
+              - name: body
+                label: תיאור
+                widget: text
+                i18n: true
+              - name: tech
+                label: שורה טכנית
+                widget: string
+                i18n: true
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: styles
+                label: סגנונות
+                widget: list
+                i18n: true
+                collapsed: false
+                field:
+                  name: value
+                  label: טקסט
+                  widget: string
+                  i18n: true
+              - name: demos
+                label: סרטוני דמו
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: style
+                    label: שם הסגנון (בדיוק כמו ברשימה)
+                    widget: string
+                    i18n: duplicate_if_empty
+                  - name: videoId
+                    label: מזהה סרטון YouTube
+                    widget: string
+                    i18n: duplicate_if_empty
+                    hint: רק הקוד שמופיע בקישור אחרי shorts/ או v=, למשל d6O47DD9LoQ
+                summary: "{{style}}"
+                label_singular: סרטון
+                required: false
+            summary: "{{name}}"
+            thumbnail: image
+            label_singular: ערכה
+          - name: stylesHeading
+            label: כותרת הסגנונות
+            widget: string
+            i18n: true
+          - name: demoLabel
+            label: כפתור דמו
+            widget: string
+            i18n: true
+          - name: closingTitle
+            label: כותרת סיום
+            widget: string
+            i18n: true
+          - name: closingBody
+            label: טקסט סיום
+            widget: text
+            i18n: true
+          - name: closingLine
+            label: שורת סיום
+            widget: string
+            i18n: true
+          - name: navLabel
+            label: שם בתפריט
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/factory-drums
+        i18n: true
+      - name: exclusive
+        label: חבילות Exclusive
+        file: content/packs/exclusive.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: intro
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: comingSoon
+            label: תגית זמינות
+            widget: string
+            i18n: true
+          - name: presetsButton
+            label: כפתור לפריסטים
+            widget: string
+            i18n: true
+          - name: imageAlt
+            label: תיאור תמונות החבילות
+            widget: string
+            i18n: true
+          - name: packs
+            label: חבילות
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                i18n: duplicate
+                default: "{{uuid_short}}"
+              - name: name
+                label: שם
+                widget: string
+                i18n: true
+              - name: tagline
+                label: תת כותרת
+                widget: string
+                i18n: true
+              - name: meta
+                label: שורת מידע
+                widget: string
+                i18n: true
+              - name: image
+                label: תמונה
+                widget: image
+                i18n: duplicate_if_empty
+                choose_url: false
+              - name: styles
+                label: סגנונות
+                widget: list
+                i18n: true
+                collapsed: false
+                field:
+                  name: value
+                  label: טקסט
+                  widget: string
+                  i18n: true
+              - name: demos
+                label: סרטוני דמו
+                widget: list
+                i18n: duplicate
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: style
+                    label: שם הסגנון (בדיוק כמו ברשימה)
+                    widget: string
+                    i18n: duplicate_if_empty
+                  - name: videoId
+                    label: מזהה סרטון YouTube
+                    widget: string
+                    i18n: duplicate_if_empty
+                    hint: רק הקוד שמופיע בקישור אחרי shorts/ או v=, למשל d6O47DD9LoQ
+                summary: "{{style}}"
+                label_singular: סרטון
+                required: false
+            summary: "{{name}}"
+            thumbnail: image
+            label_singular: חבילה
+          - name: stylesHeading
+            label: כותרת הסגנונות
+            widget: string
+            i18n: true
+          - name: demoLabel
+            label: כפתור דמו
+            widget: string
+            i18n: true
+          - name: navLabel
+            label: שם בתפריט
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/exclusive
+        i18n: true
+      - name: presets-page
+        label: עמוד הפריסטים הבלעדיים
+        file: content/packs/presets-page.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: title
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: intro
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: presetsHeading
+            label: כותרת הפריסטים
+            widget: string
+            i18n: true
+          - name: included
+            label: תגית כלול
+            widget: string
+            i18n: true
+          - name: imageAlt
+            label: תיאור התמונות
+            widget: string
+            i18n: true
+          - name: navLabel
+            label: שם בתפריט
+            widget: string
+            i18n: true
+          - name: drumsLabel
+            label: קישור לתופים
+            widget: string
+            i18n: true
+          - name: onThisPage
+            label: כיתוב תוכן העניינים
+            widget: string
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: guide
+            label: קישור מדריך
+            widget: string
+            i18n: true
+          - name: privacy
+            label: קישור פרטיות
+            widget: string
+            i18n: true
+          - name: terms
+            label: קישור תנאים
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/exclusive-presets
+        i18n: true
+      - name: presets-banks
+        label: בנקים של פריסטים (כל השפות)
+        file: content/packs/presets-banks.json
+        fields:
+          - name: groups
+            label: קבוצות
+            widget: list
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: id
+                label: מזהה
+                widget: hidden
+                default: "{{uuid_short}}"
+              - name: name
+                label: שם
+                widget: string
+              - name: styles
+                label: סגנונות
+                widget: list
+                collapsed: true
+                minimize_collapsed: false
+                fields:
+                  - name: id
+                    label: מזהה
+                    widget: hidden
+                    default: "{{uuid_short}}"
+                  - name: name
+                    label: שם
+                    widget: string
+                  - name: presets
+                    label: פריסטים
+                    widget: list
+                    collapsed: false
+                    field:
+                      name: value
+                      label: טקסט
+                      widget: string
+                  - name: image
+                    label: תמונה
+                    widget: image
+                    choose_url: false
+                summary: "{{name}}"
+                thumbnail: image
+                label_singular: סגנון
+            summary: "{{name}}"
+            label_singular: קבוצה
+        format: json
+        preview_path: /he/exclusive-presets
+  - name: pages
+    label: עמודים נוספים
+    icon: description
+    i18n: true
+    files:
+      - name: pro
+        label: עמוד הרכישה
+        file: content/pages/pro.json
+        fields:
+          - name: nav
+            label: שם בתפריט
+            widget: string
+            i18n: true
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: titleLead
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: lede
+            label: פתיח
+            widget: text
+            i18n: true
+          - name: body
+            label: טקסט
+            widget: text
+            i18n: true
+          - name: priceNote
+            label: הערת מחיר
+            widget: string
+            i18n: true
+          - name: includes
+            label: מה כלול
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+          - name: checkoutNote
+            label: הערה ליד התשלום
+            widget: text
+            i18n: true
+          - name: loadingCheckout
+            label: טוען תשלום
+            widget: string
+            i18n: true
+          - name: checkoutUnavailable
+            label: התשלום לא זמין
+            widget: string
+            i18n: true
+          - name: payError
+            label: שגיאת תשלום
+            widget: string
+            i18n: true
+          - name: payCancelled
+            label: התשלום בוטל
+            widget: string
+            i18n: true
+          - name: successKicker
+            label: "הצלחה: שורה קטנה"
+            widget: string
+            i18n: true
+          - name: successTitleLead
+            label: "הצלחה: כותרת"
+            widget: string
+            i18n: true
+          - name: successTitleEm
+            label: "הצלחה: חלק מודגש"
+            widget: string
+            i18n: true
+          - name: missingTitleLead
+            label: "הזמנה חסרה: כותרת"
+            widget: string
+            i18n: true
+          - name: missingTitleEm
+            label: "הזמנה חסרה: חלק מודגש"
+            widget: string
+            i18n: true
+          - name: successBody
+            label: "הצלחה: טקסט"
+            widget: text
+            i18n: true
+          - name: downloadCta
+            label: כפתור הורדה
+            widget: string
+            i18n: true
+          - name: installNote
+            label: הוראות התקנה
+            widget: text
+            i18n: true
+          - name: emailSent
+            label: מייל נשלח
+            widget: text
+            i18n: true
+          - name: emailSkipped
+            label: מייל לא נשלח
+            widget: text
+            i18n: true
+          - name: emailFailed
+            label: שליחת מייל נכשלה
+            widget: text
+            i18n: true
+          - name: missingSession
+            label: חסר מזהה רכישה
+            widget: text
+            i18n: true
+          - name: supportLabel
+            label: כיתוב תמיכה
+            widget: string
+            i18n: true
+          - name: disclaimer
+            label: הבהרה
+            widget: text
+            i18n: true
+          - name: homeLink
+            label: קישור לדף הבית
+            widget: string
+            i18n: true
+          - name: orderLabel
+            label: כיתוב מספר הזמנה
+            widget: string
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: guide
+            label: קישור מדריך
+            widget: string
+            i18n: true
+          - name: privacy
+            label: קישור פרטיות
+            widget: string
+            i18n: true
+          - name: terms
+            label: קישור תנאים
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/buy
+        i18n: true
+      - name: privacy
+        label: מדיניות פרטיות
+        file: content/pages/privacy.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: titleTop
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: hero
+            label: טקסט פתיחה
+            widget: text
+            i18n: true
+          - name: date
+            label: תאריך עדכון
+            widget: string
+            i18n: true
+          - name: principle
+            label: כותרת העיקרון
+            widget: string
+            i18n: true
+          - name: principleBody
+            label: טקסט העיקרון
+            widget: text
+            i18n: true
+          - name: badgeTop
+            label: תג עליון
+            widget: string
+            i18n: true
+          - name: badgeBottom
+            label: תג תחתון
+            widget: string
+            i18n: true
+          - name: scopeKicker
+            label: שורה קטנה להיקף
+            widget: string
+            i18n: true
+          - name: scope
+            label: שם ההיקף
+            widget: string
+            i18n: true
+          - name: scopeTitle
+            label: כותרת ההיקף
+            widget: string
+            i18n: true
+          - name: scopeBody
+            label: טקסט ההיקף
+            widget: text
+            i18n: true
+          - name: page
+            label: כיתוב עמוד
+            widget: string
+            i18n: true
+          - name: checks
+            label: נקודות בדיקה
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+          - name: intro
+            label: מבוא
+            widget: text
+            i18n: true
+          - name: sections
+            label: סעיפים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: body
+                label: טקסט
+                widget: text
+                i18n: true
+              - name: callout
+                label: הדגשה
+                widget: text
+                i18n: true
+                required: false
+            summary: "{{title}}"
+            label_singular: סעיף
+          - name: privacyLabel
+            label: כיתוב פרטיות
+            widget: string
+            i18n: true
+          - name: contactKicker
+            label: שורה קטנה ליצירת קשר
+            widget: string
+            i18n: true
+          - name: contact
+            label: כותרת יצירת קשר
+            widget: string
+            i18n: true
+          - name: contactBody
+            label: טקסט יצירת קשר
+            widget: text
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: guide
+            label: קישור מדריך
+            widget: string
+            i18n: true
+          - name: terms
+            label: קישור תנאים
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/privacy
+        i18n: true
+      - name: terms
+        label: תנאי שימוש
+        file: content/pages/terms.json
+        fields:
+          - name: eyebrow
+            label: שורה קטנה
+            widget: string
+            i18n: true
+          - name: titleTop
+            label: כותרת
+            widget: string
+            i18n: true
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+            i18n: true
+          - name: hero
+            label: טקסט פתיחה
+            widget: text
+            i18n: true
+          - name: date
+            label: תאריך עדכון
+            widget: string
+            i18n: true
+          - name: principle
+            label: כותרת העיקרון
+            widget: string
+            i18n: true
+          - name: principleBody
+            label: טקסט העיקרון
+            widget: text
+            i18n: true
+          - name: badgeTop
+            label: תג עליון
+            widget: string
+            i18n: true
+          - name: badgeBottom
+            label: תג תחתון
+            widget: string
+            i18n: true
+          - name: scopeKicker
+            label: שורה קטנה להיקף
+            widget: string
+            i18n: true
+          - name: scope
+            label: שם ההיקף
+            widget: string
+            i18n: true
+          - name: scopeTitle
+            label: כותרת ההיקף
+            widget: string
+            i18n: true
+          - name: scopeBody
+            label: טקסט ההיקף
+            widget: text
+            i18n: true
+          - name: page
+            label: כיתוב עמוד
+            widget: string
+            i18n: true
+          - name: checks
+            label: נקודות בדיקה
+            widget: list
+            i18n: true
+            collapsed: false
+            field:
+              name: value
+              label: טקסט
+              widget: string
+              i18n: true
+          - name: sections
+            label: סעיפים
+            widget: list
+            i18n: duplicate
+            collapsed: true
+            minimize_collapsed: false
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: body
+                label: טקסט
+                widget: text
+                i18n: true
+            summary: "{{title}}"
+            label_singular: סעיף
+          - name: termsLabel
+            label: כיתוב תנאים
+            widget: string
+            i18n: true
+          - name: contactKicker
+            label: שורה קטנה ליצירת קשר
+            widget: string
+            i18n: true
+          - name: contact
+            label: כותרת יצירת קשר
+            widget: string
+            i18n: true
+          - name: contactBody
+            label: טקסט יצירת קשר
+            widget: text
+            i18n: true
+          - name: back
+            label: חזרה
+            widget: string
+            i18n: true
+          - name: home
+            label: דף הבית
+            widget: string
+            i18n: true
+          - name: features
+            label: קישור יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: קישור איך זה עובד
+            widget: string
+            i18n: true
+          - name: guide
+            label: קישור מדריך
+            widget: string
+            i18n: true
+          - name: privacy
+            label: קישור פרטיות
+            widget: string
+            i18n: true
+        format: json
+        preview_path: /he/terms
+        i18n: true
+      - name: not-found
+        label: עמוד 404 (אנגלית)
+        file: content/pages/not-found.json
+        fields:
+          - name: kicker
+            label: שורה קטנה
+            widget: string
+          - name: title
+            label: כותרת
+            widget: string
+          - name: titleEm
+            label: חלק מודגש בכותרת
+            widget: string
+          - name: cta
+            label: כפתור
+            widget: string
+        format: json
+  - name: general
+    label: כללי והגדרות
+    icon: settings
+    i18n: true
+    files:
+      - name: settings
+        label: הגדרות האתר (כל השפות)
+        file: content/general/settings.json
+        fields:
+          - name: logo
+            label: לוגו
+            widget: image
+            choose_url: false
+          - name: logoTagline
+            label: שורה מתחת ללוגו
+            widget: string
+          - name: instagramUrl
+            label: כתובת אינסטגרם
+            widget: string
+          - name: facebookUrl
+            label: כתובת פייסבוק
+            widget: string
+          - name: supportEmail
+            label: מייל תמיכה
+            widget: string
+          - name: appVersion
+            label: גרסת האפליקציה
+            widget: string
+          - name: fileSize
+            label: גודל הקובץ
+            widget: string
+          - name: operatingSystem
+            label: מערכת הפעלה
+            widget: string
+        format: json
+      - name: menu
+        label: תפריט
+        file: content/general/menu.json
+        fields:
+          - name: features
+            label: יכולות
+            widget: string
+            i18n: true
+          - name: architecture
+            label: איך זה עובד
+            widget: string
+            i18n: true
+          - name: vision
+            label: החזון
+            widget: string
+            i18n: true
+          - name: cta
+            label: היכרות
+            widget: string
+            i18n: true
+          - name: faq
+            label: שאלות ותשובות
+            widget: string
+            i18n: true
+          - name: guide
+            label: מדריך
+            widget: string
+            i18n: true
+          - name: updates
+            label: עדכונים
+            widget: string
+            i18n: true
+          - name: pro
+            label: Pro
+            widget: string
+            i18n: true
+          - name: exclusive
+            label: Exclusive
+            widget: string
+            i18n: true
+          - name: privacy
+            label: פרטיות
+            widget: string
+            i18n: true
+          - name: terms
+            label: תנאי שימוש
+            widget: string
+            i18n: true
+        format: json
+        i18n: true
+      - name: footer
+        label: תחתית האתר
+        file: content/general/footer.json
+        fields:
+          - name: tagline
+            label: סיסמה
+            widget: string
+            i18n: true
+          - name: copyright
+            label: זכויות יוצרים
+            widget: string
+            i18n: true
+          - name: copyrightLong
+            label: זכויות יוצרים (ארוך)
+            widget: string
+            i18n: true
+        format: json
+        i18n: true
+      - name: badges
+        label: כפתור Google Play
+        file: content/general/badges.json
+        fields:
+          - name: image
+            label: תמונת הכפתור
+            widget: image
+            i18n: duplicate_if_empty
+            choose_url: false
+          - name: alt
+            label: תיאור התמונה (לנגישות)
+            widget: string
+            i18n: true
+        format: json
+        i18n: true
+      - name: carousel-labels
+        label: כפתורי הקרוסלות
+        file: content/general/carousel-labels.json
+        fields:
+          - name: poster
+            label: כיתוב צילום מסך
+            widget: string
+            i18n: true
+          - name: region
+            label: שם האזור
+            widget: string
+            i18n: true
+          - name: prev
+            label: הקודם
+            widget: string
+            i18n: true
+          - name: next
+            label: הבא
+            widget: string
+            i18n: true
+          - name: slide
+            label: שקופית
+            widget: string
+            i18n: true
+        format: json
+        i18n: true
+      - name: seo
+        label: כותרות לגוגל ולשיתוף
+        file: content/general/seo.json
+        fields:
+          - name: home
+            label: דף הבית
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: updates
+            label: עדכונים
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: guide
+            label: מדריך
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: factory-64
+            label: Factory 64
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: factory-drums
+            label: ערכות תופים
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: exclusive
+            label: Exclusive
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: exclusive-presets
+            label: פריסטים בלעדיים
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: buy
+            label: רכישה
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: buy-success
+            label: אחרי רכישה
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: privacy
+            label: פרטיות
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: terms
+            label: תנאי שימוש
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+          - name: not-found
+            label: "404"
+            widget: object
+            i18n: true
+            collapsed: true
+            fields:
+              - name: title
+                label: כותרת
+                widget: string
+                i18n: true
+              - name: description
+                label: תיאור
+                widget: text
+                i18n: true
+        format: json
+        i18n: true

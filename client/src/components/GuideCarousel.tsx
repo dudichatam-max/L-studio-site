@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Language } from "@/contexts/LanguageContext";
+import { picture } from "@/lib/images";
 
 export type GuideCarouselSlide = {
   text: string;
   img?: string;
   alt?: string;
-  size?: [number, number];
 };
 
 const chrome: Record<Language, { region: string; prev: string; next: string; slide: string }> = {
@@ -17,10 +17,6 @@ const chrome: Record<Language, { region: string; prev: string; next: string; sli
 };
 
 const fmt = (tpl: string, n: number, total: number) => tpl.replace("{n}", String(n)).replace("{total}", String(total));
-
-function mediaUrl(path: string) {
-  return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
-}
 
 /** One guide topic shown as a swipeable set of slides, with arrows, dots, and keyboard. */
 export default function GuideCarousel({
@@ -106,7 +102,7 @@ export default function GuideCarousel({
             {slides.map((slide, i) => (
               <button
                 type="button"
-                key={slide.img || `${i}-${slide.text}`}
+                key={`${i}-${slide.img ?? slide.text}`}
                 className={i === index ? "is-active" : ""}
                 aria-label={fmt(labels.slide, i + 1, total)}
                 aria-current={i === index ? "true" : undefined}
@@ -139,23 +135,25 @@ export default function GuideCarousel({
           aria-roledescription="carousel"
           aria-label={label || labels.region}
         >
-          {slides.map((slide, i) => (
+          {slides.map((slide, i) => {
+            const image = slide.img ? picture(slide.img) : null;
+            return (
             <figure
               className="guide-carousel__slide"
-              key={slide.img || `${i}-${slide.text}`}
+              key={`${i}-${slide.img ?? slide.text}`}
               role="group"
               aria-roledescription="slide"
               aria-label={fmt(labels.slide, i + 1, total)}
               aria-hidden={i === index ? undefined : true}
             >
-              {slide.img ? (
+              {image ? (
                 <picture>
-                  <source type="image/webp" srcSet={mediaUrl(slide.img.replace(/\.jpe?g$/i, ".webp"))} />
+                  <source type="image/webp" srcSet={image.webp} />
                   <img
-                    src={mediaUrl(slide.img)}
+                    src={image.src}
                     alt={slide.alt || slide.text}
-                    width={slide.size?.[0]}
-                    height={slide.size?.[1]}
+                    width={image.width}
+                    height={image.height}
                     loading="lazy"
                     decoding="async"
                     draggable={false}
@@ -165,7 +163,8 @@ export default function GuideCarousel({
                 <p>{slide.text}</p>
               )}
             </figure>
-          ))}
+            );
+          })}
         </div>
       </div>
     </div>

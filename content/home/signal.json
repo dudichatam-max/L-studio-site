@@ -1,0 +1,18 @@
+{
+  "he": {
+    "text": "מהקליד ← לסאונד ← ללופ ← להקלטה",
+    "note": "הכול בתוך L-Studio"
+  },
+  "en": {
+    "text": "From key ← to sound ← to loop ← to recording",
+    "note": "All inside L-Studio"
+  },
+  "ru": {
+    "text": "От клавиши ← к звуку ← к лупу ← к записи",
+    "note": "Всё внутри L-Studio"
+  },
+  "ar": {
+    "text": "من المفتاح ← إلى الصوت ← إلى اللوب ← إلى التسجيل",
+    "note": "كل ذلك داخل L-Studio"
+  }
+}

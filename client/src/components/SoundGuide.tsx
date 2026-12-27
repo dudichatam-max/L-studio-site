@@ -2,9 +2,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import type { Language } from "@/contexts/LanguageContext";
 import { BidiText } from "@/components/BidiText";
-import soundGuideJson from "@shared/sound-guide.json";
+import { picture } from "@/lib/images";
+import soundGuideJson from "@content/updates/sound-guide.json";
 
-export type SoundGuideSlide = { id: string; title: string; text: string; open: string; alt: string };
+export type SoundGuideSlide = { id?: string; image: string; title: string; text: string; open: string; alt: string };
 export type SoundGuideCopy = {
   kicker: string;
   title: string;
@@ -17,12 +18,7 @@ export type SoundGuideCopy = {
   carousels: { title: string; slides: SoundGuideSlide[] }[];
 };
 
-const SOUND_GUIDE_VER = soundGuideJson.version;
-export const soundGuideDefaults = soundGuideJson.languages as Record<Language, SoundGuideCopy>;
-
-function slideUrl(language: Language, id: string, size: "w540" | "w1080", ext: "webp" | "jpg") {
-  return `${import.meta.env.BASE_URL}assets/sound-guide/${language}/${id}-${size}.${ext}?v=${SOUND_GUIDE_VER}`;
-}
+export const soundGuideDefaults = soundGuideJson as Record<Language, SoundGuideCopy>;
 
 function Headline({ text }: { text: string }) {
   const words = text.trim().split(" ").filter(Boolean);
@@ -95,8 +91,9 @@ export default function SoundGuide({
           <ol className="sound-guide-row">
             {group.slides.map((slide) => {
               const index = position++;
+              const image = picture(slide.image);
               return (
-                <li className="sound-guide-card" key={slide.id}>
+                <li className="sound-guide-card" key={`${index}-${slide.image}`}>
                   <button
                     type="button"
                     className="sound-guide-shot"
@@ -109,10 +106,10 @@ export default function SoundGuide({
                     <picture>
                       <source
                         type="image/webp"
-                        srcSet={`${slideUrl(language, slide.id, "w540", "webp")} 540w, ${slideUrl(language, slide.id, "w1080", "webp")} 1080w`}
+                        srcSet={image.webpSet}
                         sizes="(max-width: 760px) 84vw, (max-width: 1280px) 31vw, 400px"
                       />
-                      <img src={slideUrl(language, slide.id, "w1080", "jpg")} alt={slide.alt} width={1080} height={1350} loading="lazy" decoding="async" />
+                      <img src={image.src} alt={slide.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
                     </picture>
                   </button>
                   <div className="sound-guide-caption">
@@ -141,8 +138,8 @@ export default function SoundGuide({
             <button ref={closeRef} type="button" className="sound-guide-close" aria-label={copy.close} onClick={close}><X size={22} /></button>
             <button type="button" className="sound-guide-nav sound-guide-nav--prev" aria-label={copy.prev} onClick={() => step(-1)}>{isRtl ? <ChevronRight size={26} /> : <ChevronLeft size={26} />}</button>
             <picture>
-              <source type="image/webp" srcSet={slideUrl(language, active.id, "w1080", "webp")} />
-              <img src={slideUrl(language, active.id, "w1080", "jpg")} alt={active.alt} width={1080} height={1350} />
+              <source type="image/webp" srcSet={picture(active.image).webp} />
+              <img src={picture(active.image).src} alt={active.alt} width={picture(active.image).width} height={picture(active.image).height} />
             </picture>
             <button type="button" className="sound-guide-nav sound-guide-nav--next" aria-label={copy.next} onClick={() => step(1)}>{isRtl ? <ChevronLeft size={26} /> : <ChevronRight size={26} />}</button>
           </div>

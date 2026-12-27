@@ -1,49 +1,10 @@
 import { useEffect, useRef, type ReactNode } from "react";
 import { Link } from "wouter";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { picture } from "@/lib/images";
+import filmstrip from "@content/home/filmstrip.json";
 
-/** English for every language. The posters are the English set. */
-const SLIDES: { src: string; alt: string }[] = [
-  {
-    src: "/assets/updates/121/04-see-the-sounds.jpg",
-    alt: "See the sounds. Every frequency you play draws a different shape.",
-  },
-  {
-    src: "/assets/updates/121/01-space-pad-and-vinyl.jpg",
-    alt: "Space Pad and Vinyl Record. Two pad pages: the live performance pad and the vinyl record.",
-  },
-  {
-    src: "/assets/updates/121/02-design-your-sounds.jpg",
-    alt: "Design your sounds. Amp envelope, unison, the Sound window, and an EQ for each wave.",
-  },
-  {
-    src: "/assets/updates/121/03-drums-by-style.jpg",
-    alt: "Drums built by style. 16 styles, and Random builds a beat for the style you pick.",
-  },
-  {
-    src: "/assets/updates/121/05-looper-and-mic.jpg",
-    alt: "Looper and Mic. Record, loop and sing, with lyrics on screen.",
-  },
-  {
-    src: "/assets/updates/121/06-analog-mixer.jpg",
-    alt: "Analog Mixer. Mix drums, looper, mic and keys, then master the song.",
-  },
-  {
-    src: "/assets/updates/121/07-twenty-sound-fx-worlds.jpg",
-    alt: "20 effect worlds. Up to four at once.",
-  },
-  {
-    src: "/assets/updates/121/08-scales-and-presets.jpg",
-    alt: "Tune every key. Scales, 64 Factory presets and 128 Exclusive presets.",
-  },
-];
-
-const CAPTION = "AVAILABLE ON GOOGLE PLAY";
-const UPDATE_HREF = "/updates#app-1-21";
 const DRAG_THRESHOLD = 6;
-
-function assetUrl(path: string) {
-  return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
-}
 
 function UpdateLink({
   className,
@@ -68,7 +29,10 @@ function UpdateLink({
   );
 }
 
-export default function UpdatesFilmstrip({ href = UPDATE_HREF }: { href?: string }) {
+export default function UpdatesFilmstrip({ href: hrefOverride }: { href?: string }) {
+  const { language } = useLanguage();
+  const { caption, slides, href: defaultHref } = filmstrip[language];
+  const href = hrefOverride ?? defaultHref;
   const viewportRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -128,18 +92,21 @@ export default function UpdatesFilmstrip({ href = UPDATE_HREF }: { href?: string
   }, []);
 
   return (
-    <section className="updates-filmstrip" dir="ltr" aria-label={CAPTION}>
-      <p className="updates-filmstrip__caption">{CAPTION}</p>
+    <section className="updates-filmstrip" dir="ltr" aria-label={caption}>
+      <p className="updates-filmstrip__caption">{caption}</p>
       <div className="updates-filmstrip__viewport" ref={viewportRef}>
         <div className="updates-filmstrip__track">
-          {SLIDES.map((slide) => (
-            <UpdateLink className="updates-filmstrip__slide" href={href} key={slide.src}>
-              <picture>
-                <source srcSet={assetUrl(slide.src.replace(/\.jpe?g$/i, ".webp"))} type="image/webp" />
-                <img src={assetUrl(slide.src)} alt={slide.alt} width={1080} height={1920} draggable={false} decoding="async" />
-              </picture>
-            </UpdateLink>
-          ))}
+          {slides.map((slide, index) => {
+            const image = picture(slide.image);
+            return (
+              <UpdateLink className="updates-filmstrip__slide" href={href} key={`${index}-${slide.image}`}>
+                <picture>
+                  <source srcSet={image.webp} type="image/webp" />
+                  <img src={image.src} alt={slide.alt} width={image.width} height={image.height} draggable={false} decoding="async" />
+                </picture>
+              </UpdateLink>
+            );
+          })}
         </div>
       </div>
     </section>

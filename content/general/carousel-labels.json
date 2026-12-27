@@ -1,0 +1,30 @@
+{
+  "he": {
+    "poster": "פוסטר",
+    "region": "קרוסלת מסכים",
+    "prev": "השקופית הקודמת",
+    "next": "השקופית הבאה",
+    "slide": "שקופית {n} מתוך {total}"
+  },
+  "en": {
+    "poster": "Poster",
+    "region": "Screen carousel",
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "slide": "Slide {n} of {total}"
+  },
+  "ru": {
+    "poster": "Постер",
+    "region": "Карусель экранов",
+    "prev": "Предыдущий слайд",
+    "next": "Следующий слайд",
+    "slide": "Слайд {n} из {total}"
+  },
+  "ar": {
+    "poster": "ملصق",
+    "region": "عرض الشاشات",
+    "prev": "الشريحة السابقة",
+    "next": "الشريحة التالية",
+    "slide": "الشريحة {n} من {total}"
+  }
+}

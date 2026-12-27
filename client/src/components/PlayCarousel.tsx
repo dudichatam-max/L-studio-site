@@ -1,16 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Language } from "@/contexts/LanguageContext";
-import { carouselSlides, slideImage, type CarouselId } from "@/lib/carousel";
+import { picture } from "@/lib/images";
 
 export type CarouselSlideCopy = { title?: string; text?: string; alt?: string };
+export type CarouselSlide = CarouselSlideCopy & { image: string };
 export type CarouselCopy = {
   region?: string;
   prev?: string;
   next?: string;
   slide?: string; // "Slide {n} of {total}"
   poster?: string; // alt prefix, e.g. "Poster"
-  slides?: Record<string, CarouselSlideCopy>;
 };
 
 const chromeDefault: Record<Language, Required<Pick<CarouselCopy, "region" | "prev" | "next" | "slide" | "poster">>> = {
@@ -27,21 +27,20 @@ const fmt = (tpl: string, n: number, total: number) => tpl.replace("{n}", String
  * Rendered as a pair: the slide track on one side and the caption of the current slide next to it (see children).
  */
 export default function PlayCarousel({
-  tab,
+  slides,
   language,
   isRtl,
   copy,
   children,
   className,
 }: {
-  tab: CarouselId;
+  slides: CarouselSlide[];
   language: Language;
   isRtl: boolean;
   copy?: CarouselCopy;
   children?: (caption: CarouselSlideCopy | undefined) => React.ReactNode;
   className?: string;
 }) {
-  const slides = carouselSlides[tab];
   const total = slides.length;
   const d = chromeDefault[language];
   const chrome = { region: copy?.region || d.region, prev: copy?.prev || d.prev, next: copy?.next || d.next, slide: copy?.slide || d.slide, poster: copy?.poster || d.poster };
@@ -95,7 +94,6 @@ export default function PlayCarousel({
   };
 
   const dirAttr = isRtl ? "rtl" : "ltr";
-  const slideCopy = copy?.slides ?? {};
   // Physical left arrow goes back in LTR and forward in RTL.
   const leftStep = -sign;
   const rightStep = sign;
@@ -115,13 +113,12 @@ export default function PlayCarousel({
             aria-label={chrome.region}
           >
             {slides.map((slide, i) => {
-              const img = slideImage(language, slide);
-              const c = slideCopy[slide.id];
-              const alt = c?.alt || (c?.title ? `${chrome.poster}: ${c.title}` : "");
+              const img = picture(slide.image);
+              const alt = slide.alt || (slide.title ? `${chrome.poster}: ${slide.title}` : "");
               return (
                 <figure
                   className="play-carousel__slide"
-                  key={slide.id}
+                  key={`${i}-${slide.image}`}
                   role="group"
                   aria-roledescription="slide"
                   aria-label={fmt(chrome.slide, i + 1, total)}
@@ -131,8 +128,8 @@ export default function PlayCarousel({
                     <source type="image/webp" srcSet={img.webpSet} sizes="(max-width: 720px) 78vw, 300px" />
                     <img
                       className="preview-media"
-                      src={img.jpg}
-                      srcSet={img.jpgSet}
+                      src={img.src}
+                      srcSet={img.srcSet}
                       sizes="(max-width: 720px) 78vw, 300px"
                       alt={alt}
                       width={img.width}
@@ -174,7 +171,7 @@ export default function PlayCarousel({
             {slides.map((slide, i) => (
               <button
                 type="button"
-                key={slide.id}
+                key={`${i}-${slide.image}`}
                 className={i === index ? "is-active" : ""}
                 aria-label={fmt(chrome.slide, i + 1, total)}
                 aria-current={i === index ? "true" : undefined}
@@ -186,7 +183,7 @@ export default function PlayCarousel({
           </div>
         )}
       </div>
-      {children?.(slideCopy[slides[index].id])}
+      {children?.(slides[Math.min(index, total - 1)])}
     </>
   );
 }

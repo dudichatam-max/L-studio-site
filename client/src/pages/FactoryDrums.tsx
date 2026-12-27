@@ -8,6 +8,8 @@ import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { updatesNavLabel, updatesNavLabelFrom } from "@/lib/updatesCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
+import { picture } from "@/lib/images";
+import footerContent from "@content/general/footer.json";
 
 type DrumKit = {
   id: string;
@@ -15,7 +17,11 @@ type DrumKit = {
   body: string;
   tech: string;
   styles: string[];
+  image?: string;
+  demos?: StyleDemo[];
 };
+
+type StyleDemo = { style: string; videoId: string };
 
 type DrumsCopy = {
   eyebrow: string;
@@ -45,17 +51,6 @@ type ChromeCopy = {
   onThisPage: string;
 };
 
-const KIT_STEM: Record<string, string> = {
-  "rap-90": "01-rap-90",
-  "hip-hop-2000s": "02-hip-hop-2000s",
-  "soft-indie": "03-soft-indie",
-  "psy-progressive-rock": "04-psy-progressive-rock",
-  "berlin-90s-techno": "05-berlin-90s-techno",
-  "tribal-ambient-trance": "06-tribal-ambient-trance",
-  "goa-trance": "07-goa-trance",
-  "experimental": "08-experimental",
-};
-
 /** English style names. Same eight names in every language. Do not invent names. */
 const KIT_STYLES: Record<string, string[]> = {
   "rap-90": ["Dusty Boom-Bap", "Hard NYC Crack", "Soft Jazz-Rap", "Vinyl Dust", "Perc Forward", "Soulful Tight", "Organic Found", "Street Acoustic Hard"],
@@ -67,13 +62,6 @@ const KIT_STYLES: Record<string, string[]> = {
   "goa-trance": ["Before the Gate", "Armor Pulse", "Warpath", "First Clash", "Mid Storm", "Peak Fury", "Last Stand", "Homeward Dust"],
   experimental: ["Seed Lab", "Clay Hands", "False Path", "Ancestral Glitch", "Bass Fracture", "Xenon Grove", "Error Cascade", "Last Equation"],
 };
-
-/** YouTube Shorts for a single style. Key is `${kitId}::${styleName}`. Empty until a Short is attached. */
-const STYLE_DEMOS: Record<string, string> = {};
-
-function styleDemoVideoId(kitId: string, style: string) {
-  return STYLE_DEMOS[`${kitId}::${style}`];
-}
 
 function youtubeEmbedUrl(videoId: string) {
   return `https://www.youtube.com/embed/${videoId}`;
@@ -111,16 +99,17 @@ const emptyChrome = (language: Language): ChromeCopy => ({
   onThisPage: language === "he" ? "בעמוד הזה" : language === "ru" ? "На этой странице" : language === "ar" ? "في هذه الصفحة" : "On this page",
 });
 
-function KitStyles({ kitId, styles, demoLabel }: { kitId: string; styles: string[]; demoLabel: string }) {
+function KitStyles({ kitId, styles, demos, demoLabel }: { kitId: string; styles: string[]; demos: StyleDemo[]; demoLabel: string }) {
   const [openStyle, setOpenStyle] = useState<string | null>(null);
-  const openVideoId = openStyle ? styleDemoVideoId(kitId, openStyle) : undefined;
+  const styleDemoVideoId = (style: string) => demos.find((demo) => demo.style === style)?.videoId;
+  const openVideoId = openStyle ? styleDemoVideoId(openStyle) : undefined;
   const panelId = `factory-drum-demo-${kitId}`;
 
   return (
     <>
       <ul className="exclusive-styles">
         {styles.map((style) => {
-          const videoId = styleDemoVideoId(kitId, style);
+          const videoId = styleDemoVideoId(style);
           if (!videoId) {
             return (
               <li key={style} dir="ltr">
@@ -170,13 +159,6 @@ function KitStyles({ kitId, styles, demoLabel }: { kitId: string; styles: string
       ) : null}
     </>
   );
-}
-
-function kitMedia(id: string) {
-  const stem = KIT_STEM[id];
-  if (!stem) return null;
-  const base = `${import.meta.env.BASE_URL}assets/drums/${stem}`;
-  return { jpg: `${base}.jpg`, webp: `${base}.webp` };
 }
 
 export default function FactoryDrums() {
@@ -290,7 +272,7 @@ export default function FactoryDrums() {
 
         <section className="container factory-drums-grid" dir={dir} aria-label={text.navLabel}>
           {text.kits.map((kit, index) => {
-            const media = kitMedia(kit.id);
+            const media = kit.image ? picture(kit.image) : null;
             return (
               <article className="factory-drum-card" id={kit.id} key={kit.id}>
                 {media ? (
@@ -298,10 +280,10 @@ export default function FactoryDrums() {
                     <picture>
                       <source srcSet={media.webp} type="image/webp" />
                       <img
-                        src={media.jpg}
+                        src={media.src}
                         alt={`${kit.name}. ${text.imageAlt}`}
-                        width={784}
-                        height={1168}
+                        width={media.width}
+                        height={media.height}
                         loading={index < 2 ? "eager" : "lazy"}
                         decoding="async"
                       />
@@ -315,7 +297,7 @@ export default function FactoryDrums() {
                     {kit.tech}
                   </p>
                   <h3>{text.stylesHeading}</h3>
-                  <KitStyles kitId={kit.id} styles={kitStyles(kit)} demoLabel={text.demoLabel} />
+                  <KitStyles kitId={kit.id} styles={kitStyles(kit)} demos={kit.demos ?? []} demoLabel={text.demoLabel} />
                 </div>
               </article>
             );
@@ -346,7 +328,7 @@ export default function FactoryDrums() {
             <Link href="/updates">{updatesLabel}</Link>
             <Link className="nav-exclusive" href="/exclusive">{exclusiveLabel}</Link>
           </div>
-          <span className="footer-copy">© 2026 L Studio / BUILT FOR SOUND</span>
+          <span className="footer-copy">{footerContent[language].copyrightLong}</span>
         </div>
       </footer>
     </div>

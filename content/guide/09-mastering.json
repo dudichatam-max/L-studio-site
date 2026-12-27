@@ -1,0 +1,562 @@
+{
+  "he": {
+    "id": "mastering",
+    "title": "מאסטרינג",
+    "sections": [
+      {
+        "id": "master-beginner",
+        "title": "Beginner: סגנונות והאזנה",
+        "steps": [
+          {
+            "text": "A מנגן את ההקלטה לפני, וגם B מנגן אותה עם הסגנון. מחזיקים את B כדי להשוות. Match מנגן את שניהם באותה עוצמה, רק להאזנה.",
+            "img": "/assets/guide/c/ms-ab.jpg"
+          },
+          {
+            "text": "יש 8 סגנונות: Clear Stage, ‏Night Floor, ‏Iron Loud, ‏Rap Punch, ‏Spoken Clear, ‏Stream Peak, ‏Sub Vault וגם Glass Edge. לכל אחד צליל ויעד עוצמה משלו ב LUFS.",
+            "img": "/assets/guide/c/ms-styles.jpg"
+          },
+          {
+            "text": "רשימת הסגנונות מסמנת את ההתאמה הטובה ביותר להקלטה. הקשה על סגנון ועל Play משמיעה אותו מיד.",
+            "img": "/assets/guide/c/ms-choose.jpg"
+          },
+          {
+            "text": "Intensity קובע את הסגנון ל Light, ‏Normal או Heavy.",
+            "img": "/assets/guide/c/ms-intensity.jpg"
+          },
+          {
+            "text": "Save as my style שומר את ההגדרות שלכם כ My style, עד 12. לחיצה ארוכה על My style מוחקת אותו, אחרי שאלה.",
+            "img": "/assets/guide/c/ms-mystyle.jpg"
+          },
+          {
+            "text": "Start mastering מעבד את המאסטר המלא. Save as-is (unmastered WAV) שומר את ההקלטה בלי מאסטרינג.",
+            "img": "/assets/guide/c/ms-start.jpg"
+          },
+          {
+            "text": "בזמן העבודה שורה מראה את האחוזים ואת השלב הנוכחי, וגם Cancel render עוצר.",
+            "img": "/assets/guide/c/ms-render.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-advanced",
+        "title": "Advanced: מצב מתקדם",
+        "steps": [
+          {
+            "text": "Advanced מוסיף Undo וגם Redo לשינויים. הקשה על Reset מחזירה את Low, ‏Mid, ‏High, ‏Output, ‏Blend וגם Width, ולחיצה ארוכה על Reset מאפסת הכול.",
+            "img": "/assets/guide/c/ms-adv-head.jpg"
+          },
+          {
+            "text": "צורת הגל מראה After, ‏Before, ‏Comp וגם Limit, וזכוכית המגדלת מגדילה אותה.",
+            "img": "/assets/guide/c/ms-adv-wave.jpg"
+          },
+          {
+            "text": "מתחתיה יש את העוצמה ב LUFS, שיא אמיתי ב dBTP, ‏LRA וגם PLR, עם Good או Check ורמז קצר.",
+            "img": "/assets/guide/c/ms-meters.jpg"
+          },
+          {
+            "text": "שבב הסגנון וגם Light, ‏Normal וגם Heavy נשארים למעלה בזמן שעובדים בארבע הלשוניות למטה.",
+            "img": "/assets/guide/c/ms-style-row.jpg"
+          },
+          {
+            "text": "Tone: ‏Low, ‏Mid וגם High לכל השיר, מ ‎-6 עד ‎+6 dB, עם עקומת EQ לפני ואחרי. Auto tone מתקן את הגוון של השיר לפני הסגנון.",
+            "img": "/assets/guide/c/ms-tone.jpg"
+          },
+          {
+            "text": "Reference track מתאים את הגוון, העוצמה והרוחב לשיר שבוחרים. Choose a song בוחר אותו מהפלאפון, וגם Remove מסיר אותו."
+          },
+          {
+            "text": "Dynamics: ‏Comp דולק או כבוי, Ceiling על ‎-1 או ‎-2 dBTP, ‏Output מ ‎-12 עד ‎+6 dB, וגם Blend. ‏Rap Punch, ‏Iron Loud וגם Sub Vault משתמשים בדחיסה בשלושה פסים.",
+            "img": "/assets/guide/c/ms-dyn.jpg"
+          },
+          {
+            "text": "Stereo: ‏Width מ 0 עד 150% ומד הקורלציה. Mono וגם Phone check נותנים לשמוע את השיר כמו ברמקול של פלאפון.",
+            "img": "/assets/guide/c/ms-stereo.jpg"
+          },
+          {
+            "text": "Loudness: העוצמה לאורך כל השיר, לפני ואחרי, וגם Target מ ‎-20 עד ‎-8 LUFS. יעד חזק מ ‎-14 LUFS משתמש בתקרה של ‎-2 dBTP.",
+            "img": "/assets/guide/c/ms-loud.jpg"
+          },
+          {
+            "text": "אזהרה מופיעה כשהקלטה פגעה בלימיטר החי בזמן ההקלטה.",
+            "img": "/assets/guide/c/ms-limiter.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-export",
+        "title": "ייצוא וגם Master saved",
+        "steps": [
+          {
+            "text": "Export נפתח כשהמאסטר מוכן. Export WAV נותן 24 ביט, Export MP3 נותן 320 kbps, וגם Export FLAC נותן 24 ביט. WAV ‏16 ביט 44.1 kHz מיועד למפיצים.",
+            "img": "/assets/guide/c/ms-bar.jpg"
+          },
+          {
+            "text": "Master saved מראה את הסגנון, העוצמה, האורך וכל קובץ שנשמר.",
+            "img": "/assets/guide/c/ms-saved-head.jpg"
+          },
+          {
+            "text": "הטבלה מראה לפני ואחרי: עוצמה משולבת, שיא אמיתי, טווח עוצמה, PLR וקורלציית סטריאו, ליד יעד הסטרימינג של ‎-14 LUFS.",
+            "img": "/assets/guide/c/ms-saved-table.jpg"
+          },
+          {
+            "text": "Share WAV + MP3 משתף את שני הקבצים. יש גם Export again וגם Master another take.",
+            "img": "/assets/guide/c/ms-saved-btns.jpg"
+          },
+          {
+            "text": "הקבצים נשארים בפלאפון ושום דבר לא עולה. סגירת החלון מחזירה את הצליל החי בדיוק כמו שהיה. המאסטרינג שייך להקלטה אחת ולא נשמר בסשן.",
+            "img": "/assets/guide/c/ms-saved-note.jpg"
+          },
+          {
+            "text": "כשפותחים שוב את אותה הקלטה, Continue mastering? מציע את ההגדרות האחרונות."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "חלון המאסטרינג מסיים שיר לקראת שירותי הסטרימינג. הוא נפתח אחרי הקלטת WAV עם Master this take, או מ MASTERING ב Settings.",
+        "img": "/assets/guide/c/ms-head.jpg"
+      },
+      {
+        "text": "בכרטיס Recording finished יש Master this take, ‏Save as-is וגם Delete. ‏Delete שואל קודם, ואז מוחק את ההקלטה לצמיתות."
+      },
+      {
+        "text": "Beginner וגם Advanced למעלה מחליפים תצוגה. Close mastering שואל קודם אם המאסטר עוד לא יוצא.",
+        "img": "/assets/guide/c/ms-mode.jpg"
+      },
+      {
+        "text": "אפשר לעשות מאסטרינג ל Last recording, או ל Import audio file, שפותח קובץ WAV, ‏MP3, ‏AAC, ‏FLAC או M4A מהפלאפון. הקובץ מפוענח בפלאפון ולא עולה לשום מקום."
+      },
+      {
+        "text": "Trim start, ‏Trim end וגם Full קובעים איזה חלק לעבד. Zoom או צביטה מגדילים את צורת הגל.",
+        "img": "/assets/guide/c/ms-take.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "מקישים על סגנון ולוחצים Play. שומעים אותו מיד. A הוא ההקלטה לפני, B הוא הסגנון.",
+      "משאירים את Match דולק בזמן ההשוואה. הוא מנגן את A וגם B באותה עוצמה, כך ששופטים את הצליל ולא את הווליום.",
+      "אם הקלטה שקטה מאוד, מקליטים אותה חזק יותר. החלון מרים הקלטה שקטה ב 12 dB לכל היותר."
+    ],
+    "tipAdvanced": "מחזיקים את B להשוואה מהירה, ובודקים ב Phone check לפני הייצוא: הרבה מאזינים שומעים שיר קודם ברמקול של פלאפון."
+  },
+  "en": {
+    "id": "mastering",
+    "title": "Mastering",
+    "sections": [
+      {
+        "id": "master-beginner",
+        "title": "Beginner: styles and listening",
+        "steps": [
+          {
+            "text": "A plays your take before, and B plays it with the style. Hold B to compare. Match plays both at the same loudness, for listening only.",
+            "img": "/assets/guide/c/ms-ab.jpg"
+          },
+          {
+            "text": "There are 8 styles: Clear Stage, Night Floor, Iron Loud, Rap Punch, Spoken Clear, Stream Peak, Sub Vault, and Glass Edge. Each has its own sound and loudness target in LUFS.",
+            "img": "/assets/guide/c/ms-styles.jpg"
+          },
+          {
+            "text": "The style list marks the best match for your take. A tap on a style and on Play lets you hear it at once.",
+            "img": "/assets/guide/c/ms-choose.jpg"
+          },
+          {
+            "text": "Intensity sets the style to Light, Normal, or Heavy.",
+            "img": "/assets/guide/c/ms-intensity.jpg"
+          },
+          {
+            "text": "Save as my style keeps your settings as My style, up to 12. A long-press on a My style deletes it, after a question.",
+            "img": "/assets/guide/c/ms-mystyle.jpg"
+          },
+          {
+            "text": "Start mastering renders the full master. Save as-is (unmastered WAV) keeps the take without mastering.",
+            "img": "/assets/guide/c/ms-start.jpg"
+          },
+          {
+            "text": "While it works, a line shows the percent and the current step, and Cancel render stops it.",
+            "img": "/assets/guide/c/ms-render.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-advanced",
+        "title": "Advanced",
+        "steps": [
+          {
+            "text": "Advanced adds Undo and Redo for your changes. A tap on Reset sets Low, Mid, High, Output, Blend, and Width back, and a long-press on Reset resets everything.",
+            "img": "/assets/guide/c/ms-adv-head.jpg"
+          },
+          {
+            "text": "The waveform shows After, Before, Comp, and Limit, and the magnifier zooms it.",
+            "img": "/assets/guide/c/ms-adv-wave.jpg"
+          },
+          {
+            "text": "Under it are the loudness in LUFS, the true peak in dBTP, LRA, and PLR, with Good or Check and a short hint.",
+            "img": "/assets/guide/c/ms-meters.jpg"
+          },
+          {
+            "text": "The style chip and Light, Normal, and Heavy stay on top while you work in the four tabs below.",
+            "img": "/assets/guide/c/ms-style-row.jpg"
+          },
+          {
+            "text": "Tone: Low, Mid, and High for the whole song, from -6 to +6 dB, with the EQ curve before and after. Auto tone fixes the tone of the song before the style.",
+            "img": "/assets/guide/c/ms-tone.jpg"
+          },
+          {
+            "text": "Reference track matches the tone, loudness, and width to a song you choose. Choose a song picks it from the phone, and Remove takes it away."
+          },
+          {
+            "text": "Dynamics: Comp on or off, Ceiling at -1 or -2 dBTP, Output from -12 to +6 dB, and Blend. Rap Punch, Iron Loud, and Sub Vault use 3-band compression.",
+            "img": "/assets/guide/c/ms-dyn.jpg"
+          },
+          {
+            "text": "Stereo: Width from 0 to 150% and the correlation meter. Mono and Phone check let you hear the song as on a phone speaker.",
+            "img": "/assets/guide/c/ms-stereo.jpg"
+          },
+          {
+            "text": "Loudness: the loudness over the whole song, before and after, and Target from -20 to -8 LUFS. A target louder than -14 LUFS uses a -2 dBTP ceiling.",
+            "img": "/assets/guide/c/ms-loud.jpg"
+          },
+          {
+            "text": "A warning shows when a take hit the live limiter while it was recorded.",
+            "img": "/assets/guide/c/ms-limiter.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-export",
+        "title": "Export and Master saved",
+        "steps": [
+          {
+            "text": "Export unlocks when the master is ready. Export WAV gives 24-bit, Export MP3 gives 320 kbps, and Export FLAC gives 24-bit. WAV 16-bit 44.1 kHz is for distributors.",
+            "img": "/assets/guide/c/ms-bar.jpg"
+          },
+          {
+            "text": "Master saved shows the style, the intensity, the length, and each saved file.",
+            "img": "/assets/guide/c/ms-saved-head.jpg"
+          },
+          {
+            "text": "The table shows before and after: integrated loudness, true peak, loudness range, PLR, and stereo correlation, next to the -14 LUFS streaming target.",
+            "img": "/assets/guide/c/ms-saved-table.jpg"
+          },
+          {
+            "text": "Share WAV + MP3 shares both files. Export again and Master another take are there too.",
+            "img": "/assets/guide/c/ms-saved-btns.jpg"
+          },
+          {
+            "text": "The files stay on the phone, and nothing is uploaded. Closing the window brings the live sound back exactly as it was. Mastering is per take and is not saved in the session.",
+            "img": "/assets/guide/c/ms-saved-note.jpg"
+          },
+          {
+            "text": "When you open the same take again, Continue mastering? offers your last settings."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "The Mastering window finishes a song for streaming. It opens after a WAV recording with Master this take, or from MASTERING in Settings.",
+        "img": "/assets/guide/c/ms-head.jpg"
+      },
+      {
+        "text": "The Recording finished card offers Master this take, Save as-is, and Delete. Delete asks first, then deletes the recording for good."
+      },
+      {
+        "text": "Beginner and Advanced at the top switch the view. Close mastering asks first if the master is not exported yet.",
+        "img": "/assets/guide/c/ms-mode.jpg"
+      },
+      {
+        "text": "You can master Last recording, or Import audio file, which opens a WAV, MP3, AAC, FLAC, or M4A file from the phone. The file is decoded on the phone and never uploaded."
+      },
+      {
+        "text": "Trim start, Trim end, and Full set the part to master. Zoom or a pinch zooms the waveform.",
+        "img": "/assets/guide/c/ms-take.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Tap a style and press Play. You hear it at once. A is your take before, B is the style.",
+      "Keep Match on while you compare. It plays A and B at the same loudness, so you judge the sound and not the volume.",
+      "If a take is very quiet, record it louder. The window lifts a quiet take by up to 12 dB only."
+    ],
+    "tipAdvanced": "Hold B for a quick compare, and try Phone check before you export: many listeners first hear a song on a phone speaker."
+  },
+  "ru": {
+    "id": "mastering",
+    "title": "Мастеринг",
+    "sections": [
+      {
+        "id": "master-beginner",
+        "title": "Beginner: стили и прослушивание",
+        "steps": [
+          {
+            "text": "A играет запись до обработки, а B со стилем. Удерживайте B, чтобы сравнить. Match играет оба на одной громкости, только для прослушивания.",
+            "img": "/assets/guide/c/ms-ab.jpg"
+          },
+          {
+            "text": "Есть 8 стилей: Clear Stage, Night Floor, Iron Loud, Rap Punch, Spoken Clear, Stream Peak, Sub Vault и Glass Edge. У каждого свой звук и цель громкости в LUFS.",
+            "img": "/assets/guide/c/ms-styles.jpg"
+          },
+          {
+            "text": "Список стилей отмечает лучший вариант для вашей записи. Нажмите на стиль и на Play, и вы сразу его услышите.",
+            "img": "/assets/guide/c/ms-choose.jpg"
+          },
+          {
+            "text": "Intensity задаёт стиль: Light, Normal или Heavy.",
+            "img": "/assets/guide/c/ms-intensity.jpg"
+          },
+          {
+            "text": "Save as my style сохраняет ваши настройки как My style, до 12. Долгое нажатие на My style удаляет его после вопроса.",
+            "img": "/assets/guide/c/ms-mystyle.jpg"
+          },
+          {
+            "text": "Start mastering рендерит полный мастер. Save as-is (unmastered WAV) сохраняет запись без мастеринга.",
+            "img": "/assets/guide/c/ms-start.jpg"
+          },
+          {
+            "text": "Во время работы строка показывает проценты и текущий шаг, а Cancel render останавливает рендер.",
+            "img": "/assets/guide/c/ms-render.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-advanced",
+        "title": "Advanced: расширенный режим",
+        "steps": [
+          {
+            "text": "Advanced добавляет Undo и Redo для ваших изменений. Нажатие на Reset возвращает Low, Mid, High, Output, Blend и Width, а долгое нажатие на Reset сбрасывает всё.",
+            "img": "/assets/guide/c/ms-adv-head.jpg"
+          },
+          {
+            "text": "Волна показывает After, Before, Comp и Limit, а лупа увеличивает её.",
+            "img": "/assets/guide/c/ms-adv-wave.jpg"
+          },
+          {
+            "text": "Под ней громкость в LUFS, истинный пик в dBTP, LRA и PLR, с Good или Check и короткой подсказкой.",
+            "img": "/assets/guide/c/ms-meters.jpg"
+          },
+          {
+            "text": "Чип стиля и Light, Normal и Heavy остаются сверху, пока вы работаете в четырёх вкладках ниже.",
+            "img": "/assets/guide/c/ms-style-row.jpg"
+          },
+          {
+            "text": "Tone: Low, Mid и High для всей песни, от -6 до +6 dB, с кривой EQ до и после. Auto tone исправляет тон песни перед стилем.",
+            "img": "/assets/guide/c/ms-tone.jpg"
+          },
+          {
+            "text": "Reference track подгоняет тон, громкость и ширину под выбранную песню. Choose a song выбирает её на телефоне, а Remove убирает."
+          },
+          {
+            "text": "Dynamics: Comp вкл. или выкл., Ceiling на -1 или -2 dBTP, Output от -12 до +6 dB и Blend. Rap Punch, Iron Loud и Sub Vault используют 3-полосную компрессию.",
+            "img": "/assets/guide/c/ms-dyn.jpg"
+          },
+          {
+            "text": "Stereo: Width от 0 до 150% и индикатор корреляции. Mono и Phone check дают услышать песню как из динамика телефона.",
+            "img": "/assets/guide/c/ms-stereo.jpg"
+          },
+          {
+            "text": "Loudness: громкость по всей песне до и после и Target от -20 до -8 LUFS. Цель громче -14 LUFS использует потолок -2 dBTP.",
+            "img": "/assets/guide/c/ms-loud.jpg"
+          },
+          {
+            "text": "Предупреждение появляется, если во время записи срабатывал живой лимитер.",
+            "img": "/assets/guide/c/ms-limiter.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-export",
+        "title": "Экспорт и Master saved",
+        "steps": [
+          {
+            "text": "Export открывается, когда мастер готов. Export WAV даёт 24 бит, Export MP3 даёт 320 kbps, а Export FLAC даёт 24 бит. WAV 16 бит 44.1 kHz нужен дистрибьюторам.",
+            "img": "/assets/guide/c/ms-bar.jpg"
+          },
+          {
+            "text": "Master saved показывает стиль, интенсивность, длину и каждый сохранённый файл.",
+            "img": "/assets/guide/c/ms-saved-head.jpg"
+          },
+          {
+            "text": "Таблица показывает до и после: интегральную громкость, истинный пик, диапазон громкости, PLR и стерео-корреляцию рядом с целью стриминга -14 LUFS.",
+            "img": "/assets/guide/c/ms-saved-table.jpg"
+          },
+          {
+            "text": "Share WAV + MP3 отправляет оба файла. Там же есть Export again и Master another take.",
+            "img": "/assets/guide/c/ms-saved-btns.jpg"
+          },
+          {
+            "text": "Файлы остаются в телефоне, ничего не загружается. Закрытие окна возвращает живой звук ровно таким, каким он был. Мастеринг относится к одной записи и в сессии не сохраняется.",
+            "img": "/assets/guide/c/ms-saved-note.jpg"
+          },
+          {
+            "text": "Когда вы снова открываете ту же запись, Continue mastering? предлагает ваши последние настройки."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Окно мастеринга доводит песню до стриминга. Оно открывается после записи WAV через Master this take или из MASTERING в Settings.",
+        "img": "/assets/guide/c/ms-head.jpg"
+      },
+      {
+        "text": "В карточке Recording finished есть Master this take, Save as-is и Delete. Delete сначала спрашивает, а потом удаляет запись навсегда."
+      },
+      {
+        "text": "Beginner и Advanced вверху переключают вид. Close mastering сначала спрашивает, если мастер ещё не экспортирован.",
+        "img": "/assets/guide/c/ms-mode.jpg"
+      },
+      {
+        "text": "Можно мастерить Last recording или Import audio file, который открывает файл WAV, MP3, AAC, FLAC или M4A с телефона. Файл декодируется на телефоне и никуда не загружается."
+      },
+      {
+        "text": "Trim start, Trim end и Full задают часть для мастеринга. Zoom или щипок увеличивают волну.",
+        "img": "/assets/guide/c/ms-take.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Нажмите на стиль и на Play. Вы сразу его услышите. A это запись до обработки, B это стиль.",
+      "Держите Match включённым при сравнении. Он играет A и B на одной громкости, и вы судите о звуке, а не о громкости.",
+      "Если запись очень тихая, запишите её громче. Окно поднимает тихую запись максимум на 12 dB."
+    ],
+    "tipAdvanced": "Удерживайте B для быстрого сравнения и проверьте Phone check перед экспортом: многие слушатели сначала слышат песню из динамика телефона."
+  },
+  "ar": {
+    "id": "mastering",
+    "title": "الماسترنغ",
+    "sections": [
+      {
+        "id": "master-beginner",
+        "title": "Beginner: الأساليب والاستماع",
+        "steps": [
+          {
+            "text": "A يشغّل تسجيلك قبل المعالجة، وB يشغّله مع الأسلوب. اضغط مطولاً على B للمقارنة. Match يشغّل الاثنين بالارتفاع نفسه، للاستماع فقط.",
+            "img": "/assets/guide/c/ms-ab.jpg"
+          },
+          {
+            "text": "هناك 8 أساليب: Clear Stage وNight Floor وIron Loud وRap Punch وSpoken Clear وStream Peak وSub Vault وGlass Edge. لكل منها صوت وهدف ارتفاع خاص بـ LUFS.",
+            "img": "/assets/guide/c/ms-styles.jpg"
+          },
+          {
+            "text": "قائمة الأساليب تحدد الأنسب لتسجيلك. النقر على أسلوب ثم على Play يُسمعك إياه فوراً.",
+            "img": "/assets/guide/c/ms-choose.jpg"
+          },
+          {
+            "text": "Intensity يضبط الأسلوب على Light أو Normal أو Heavy.",
+            "img": "/assets/guide/c/ms-intensity.jpg"
+          },
+          {
+            "text": "Save as my style يحفظ إعداداتك كـ My style، حتى 12. الضغط المطول على My style يحذفه بعد سؤال.",
+            "img": "/assets/guide/c/ms-mystyle.jpg"
+          },
+          {
+            "text": "Start mastering يُصيّر الماستر الكامل. Save as-is (unmastered WAV) يحفظ التسجيل بدون ماسترنغ.",
+            "img": "/assets/guide/c/ms-start.jpg"
+          },
+          {
+            "text": "أثناء العمل يُظهر سطر النسبة المئوية والخطوة الحالية، وCancel render يوقفه.",
+            "img": "/assets/guide/c/ms-render.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-advanced",
+        "title": "Advanced: الوضع المتقدم",
+        "steps": [
+          {
+            "text": "Advanced يضيف Undo وRedo لتغييراتك. النقر على Reset يعيد Low وMid وHigh وOutput وBlend وWidth، والضغط المطول على Reset يعيد كل شيء.",
+            "img": "/assets/guide/c/ms-adv-head.jpg"
+          },
+          {
+            "text": "يُظهر شكل الموجة After وBefore وComp وLimit، والعدسة تكبّره.",
+            "img": "/assets/guide/c/ms-adv-wave.jpg"
+          },
+          {
+            "text": "تحته الارتفاع بـ LUFS والذروة الحقيقية بـ dBTP وLRA وPLR، مع Good أو Check وتلميح قصير.",
+            "img": "/assets/guide/c/ms-meters.jpg"
+          },
+          {
+            "text": "شريحة الأسلوب وLight وNormal وHeavy تبقى في الأعلى بينما تعمل في التبويبات الأربعة بالأسفل.",
+            "img": "/assets/guide/c/ms-style-row.jpg"
+          },
+          {
+            "text": "Tone: ‏Low وMid وHigh للأغنية كلها، من ‎-6 إلى ‎+6 dB، مع منحنى EQ قبل وبعد. Auto tone يصلح نغمة الأغنية قبل الأسلوب.",
+            "img": "/assets/guide/c/ms-tone.jpg"
+          },
+          {
+            "text": "Reference track يطابق النغمة والارتفاع والعرض مع أغنية تختارها. Choose a song يختارها من الهاتف، وRemove يزيلها."
+          },
+          {
+            "text": "Dynamics: ‏Comp يعمل أو لا، وCeiling على ‎-1 أو ‎-2 dBTP، وOutput من ‎-12 إلى ‎+6 dB، وBlend. تستخدم Rap Punch وIron Loud وSub Vault ضغطاً بثلاث نطاقات.",
+            "img": "/assets/guide/c/ms-dyn.jpg"
+          },
+          {
+            "text": "Stereo: ‏Width من 0 إلى 150% ومقياس الارتباط. Mono وPhone check يتيحان سماع الأغنية كما في سماعة هاتف.",
+            "img": "/assets/guide/c/ms-stereo.jpg"
+          },
+          {
+            "text": "Loudness: الارتفاع على طول الأغنية قبل وبعد، وTarget من ‎-20 إلى ‎-8 LUFS. الهدف الأعلى من ‎-14 LUFS يستخدم سقف ‎-2 dBTP.",
+            "img": "/assets/guide/c/ms-loud.jpg"
+          },
+          {
+            "text": "يظهر تحذير عندما يكون التسجيل قد لامس المحدد المباشر أثناء التسجيل.",
+            "img": "/assets/guide/c/ms-limiter.jpg"
+          }
+        ]
+      },
+      {
+        "id": "master-export",
+        "title": "التصدير وMaster saved",
+        "steps": [
+          {
+            "text": "يُفتح Export عندما يجهز الماستر. Export WAV يعطي 24 بت، وExport MP3 يعطي 320 kbps، وExport FLAC يعطي 24 بت. WAV ‏16 بت 44.1 kHz للموزّعين.",
+            "img": "/assets/guide/c/ms-bar.jpg"
+          },
+          {
+            "text": "Master saved يُظهر الأسلوب والشدة والطول وكل ملف محفوظ.",
+            "img": "/assets/guide/c/ms-saved-head.jpg"
+          },
+          {
+            "text": "يُظهر الجدول قبل وبعد: الارتفاع المتكامل والذروة الحقيقية ومدى الارتفاع وPLR وارتباط الستيريو، بجانب هدف البث ‎-14 LUFS.",
+            "img": "/assets/guide/c/ms-saved-table.jpg"
+          },
+          {
+            "text": "Share WAV + MP3 يشارك الملفين. وهناك أيضاً Export again وMaster another take.",
+            "img": "/assets/guide/c/ms-saved-btns.jpg"
+          },
+          {
+            "text": "تبقى الملفات على الهاتف ولا يُرفع شيء. إغلاق النافذة يعيد الصوت المباشر تماماً كما كان. الماسترنغ خاص بتسجيل واحد ولا يُحفظ في الجلسة.",
+            "img": "/assets/guide/c/ms-saved-note.jpg"
+          },
+          {
+            "text": "عندما تفتح التسجيل نفسه مرة أخرى، يعرض Continue mastering? إعداداتك الأخيرة."
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "نافذة الماسترنغ تُنهي الأغنية لخدمات البث. تُفتح بعد تسجيل WAV عبر Master this take، أو من MASTERING في Settings.",
+        "img": "/assets/guide/c/ms-head.jpg"
+      },
+      {
+        "text": "في بطاقة Recording finished توجد Master this take وSave as-is وDelete. يسأل Delete أولاً، ثم يحذف التسجيل نهائياً."
+      },
+      {
+        "text": "Beginner وAdvanced في الأعلى يبدّلان العرض. Close mastering يسأل أولاً إذا لم يُصدَّر الماستر بعد.",
+        "img": "/assets/guide/c/ms-mode.jpg"
+      },
+      {
+        "text": "يمكنك عمل ماسترنغ لـ Last recording، أو Import audio file الذي يفتح ملف WAV أو MP3 أو AAC أو FLAC أو M4A من الهاتف. يُفك الملف على الهاتف ولا يُرفع أبداً."
+      },
+      {
+        "text": "Trim start وTrim end وFull تحدد الجزء المراد. Zoom أو القرص بإصبعين يكبّر شكل الموجة.",
+        "img": "/assets/guide/c/ms-take.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "المس أسلوباً واضغط Play. ستسمعه فوراً. A تسجيلك قبل المعالجة، وB هو الأسلوب.",
+      "أبقِ Match مفعّلاً أثناء المقارنة. يشغّل A وB بالارتفاع نفسه، فتحكم على الصوت لا على مستوى الصوت.",
+      "إذا كان التسجيل هادئاً جداً، فسجّله بصوت أعلى. ترفع النافذة التسجيل الهادئ بحد أقصى 12 dB."
+    ],
+    "tipAdvanced": "اضغط مطولاً على B لمقارنة سريعة، وجرّب Phone check قبل التصدير: كثير من المستمعين يسمعون الأغنية أولاً من سماعة الهاتف."
+  }
+}

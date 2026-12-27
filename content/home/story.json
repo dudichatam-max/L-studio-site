@@ -1,0 +1,74 @@
+{
+  "he": {
+    "kicker": "02 / THE EIGHTH NOTE",
+    "title": "הכול התחיל מתו שלא היה שם.",
+    "body": [
+      "יש דו, רה, מי, פה, סול, לה וסי.",
+      "יום אחד שאלתי את עצמי למה רק שבעה.",
+      "פתאום עלה לי בראש צליל נוסף. \"אל\".",
+      "משם נולד הרעיון הראשון של L-Studio. רציתי לבנות מקלדת שבה אני יכול לקבוע בעצמי איזה תדר שייך לכל קליד.",
+      "בכלל לא תכננתי לבנות אפליקציה גדולה. רציתי כלי נגינה.",
+      "אחר כך רציתי להקליט את מה שאני מנגן, אז בניתי הקלטת WAV. אחר כך רציתי לופר. ואז תופים. ואז מיקרופון.",
+      "וכל פעם שאלתי את עצמי, למה לא להכניס גם את זה?",
+      "ככה, לאט לאט, הכלי הפך לאפליקציה שלמה ליצירת מוזיקה."
+    ],
+    "closing": "מה שהתחיל בחיפוש אחר התו השמיני הפך ל L-Studio.",
+    "image": "/assets/story/eighth-note-477.jpg",
+    "imageAlt": "ויזואלייזר החלקיקים ב L Studio: צורת הספרה שמונה בתדר 477 הרץ",
+    "frequencyLabel": "תדר"
+  },
+  "en": {
+    "kicker": "02 / THE EIGHTH NOTE",
+    "title": "It all started with a note that wasn't there.",
+    "body": [
+      "There's do, re, mi, fa, sol, la and si.",
+      "One day I asked myself, why only seven?",
+      "Suddenly another sound popped into my head. \"Al.\"",
+      "That's where the first idea for L-Studio was born. I wanted to build a keyboard where I could set which frequency belongs to each key myself.",
+      "I never planned to build a big app. I wanted an instrument.",
+      "Then I wanted to record what I played, so I built a WAV recorder. Then I wanted a looper. Then drums. Then a microphone.",
+      "And every time I asked myself, why not add that too?",
+      "That's how, little by little, the instrument became a whole app for making music."
+    ],
+    "closing": "What started as a search for the eighth note became L-Studio.",
+    "image": "/assets/story/eighth-note-477.jpg",
+    "imageAlt": "L Studio particle visualizer: a figure eight at 477 Hz",
+    "frequencyLabel": "Frequency"
+  },
+  "ru": {
+    "kicker": "02 / THE EIGHTH NOTE",
+    "title": "Всё началось с ноты, которой не было.",
+    "body": [
+      "Есть до, ре, ми, фа, соль, ля и си.",
+      "Однажды я спросил себя, почему их только семь.",
+      "Вдруг в голове появился ещё один звук. «Аль».",
+      "Оттуда родилась первая идея L-Studio. Я хотел сделать клавиатуру, в которой сам смогу задавать, какая частота принадлежит каждой клавише.",
+      "Я вообще не планировал делать большое приложение. Я хотел музыкальный инструмент.",
+      "Потом я захотел записывать то, что играю, и сделал WAV-рекордер. Потом захотел лупер. Потом барабаны. Потом микрофон.",
+      "И каждый раз я спрашивал себя: а почему бы не добавить и это?",
+      "Так, шаг за шагом, инструмент превратился в целое приложение для создания музыки."
+    ],
+    "closing": "То, что началось с поиска восьмой ноты, стало L-Studio.",
+    "image": "/assets/story/eighth-note-477.jpg",
+    "imageAlt": "Визуализатор частиц L Studio: восьмёрка на частоте 477 Гц",
+    "frequencyLabel": "Частота"
+  },
+  "ar": {
+    "kicker": "02 / THE EIGHTH NOTE",
+    "title": "كل شيء بدأ من نغمة لم تكن موجودة.",
+    "body": [
+      "هناك دو، ري، مي، فا، صول، لا وسي.",
+      "في يوم من الأيام سألت نفسي، لماذا سبع نغمات فقط؟",
+      "فجأة خطر ببالي صوت إضافي: \"آل\".",
+      "من هناك وُلدت الفكرة الأولى لـL-Studio. أردت بناء لوحة مفاتيح يمكنني فيها تحديد التردد الذي ينتمي لكل مفتاح بنفسي.",
+      "لم أخطط إطلاقاً لبناء تطبيق كبير. أردت آلة موسيقية.",
+      "بعدها أردت تسجيل ما أعزفه، فبنيت مسجّل WAV. ثم أردت لوبر. ثم إيقاعات. ثم ميكروفون.",
+      "وفي كل مرة كنت أسأل نفسي، لماذا لا أضيف هذا أيضاً؟",
+      "هكذا، شيئاً فشيئاً، تحولت الأداة إلى تطبيق كامل لصنع الموسيقى."
+    ],
+    "closing": "ما بدأ كبحث عن النغمة الثامنة أصبح L-Studio.",
+    "image": "/assets/story/eighth-note-477.jpg",
+    "imageAlt": "عارض الجزيئات في L Studio: شكل الرقم ثمانية على تردد 477 هرتز",
+    "frequencyLabel": "التردد"
+  }
+}

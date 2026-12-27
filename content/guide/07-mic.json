@@ -1,0 +1,542 @@
+{
+  "he": {
+    "id": "mic",
+    "title": "Mic",
+    "sections": [
+      {
+        "id": "mic-editor",
+        "title": "Mic Editor",
+        "steps": [
+          {
+            "text": "הקשה על הויזואלייזר של ערוץ פותחת את Mic Editor. זה עובד כשיש בערוץ הקלטה והוא לא מקליט.",
+            "img": "/assets/guide/c/mic-wave.jpg"
+          },
+          {
+            "text": "זה אותו עורך כמו Loop Editor: Trim, Loop, תיבות מקצב התופים, EQ, Gain וגם Squeeze. לחיצה ארוכה על תיבה פותחת את אותו Pattern repeats, עם השדה 1 עד 88 וגם KEEP PLAYING.",
+            "img": "/assets/guide/c/me-all.jpg",
+            "alt": "עורך Mic ב 1.16: חיתוך, לולאה, תיבות מקצב (עד 88, עם הצצה ורמז לגלילה), EQ, Gain וגם Squeeze."
+          },
+          {
+            "text": "Save שומר את השינויים עם פרויקט המיק. Redo יכול להחזיר הקלטה מלפני חיתוך.",
+            "img": "/assets/guide/c/me-btns.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mic-fx",
+        "title": "Mic FX",
+        "steps": [
+          {
+            "text": "הקשה על Mic FX פותחת את Mic FX לערוץ. מתחת לשם כתוב FX, וגם Off או מספר הפריסט.",
+            "img": "/assets/guide/c/mic-sm.jpg"
+          },
+          {
+            "text": "הקשה על פריסט בוחרת אותו. הקשה על הפריסט שכבר נבחר מכבה אותו. הפריסטים הם Street Punch, Phone Line, Talk Clarity, Neon Throw, Pulse Delay, Twin Voice, Garage Slap, וגם Wire Grit."
+          },
+          {
+            "text": "לחיצה ארוכה פותחת את הכפתורים של הפריסט: AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB, ומתחתם סרגל Transpose. ‏LOW, ‏MID וגם HIGH מוצגים ב dB. ‏Transpose נע מ 12 חצאי טונים למטה עד 12 למעלה. ההגדרות נשארות רק כל עוד הפריסט נשאר נבחר."
+          }
+        ]
+      },
+      {
+        "id": "lyrics",
+        "title": "Lyrics",
+        "steps": [
+          {
+            "text": "הקשה על Lyrics פותחת את Lyrics. החלון נפתח בעצירה.",
+            "img": "/assets/guide/c/mic-lyrics.jpg"
+          },
+          {
+            "text": "הקשה על Edit נותנת לשנות את המילים. Done יוצא מהעריכה. הקשה על Play מתחילה את הגלילה.",
+            "img": "/assets/guide/c/lyr-bar.jpg"
+          },
+          {
+            "text": "הקשה על A- מקטינה את הטקסט. הקשה על A+ מגדילה אותו.",
+            "img": "/assets/guide/c/lyr-az.jpg"
+          },
+          {
+            "text": "גרירה על Speed קובעת את הגלילה מ 20 עד 150. זה מתחיל ב 60.",
+            "img": "/assets/guide/c/lyr-speed.jpg"
+          },
+          {
+            "text": "X וגם Close סוגרים את החלון ושומרים את המילים.",
+            "img": "/assets/guide/c/lyr-close.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "הקשה על Redo מחזירה את ההקלטה האחרונה שאבדה במסך הזה: הקלטה שנמחקה או שהוקלט עליה מחדש. זה לא עובד בזמן שהערוץ עסוק. ל Mic ול Loop יש החזרות נפרדות.",
+        "img": "/assets/guide/c/mic-head.jpg"
+      },
+      {
+        "text": "הקשה על Monitor מדליקה או מכבה את המוניטור. אם הוא דולק ואין אוזניות, הטלפון מזהיר מפידבק של הרמקול.",
+        "img": "/assets/guide/c/mic-monitor.jpg"
+      },
+      {
+        "text": "הכפתורים Gain, Mon, HPF, Gate, Low, Pres וגם Comp נמצאים מתחת לכותרת. הכפתור Gain נע בין 1x ל 4x. שורת הכניסה הזאת מעצבת את ההקלטה עצמה, כך שהטייק נשמר כמו ששמעתם.",
+        "img": "/assets/guide/c/mic-knobs.jpg"
+      },
+      {
+        "text": "HPF רץ מ 40 Hz עד 240 Hz. הקשה על המספר נותנת להקליד ערך.",
+        "img": "/assets/guide/c/mic-hpf.jpg"
+      },
+      {
+        "text": "שמות הערוצים מתחילים כ Vocal 1, Vocal 2, Vocal 3, Guitar, Bass, וגם Inst 3. הקשה בשם משנה אותו.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "הקשה על Rec מתחילה הקלטה. הקשה נוספת עוצרת. טייק יכול להימשך עד 30 דקות בכל ערוץ.",
+        "img": "/assets/guide/c/mic-rec.jpg"
+      },
+      {
+        "text": "הקשה על Play מנגנת את הערוץ. הקשה נוספת עוצרת. אם כבר הייתה הקלטה בערוץ, Redo יכול להחזיר אותה.",
+        "img": "/assets/guide/c/mic-ch2.jpg"
+      },
+      {
+        "text": "הקשה על Stop עוצרת את הערוץ סופית, בדיוק כמו ב Looper. הוא מנגן שוב רק כשמקישים Play על הערוץ הזה.",
+        "img": "/assets/guide/c/mic-stop.jpg"
+      },
+      {
+        "text": "S נמצא משמאל לעיגול FX, וגם M נמצא מימינו, ליד Vol. הם עובדים כמו M וגם S ב Looper.",
+        "img": "/assets/guide/c/mic-sm.jpg"
+      },
+      {
+        "text": "הסולו מכסה רק את ערוצי Mic: ל Mic ול Looper יש לכל אחד סולו משלו. M נשמר עם הסשן. S לא.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "צורת הגל של הערוץ ממשיכה לזוז כשהערוץ מושתק או לא בסולו. היא נעצרת רק כשהערוץ עצמו נעצר.",
+        "img": "/assets/guide/c/mic-wave.jpg"
+      },
+      {
+        "text": "הקשה על Clear מנקה את הערוץ ואת הגדרות Mic Editor שלו, והכפתור Redo מחזיר את שניהם. הקשה על Save שואלת איך לשמור: What you hear, עם העריכה, ה EQ, האפקטים והפיידים, כקובץ WAV של 24 ביט, או Raw take. אחר כך הטלפון שואל איפה לשמור. הכפתור Save נשאר כבוי כשהערוץ ריק.",
+        "img": "/assets/guide/c/mic-clear-save.jpg"
+      },
+      {
+        "text": "HPF וגם Pres על הערוץ משפיעים רק על הערוץ הזה. לערוץ אין נוב Gate.",
+        "img": "/assets/guide/c/mic-ch-knobs.jpg"
+      },
+      {
+        "text": "גרירה על Vol קובעת את הווליום של הערוץ. גרירה על L/R מזיזה את הסאונד בין L, המרכז, וגם R.",
+        "img": "/assets/guide/c/mic-vol.jpg"
+      },
+      {
+        "text": "הקשה על Import בוחרת קובץ פרויקט וטוענת את כל פרויקט המיקרופון. הקשה על Export מבקשת מהטלפון איפה לשמור את כל פרויקט המיקרופון.",
+        "img": "/assets/guide/c/mic-ie.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "ב Mic יש שישה ערוצים בשני עמודים. המקשים 1 וגם 2 למעלה מחליפים עמוד.",
+      "בפעם הראשונה שמקישים Rec הטלפון מבקש גישה למיקרופון. מאשרים. מקליטים קודם משהו קצר לבדיקה, ורק אחר כך הקלטה ארוכה. כש Monitor דולק, משתמשים באוזניות, אחרת הרמקול מחזיר סאונד למיקרופון.",
+      "HPF חותך רעם נמוך. Gate מנמיך את המיקרופון כשאתם שקטים. Pres מגביר או מנמיך את החלק הבהיר והגבוה של הקול."
+    ],
+    "tipAdvanced": "Transpose ב Mic FX משנה את גובה הקול בלי לשנות את האורך שלו, מ 12- עד 12+ חצאי טונים. ב 0 הקול נשאר בלי שינוי."
+  },
+  "en": {
+    "id": "mic",
+    "title": "Mic",
+    "sections": [
+      {
+        "id": "mic-editor",
+        "title": "Mic Editor",
+        "steps": [
+          {
+            "text": "A tap on a channel's visualizer opens Mic Editor. It works when the channel has a take and is not recording.",
+            "img": "/assets/guide/c/mic-wave.jpg"
+          },
+          {
+            "text": "It is the same editor as Loop Editor: Trim, Loop, the drum-rhythm boxes, EQ, Gain and Squeeze. A long press on a box opens the same Pattern repeats, with the 1 to 88 field and KEEP PLAYING.",
+            "img": "/assets/guide/c/me-all.jpg",
+            "alt": "Mic editor in 1.16: trim, loop, rhythm boxes (up to 88, with a peek and a scroll hint), EQ, Gain and Squeeze."
+          },
+          {
+            "text": "Save keeps the changes with the mic project. Redo can bring back a take from before a trim.",
+            "img": "/assets/guide/c/me-btns.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mic-fx",
+        "title": "Mic FX",
+        "steps": [
+          {
+            "text": "A tap on Mic FX opens Mic FX for that channel. Under the name it shows FX, and Off or the preset number.",
+            "img": "/assets/guide/c/mic-sm.jpg"
+          },
+          {
+            "text": "A tap on a preset selects it. A tap on the selected preset turns it off. The presets are Street Punch, Phone Line, Talk Clarity, Neon Throw, Pulse Delay, Twin Voice, Garage Slap, and Wire Grit."
+          },
+          {
+            "text": "A long-press opens the knobs of that preset: AMOUNT, LOW, MID, HIGH, TILT, and REVERB, with the Transpose ruler below. LOW, MID, and HIGH are in dB. Transpose runs from 12 semitones down to 12 up. The settings stay only while that preset stays selected."
+          }
+        ]
+      },
+      {
+        "id": "lyrics",
+        "title": "Lyrics",
+        "steps": [
+          {
+            "text": "A tap on Lyrics opens Lyrics. The window opens paused.",
+            "img": "/assets/guide/c/mic-lyrics.jpg"
+          },
+          {
+            "text": "A tap on Edit lets you change the words. Done leaves editing. A tap on Play starts the scroll.",
+            "img": "/assets/guide/c/lyr-bar.jpg"
+          },
+          {
+            "text": "A tap on A- makes the text smaller. A tap on A+ makes it larger.",
+            "img": "/assets/guide/c/lyr-az.jpg"
+          },
+          {
+            "text": "A drag on Speed sets the scroll from 20 to 150. It starts at 60.",
+            "img": "/assets/guide/c/lyr-speed.jpg"
+          },
+          {
+            "text": "The X and Close close the window and keep the words.",
+            "img": "/assets/guide/c/lyr-close.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "A tap on Redo brings back the take you lost most recently on this screen: one you cleared or recorded over. It does not work while that channel is busy. Mic and Loop keep separate restores.",
+        "img": "/assets/guide/c/mic-head.jpg"
+      },
+      {
+        "text": "A tap on Monitor turns the monitor on or off. If it is on and headphones are not connected, the phone warns about speaker feedback.",
+        "img": "/assets/guide/c/mic-monitor.jpg"
+      },
+      {
+        "text": "Gain, Mon, HPF, Gate, Low, Pres, and Comp sit under the heading. Gain runs from 1x to 4x. This input row shapes the recording itself, so the take keeps what you heard.",
+        "img": "/assets/guide/c/mic-knobs.jpg"
+      },
+      {
+        "text": "HPF runs from 40 Hz to 240 Hz. A tap on the number lets you type a value.",
+        "img": "/assets/guide/c/mic-hpf.jpg"
+      },
+      {
+        "text": "Channel names start as Vocal 1, Vocal 2, Vocal 3, Guitar, Bass, and Inst 3. A tap in the name changes it.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "A tap on Rec starts recording. Another tap stops. A take can run up to 30 minutes on every channel.",
+        "img": "/assets/guide/c/mic-rec.jpg"
+      },
+      {
+        "text": "A tap on Play plays the channel. Another tap stops. If the channel already had a take, Redo can bring it back.",
+        "img": "/assets/guide/c/mic-ch2.jpg"
+      },
+      {
+        "text": "A tap on Stop stops that channel for good, the same way as in the Looper. It plays again only when you tap Play on that channel.",
+        "img": "/assets/guide/c/mic-stop.jpg"
+      },
+      {
+        "text": "S sits left of the FX circle, and M sits right of it, next to Vol. They work like M and S in the Looper.",
+        "img": "/assets/guide/c/mic-sm.jpg"
+      },
+      {
+        "text": "Solo covers the Mic channels only: the Mic and the Looper each have their own solo. M is saved with the session. S is not.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "The channel waveform keeps moving while the channel is muted or not soloed. It stops only when the channel itself stops.",
+        "img": "/assets/guide/c/mic-wave.jpg"
+      },
+      {
+        "text": "A tap on Clear clears the channel and its Mic Editor settings, and Redo brings back both. A tap on Save asks how to save: What you hear, with the edits, EQ, FX, and fades, as a 24-bit WAV, or Raw take. Then the phone asks where to store it. Save stays off when the channel is empty.",
+        "img": "/assets/guide/c/mic-clear-save.jpg"
+      },
+      {
+        "text": "HPF and Pres on the channel affect only that channel. The channel has no Gate knob.",
+        "img": "/assets/guide/c/mic-ch-knobs.jpg"
+      },
+      {
+        "text": "A drag on Vol sets that channel's volume. A drag on L/R moves the sound between L, the center, and R.",
+        "img": "/assets/guide/c/mic-vol.jpg"
+      },
+      {
+        "text": "A tap on Import picks a project file and loads the whole mic project. A tap on Export asks the phone where to store the whole mic project.",
+        "img": "/assets/guide/c/mic-ie.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Mic has six channels on two pages. The keys 1 and 2 at the top switch pages.",
+      "The first time you tap Rec, the phone asks for the microphone. Allow it. Do a short test take before a long one. With Monitor on, use headphones, or the speaker feeds back into the mic.",
+      "HPF cuts low rumble. Gate turns the mic down when you are quiet. Pres raises or lowers the bright, high part of the voice."
+    ],
+    "tipAdvanced": "Transpose in Mic FX shifts the pitch of your voice without changing its length, from -12 to 12 semitones. At 0 the voice is left untouched."
+  },
+  "ru": {
+    "id": "mic",
+    "title": "Mic",
+    "sections": [
+      {
+        "id": "mic-editor",
+        "title": "Mic Editor",
+        "steps": [
+          {
+            "text": "Нажатие на визуализатор канала открывает Mic Editor. Это работает, когда в канале есть запись и он не пишет.",
+            "img": "/assets/guide/c/mic-wave.jpg"
+          },
+          {
+            "text": "Это тот же редактор, что и Loop Editor: Trim, Loop, ячейки ритма ударных, EQ, Gain и Squeeze. Долгое нажатие на ячейку открывает тот же Pattern repeats, с полем от 1 до 88 и KEEP PLAYING.",
+            "img": "/assets/guide/c/me-all.jpg",
+            "alt": "Редактор Mic в 1.16: обрезка, луп, ячейки ритма (до 88, с краем следующей и подсказкой прокрутки), EQ, Gain и Squeeze."
+          },
+          {
+            "text": "Save сохраняет изменения с проектом микрофона. Redo может вернуть запись до обрезки.",
+            "img": "/assets/guide/c/me-btns.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mic-fx",
+        "title": "Mic FX",
+        "steps": [
+          {
+            "text": "Нажатие на Mic FX открывает Mic FX для канала. Под именем показано FX, и Off или номер пресета.",
+            "img": "/assets/guide/c/mic-sm.jpg"
+          },
+          {
+            "text": "Нажатие на пресет выбирает его. Нажатие на уже выбранный пресет выключает его. Пресеты: Street Punch, Phone Line, Talk Clarity, Neon Throw, Pulse Delay, Twin Voice, Garage Slap и Wire Grit."
+          },
+          {
+            "text": "Долгое нажатие открывает ручки пресета: AMOUNT, LOW, MID, HIGH, TILT и REVERB, а под ними линейку Transpose. LOW, MID и HIGH в dB. Transpose идёт от 12 полутонов вниз до 12 вверх. Настройки остаются, только пока пресет остаётся выбранным."
+          }
+        ]
+      },
+      {
+        "id": "lyrics",
+        "title": "Lyrics",
+        "steps": [
+          {
+            "text": "Нажатие на Lyrics открывает Lyrics. Окно открывается на паузе.",
+            "img": "/assets/guide/c/mic-lyrics.jpg"
+          },
+          {
+            "text": "Нажатие на Edit даёт менять слова. Done выходит из правки. Нажатие на Play начинает прокрутку.",
+            "img": "/assets/guide/c/lyr-bar.jpg"
+          },
+          {
+            "text": "Нажатие на A- уменьшает текст. Нажатие на A+ увеличивает его.",
+            "img": "/assets/guide/c/lyr-az.jpg"
+          },
+          {
+            "text": "Перетаскивание Speed задаёт прокрутку от 20 до 150. Она начинает с 60.",
+            "img": "/assets/guide/c/lyr-speed.jpg"
+          },
+          {
+            "text": "X и Close закрывают окно и сохраняют слова.",
+            "img": "/assets/guide/c/lyr-close.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "Нажатие на Redo возвращает запись, потерянную последней на этом экране: очищенную или записанную поверх. Оно не работает, пока канал занят. У Mic и Loop отдельные восстановления.",
+        "img": "/assets/guide/c/mic-head.jpg"
+      },
+      {
+        "text": "Нажатие на Monitor включает или выключает монитор. Если он включён и наушники не подключены, телефон предупреждает об отдаче динамика.",
+        "img": "/assets/guide/c/mic-monitor.jpg"
+      },
+      {
+        "text": "Gain, Mon, HPF, Gate, Low, Pres и Comp находятся под заголовком. Gain идёт от 1x до 4x. Эта входная строка формирует саму запись, так что тейк сохраняет то, что вы слышали.",
+        "img": "/assets/guide/c/mic-knobs.jpg"
+      },
+      {
+        "text": "HPF идёт от 40 Hz до 240 Hz. Нажатие на число даёт ввести значение.",
+        "img": "/assets/guide/c/mic-hpf.jpg"
+      },
+      {
+        "text": "Имена каналов начинают как Vocal 1, Vocal 2, Vocal 3, Guitar, Bass и Inst 3. Нажатие в имени меняет его.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "Нажатие на Rec начинает запись. Повторное нажатие останавливает. Тейк может длиться до 30 минут на каждом канале.",
+        "img": "/assets/guide/c/mic-rec.jpg"
+      },
+      {
+        "text": "Нажатие на Play играет канал. Ещё одно нажатие останавливает. Если в канале уже была запись, Redo может её вернуть.",
+        "img": "/assets/guide/c/mic-ch2.jpg"
+      },
+      {
+        "text": "Нажатие на Stop останавливает канал насовсем, так же как в Looper. Он играет снова, только когда вы нажмёте Play на этом канале.",
+        "img": "/assets/guide/c/mic-stop.jpg"
+      },
+      {
+        "text": "S находится слева от кружка FX, а M справа от него, рядом с Vol. Они работают как M и S в Looper.",
+        "img": "/assets/guide/c/mic-sm.jpg"
+      },
+      {
+        "text": "Соло охватывает только каналы Mic: у Mic и у Looper своё соло. M сохраняется с сессией. S нет.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "Волна канала продолжает двигаться, пока канал заглушён или не в соло. Она останавливается только когда останавливается сам канал.",
+        "img": "/assets/guide/c/mic-wave.jpg"
+      },
+      {
+        "text": "Нажатие на Clear очищает канал и его настройки Mic Editor, а Redo возвращает и то, и другое. Нажатие на Save спрашивает, как сохранить: What you hear, с правками, EQ, FX и фейдами, как 24-битный WAV, или Raw take. Затем телефон спрашивает, куда сохранить. Save остаётся выключенным, когда канал пуст.",
+        "img": "/assets/guide/c/mic-clear-save.jpg"
+      },
+      {
+        "text": "HPF и Pres на канале влияют только на этот канал. У канала нет регулятора Gate.",
+        "img": "/assets/guide/c/mic-ch-knobs.jpg"
+      },
+      {
+        "text": "Перетаскивание Vol задаёт громкость канала. Перетаскивание L/R двигает звук между L, центром и R.",
+        "img": "/assets/guide/c/mic-vol.jpg"
+      },
+      {
+        "text": "Нажатие на Import выбирает файл проекта и загружает весь проект микрофона. Нажатие на Export спрашивает телефон, куда сохранить весь проект микрофона.",
+        "img": "/assets/guide/c/mic-ie.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "В Mic шесть каналов на двух страницах. Клавиши 1 и 2 вверху переключают страницы.",
+      "При первом нажатии на Rec телефон просит доступ к микрофону. Разрешите. Сделайте короткую пробную запись перед длинной. Когда Monitor включён, используйте наушники, иначе динамик даст обратную связь в микрофон.",
+      "HPF срезает низкий гул. Gate приглушает микрофон, когда вы молчите. Pres поднимает или опускает яркую верхнюю часть голоса."
+    ],
+    "tipAdvanced": "Transpose в Mic FX меняет высоту голоса, не меняя его длительность, от -12 до 12 полутонов. При 0 голос остаётся нетронутым."
+  },
+  "ar": {
+    "id": "mic",
+    "title": "Mic",
+    "sections": [
+      {
+        "id": "mic-editor",
+        "title": "Mic Editor",
+        "steps": [
+          {
+            "text": "الضغط على العارض البصري للقناة يفتح Mic Editor. يعمل عندما يكون في القناة أخذ وهي لا تسجّل.",
+            "img": "/assets/guide/c/mic-wave.jpg"
+          },
+          {
+            "text": "هو نفس محرر Loop Editor: Trim وLoop ومربعات إيقاع الطبول وEQ وGain وSqueeze. والضغط المطوّل على مربع يفتح Pattern repeats نفسها، مع خانة 1 إلى 88 وKEEP PLAYING.",
+            "img": "/assets/guide/c/me-all.jpg",
+            "alt": "محرر Mic في 1.16: قصّ، لوب، مربعات إيقاع (حتى 88، مع لمحة وتلميح للتمرير)، وEQ وGain وSqueeze."
+          },
+          {
+            "text": "Save يحفظ التغييرات مع مشروع الميكروفون. يمكن لـ Redo أن يعيد أخذاً من قبل القص.",
+            "img": "/assets/guide/c/me-btns.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mic-fx",
+        "title": "Mic FX",
+        "steps": [
+          {
+            "text": "الضغط على Mic FX يفتح Mic FX للقناة. تحت الاسم يظهر FX، وOff أو رقم الإعداد.",
+            "img": "/assets/guide/c/mic-sm.jpg"
+          },
+          {
+            "text": "الضغط على إعداد يختاره. الضغط على الإعداد المختار يوقفه. الإعدادات هي Street Punch وPhone Line وTalk Clarity وNeon Throw وPulse Delay وTwin Voice وGarage Slap وWire Grit."
+          },
+          {
+            "text": "الضغط المطوّل يفتح مقابض الإعداد: AMOUNT وLOW وMID وHIGH وTILT وREVERB، وتحتها مسطرة Transpose. تظهر LOW وMID وHIGH بوحدة dB. يجري Transpose من 12 نصف درجة إلى الأسفل حتى 12 إلى الأعلى. تبقى الإعدادات فقط ما دام الإعداد مختاراً."
+          }
+        ]
+      },
+      {
+        "id": "lyrics",
+        "title": "Lyrics",
+        "steps": [
+          {
+            "text": "الضغط على Lyrics يفتح Lyrics. النافذة تفتح متوقفة.",
+            "img": "/assets/guide/c/mic-lyrics.jpg"
+          },
+          {
+            "text": "الضغط على Edit يتيح تغيير الكلمات. Done يخرج من التحرير. الضغط على Play يبدأ التمرير.",
+            "img": "/assets/guide/c/lyr-bar.jpg"
+          },
+          {
+            "text": "الضغط على A- يصغّر النص. الضغط على A+ يكبّره.",
+            "img": "/assets/guide/c/lyr-az.jpg"
+          },
+          {
+            "text": "السحب على Speed يحدد التمرير من 20 إلى 150. يبدأ عند 60.",
+            "img": "/assets/guide/c/lyr-speed.jpg"
+          },
+          {
+            "text": "X وClose يغلقان النافذة ويبقيان الكلمات.",
+            "img": "/assets/guide/c/lyr-close.jpg"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "text": "الضغط على Redo يعيد آخر أخذ فُقد على هذه الشاشة: أخذ مُسح أو سُجّل فوقه. لا يعمل بينما القناة مشغولة. لـ Mic وLoop إعادات منفصلة.",
+        "img": "/assets/guide/c/mic-head.jpg"
+      },
+      {
+        "text": "الضغط على Monitor يشغّل المراقب أو يوقفه. إذا كان شغّالاً ولم تكن السماعات موصولة، يحذّر الهاتف من ارتداد السماعة.",
+        "img": "/assets/guide/c/mic-monitor.jpg"
+      },
+      {
+        "text": "Gain وMon وHPF وGate وLow وPres وComp تحت العنوان. يمتد Gain من 1x إلى 4x. صف الإدخال هذا يشكّل التسجيل نفسه، فيحتفظ المقطع بما سمعته.",
+        "img": "/assets/guide/c/mic-knobs.jpg"
+      },
+      {
+        "text": "HPF يجري من 40 Hz إلى 240 Hz. الضغط على الرقم يتيح كتابة قيمة.",
+        "img": "/assets/guide/c/mic-hpf.jpg"
+      },
+      {
+        "text": "أسماء القنوات تبدأ Vocal 1 وVocal 2 وVocal 3 وGuitar وBass وInst 3. الضغط في الاسم يغيّره.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "الضغط على Rec يبدأ التسجيل. والضغط مرة أخرى يوقفه. يمكن أن يستمر المقطع حتى 30 دقيقة على كل قناة.",
+        "img": "/assets/guide/c/mic-rec.jpg"
+      },
+      {
+        "text": "الضغط على Play يشغّل القناة. ضغط آخر يوقف. إذا كان في القناة أخذ من قبل، يمكن لـ Redo أن يعيده.",
+        "img": "/assets/guide/c/mic-ch2.jpg"
+      },
+      {
+        "text": "الضغط على Stop يوقف القناة نهائياً، تماماً كما في Looper. تعزف مرة أخرى فقط عندما تضغط Play على هذه القناة.",
+        "img": "/assets/guide/c/mic-stop.jpg"
+      },
+      {
+        "text": "S على يسار دائرة FX، وM على يمينها، بجانب Vol. يعملان مثل M وS في Looper.",
+        "img": "/assets/guide/c/mic-sm.jpg"
+      },
+      {
+        "text": "الانفراد يشمل قنوات Mic فقط: لكل من Mic وLooper انفراده الخاص. M يُحفظ مع الجلسة. S لا.",
+        "img": "/assets/guide/c/mic-ch.jpg"
+      },
+      {
+        "text": "شكل موجة القناة يواصل الحركة أثناء كتم القناة أو عدم انفرادها. يتوقف فقط عندما تتوقف القناة نفسها.",
+        "img": "/assets/guide/c/mic-wave.jpg"
+      },
+      {
+        "text": "الضغط على Clear يمسح القناة وإعدادات Mic Editor الخاصة بها، وRedo يعيد الاثنين. الضغط على Save يسأل كيف تُحفظ: What you hear، مع التحرير وEQ والمؤثرات والتلاشي، كملف WAV بدقة 24 بت، أو Raw take. ثم يسأل الهاتف أين يُحفظ. يبقى Save مطفأً عندما تكون القناة فارغة.",
+        "img": "/assets/guide/c/mic-clear-save.jpg"
+      },
+      {
+        "text": "HPF وPres على القناة يؤثران في هذه القناة فقط. ليس للقناة مقبض Gate.",
+        "img": "/assets/guide/c/mic-ch-knobs.jpg"
+      },
+      {
+        "text": "السحب على Vol يحدد حجم القناة. السحب على L/R يحرّك الصوت بين L والوسط وR.",
+        "img": "/assets/guide/c/mic-vol.jpg"
+      },
+      {
+        "text": "الضغط على Import يختار ملف مشروع ويحمّل مشروع الميكروفون كله. الضغط على Export يسأل الهاتف أين يحفظ مشروع الميكروفون كله.",
+        "img": "/assets/guide/c/mic-ie.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "في Mic ست قنوات على صفحتين. المفتاحان 1 و2 في الأعلى يبدّلان الصفحة.",
+      "في أول مرة تضغط فيها على Rec يطلب الهاتف إذن الميكروفون. اسمح به. سجّل أخذاً قصيراً أولاً للتأكد، ثم الأخذ الطويل. مع تشغيل Monitor استخدم سماعات الرأس، وإلا يعود الصوت من السماعة إلى الميكروفون.",
+      "HPF يقطع الدمدمة المنخفضة. Gate يخفض الميكروفون عندما تكون هادئاً. Pres يرفع أو يخفض الجزء الساطع العالي من الصوت."
+    ],
+    "tipAdvanced": "Transpose في Mic FX يغيّر درجة الصوت دون تغيير مدته، من -12 إلى 12 نصف نغمة. عند 0 يبقى الصوت دون مساس."
+  }
+}

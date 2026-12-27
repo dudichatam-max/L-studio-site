@@ -4,6 +4,9 @@
  * titles, descriptions, canonical URLs, hreflang, and JSON-LD.
  */
 
+import seoContent from "../content/general/seo.json";
+import settings from "../content/general/settings.json";
+
 export const SITE_ORIGIN = "https://l-studio.studio";
 
 export const LANGUAGES = ["en", "he", "ru", "ar"] as const;
@@ -52,258 +55,11 @@ const CANONICAL_PATH: Record<Exclude<SeoPageId, "not-found">, string> = {
   updates: "/updates/",
 };
 
-const COPY: Record<SeoPageId, Record<Language, SeoCopy>> = {
-  home: {
-    en: {
-      title: "L Studio: Microtonal Synth, Looper, Drums, Mic & Mastering | A Full Studio in Your Phone",
-      description:
-        "For analog people in a digital world. L Studio is a boutique Android studio for recording and live playing: Microtonal Synth, Looper, Drums, Mic, Mixing & Mastering.",
-    },
-    he: {
-      title: "L Studio: סינתיסייזר מיקרוטונאלי, לופר, תופים, מיקרופון ומאסטרינג | אולפן מלא בפלאפון",
-      description:
-        "לאנשים אנלוגיים בעולם דיגיטלי. L Studio היא סביבת אולפן ייחודית לאנדרואיד, להקלטה ולנגינה חיה: סינתיסייזר מיקרוטונלי, לופר, תופים, מיקרופון, מיקס ומאסטרינג.",
-    },
-    ru: {
-      title: "L Studio: микротональный синтезатор, лупер, ударные, микрофон и мастеринг | полная студия в вашем телефоне",
-      description:
-        "Для аналоговых людей в цифровом мире. L Studio, авторская студия на Android для записи и живой игры: микротональный синтезатор, лупер, ударные, микрофон, сведение и мастеринг.",
-    },
-    ar: {
-      title: "L Studio: سنث مايكروتونال، لوبر، طبول، ميكروفون وماسترنغ | استوديو كامل في هاتفك",
-      description:
-        "للأشخاص التناظريين في عالم رقمي. L Studio استوديو أندرويد مميّز للتسجيل والعزف الحي: سنث مايكروتونال، لوبر، طبول، ميكروفون، مكساج وماسترنغ.",
-    },
-  },
-  privacy: {
-    en: {
-      title: "Privacy | L Studio",
-      description:
-        "How L Studio on Android treats permissions, audio, and information created while you make music.",
-    },
-    he: {
-      title: "פרטיות | L Studio",
-      description:
-        "איך L Studio באנדרואיד מתייחסת להרשאות, לאודיו ולמידע שנוצר בזמן היצירה.",
-    },
-    ru: {
-      title: "Конфиденциальность | L Studio",
-      description:
-        "Как L Studio на Android относится к разрешениям, аудио и данным, которые появляются во время создания музыки.",
-    },
-    ar: {
-      title: "الخصوصية | L Studio",
-      description:
-        "كيف تتعامل L Studio على أندرويد مع الأذونات والصوت والمعلومات التي تُنشأ أثناء صناعة الموسيقى.",
-    },
-  },
-  terms: {
-    en: {
-      title: "Terms of use | L Studio",
-      description: "Terms for using the L Studio Android app and this website.",
-    },
-    he: {
-      title: "תנאי שימוש | L Studio",
-      description: "תנאי השימוש באפליקציית L Studio לאנדרואיד ובאתר הזה.",
-    },
-    ru: {
-      title: "Условия использования | L Studio",
-      description:
-        "Условия использования приложения L Studio для Android и этого сайта.",
-    },
-    ar: {
-      title: "شروط الاستخدام | L Studio",
-      description: "شروط استخدام تطبيق L Studio لأندرويد وهذا الموقع.",
-    },
-  },
-  guide: {
-    en: {
-      title: "User guide | L Studio",
-      description:
-        "User guide for L Studio on Android: SOUND, PAD, LOOP, DRUM, MIC, the Analog Mixer, and Mastering.",
-    },
-    he: {
-      title: "מדריך למשתמש | L Studio",
-      description:
-        "מדריך למשתמש של L Studio באנדרואיד: SOUND, PAD, LOOP, DRUM, MIC, מיקסר ומאסטרינג.",
-    },
-    ru: {
-      title: "Руководство | L Studio",
-      description:
-        "Руководство по L Studio на Android: SOUND, PAD, LOOP, DRUM, MIC, микшер и мастеринг.",
-    },
-    ar: {
-      title: "دليل المستخدم | L Studio",
-      description: "دليل مستخدم L Studio على أندرويد: SOUND وPAD وLOOP وDRUM وMIC والميكسر والماسترنغ.",
-    },
-  },
-  "factory-64": {
-    en: {
-      title: "Factory Pack | L Studio",
-      description:
-        "Eight preset pages and sixty-four voices in the L Studio Factory Pack for Android.",
-    },
-    he: {
-      title: "Factory Pack | L Studio",
-      description:
-        "שמונה עמודי פריסטים ושישים וארבעה קולות ב Factory Pack של L Studio לאנדרואיד.",
-    },
-    ru: {
-      title: "Factory Pack | L Studio",
-      description:
-        "Восемь страниц пресетов и шестьдесят четыре голоса в Factory Pack L Studio для Android.",
-    },
-    ar: {
-      title: "Factory Pack | L Studio",
-      description:
-        "ثماني صفحات إعدادات وأربعة وستون صوتاً في Factory Pack من L Studio لأندرويد.",
-    },
-  },
-  "factory-drums": {
-    en: {
-      title: "Drum kits | L Studio",
-      description:
-        "Eight Factory drum kits for L Studio on Android, with eight styles in each kit.",
-    },
-    he: {
-      title: "ערכות תופים | L Studio",
-      description:
-        "שמונה ערכות תופים של Factory ל L Studio באנדרואיד, עם שמונה סגנונות בכל ערכה.",
-    },
-    ru: {
-      title: "Барабаны | L Studio",
-      description:
-        "Восемь ударных наборов Factory для L Studio на Android, по восемь стилей в каждом.",
-    },
-    ar: {
-      title: "حزم الطبول | L Studio",
-      description:
-        "ثماني حزم طبول Factory لـ L Studio على أندرويد، مع ثمانية أساليب في كل حزمة.",
-    },
-  },
-  "exclusive-presets": {
-    en: {
-      title: "Exclusive presets | L Studio",
-      description:
-        "128 Exclusive sound presets for L Studio. Sixteen styles, eight presets on each page. Included with Pro at no extra cost.",
-    },
-    he: {
-      title: "פריסטי Exclusive | L Studio",
-      description:
-        "128 פריסטי סאונד Exclusive ל L Studio. שישה עשר סגנונות, שמונה פריסטים בכל עמוד. כלול ב Pro בלי עלות נוספת.",
-    },
-    ru: {
-      title: "Пресеты Exclusive | L Studio",
-      description:
-        "128 звуковых пресетов Exclusive для L Studio. Шестнадцать стилей, по восемь пресетов. Входят в Pro без доплаты.",
-    },
-    ar: {
-      title: "إعدادات Exclusive | L Studio",
-      description:
-        "128 إعداد صوت Exclusive لـ L Studio. ستة عشر أسلوباً، وثمانية إعدادات في كل صفحة. مضمّنة مع Pro بلا تكلفة إضافية.",
-    },
-  },
-  exclusive: {
-    en: {
-      title: "Exclusive | L Studio",
-      description:
-        "Eleven Exclusive drum packs for L Studio, outside the Factory Drums set. Included with Pro at no extra cost.",
-    },
-    he: {
-      title: "בלעדי | L Studio",
-      description:
-        "אחת עשרה חבילות תופים בלעדיות ל L Studio, מחוץ לערכות Factory Drums. כלולות ב Pro בלי עלות נוספת.",
-    },
-    ru: {
-      title: "Эксклюзив | L Studio",
-      description:
-        "Одиннадцать эксклюзивных ударных паков L Studio вне набора Factory Drums. Входят в Pro без доплаты.",
-    },
-    ar: {
-      title: "حصري | L Studio",
-      description:
-        "إحدى عشرة حزمة طبول حصرية لـ L Studio خارج مجموعة Factory Drums. مضمّنة مع Pro بلا تكلفة إضافية.",
-    },
-  },
-  updates: {
-    en: {
-      title: "Updates | L Studio",
-      description:
-        "What's new in L Studio for Android. L Studio Pro is available now on Google Play, with version 1.21. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
-    },
-    he: {
-      title: "עדכונים | L Studio",
-      description: "מה חדש בתוכנת L Studio לאנדרואיד. L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
-    },
-    ru: {
-      title: "Обновления | L Studio",
-      description:
-        "Что нового в L Studio для Android. L Studio Pro уже доступен в Google Play, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
-    },
-    ar: {
-      title: "التحديثات | L Studio",
-      description: "ما الجديد في L Studio لأندرويد. L Studio Pro متاح الآن على Google Play، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
-    },
-  },
-  buy: {
-    en: {
-      title: "L Studio Pro",
-      description:
-        "L Studio Pro for Android is available now on Google Play. Purchases are not available on this website right now.",
-    },
-    he: {
-      title: "L Studio Pro",
-      description: "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play. רכישה באתר אינה זמינה כרגע.",
-    },
-    ru: {
-      title: "L Studio Pro",
-      description:
-        "L Studio Pro для Android уже доступен в Google Play. Покупка на этом сайте сейчас недоступна.",
-    },
-    ar: {
-      title: "L Studio Pro",
-      description:
-        "L Studio Pro لأندرويد متاح الآن على Google Play. الشراء غير متاح على هذا الموقع حالياً.",
-    },
-  },
-  "buy-success": {
-    en: {
-      title: "Download | L Studio Pro",
-      description: "Download page after a confirmed L Studio Pro purchase.",
-    },
-    he: {
-      title: "הורדה | L Studio Pro",
-      description: "עמוד הורדה אחרי רכישה מאושרת של L Studio Pro.",
-    },
-    ru: {
-      title: "Загрузка | L Studio Pro",
-      description:
-        "Страница загрузки после подтверждённой покупки L Studio Pro.",
-    },
-    ar: {
-      title: "التنزيل | L Studio Pro",
-      description: "صفحة التنزيل بعد عملية شراء مؤكدة لـ L Studio Pro.",
-    },
-  },
-  "not-found": {
-    en: {
-      title: "Page not found | L Studio",
-      description: "This page is not on the L Studio site.",
-    },
-    he: {
-      title: "העמוד לא נמצא | L Studio",
-      description: "העמוד הזה לא קיים באתר L Studio.",
-    },
-    ru: {
-      title: "Страница не найдена | L Studio",
-      description: "Этой страницы нет на сайте L Studio.",
-    },
-    ar: {
-      title: "الصفحة غير موجودة | L Studio",
-      description: "هذه الصفحة غير موجودة في موقع L Studio.",
-    },
-  },
-};
+/** Titles and descriptions are edited in content/general/seo.json. */
+const seoByLanguage: Record<Language, Record<SeoPageId, SeoCopy>> = seoContent;
+const copyFor = (pageId: SeoPageId) =>
+  Object.fromEntries(LANGUAGES.map(language => [language, seoByLanguage[language][pageId]])) as Record<Language, SeoCopy>;
+
 
 export type SeoAlternate = { hreflang: string; href: string };
 
@@ -355,18 +111,17 @@ type SeoMobileApplication = {
 
 /**
  * App facts for structured data, and the ONE Play-version constant for site badges.
- * Change softwareVersion here when the current Google Play version changes (then
- * update Privacy/Terms/hero fallbacks automatically, and the matching sentences
- * in content.json). Source: Google Play listing, version 1.21 (versionCode 25)
+ * Edited in content/general/settings.json (then update the matching sentences in
+ * the page copy). Source: Google Play listing, version 1.21 (versionCode 25)
  * (previous: 1.19; 1.18, updated 2026-11-30; 1.17, updated 2026-11-24),
  * minSdk 24 = Android 7.0. Size: see the fileSize line below.
  * No price on the site or in JSON-LD (David, 2026-11-27): the price lives on Google Play only.
  */
 export const APP_FACTS = {
-  operatingSystem: "Android 7.0+",
-  softwareVersion: "1.21",
-  fileSize: "160.5MB", // last measured signed Play APK is still the 1.18 universal build, 168,285,166 bytes = 160.5 MiB. The 1.19, 1.20 and 1.21 APK sizes are not remeasured here.
-} as const;
+  operatingSystem: settings.operatingSystem,
+  softwareVersion: settings.appVersion,
+  fileSize: settings.fileSize,
+};
 
 const APP_SCREENSHOTS = [
   "/assets/carousel/en/home-sound-w630.jpg",
@@ -529,7 +284,7 @@ function alternatesFor(
 }
 
 function appDescription(language: Language): string {
-  return COPY.home[language].description;
+  return seoByLanguage[language].home.description;
 }
 
 export function buildJsonLd(language: Language): SeoJsonLd {
@@ -570,7 +325,7 @@ export function buildJsonLd(language: Language): SeoJsonLd {
 
 export function seoDocument(pathname: string, language: Language): SeoDocument {
   const pageId = pageIdFromPath(pathname);
-  const copy = COPY[pageId][language];
+  const copy = copyFor(pageId)[language];
   // /buy/ only says purchases are not available on the site: keep it out of search.
   const indexable =
     pageId !== "not-found" && pageId !== "buy-success" && pageId !== "buy";
@@ -579,7 +334,7 @@ export function seoDocument(pathname: string, language: Language): SeoDocument {
     language,
     title: copy.title,
     description: copy.description,
-    socialDescription: copy.socialDescription ?? copy.description,
+    socialDescription: copy.socialDescription || copy.description,
     canonical: canonicalUrl(pageId, language, pathname),
     robots: indexable ? "index, follow" : "noindex, follow",
     htmlLang: language,

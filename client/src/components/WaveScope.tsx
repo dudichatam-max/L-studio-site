@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useLanguage, type Language } from "@/contexts/LanguageContext";
+import story from "@content/home/story.json";
 
 type WaveType = "sine" | "triangle" | "square" | "saw";
 
@@ -26,28 +27,24 @@ const a11y = {
     scope: "מד תדר אינטראקטיבי",
     decrease: "הורדת תדר",
     increase: "העלאת תדר",
-    frequency: "תדר",
     waveType: (name: string) => `צורת גל ${name}`,
   },
   en: {
     scope: "Interactive frequency wave scope",
     decrease: "Decrease frequency",
     increase: "Increase frequency",
-    frequency: "Frequency",
     waveType: (name: string) => `${name} waveform`,
   },
   ru: {
     scope: "Интерактивный осциллограф частоты",
     decrease: "Уменьшить частоту",
     increase: "Увеличить частоту",
-    frequency: "Частота",
     waveType: (name: string) => `Форма волны ${name}`,
   },
   ar: {
     scope: "منظار موجي تفاعلي للتردد",
     decrease: "خفض التردد",
     increase: "رفع التردد",
-    frequency: "التردد",
     waveType: (name: string) => `شكل الموجة ${name}`,
   },
 } satisfies Record<
@@ -56,7 +53,6 @@ const a11y = {
     scope: string;
     decrease: string;
     increase: string;
-    frequency: string;
     waveType: (name: string) => string;
   }
 >;
@@ -309,7 +305,7 @@ export default function WaveScope() {
     <div className="wave-scope" role="group" aria-label={labels.scope} dir="ltr">
       <div className="wave-scope__chrome">
         <div className="wave-scope__freq" aria-live="polite">
-          <span className="wave-scope__freq-label">{labels.frequency}</span>
+          <span className="wave-scope__freq-label">{story[language].frequencyLabel}</span>
           <div className="wave-scope__freq-controls">
             <button
               type="button"

@@ -1,0 +1,38 @@
+{
+  "he": {
+    "show": false,
+    "kicker": "L-STUDIO / היכרות",
+    "title": "הכירו את L-studio",
+    "body": "פתחו את הסרטון הקצר והכירו את האפליקציה.",
+    "videoTitle": "היכרות עם L-studio",
+    "videoId": "a2CGFDQkZ80",
+    "videoPoster": "/assets/meet-short-poster.jpg"
+  },
+  "en": {
+    "show": false,
+    "kicker": "L-STUDIO / INTRO",
+    "title": "Meet L-studio",
+    "body": "Open the short and meet the app.",
+    "videoTitle": "Meet L-studio intro",
+    "videoId": "a2CGFDQkZ80",
+    "videoPoster": "/assets/meet-short-poster.jpg"
+  },
+  "ru": {
+    "show": false,
+    "kicker": "L-STUDIO / ЗНАКОМСТВО",
+    "title": "Знакомьтесь: L-studio",
+    "body": "Откройте короткое видео и познакомьтесь с приложением.",
+    "videoTitle": "Знакомство с L-studio",
+    "videoId": "a2CGFDQkZ80",
+    "videoPoster": "/assets/meet-short-poster.jpg"
+  },
+  "ar": {
+    "show": false,
+    "kicker": "L-STUDIO / مقدمة",
+    "title": "تعرّف على L-studio",
+    "body": "افتحوا الفيديو القصير وتعرّفوا على التطبيق.",
+    "videoTitle": "تعرّف على L-studio",
+    "videoId": "a2CGFDQkZ80",
+    "videoPoster": "/assets/meet-short-poster.jpg"
+  }
+}

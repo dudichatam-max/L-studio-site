@@ -1,0 +1,130 @@
+{
+  "he": {
+    "label": "LOOP",
+    "title": "יש רעיון? אל תיתן לו לברוח.",
+    "description": "לופר של אודיו אמיתי עם 32 ערוצים, בשמונה עמודים של ארבעה. מתחילים ממשהו קטן, מוסיפים עוד שכבה, ורואים לאן זה הולך. כל ערוץ נשמר כמו שהוא נשמע או כטייק הגולמי.",
+    "meta": "LOOP / LAYERS / WAV",
+    "slides": [
+      {
+        "image": "/assets/carousel/he/loop-01-w630.jpg",
+        "title": "Looper",
+        "text": "שמונה עמודים",
+        "alt": "Looper. שמונה עמודים."
+      },
+      {
+        "image": "/assets/carousel/he/loop-02-w630.jpg",
+        "title": "עורך לולאות",
+        "text": "חיתוך ולולאה",
+        "alt": "עורך לולאות. חיתוך ולולאה."
+      },
+      {
+        "image": "/assets/carousel/he/loop-03-w630.jpg",
+        "title": "מיקסר אנלוגי",
+        "text": "ערוצים ומאסטר",
+        "alt": "מיקסר אנלוגי. ערוצים ומאסטר."
+      },
+      {
+        "image": "/assets/carousel/he/loop-04-w630.jpg",
+        "title": "אפקטי Looper",
+        "text": "שמונה פריסטים",
+        "alt": "אפקטי Looper. שמונה פריסטים."
+      }
+    ]
+  },
+  "en": {
+    "label": "LOOP",
+    "title": "Got an idea? Don't let it get away.",
+    "description": "A 32-channel real-audio looper, in 8 pages of 4. Start with something small, add another layer, and see where it goes. Save any channel as you hear it, or as the raw take.",
+    "meta": "LOOP / LAYERS / WAV",
+    "slides": [
+      {
+        "image": "/assets/carousel/en/loop-01-w630.jpg",
+        "title": "Looper.",
+        "text": "Eight pages.",
+        "alt": "Looper. Eight pages."
+      },
+      {
+        "image": "/assets/carousel/en/loop-02-w630.jpg",
+        "title": "Loop editor.",
+        "text": "Trim, loop, EQ.",
+        "alt": "Loop editor. Trim, loop, EQ."
+      },
+      {
+        "image": "/assets/carousel/en/loop-03-w630.jpg",
+        "title": "Analog mixer.",
+        "text": "Drive, EQ, a fader.",
+        "alt": "Analog mixer. Drive, EQ, a fader."
+      },
+      {
+        "image": "/assets/carousel/en/loop-04-w630.jpg",
+        "title": "Looper FX.",
+        "text": "Eight FX presets.",
+        "alt": "Looper FX. Eight FX presets."
+      }
+    ]
+  },
+  "ru": {
+    "label": "LOOP",
+    "title": "Есть идея? Не дай ей уйти.",
+    "description": "32-канальный лупер реального аудио, 8 страниц по 4 канала. Начинаешь с малого, добавляешь ещё слой и смотришь, куда это приведёт. Любой канал можно сохранить так, как он звучит, или как исходный тейк.",
+    "meta": "LOOP / LAYERS / WAV",
+    "slides": [
+      {
+        "image": "/assets/carousel/ru/loop-01-w630.jpg",
+        "title": "Looper.",
+        "text": "Восемь страниц.",
+        "alt": "Looper. Восемь страниц."
+      },
+      {
+        "image": "/assets/carousel/ru/loop-02-w630.jpg",
+        "title": "Редактор лупа.",
+        "text": "Обрезка, луп, EQ.",
+        "alt": "Редактор лупа. Обрезка, луп, EQ."
+      },
+      {
+        "image": "/assets/carousel/ru/loop-03-w630.jpg",
+        "title": "Аналоговый микшер.",
+        "text": "Drive, EQ и фейдер.",
+        "alt": "Аналоговый микшер. Drive, EQ и фейдер."
+      },
+      {
+        "image": "/assets/carousel/ru/loop-04-w630.jpg",
+        "title": "Looper FX.",
+        "text": "Восемь пресетов FX.",
+        "alt": "Looper FX. Восемь пресетов FX."
+      }
+    ]
+  },
+  "ar": {
+    "label": "LOOP",
+    "title": "لديك فكرة؟ لا تدعها تفلت.",
+    "description": "لوبر صوت حقيقي بـ32 قناة، في 8 صفحات من 4. تبدأ بشيء صغير، تضيف طبقة أخرى، وترى إلى أين يأخذك ذلك. احفظ أي قناة كما تُسمع، أو كالمقطع الخام.",
+    "meta": "LOOP / LAYERS / WAV",
+    "slides": [
+      {
+        "image": "/assets/carousel/ar/loop-01-w630.jpg",
+        "title": "Looper.",
+        "text": "ثماني صفحات.",
+        "alt": "Looper. ثماني صفحات."
+      },
+      {
+        "image": "/assets/carousel/ar/loop-02-w630.jpg",
+        "title": "محرر اللوب.",
+        "text": "قصّ، لوب، وEQ.",
+        "alt": "محرر اللوب. قصّ، لوب، وEQ."
+      },
+      {
+        "image": "/assets/carousel/ar/loop-03-w630.jpg",
+        "title": "ميكسر تناظري.",
+        "text": "Drive وEQ ومنزلق.",
+        "alt": "ميكسر تناظري. Drive وEQ ومنزلق."
+      },
+      {
+        "image": "/assets/carousel/ar/loop-04-w630.jpg",
+        "title": "مؤثرات Looper.",
+        "text": "ثمانية إعدادات FX.",
+        "alt": "مؤثرات Looper. ثمانية إعدادات FX."
+      }
+    ]
+  }
+}

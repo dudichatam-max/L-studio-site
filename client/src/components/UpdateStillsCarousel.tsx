@@ -1,12 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Language } from "@/contexts/LanguageContext";
+import { picture } from "@/lib/images";
 
 export type StillSlide = {
   src: string;
   alt: string;
-  width: number;
-  height: number;
 };
 
 type Chrome = { region: string; prev: string; next: string; slide: string };
@@ -19,29 +18,6 @@ const chromeDefault: Record<Language, Chrome> = {
 };
 
 const fmt = (tpl: string, n: number, total: number) => tpl.replace("{n}", String(n)).replace("{total}", String(total));
-
-function assetUrl(path: string) {
-  return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}`;
-}
-
-function webpUrl(path: string) {
-  return assetUrl(path.replace(/\.jpe?g$/i, ".webp"));
-}
-
-/** `-w630.jpg` stills also have a `-w360` twin. Other stills stay a single file. */
-function sizedSet(src: string) {
-  const jpg = assetUrl(src);
-  const webp = webpUrl(src);
-  const match = /^(.*)-w630\.jpe?g$/i.exec(src);
-  if (!match) return { jpg, webp, jpgSet: undefined as string | undefined, webpSet: undefined as string | undefined };
-  const small = match[1];
-  return {
-    jpg,
-    webp,
-    jpgSet: `${assetUrl(`${small}-w360.jpg`)} 360w, ${jpg} 630w`,
-    webpSet: `${assetUrl(`${small}-w360.webp`)} 360w, ${webp} 630w`,
-  };
-}
 
 /**
  * Same play-carousel chrome as the homepage (swipe, arrows, dots, keyboard, RTL),
@@ -113,7 +89,8 @@ export default function UpdateStillsCarousel({
   const dirAttr = isRtl ? "rtl" : "ltr";
   const leftStep = -sign;
   const rightStep = sign;
-  const ratios = slides.map((slide) => slide.width / Math.max(1, slide.height));
+  const pictures = slides.map((slide) => picture(slide.src));
+  const ratios = pictures.map((pic) => (pic.width ?? 9) / (pic.height || 16));
   const mixed = Math.max(...ratios) - Math.min(...ratios) > 0.15;
   const tallestRatio = Math.min(...ratios);
   const wrapClass = `preview-image-wrap play-carousel updates-carousel__inner updates-stills-carousel${mixed ? " updates-stills-carousel--mixed" : ""}`;
@@ -131,29 +108,27 @@ export default function UpdateStillsCarousel({
           aria-label={chrome.region}
         >
           {slides.map((slide, i) => {
-            const pic = sizedSet(slide.src);
-            const sizes = pic.jpgSet ? "(max-width: 720px) 92vw, 420px" : undefined;
+            const pic = pictures[i];
+            const sizes = "(max-width: 720px) 92vw, 420px";
             return (
             <figure
               className="play-carousel__slide"
-              key={slide.src}
+              key={`${i}-${slide.src}`}
               role="group"
               aria-roledescription="slide"
               aria-label={fmt(chrome.slide, i + 1, total)}
               aria-hidden={i === index ? undefined : true}
             >
               <picture>
-                {/\.jpe?g$/i.test(slide.src) ? (
-                  <source srcSet={pic.webpSet ?? pic.webp} sizes={sizes} type="image/webp" />
-                ) : null}
+                {pic.webpSet ? <source srcSet={pic.webpSet} sizes={sizes} type="image/webp" /> : null}
                 <img
                   className="preview-media"
-                  src={pic.jpg}
-                  srcSet={pic.jpgSet}
-                  sizes={sizes}
+                  src={pic.src}
+                  srcSet={pic.srcSet}
+                  sizes={pic.srcSet ? sizes : undefined}
                   alt={slide.alt}
-                  width={slide.width}
-                  height={slide.height}
+                  width={pic.width}
+                  height={pic.height}
                   loading={i === 0 ? "eager" : "lazy"}
                   decoding="async"
                   draggable={false}
@@ -191,7 +166,7 @@ export default function UpdateStillsCarousel({
           {slides.map((slide, i) => (
             <button
               type="button"
-              key={slide.src}
+              key={`${i}-${slide.src}`}
               className={i === index ? "is-active" : ""}
               aria-label={fmt(chrome.slide, i + 1, total)}
               aria-current={i === index ? "true" : undefined}

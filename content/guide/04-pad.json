@@ -1,0 +1,242 @@
+{
+  "he": {
+    "id": "pad",
+    "title": "Pad",
+    "steps": [
+      {
+        "text": "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין LIVE PERFORMANCE PAD ל VINYL RECORD. האפליקציה נפתחת על פד ההופעה.",
+        "img": "/assets/guide/c/pad121-live.jpg"
+      },
+      {
+        "text": "ב VINYL RECORD גוררים את התקליט קדימה ואחורה. SYNC מעביר את התופים לטמפו של המקצב הבא. פיידר הפיץ' משנה מהירות וגובה יחד, והוא לא פועל יחד עם SYNC.",
+        "img": "/assets/guide/c/pad121-vinyl.jpg"
+      },
+      {
+        "text": "KEY, MIC, LOOP וגם DRUM הם היעדים: הם קובעים איזה סאונד הפד מזיז. הקשה מדליקה או מכבה יעד, ואפשר להדליק כמה יחד. KEY מתחיל דולק.",
+        "img": "/assets/guide/c/pad-targets.jpg"
+      },
+      {
+        "text": "על הפד מסומנים L, R, HIGH, וגם BASS. נוגעים וגוררים כדי להזיז את הסאונד.",
+        "img": "/assets/guide/c/pad-xy.jpg"
+      },
+      {
+        "text": "WAH, OCT וגם Vibrato הם נובים מתחת לפד, מ 0% עד 100%. גרירה קובעת אותם. הם משנים רק את הסאונד של המקלדת, לא את התופים, הלופים או המיק.",
+        "img": "/assets/guide/c/pad-knobs.jpg"
+      },
+      {
+        "text": "הקשה על SUB מדליקה או מכבה אותו. הרמז אומר Bass -1 oct.",
+        "img": "/assets/guide/c/pad-sub.jpg"
+      },
+      {
+        "text": "הקשה על WARM מדליקה או מכבה אותו. הרמז אומר Analog warm.",
+        "img": "/assets/guide/c/pad-warm.jpg"
+      },
+      {
+        "text": "הקשה על VIBE מדליקה או מכבה אותו. הרמז אומר Soft vibrato.",
+        "img": "/assets/guide/c/pad-vibe.jpg"
+      },
+      {
+        "text": "C, G וגם F נמצאים בשורת הקולות, גם ב Sound וגם ב Pad. C מוסיף לכל תו קווינטה ואוקטבה, כך שכל תו נשמע כמו אקורד.",
+        "img": "/assets/guide/c/pad16-voices.jpg"
+      },
+      {
+        "text": "G חותך את הסאונד. F מקפיא את הצליל ומשאיר אותו נשמע בזמן שמנגנים מעליו, והקשה נוספת על F עוצרת אותו. אפשר להדליק כמה מהם יחד.",
+        "img": "/assets/guide/c/pad16-cgf.jpg"
+      },
+      {
+        "text": "מחזיקים 1/4, 1/8, 1/16 או 1/32 כדי לחזור על הצליל של היעדים הדולקים בחלוקה הזאת, לפי BPM של התופים. עוזבים, והחזרה נעצרת. מחזיקים STOP כדי להנמיך את היעדים עד שקט כל עוד מחזיקים.",
+        "img": "/assets/guide/c/pad-stutter.jpg"
+      },
+      {
+        "text": "הקשה על +, ליד שורת הקולות, פותחת מקלדת שנייה מעל הראשונה, אוקטבה אחת גבוה יותר. אותו + נמצא גם במסך Sound, והמקלדת השנייה נשארת פתוחה כשעוברים בין Pad ל Sound. הקשה נוספת סוגרת אותה.",
+        "img": "/assets/guide/c/pad16-dual.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "מחזיקים תו קודם ורק אז גוררים על הפד. הסאונד עוקב אחרי האצבע כל עוד התו מנגן.",
+      "כשמרימים את האצבע, הפד חוזר בהחלקה למרכז, והסאונד חוזר לרגיל מעצמו.",
+      "כשהמקלדת השנייה פתוחה, הנובים WAH, OCT וגם Vibrato מוסתרים כדי לתת מקום למקשים. סוגרים אותה כדי להחזיר אותם."
+    ],
+    "tipAdvanced": "מדליקים גם LOOP וגם DRUM בנוסף ל KEY. החזקת חלוקה חוזרת אז על התופים ועל הלופים יחד, בקצב BPM של התופים, והחזקת STOP מנמיכה גם אותם."
+  },
+  "en": {
+    "id": "pad",
+    "title": "Pad",
+    "steps": [
+      {
+        "text": "Two pages. The arrows on the title, or a swipe of the title row, move between LIVE PERFORMANCE PAD and VINYL RECORD. The app opens on the live pad.",
+        "img": "/assets/guide/c/pad121-live.jpg"
+      },
+      {
+        "text": "On VINYL RECORD, drag the record forward or back. SYNC moves the drums to the next rhythm's tempo. The pitch fader changes speed and pitch together, and it does not run together with SYNC.",
+        "img": "/assets/guide/c/pad121-vinyl.jpg"
+      },
+      {
+        "text": "KEY, MIC, LOOP, and DRUM are the targets: they choose which sounds the pad moves. A tap turns a target on or off, and several can be on. KEY starts on.",
+        "img": "/assets/guide/c/pad-targets.jpg"
+      },
+      {
+        "text": "The pad is marked L, R, HIGH, and BASS. Touch and drag to move the sound.",
+        "img": "/assets/guide/c/pad-xy.jpg"
+      },
+      {
+        "text": "WAH, OCT, and Vibrato are knobs under the pad, from 0% to 100%. A drag sets them. They shape only the keyboard sound, not the drums, the loops, or the Mic.",
+        "img": "/assets/guide/c/pad-knobs.jpg"
+      },
+      {
+        "text": "A tap on SUB turns it on or off. The hint reads Bass -1 oct.",
+        "img": "/assets/guide/c/pad-sub.jpg"
+      },
+      {
+        "text": "A tap on WARM turns it on or off. The hint reads Analog warm.",
+        "img": "/assets/guide/c/pad-warm.jpg"
+      },
+      {
+        "text": "A tap on VIBE turns it on or off. The hint reads Soft vibrato.",
+        "img": "/assets/guide/c/pad-vibe.jpg"
+      },
+      {
+        "text": "C, G, and F sit in the voice row, on both Sound and Pad. C adds a fifth and an octave to every note, so each note sounds as a chord.",
+        "img": "/assets/guide/c/pad16-voices.jpg"
+      },
+      {
+        "text": "G chops the sound. F freezes the sound and keeps it going while you play on top, and another tap on F stops it. You can turn on more than one.",
+        "img": "/assets/guide/c/pad16-cgf.jpg"
+      },
+      {
+        "text": "Hold 1/4, 1/8, 1/16, or 1/32 to stutter the targets that are on, at the drum BPM. Release, and the stutter stops. Hold STOP to fade the targets out for as long as you hold it.",
+        "img": "/assets/guide/c/pad-stutter.jpg"
+      },
+      {
+        "text": "A tap on +, next to the voice row, opens a second keyboard above the first, one octave higher. The same + is on the Sound screen, and the second keyboard stays open when you switch between Pad and Sound. Another tap closes it.",
+        "img": "/assets/guide/c/pad16-dual.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Hold a note first, then drag on the pad. The sound follows your finger while the note plays.",
+      "When you lift your finger, the pad glides back to the center, so the sound returns to normal by itself.",
+      "With the second keyboard open, the WAH, OCT, and Vibrato knobs hide to give the keys room. Close it to get them back."
+    ],
+    "tipAdvanced": "Turn on LOOP and DRUM as well as KEY. Holding a division then stutters the drums and your loops together, in time with the drum BPM, and holding STOP drops them out too."
+  },
+  "ru": {
+    "id": "pad",
+    "title": "Pad",
+    "steps": [
+      {
+        "text": "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают LIVE PERFORMANCE PAD и VINYL RECORD. Приложение открывается на живом пэде.",
+        "img": "/assets/guide/c/pad121-live.jpg"
+      },
+      {
+        "text": "На VINYL RECORD тяните пластинку вперёд или назад. SYNC переводит ударные на темп следующего ритма. Фейдер pitch меняет скорость и высоту вместе, и он не работает вместе с SYNC.",
+        "img": "/assets/guide/c/pad121-vinyl.jpg"
+      },
+      {
+        "text": "KEY, MIC, LOOP и DRUM это цели: они выбирают, какой звук двигает пад. Нажатие включает или выключает цель, можно включить несколько. KEY начинает включённым.",
+        "img": "/assets/guide/c/pad-targets.jpg"
+      },
+      {
+        "text": "На паде отмечены L, R, HIGH и BASS. Касание и перетаскивание двигают звук.",
+        "img": "/assets/guide/c/pad-xy.jpg"
+      },
+      {
+        "text": "WAH, OCT и Vibrato это регуляторы под падом, от 0% до 100%. Перетаскивание задаёт их. Они меняют только звук клавиатуры, а не ударные, лупы или Mic.",
+        "img": "/assets/guide/c/pad-knobs.jpg"
+      },
+      {
+        "text": "Нажатие на SUB включает или выключает его. Подсказка говорит Bass -1 oct.",
+        "img": "/assets/guide/c/pad-sub.jpg"
+      },
+      {
+        "text": "Нажатие на WARM включает или выключает его. Подсказка говорит Analog warm.",
+        "img": "/assets/guide/c/pad-warm.jpg"
+      },
+      {
+        "text": "Нажатие на VIBE включает или выключает его. Подсказка говорит Soft vibrato.",
+        "img": "/assets/guide/c/pad-vibe.jpg"
+      },
+      {
+        "text": "C, G и F находятся в ряду голосов, на экранах Sound и Pad. C добавляет к каждой ноте квинту и октаву, и каждая нота звучит как аккорд.",
+        "img": "/assets/guide/c/pad16-voices.jpg"
+      },
+      {
+        "text": "G рубит звук. F замораживает звук и держит его, пока вы играете поверх, а повторное нажатие на F останавливает его. Можно включить несколько сразу.",
+        "img": "/assets/guide/c/pad16-cgf.jpg"
+      },
+      {
+        "text": "Удерживайте 1/4, 1/8, 1/16 или 1/32, чтобы повторять звук включённых целей в этом делении, в темпе BPM ударных. Отпустите, и повтор остановится. Удерживайте STOP, чтобы заглушить цели, пока держите.",
+        "img": "/assets/guide/c/pad-stutter.jpg"
+      },
+      {
+        "text": "Нажатие на +, рядом с рядом голосов, открывает вторую клавиатуру над первой, на октаву выше. Тот же + есть на экране Sound, и вторая клавиатура остаётся открытой при переходе между Pad и Sound. Ещё одно нажатие закрывает её.",
+        "img": "/assets/guide/c/pad16-dual.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "Сначала удерживайте ноту, потом ведите пальцем по паду. Звук следует за пальцем, пока нота играет.",
+      "Когда вы убираете палец, пад плавно возвращается в центр, и звук сам становится обычным.",
+      "Когда вторая клавиатура открыта, регуляторы WAH, OCT и Vibrato скрываются, чтобы клавишам хватило места. Закройте её, чтобы вернуть их."
+    ],
+    "tipAdvanced": "Включите LOOP и DRUM вместе с KEY. Тогда удержание деления повторяет ударные и лупы вместе, в темпе BPM ударных, а удержание STOP заглушает и их."
+  },
+  "ar": {
+    "id": "pad",
+    "title": "Pad",
+    "steps": [
+      {
+        "text": "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين LIVE PERFORMANCE PAD وVINYL RECORD. يفتح التطبيق على لوح العزف.",
+        "img": "/assets/guide/c/pad121-live.jpg"
+      },
+      {
+        "text": "في VINYL RECORD اسحب الأسطوانة إلى الأمام أو إلى الخلف. SYNC ينقل الطبول إلى سرعة الإيقاع التالي. فييدر الحدة يغيّر السرعة والطبقة معاً، ولا يعمل مع SYNC.",
+        "img": "/assets/guide/c/pad121-vinyl.jpg"
+      },
+      {
+        "text": "KEY وMIC وLOOP وDRUM هي الأهداف: تحدد أي صوت تحرّكه اللوحة. الضغط يشغّل الهدف أو يوقفه، ويمكن تشغيل عدة أهداف معاً. KEY يبدأ شغّالاً.",
+        "img": "/assets/guide/c/pad-targets.jpg"
+      },
+      {
+        "text": "على اللوحة علامات L وR وHIGH وBASS. المس والسحب يحرّكان الصوت.",
+        "img": "/assets/guide/c/pad-xy.jpg"
+      },
+      {
+        "text": "WAH وOCT وVibrato مقابض تحت اللوحة، من 0% إلى 100%. السحب يحددها. تؤثر على صوت لوحة المفاتيح فقط، لا على الطبول ولا اللوبات ولا Mic.",
+        "img": "/assets/guide/c/pad-knobs.jpg"
+      },
+      {
+        "text": "الضغط على SUB يشغّله أو يوقفه. التلميح يقول Bass -1 oct.",
+        "img": "/assets/guide/c/pad-sub.jpg"
+      },
+      {
+        "text": "الضغط على WARM يشغّله أو يوقفه. التلميح يقول Analog warm.",
+        "img": "/assets/guide/c/pad-warm.jpg"
+      },
+      {
+        "text": "الضغط على VIBE يشغّله أو يوقفه. التلميح يقول Soft vibrato.",
+        "img": "/assets/guide/c/pad-vibe.jpg"
+      },
+      {
+        "text": "C وG وF في صف الأصوات، على شاشتي Sound وPad. C يضيف إلى كل نغمة الخامسة والأوكتاف، فتبدو كل نغمة كأنها كورد.",
+        "img": "/assets/guide/c/pad16-voices.jpg"
+      },
+      {
+        "text": "G يقطّع الصوت. F يجمّد الصوت ويبقيه مسموعاً بينما تعزف فوقه، وضغطة أخرى على F توقفه. يمكن تشغيل أكثر من واحد معاً.",
+        "img": "/assets/guide/c/pad16-cgf.jpg"
+      },
+      {
+        "text": "أمسك 1/4 أو 1/8 أو 1/16 أو 1/32 لتكرار صوت الأهداف المشغّلة على ذلك التقسيم، بحسب BPM الطبول. اترك، فيتوقف التكرار. أمسك STOP لإخفات الأهداف ما دمت ممسكاً.",
+        "img": "/assets/guide/c/pad-stutter.jpg"
+      },
+      {
+        "text": "الضغط على +، بجانب صف الأصوات، يفتح لوحة مفاتيح ثانية فوق الأولى، أوكتافاً أعلى. نفس الـ + موجود على شاشة Sound، وتبقى لوحة المفاتيح الثانية مفتوحة عند التنقل بين Pad وSound. ضغط آخر يغلقها.",
+        "img": "/assets/guide/c/pad16-dual.jpg"
+      }
+    ],
+    "tipsBeginner": [
+      "أمسك نوتة أولاً، ثم اسحب على اللوحة. يتبع الصوت إصبعك ما دامت النوتة تُعزف.",
+      "عند رفع إصبعك تعود اللوحة بانسياب إلى المركز، فيعود الصوت إلى طبيعته من تلقاء نفسه.",
+      "عند فتح لوحة المفاتيح الثانية تختفي المقابض WAH وOCT وVibrato لإفساح المجال للمفاتيح. أغلقها لتعود."
+    ],
+    "tipAdvanced": "شغّل LOOP وDRUM مع KEY. عندها يكرّر إمساك أحد التقسيمات الطبول واللوبات معاً، بحسب BPM الطبول، وإمساك STOP يخفتها أيضاً."
+  }
+}
