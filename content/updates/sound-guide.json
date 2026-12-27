@@ -3,11 +3,6 @@
     "kicker": "L-STUDIO / מדריך סאונד 1.19",
     "title": "תשעה חלונות מאחורי הכפתורים של Sound.",
     "body": "בלשונית SOUND, הקשה על שם של כפתור, או לחיצה ארוכה על הפדל DETUNE, פותחת חלון עם עוד שליטה. הנה כל התשעה, בשלוש קרוסלות, עם אות על כל פקד ומה הוא עושה.",
-    "openLabel": "איך פותחים",
-    "enlarge": "פתיחה בגודל מלא",
-    "close": "סגירה",
-    "prev": "הקודם",
-    "next": "הבא",
     "carousels": [
       {
         "title": "קרוסלה 1 · מעצבים את הגוון",
@@ -96,17 +91,17 @@
           }
         ]
       }
-    ]
+    ],
+    "openLabel": "איך פותחים",
+    "enlarge": "פתיחה בגודל מלא",
+    "close": "סגירה",
+    "prev": "הקודם",
+    "next": "הבא"
   },
   "en": {
     "kicker": "L-STUDIO / SOUND GUIDE 1.19",
     "title": "Nine windows behind the Sound knobs.",
     "body": "On the SOUND tab, a tap on a knob title, or a long press on the DETUNE pedal, opens a window with more control. Here are all nine, in three carousels, with a letter on every control and what it does.",
-    "openLabel": "How to open",
-    "enlarge": "Open full size",
-    "close": "Close",
-    "prev": "Previous",
-    "next": "Next",
     "carousels": [
       {
         "title": "CAROUSEL 1 · Shape the tone",
@@ -195,17 +190,17 @@
           }
         ]
       }
-    ]
+    ],
+    "openLabel": "How to open",
+    "enlarge": "Open full size",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next"
   },
   "ru": {
     "kicker": "L-STUDIO / ГИД ПО ЗВУКУ 1.19",
     "title": "Девять окон за ручками Sound.",
     "body": "На вкладке SOUND нажатие на название ручки или долгое нажатие на педаль DETUNE открывает окно с дополнительными настройками. Здесь все девять, в трёх каруселях, с буквой на каждом элементе и описанием того, что он делает.",
-    "openLabel": "Как открыть",
-    "enlarge": "Открыть в полном размере",
-    "close": "Закрыть",
-    "prev": "Назад",
-    "next": "Далее",
     "carousels": [
       {
         "title": "КАРУСЕЛЬ 1 · Формируем тембр",
@@ -294,17 +289,17 @@
           }
         ]
       }
-    ]
+    ],
+    "openLabel": "Как открыть",
+    "enlarge": "Открыть в полном размере",
+    "close": "Закрыть",
+    "prev": "Назад",
+    "next": "Далее"
   },
   "ar": {
     "kicker": "L-STUDIO / دليل الصوت 1.19",
     "title": "تسع نوافذ خلف مقابض Sound.",
     "body": "في تبويب SOUND، الضغط على اسم مقبض، أو الضغط المطوّل على دواسة DETUNE، يفتح نافذة بتحكم إضافي. إليك النوافذ التسع، في ثلاث مجموعات، مع حرف على كل عنصر تحكم وشرح لما يفعله.",
-    "openLabel": "طريقة الفتح",
-    "enlarge": "فتح بالحجم الكامل",
-    "close": "إغلاق",
-    "prev": "السابق",
-    "next": "التالي",
     "carousels": [
       {
         "title": "المجموعة 1 · شكّل الطابع",
@@ -393,6 +388,11 @@
           }
         ]
       }
-    ]
+    ],
+    "openLabel": "طريقة الفتح",
+    "enlarge": "فتح بالحجم الكامل",
+    "close": "إغلاق",
+    "prev": "السابق",
+    "next": "التالي"
   }
 }

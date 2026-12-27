@@ -65,12 +65,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "ב Mic יש שישה ערוצים בשני עמודים. המקשים 1 וגם 2 למעלה מחליפים עמוד.",
-      "בפעם הראשונה שמקישים Rec הטלפון מבקש גישה למיקרופון. מאשרים. מקליטים קודם משהו קצר לבדיקה, ורק אחר כך הקלטה ארוכה. כש Monitor דולק, משתמשים באוזניות, אחרת הרמקול מחזיר סאונד למיקרופון.",
-      "HPF חותך רעם נמוך. Gate מנמיך את המיקרופון כשאתם שקטים. Pres מגביר או מנמיך את החלק הבהיר והגבוה של הקול."
-    ],
-    "tipAdvanced": "Transpose ב Mic FX משנה את גובה הקול בלי לשנות את האורך שלו, מ 12- עד 12+ חצאי טונים. ב 0 הקול נשאר בלי שינוי.",
     "steps": [
       {
         "text": "הקשה על Redo מחזירה את ההקלטה האחרונה שאבדה במסך הזה: הקלטה שנמחקה או שהוקלט עליה מחדש. זה לא עובד בזמן שהערוץ עסוק. ל Mic ול Loop יש החזרות נפרדות.",
@@ -132,7 +126,13 @@
         "text": "הקשה על Import בוחרת קובץ פרויקט וטוענת את כל פרויקט המיקרופון. הקשה על Export מבקשת מהטלפון איפה לשמור את כל פרויקט המיקרופון.",
         "img": "/assets/guide/c/mic-ie.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "ב Mic יש שישה ערוצים בשני עמודים. המקשים 1 וגם 2 למעלה מחליפים עמוד.",
+      "בפעם הראשונה שמקישים Rec הטלפון מבקש גישה למיקרופון. מאשרים. מקליטים קודם משהו קצר לבדיקה, ורק אחר כך הקלטה ארוכה. כש Monitor דולק, משתמשים באוזניות, אחרת הרמקול מחזיר סאונד למיקרופון.",
+      "HPF חותך רעם נמוך. Gate מנמיך את המיקרופון כשאתם שקטים. Pres מגביר או מנמיך את החלק הבהיר והגבוה של הקול."
+    ],
+    "tipAdvanced": "Transpose ב Mic FX משנה את גובה הקול בלי לשנות את האורך שלו, מ 12- עד 12+ חצאי טונים. ב 0 הקול נשאר בלי שינוי."
   },
   "en": {
     "id": "mic",
@@ -200,12 +200,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Mic has six channels on two pages. The keys 1 and 2 at the top switch pages.",
-      "The first time you tap Rec, the phone asks for the microphone. Allow it. Do a short test take before a long one. With Monitor on, use headphones, or the speaker feeds back into the mic.",
-      "HPF cuts low rumble. Gate turns the mic down when you are quiet. Pres raises or lowers the bright, high part of the voice."
-    ],
-    "tipAdvanced": "Transpose in Mic FX shifts the pitch of your voice without changing its length, from -12 to 12 semitones. At 0 the voice is left untouched.",
     "steps": [
       {
         "text": "A tap on Redo brings back the take you lost most recently on this screen: one you cleared or recorded over. It does not work while that channel is busy. Mic and Loop keep separate restores.",
@@ -267,7 +261,13 @@
         "text": "A tap on Import picks a project file and loads the whole mic project. A tap on Export asks the phone where to store the whole mic project.",
         "img": "/assets/guide/c/mic-ie.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Mic has six channels on two pages. The keys 1 and 2 at the top switch pages.",
+      "The first time you tap Rec, the phone asks for the microphone. Allow it. Do a short test take before a long one. With Monitor on, use headphones, or the speaker feeds back into the mic.",
+      "HPF cuts low rumble. Gate turns the mic down when you are quiet. Pres raises or lowers the bright, high part of the voice."
+    ],
+    "tipAdvanced": "Transpose in Mic FX shifts the pitch of your voice without changing its length, from -12 to 12 semitones. At 0 the voice is left untouched."
   },
   "ru": {
     "id": "mic",
@@ -335,12 +335,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "В Mic шесть каналов на двух страницах. Клавиши 1 и 2 вверху переключают страницы.",
-      "При первом нажатии на Rec телефон просит доступ к микрофону. Разрешите. Сделайте короткую пробную запись перед длинной. Когда Monitor включён, используйте наушники, иначе динамик даст обратную связь в микрофон.",
-      "HPF срезает низкий гул. Gate приглушает микрофон, когда вы молчите. Pres поднимает или опускает яркую верхнюю часть голоса."
-    ],
-    "tipAdvanced": "Transpose в Mic FX меняет высоту голоса, не меняя его длительность, от -12 до 12 полутонов. При 0 голос остаётся нетронутым.",
     "steps": [
       {
         "text": "Нажатие на Redo возвращает запись, потерянную последней на этом экране: очищенную или записанную поверх. Оно не работает, пока канал занят. У Mic и Loop отдельные восстановления.",
@@ -402,7 +396,13 @@
         "text": "Нажатие на Import выбирает файл проекта и загружает весь проект микрофона. Нажатие на Export спрашивает телефон, куда сохранить весь проект микрофона.",
         "img": "/assets/guide/c/mic-ie.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "В Mic шесть каналов на двух страницах. Клавиши 1 и 2 вверху переключают страницы.",
+      "При первом нажатии на Rec телефон просит доступ к микрофону. Разрешите. Сделайте короткую пробную запись перед длинной. Когда Monitor включён, используйте наушники, иначе динамик даст обратную связь в микрофон.",
+      "HPF срезает низкий гул. Gate приглушает микрофон, когда вы молчите. Pres поднимает или опускает яркую верхнюю часть голоса."
+    ],
+    "tipAdvanced": "Transpose в Mic FX меняет высоту голоса, не меняя его длительность, от -12 до 12 полутонов. При 0 голос остаётся нетронутым."
   },
   "ar": {
     "id": "mic",
@@ -470,12 +470,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "في Mic ست قنوات على صفحتين. المفتاحان 1 و2 في الأعلى يبدّلان الصفحة.",
-      "في أول مرة تضغط فيها على Rec يطلب الهاتف إذن الميكروفون. اسمح به. سجّل أخذاً قصيراً أولاً للتأكد، ثم الأخذ الطويل. مع تشغيل Monitor استخدم سماعات الرأس، وإلا يعود الصوت من السماعة إلى الميكروفون.",
-      "HPF يقطع الدمدمة المنخفضة. Gate يخفض الميكروفون عندما تكون هادئاً. Pres يرفع أو يخفض الجزء الساطع العالي من الصوت."
-    ],
-    "tipAdvanced": "Transpose في Mic FX يغيّر درجة الصوت دون تغيير مدته، من -12 إلى 12 نصف نغمة. عند 0 يبقى الصوت دون مساس.",
     "steps": [
       {
         "text": "الضغط على Redo يعيد آخر أخذ فُقد على هذه الشاشة: أخذ مُسح أو سُجّل فوقه. لا يعمل بينما القناة مشغولة. لـ Mic وLoop إعادات منفصلة.",
@@ -537,6 +531,12 @@
         "text": "الضغط على Import يختار ملف مشروع ويحمّل مشروع الميكروفون كله. الضغط على Export يسأل الهاتف أين يحفظ مشروع الميكروفون كله.",
         "img": "/assets/guide/c/mic-ie.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "في Mic ست قنوات على صفحتين. المفتاحان 1 و2 في الأعلى يبدّلان الصفحة.",
+      "في أول مرة تضغط فيها على Rec يطلب الهاتف إذن الميكروفون. اسمح به. سجّل أخذاً قصيراً أولاً للتأكد، ثم الأخذ الطويل. مع تشغيل Monitor استخدم سماعات الرأس، وإلا يعود الصوت من السماعة إلى الميكروفون.",
+      "HPF يقطع الدمدمة المنخفضة. Gate يخفض الميكروفون عندما تكون هادئاً. Pres يرفع أو يخفض الجزء الساطع العالي من الصوت."
+    ],
+    "tipAdvanced": "Transpose في Mic FX يغيّر درجة الصوت دون تغيير مدته، من -12 إلى 12 نصف نغمة. عند 0 يبقى الصوت دون مساس."
   }
 }

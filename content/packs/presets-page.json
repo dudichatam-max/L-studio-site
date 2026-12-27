@@ -7,16 +7,16 @@
     "presetsHeading": "פריסטים",
     "included": "כלול ב Pro",
     "imageAlt": "באנר פריסטי Exclusive",
+    "navLabel": "128 פריסטים",
+    "drumsLabel": "חבילות תופים",
+    "onThisPage": "בעמוד הזה",
     "back": "חזרה לאתר",
     "home": "דף הבית",
     "features": "יכולות",
     "architecture": "איך זה עובד",
     "guide": "מדריך למשתמש",
     "privacy": "פרטיות",
-    "terms": "תנאי שימוש",
-    "navLabel": "128 פריסטים",
-    "drumsLabel": "חבילות תופים",
-    "onThisPage": "בעמוד הזה"
+    "terms": "תנאי שימוש"
   },
   "en": {
     "eyebrow": "L-STUDIO / EXCLUSIVE PRESETS",
@@ -26,16 +26,16 @@
     "presetsHeading": "Presets",
     "included": "Included with Pro",
     "imageAlt": "Exclusive preset banner",
+    "navLabel": "128 presets",
+    "drumsLabel": "Drum packs",
+    "onThisPage": "On this page",
     "back": "Back to site",
     "home": "Home",
     "features": "Features",
     "architecture": "How it works",
     "guide": "User guide",
     "privacy": "Privacy",
-    "terms": "Terms",
-    "navLabel": "128 presets",
-    "drumsLabel": "Drum packs",
-    "onThisPage": "On this page"
+    "terms": "Terms"
   },
   "ru": {
     "eyebrow": "L-STUDIO / ПРЕСЕТЫ EXCLUSIVE",
@@ -45,16 +45,16 @@
     "presetsHeading": "Пресеты",
     "included": "Входит в Pro",
     "imageAlt": "Баннер пресетов Exclusive",
+    "navLabel": "128 пресетов",
+    "drumsLabel": "Ударные паки",
+    "onThisPage": "На этой странице",
     "back": "Вернуться на сайт",
     "home": "Главная",
     "features": "Возможности",
     "architecture": "Как это работает",
     "guide": "Руководство",
     "privacy": "Приватность",
-    "terms": "Условия",
-    "navLabel": "128 пресетов",
-    "drumsLabel": "Ударные паки",
-    "onThisPage": "На этой странице"
+    "terms": "Условия"
   },
   "ar": {
     "eyebrow": "L-STUDIO / إعدادات EXCLUSIVE",
@@ -64,15 +64,15 @@
     "presetsHeading": "الإعدادات",
     "included": "مع Pro",
     "imageAlt": "بانر إعدادات Exclusive",
+    "navLabel": "128 إعداداً",
+    "drumsLabel": "حزم الطبول",
+    "onThisPage": "في هذه الصفحة",
     "back": "العودة إلى الموقع",
     "home": "الرئيسية",
     "features": "المزايا",
     "architecture": "كيف يعمل",
     "guide": "دليل المستخدم",
     "privacy": "الخصوصية",
-    "terms": "الشروط",
-    "navLabel": "128 إعداداً",
-    "drumsLabel": "حزم الطبول",
-    "onThisPage": "في هذه الصفحة"
+    "terms": "الشروط"
   }
 }

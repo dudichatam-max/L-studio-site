@@ -6,8 +6,6 @@
         "status": "shipped",
         "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
         "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
-        "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. עמוד שני בפד עם תקליט ויניל, KEEP PLAYING במקצב האחרון, שעון לתופים, וערוץ מיקסר לקלידים.",
-        "imagesCarousel": true,
         "tickerMore": [
           "תקליט ויניל בעמוד השני של הפד",
           "KEEP PLAYING במקצב האחרון",
@@ -15,6 +13,7 @@
           "לקלידים יש ערוץ משלהם במיקסר",
           "פאנל החלקיקים מצייר את התו שמנגנים"
         ],
+        "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. עמוד שני בפד עם תקליט ויניל, KEEP PLAYING במקצב האחרון, שעון לתופים, וערוץ מיקסר לקלידים.",
         "sections": [
           {
             "title": "פד",
@@ -70,13 +69,22 @@
             "image": "/assets/updates/121/phone/keep-playing.jpg",
             "alt": "Pattern repeats במקצב האחרון, עם KEEP PLAYING."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-20",
         "status": "shipped",
         "title": "גרסה 1.20 זמינה עכשיו בחנות Google Play, רכישה אחת עם 20 עולמות Sound FX וגם 4,754 סאמפלים של תופים",
         "ticker": "גרסה 1.20 זמינה עכשיו בחנות Google Play",
+        "tickerMore": [
+          "עשרים עולמות Sound FX, עד ארבעה בשרשרת, ולכל אחד EQ משלו",
+          "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות",
+          "שמונה ערוצי תופים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice",
+          "הלופר מקליט בדיוק מה ששומעים",
+          "המאסטרינג מייצא WAV, FLAC וגם MP3 320",
+          "רכישה אחת: בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט"
+        ],
         "summary": "גרסה 1.20 זמינה עכשיו בחנות Google Play. רכישה אחת: בלי מנוי, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון, והיא לא מבקשת הרשאת אינטרנט, אז הכול רץ בטלפון, אופליין.",
         "sections": [
           {
@@ -109,14 +117,6 @@
               "64 פריסטי Factory וגם 128 פריסטי Exclusive."
             ]
           }
-        ],
-        "tickerMore": [
-          "עשרים עולמות Sound FX, עד ארבעה בשרשרת, ולכל אחד EQ משלו",
-          "4,754 סאמפלים של תופים על המכשיר, בשישה עשר סגנונות",
-          "שמונה ערוצי תופים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice",
-          "הלופר מקליט בדיוק מה ששומעים",
-          "המאסטרינג מייצא WAV, FLAC וגם MP3 320",
-          "רכישה אחת: בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט"
         ]
       },
       {
@@ -124,8 +124,16 @@
         "status": "shipped",
         "title": "גרסה 1.19 עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
         "ticker": "גרסה 1.19 בחנות Google Play",
+        "tickerMore": [
+          "ארבעה עולמות Sound FX חדשים: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb",
+          "עשרים עולמות Sound FX, עד ארבעה במקביל",
+          "Trance Gate חותך את הצליל ב 16 צעדים, ואפשר לנעול אותו לטמפו של התופים",
+          "Shimmer Reverb מעלה או מוריד את זנב ההד במרווח שבוחרים",
+          "לכל סמפל תופים יש Low, Mid, High, קאטאוף וגיין",
+          "Copy וגם Paste לסמפלי תופים, יחד עם הכפתורים שלהם",
+          "128 פריסטי Exclusive ב 16 סגנונות"
+        ],
         "summary": "גרסה 1.19 בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "ארבעה עולמות Sound FX חדשים",
@@ -154,17 +162,6 @@
             ]
           }
         ],
-        "href": "/exclusive-presets",
-        "cta": "כל 16 הסגנונות",
-        "tickerMore": [
-          "ארבעה עולמות Sound FX חדשים: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb",
-          "עשרים עולמות Sound FX, עד ארבעה במקביל",
-          "Trance Gate חותך את הצליל ב 16 צעדים, ואפשר לנעול אותו לטמפו של התופים",
-          "Shimmer Reverb מעלה או מוריד את זנב ההד במרווח שבוחרים",
-          "לכל סמפל תופים יש Low, Mid, High, קאטאוף וגיין",
-          "Copy וגם Paste לסמפלי תופים, יחד עם הכפתורים שלהם",
-          "128 פריסטי Exclusive ב 16 סגנונות"
-        ],
         "stills": [
           {
             "image": "/assets/updates/119/sound-fx.jpg",
@@ -178,7 +175,10 @@
             "image": "/assets/updates/119/presets.jpg",
             "alt": "פריסטי Exclusive בגרסה 1.19: עמוד Psytrance, שמונה פריסטים, כש Mind Lead פתוח."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "href": "/exclusive-presets",
+        "cta": "כל 16 הסגנונות"
       },
       {
         "id": "app-1-18",
@@ -225,7 +225,6 @@
         "title": "גרסה 1.16 עם ארבעה עולמות חדשים ב Sound FX",
         "ticker": "גרסה 1.16 עם Analog Delay, Bitcrusher, Ring Mod וגם Granular, ושרשרת של עד ארבעה אפקטים",
         "summary": "גרסה 1.16 עלתה לחנות Google Play ביום 19 בנובמבר 2026. היא מוסיפה ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, ואפשר לשרשר עד ארבעה יחד. פריסטי Factory 64 עוצבו מחדש סביב האפקטים החדשים, ונוסף בנק Custom. בתופים יש עד 33 מקצבים בכל ערכה, עם Pan וגם Pitch בכל ערוץ, ואפשר להחליף ערכה תוך כדי נגינה. Auto בבחירת הסגנון קובע את BPM, Swing, Ratchet וגם Humanize. שורת הכניסה של המיקרופון מעצבת את ההקלטה, וערוץ לופר או מיקרופון נשמר כמו שהוא נשמע. בהגדרות יש עצירת חירום בשם Panic, וגם תיקוני תצוגה ויציבות.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Sound FX",
@@ -286,7 +285,8 @@
             "image": "/assets/updates/116/granular-w630.jpg",
             "alt": "Granular, עולם מספר 16 ב Sound FX בגרסה 1.16. עד שמונה גרגרים, והאפשרות Freeze מקפיאה את המאגר."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-15-in-development",
@@ -294,7 +294,6 @@
         "title": "גרסה 1.15 עם Humanize, Ratchet וערכות תופים אישיות",
         "ticker": "גרסה 1.15 עם Humanize, Ratchet וערכות תופים אישיות",
         "summary": "גרסה 1.15 הביאה כפתורי Humanize וגם Ratchet בחלון התופים, סגנונות Custom עם כפתור New, חלונות מותאמים לטלפונים ולטאבלטים, ניקוי סאמפלי הז'אנר, שמירה חד פעמית בשם Last Auto save 1.14 בעדכון מגרסה 1.14, והחלפת ערכות תופים יציבה יותר.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "בגרסה 1.15",
@@ -310,8 +309,6 @@
             ]
           }
         ],
-        "banner": "/assets/updates/115/he/00-feature.jpg",
-        "bannerAlt": "גרסה 1.15 בחנות Google Play: סקירה של Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer ו Mastering.",
         "stills": [
           {
             "image": "/assets/updates/115/he/01-sound.jpg",
@@ -345,7 +342,10 @@
             "image": "/assets/updates/115/he/08-mastering.jpg",
             "alt": "מאסטרינג: עוצמת LUFS, אינטנסיביות, רוחב סטריאו, Mono, Phone check, A/B וייצוא."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "banner": "/assets/updates/115/he/00-feature.jpg",
+        "bannerAlt": "גרסה 1.15 בחנות Google Play: סקירה של Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer ו Mastering."
       },
       {
         "id": "app-1-14-in-development",
@@ -399,7 +399,6 @@
             ]
           }
         ],
-        "imagesCarousel": true,
         "stills": [
           {
             "image": "/assets/updates/genre-random-114.jpg",
@@ -453,7 +452,8 @@
             "image": "/assets/updates/mic-editor-114.jpg",
             "alt": "גרסה 1.14: MIC EDITOR עם COPY ו PASTE, פסי TRIM ו LOOP, וכפתורי FADE IN ו FADE OUT."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -461,8 +461,6 @@
         "title": "גרסה 1.13 עם אפקט FM אמיתי, חלון Sound FX חדש ו EQ ב dB",
         "ticker": "גרסה 1.13 עם אפקט FM של 4 אופרטורים, עמודים ב Sound FX ו EQ ב dB",
         "summary": "גרסה 1.13 הביאה את השינויים האלה בחנות Google Play. היא מביאה אפקט FM אמיתי עם 4 אופרטורים ו 8 אלגוריתמים, חלון Sound FX חדש עם עמודים, כפתורים מסתובבים בכל חלונות האפקטים ו EQ ב dB.",
-        "href": "/guide",
-        "cta": "לפתיחת המדריך",
         "sections": [
           {
             "title": "FM",
@@ -522,12 +520,15 @@
             "image": "/assets/updates/sound-fx-113-algos.jpg",
             "alt": "אריחי האלגוריתמים של FM בגרסה 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (נבחר), A6 1 to 3, A7 Stack+2 ו A8 Organ."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "לפתיחת המדריך"
       },
       {
         "id": "app-1-12-mixer-demo",
         "status": "shipped",
         "title": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג",
+        "ticker": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג",
         "summary": "",
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "סרטון: מיקסר אנלוגי בגרסה 1.12",
@@ -605,17 +606,19 @@
               "alt": "המאסטר נשמר. מספרים של לפני ואחרי, מול יעד העוצמה של שירותי הסטרימינג. משתפים WAV + MP3, והקבצים נשארים במכשיר."
             }
           ]
-        },
-        "ticker": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג"
+        }
       },
       {
         "id": "app-1-11-loaded-keep-playing",
         "status": "shipped",
         "title": "מאז גרסה 1.11, עכשיו בחנות Google Play: סאמפלים משלכם בתופים, Keep playing ואוקטבה לכל גל",
         "ticker": "עכשיו בחנות Google Play: עד 88 סאמפלים משלכם בכל שורת תופים, עם חיתוך",
+        "tickerMore": [
+          "עכשיו בחנות Google Play: Keep playing בעורכי Loop ו Mic, כך שההקלטה מתנגנת עד הסוף",
+          "עכשיו בחנות Google Play: אוקטבה לכל גל, בלחיצה ארוכה על מקש הגל",
+          "עכשיו בחנות Google Play: חזרות פטרן עד 88, והחלפת קיט תופים ב LIVE"
+        ],
         "summary": "מאז גרסה 1.11, עכשיו בחנות Google Play עם גרסה 1.15: בנק LOADED של עד 88 סאמפלים משלכם בכל שורת תופים, עם חיתוך וכפתורים שמורים לכל סאמפל. וגם Keep playing בעורכי Loop ו Mic, חזרות פטרן עד 88, אוקטבה לכל גל, והחלפת קיט תופים ב LIVE. סשנים מעבירים את הסאמפלים הטעונים לטלפון אחר.",
-        "href": "/guide",
-        "cta": "לפתיחת המדריך",
         "sections": [
           {
             "title": "תופים",
@@ -668,11 +671,6 @@
             ]
           }
         ],
-        "tickerMore": [
-          "עכשיו בחנות Google Play: Keep playing בעורכי Loop ו Mic, כך שההקלטה מתנגנת עד הסוף",
-          "עכשיו בחנות Google Play: אוקטבה לכל גל, בלחיצה ארוכה על מקש הגל",
-          "עכשיו בחנות Google Play: חזרות פטרן עד 88, והחלפת קיט תופים ב LIVE"
-        ],
         "stills": [
           {
             "image": "/assets/guide/drum-loaded-trim-phone.jpg",
@@ -682,16 +680,22 @@
             "image": "/assets/guide/keep-playing-phone.jpg",
             "alt": "החלון PATTERN REPEATS 1 שנפתח מתיבת מקצב ב Loop Editor: מקשי 1 עד 10, שדה שכתוב בו 1-88, אינסוף דולק, DEFAULT, KEEP PLAYING עם נורית זהב דולקת, ו CLOSE."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "לפתיחת המדריך"
       },
       {
         "id": "app-1-10-loop-editor-drums",
         "status": "shipped",
         "title": "מאז גרסה 1.10, עכשיו בחנות Google Play: Loop Editor, הקלטה של עד 30 דקות ושמירת סשן מלאה",
         "ticker": "עכשיו בחנות Google Play: עורך לופ חדש, גם לערוצי המיקרופון, עם חיתוך, אקולייזר ובחירה של איזה מקצב תופים מתנגן עם הלופ וכמה פעמים הוא חוזר",
+        "tickerMore": [
+          "עכשיו בחנות Google Play: החלפת ערכות תופים בזמן נגינה או הקלטה, בלי נקישות",
+          "עכשיו בחנות Google Play: מסוף הטעינה, ואחוזי התקדמות אמיתיים בשמירה וטעינה של סשן",
+          "עכשיו בחנות Google Play: כפתור סולו בכל ערוץ לופר ומיקרופון, ועצירה שעוצרת באמת עד ללחיצה על הפעלה",
+          "עכשיו בחנות Google Play: שימוש הרבה פחות בזיכרון, וצליל פתיחה"
+        ],
         "summary": "מאז גרסה 1.10, עכשיו בחנות Google Play עם גרסה 1.15: עורך לופים חדש ואותו Mic Editor, הקלטה של עד 30 דקות, שמירת סשן מלאה עם New session, פריסטים בחלון Custom Frequency, בוחר סאמפלים לתופים עם Factory, Exclusive ו Authentic ל Voice, וסאמפלים לכל מקצב עם שמירה אוטומטית. וגם שישה כפתורי סאונד בכל שורת תופים, העתקה והדבקה של קצבים, Clear ו Redo בתופים, ומקשים וחלונות חדשים בסגנון חומרה. וגם השתקה וסולו בערוצי Looper ו Mic, Load Console עם LOAD, SAVE, EDIT ומחיקה לכל סשן, והתקדמות אמיתית בשמירה ובטעינה. וגם שימוש הרבה פחות בזיכרון.",
-        "href": "/guide",
-        "cta": "לפתיחת המדריך",
         "sections": [
           {
             "title": "לופר",
@@ -780,12 +784,8 @@
             ]
           }
         ],
-        "tickerMore": [
-          "עכשיו בחנות Google Play: החלפת ערכות תופים בזמן נגינה או הקלטה, בלי נקישות",
-          "עכשיו בחנות Google Play: מסוף הטעינה, ואחוזי התקדמות אמיתיים בשמירה וטעינה של סשן",
-          "עכשיו בחנות Google Play: כפתור סולו בכל ערוץ לופר ומיקרופון, ועצירה שעוצרת באמת עד ללחיצה על הפעלה",
-          "עכשיו בחנות Google Play: שימוש הרבה פחות בזיכרון, וצליל פתיחה"
-        ]
+        "href": "/guide",
+        "cta": "לפתיחת המדריך"
       },
       {
         "id": "app-1-09-waves-drums",
@@ -811,14 +811,14 @@
         "title": "חבילות Exclusive ב Pro",
         "ticker": "Exclusive ב Pro",
         "summary": "מאז גרסה 1.08: מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת. אלה 11 ערכות תופים Exclusive באפליקציה, בנוסף ל Factory 64. אין כפתור הורדה. האתר רק מציג מידע על הערכות.",
-        "href": "/exclusive",
-        "cta": "לעמוד Exclusive",
         "stills": [
           {
             "image": "/assets/updates/exclusive-packs-poster.jpg",
             "alt": "פוסטר Exclusive ל Pro: 11 ערכות תופים, פתיחה מתוך האפליקציה."
           }
-        ]
+        ],
+        "href": "/exclusive",
+        "cta": "לעמוד Exclusive"
       },
       {
         "id": "studio-workflow-refresh",
@@ -836,8 +836,6 @@
         "status": "shipped",
         "title": "Version 1.21 is on Google Play now",
         "ticker": "Version 1.21 is on Google Play now",
-        "summary": "Version 1.21 is on Google Play now. A second pad page with a vinyl record, Keep Playing on the last rhythm, a drum clock, and a mixer channel for the keys.",
-        "imagesCarousel": true,
         "tickerMore": [
           "A vinyl record on the second pad page",
           "Keep Playing on the last rhythm",
@@ -845,6 +843,7 @@
           "The keys have their own mixer channel",
           "The particle panel draws the note you play"
         ],
+        "summary": "Version 1.21 is on Google Play now. A second pad page with a vinyl record, Keep Playing on the last rhythm, a drum clock, and a mixer channel for the keys.",
         "sections": [
           {
             "title": "Pad",
@@ -900,13 +899,22 @@
             "image": "/assets/updates/121/phone/keep-playing.jpg",
             "alt": "Pattern repeats on the last rhythm, with KEEP PLAYING."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-20",
         "status": "shipped",
         "title": "On Google Play now: version 1.20, one purchase with 20 Sound FX worlds and 4,754 drum samples",
         "ticker": "Version 1.20 is on Google Play now",
+        "tickerMore": [
+          "Twenty Sound FX worlds, up to four in a chain, each with its own EQ",
+          "4,754 drum samples on the device, in 16 styles",
+          "Eight drum channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice",
+          "The Looper records exactly what you hear",
+          "Mastering exports WAV, FLAC and MP3 320",
+          "One purchase: no ads, no in-app purchases, no account, no internet permission"
+        ],
         "summary": "Version 1.20 is on Google Play now. One purchase: no subscription, no ads, no in-app purchases, no account, and no internet permission, so everything runs offline on your phone.",
         "sections": [
           {
@@ -939,14 +947,6 @@
               "64 Factory and 128 Exclusive presets."
             ]
           }
-        ],
-        "tickerMore": [
-          "Twenty Sound FX worlds, up to four in a chain, each with its own EQ",
-          "4,754 drum samples on the device, in 16 styles",
-          "Eight drum channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice",
-          "The Looper records exactly what you hear",
-          "Mastering exports WAV, FLAC and MP3 320",
-          "One purchase: no ads, no in-app purchases, no account, no internet permission"
         ]
       },
       {
@@ -954,8 +954,16 @@
         "status": "shipped",
         "title": "Version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
         "ticker": "Version 1.19 is on Google Play now",
+        "tickerMore": [
+          "Four new Sound FX worlds: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb",
+          "Twenty Sound FX worlds, up to four at once",
+          "Trance Gate chops the sound in 16 steps and can lock to the drum tempo",
+          "Shimmer Reverb sends the tail up or down by the interval you pick",
+          "Every drum sample has Low, Mid, High, a cutoff and gain",
+          "Copy and Paste drum samples with their knobs",
+          "128 Exclusive presets in 16 styles"
+        ],
         "summary": "Version 1.19 came to Google Play. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Four new Sound FX worlds",
@@ -984,17 +992,6 @@
             ]
           }
         ],
-        "href": "/exclusive-presets",
-        "cta": "All 16 styles",
-        "tickerMore": [
-          "Four new Sound FX worlds: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb",
-          "Twenty Sound FX worlds, up to four at once",
-          "Trance Gate chops the sound in 16 steps and can lock to the drum tempo",
-          "Shimmer Reverb sends the tail up or down by the interval you pick",
-          "Every drum sample has Low, Mid, High, a cutoff and gain",
-          "Copy and Paste drum samples with their knobs",
-          "128 Exclusive presets in 16 styles"
-        ],
         "stills": [
           {
             "image": "/assets/updates/119/sound-fx.jpg",
@@ -1008,7 +1005,10 @@
             "image": "/assets/updates/119/presets.jpg",
             "alt": "Version 1.19 Exclusive presets: the Psytrance page, eight presets, with Mind Lead open."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "href": "/exclusive-presets",
+        "cta": "All 16 styles"
       },
       {
         "id": "app-1-18",
@@ -1055,7 +1055,6 @@
         "title": "Version 1.16 with four new Sound FX worlds",
         "ticker": "Version 1.16: Analog Delay, Bitcrusher, Ring Mod and Granular, in a chain of up to four effects",
         "summary": "Version 1.16 came to Google Play on Nov 19, 2026. It adds four Sound FX worlds: Analog Delay, Bitcrusher, Ring Mod and Granular, and you can chain up to four at once. Factory 64 presets were redesigned for the new effects, and a Custom bank was added. Drums now have up to 33 rhythms per kit, Pan and Pitch on every channel, and kit switching while playing. Auto in the genre picker sets BPM, Swing, Ratchet and Humanize. The mic input row now shapes the recording, and a loop or mic channel can be saved as you hear it. Panic is in Settings, along with display and stability fixes.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Sound FX",
@@ -1116,7 +1115,8 @@
             "image": "/assets/updates/116/granular-w630.jpg",
             "alt": "Granular, Sound FX world 16 in version 1.16: up to eight grains, and Freeze holds the buffer."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-15-in-development",
@@ -1124,7 +1124,6 @@
         "title": "Version 1.15 with Humanize, Ratchet and Custom drum kits",
         "ticker": "Version 1.15 with Humanize, Ratchet and Custom drum kits",
         "summary": "Version 1.15 brought Humanize and Ratchet knobs in the drum window, Custom styles with a New button, phone and tablet layouts that fit without clipping, cleaned genre samples, a one-time Last Auto save 1.14 session when updating from 1.14, and steadier drum kit switching.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "In version 1.15",
@@ -1140,8 +1139,6 @@
             ]
           }
         ],
-        "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "Version 1.15 on Google Play: overview of Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer and Mastering.",
         "stills": [
           {
             "image": "/assets/updates/115/en/01-sound.jpg",
@@ -1175,7 +1172,10 @@
             "image": "/assets/updates/115/en/08-mastering.jpg",
             "alt": "Mastering: LUFS loudness, intensity, stereo width, Mono, Phone check, A/B and Export."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "banner": "/assets/updates/115/en/00-feature.jpg",
+        "bannerAlt": "Version 1.15 on Google Play: overview of Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer and Mastering."
       },
       {
         "id": "app-1-14-in-development",
@@ -1229,7 +1229,6 @@
             ]
           }
         ],
-        "imagesCarousel": true,
         "stills": [
           {
             "image": "/assets/updates/genre-random-114.jpg",
@@ -1283,7 +1282,8 @@
             "image": "/assets/updates/mic-editor-114.jpg",
             "alt": "Version 1.14: MIC EDITOR with COPY and PASTE, the TRIM and LOOP bars, and the FADE IN and FADE OUT knobs."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -1291,8 +1291,6 @@
         "title": "Version 1.13 with a real FM effect, a new Sound FX window and EQ in dB",
         "ticker": "Version 1.13 with a 4-operator FM effect, Sound FX pages and EQ in dB",
         "summary": "Version 1.13 brought these changes on Google Play. It brings a real FM effect with 4 operators and 8 algorithms, a new Sound FX window with pages, knobs in every effect window, and EQ in dB.",
-        "href": "/guide",
-        "cta": "Open the guide",
         "sections": [
           {
             "title": "FM",
@@ -1352,12 +1350,15 @@
             "image": "/assets/updates/sound-fx-113-algos.jpg",
             "alt": "The FM algorithm tiles in 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (selected), A6 1 to 3, A7 Stack+2 and A8 Organ."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "Open the guide"
       },
       {
         "id": "app-1-12-mixer-demo",
         "status": "shipped",
         "title": "Version 1.12 with an analog mixer and a mastering window",
+        "ticker": "Version 1.12 with an analog mixer and a mastering window",
         "summary": "",
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Video: version 1.12 analog mixer",
@@ -1435,17 +1436,19 @@
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
           ]
-        },
-        "ticker": "Version 1.12 with an analog mixer and a mastering window"
+        }
       },
       {
         "id": "app-1-11-loaded-keep-playing",
         "status": "shipped",
         "title": "Since version 1.11, now on Google Play: your own drum samples, Keep playing, and an octave for each wave",
         "ticker": "On Google Play: up to 88 of your own samples on every drum row, with trim",
+        "tickerMore": [
+          "On Google Play: Keep playing in the Loop and Mic editors, so a take plays to its end",
+          "On Google Play: an octave for each wave, from a long-press on the wave key",
+          "On Google Play: pattern repeats up to 88, and switching drum kits in LIVE"
+        ],
         "summary": "Since version 1.11, now on Google Play with version 1.15: a LOADED bank of up to 88 of your own samples on every drum row, with trim and saved knobs for every sample. Also Keep playing in the Loop and Mic editors, pattern repeats up to 88, an octave for each wave, and switching drum kits in LIVE. Sessions carry the loaded samples to another phone.",
-        "href": "/guide",
-        "cta": "Open the guide",
         "sections": [
           {
             "title": "Drums",
@@ -1498,11 +1501,6 @@
             ]
           }
         ],
-        "tickerMore": [
-          "On Google Play: Keep playing in the Loop and Mic editors, so a take plays to its end",
-          "On Google Play: an octave for each wave, from a long-press on the wave key",
-          "On Google Play: pattern repeats up to 88, and switching drum kits in LIVE"
-        ],
         "stills": [
           {
             "image": "/assets/guide/drum-loaded-trim-phone.jpg",
@@ -1512,16 +1510,22 @@
             "image": "/assets/guide/keep-playing-phone.jpg",
             "alt": "The PATTERN REPEATS 1 window opened from a Loop Editor rhythm box: keys 1 to 10, a field marked 1-88, infinity lit, DEFAULT, KEEP PLAYING with its gold light on, and CLOSE."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "Open the guide"
       },
       {
         "id": "app-1-10-loop-editor-drums",
         "status": "shipped",
         "title": "Since version 1.10, now on Google Play: Loop Editor, recordings up to 30 minutes and full session saving",
         "ticker": "On Google Play: a new Loop Editor, also for Mic, with trim, EQ, and a choice of which drum rhythm plays with the loop and how many times it repeats",
+        "tickerMore": [
+          "On Google Play: switch drum kits live or while recording, with no clicks",
+          "On Google Play: Load Console, and real % progress when you save or load a session",
+          "On Google Play: S (solo) on every looper and Mic channel, and STOP that truly stops until PLAY",
+          "On Google Play: much lower memory use, and a welcome sound"
+        ],
         "summary": "Since version 1.10, now on Google Play with version 1.15: a new loop editor and the same Mic Editor, recordings up to 30 minutes, full session saving with New session, presets in the Custom Frequency window, a drum sample picker with Factory, Exclusive and Authentic for Voice, and per-rhythm drum samples with auto-save. Also six sound knobs on every drum row, Copy and Paste of rhythms, Clear and Redo on the drums, and new hardware-style keys and windows. Also Mute and Solo on Looper and Mic channels, Load Console with LOAD, SAVE, EDIT and delete for each session, and real progress when saving and loading. Also much lower memory use.",
-        "href": "/guide",
-        "cta": "Open the guide",
         "sections": [
           {
             "title": "Looper",
@@ -1610,12 +1614,8 @@
             ]
           }
         ],
-        "tickerMore": [
-          "On Google Play: switch drum kits live or while recording, with no clicks",
-          "On Google Play: Load Console, and real % progress when you save or load a session",
-          "On Google Play: S (solo) on every looper and Mic channel, and STOP that truly stops until PLAY",
-          "On Google Play: much lower memory use, and a welcome sound"
-        ]
+        "href": "/guide",
+        "cta": "Open the guide"
       },
       {
         "id": "app-1-09-waves-drums",
@@ -1641,14 +1641,14 @@
         "title": "Exclusive packs in Pro",
         "ticker": "Exclusive in Pro",
         "summary": "Since version 1.08: whoever buys Pro also gets the Exclusive pack at no extra cost. That is 11 Exclusive drum packs in the app, on top of Factory 64. There is no download button. This site only describes the packs.",
-        "href": "/exclusive",
-        "cta": "View Exclusive",
         "stills": [
           {
             "image": "/assets/updates/exclusive-packs-poster.jpg",
             "alt": "Exclusive Pro poster: 11 drum kits, unlocked in the app with Pro."
           }
-        ]
+        ],
+        "href": "/exclusive",
+        "cta": "View Exclusive"
       },
       {
         "id": "studio-workflow-refresh",
@@ -1666,8 +1666,6 @@
         "status": "shipped",
         "title": "Версия 1.21 уже в Google Play",
         "ticker": "Версия 1.21 уже в Google Play",
-        "summary": "Версия 1.21 уже в Google Play. Вторая страница пэда с виниловой пластинкой, Keep Playing на последнем ритме, часы ударных и канал микшера для клавиш.",
-        "imagesCarousel": true,
         "tickerMore": [
           "Виниловая пластинка на второй странице пэда",
           "Keep Playing на последнем ритме",
@@ -1675,6 +1673,7 @@
           "У клавиш свой канал в микшере",
           "Панель частиц рисует ноту, которую вы играете"
         ],
+        "summary": "Версия 1.21 уже в Google Play. Вторая страница пэда с виниловой пластинкой, Keep Playing на последнем ритме, часы ударных и канал микшера для клавиш.",
         "sections": [
           {
             "title": "Пэд",
@@ -1730,13 +1729,22 @@
             "image": "/assets/updates/121/phone/keep-playing.jpg",
             "alt": "Pattern repeats на последнем ритме, с KEEP PLAYING."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-20",
         "status": "shipped",
         "title": "Теперь в Google Play: версия 1.20, одна покупка, 20 миров Sound FX и 4754 сэмпла ударных",
         "ticker": "Версия 1.20 уже в Google Play",
+        "tickerMore": [
+          "Двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ",
+          "4754 сэмпла ударных на устройстве, в 16 стилях",
+          "Восемь каналов ударных: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice",
+          "Лупер записывает ровно то, что вы слышите",
+          "Мастеринг экспортирует WAV, FLAC и MP3 320",
+          "Одна покупка: без рекламы, без встроенных покупок, без аккаунта, без разрешения на интернет"
+        ],
         "summary": "Версия 1.20 уже в Google Play. Одна покупка: без подписки, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет, поэтому всё работает офлайн на телефоне.",
         "sections": [
           {
@@ -1769,14 +1777,6 @@
               "64 пресета Factory и 128 пресетов Exclusive."
             ]
           }
-        ],
-        "tickerMore": [
-          "Двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ",
-          "4754 сэмпла ударных на устройстве, в 16 стилях",
-          "Восемь каналов ударных: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice",
-          "Лупер записывает ровно то, что вы слышите",
-          "Мастеринг экспортирует WAV, FLAC и MP3 320",
-          "Одна покупка: без рекламы, без встроенных покупок, без аккаунта, без разрешения на интернет"
         ]
       },
       {
@@ -1784,8 +1784,16 @@
         "status": "shipped",
         "title": "Версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
         "ticker": "Версия 1.19 в Google Play",
+        "tickerMore": [
+          "Четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb",
+          "Двадцать миров Sound FX, до четырёх сразу",
+          "Trance Gate режет звук на 16 шагов и может идти в темпе ударных",
+          "Shimmer Reverb сдвигает хвост вверх или вниз на выбранный интервал",
+          "У каждого сэмпла ударных есть Low, Mid, High, срез и усиление",
+          "Copy и Paste для сэмплов ударных вместе с их ручками",
+          "128 пресетов Exclusive в 16 стилях"
+        ],
         "summary": "Версия 1.19 в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Четыре новых мира Sound FX",
@@ -1814,17 +1822,6 @@
             ]
           }
         ],
-        "href": "/exclusive-presets",
-        "cta": "Все 16 стилей",
-        "tickerMore": [
-          "Четыре новых мира Sound FX: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb",
-          "Двадцать миров Sound FX, до четырёх сразу",
-          "Trance Gate режет звук на 16 шагов и может идти в темпе ударных",
-          "Shimmer Reverb сдвигает хвост вверх или вниз на выбранный интервал",
-          "У каждого сэмпла ударных есть Low, Mid, High, срез и усиление",
-          "Copy и Paste для сэмплов ударных вместе с их ручками",
-          "128 пресетов Exclusive в 16 стилях"
-        ],
         "stills": [
           {
             "image": "/assets/updates/119/sound-fx.jpg",
@@ -1838,7 +1835,10 @@
             "image": "/assets/updates/119/presets.jpg",
             "alt": "Пресеты Exclusive версии 1.19: страница Psytrance, восемь пресетов, Mind Lead открыт."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "href": "/exclusive-presets",
+        "cta": "Все 16 стилей"
       },
       {
         "id": "app-1-18",
@@ -1885,7 +1885,6 @@
         "title": "Версия 1.16 с четырьмя новыми мирами Sound FX",
         "ticker": "Версия 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов",
         "summary": "Версия 1.16 вышла в Google Play 19 ноября 2026. В ней четыре новых мира Sound FX: Analog Delay, Bitcrusher, Ring Mod и Granular, и их можно собирать в цепочку до четырёх сразу. Пресеты Factory 64 пересобраны под новые эффекты, добавлен банк Custom. В ударных до 33 ритмов в каждом наборе, Pan и Pitch на каждом канале, и смена набора прямо во время игры. Auto в выборе стиля задаёт BPM, Swing, Ratchet и Humanize. Входная строка микрофона теперь формирует запись, а канал лупера или микрофона можно сохранить так, как он звучит. В Настройках есть Panic, а также исправления отображения и стабильности.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Sound FX",
@@ -1946,7 +1945,8 @@
             "image": "/assets/updates/116/granular-w630.jpg",
             "alt": "Granular, мир Sound FX 16 в версии 1.16: до восьми зёрен, а Freeze удерживает буфер."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-15-in-development",
@@ -1954,7 +1954,6 @@
         "title": "Версия 1.15 с Humanize, Ratchet и пользовательскими наборами ударных",
         "ticker": "Версия 1.15 с Humanize, Ratchet и пользовательскими наборами ударных",
         "summary": "Версия 1.15. В ней ручки Humanize и Ratchet в окне ударных, стили Custom с кнопкой New, вёрстка под телефоны и планшеты без обрезки, очищенные жанровые сэмплы, одноразовое сохранение сессии Last Auto save 1.14 при обновлении с 1.14 и более стабильная смена наборов ударных.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "В версии 1.15",
@@ -1970,8 +1969,6 @@
             ]
           }
         ],
-        "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "Версия 1.15 в Google Play: обзор Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer и Mastering.",
         "stills": [
           {
             "image": "/assets/updates/115/en/01-sound.jpg",
@@ -2005,7 +2002,10 @@
             "image": "/assets/updates/115/en/08-mastering.jpg",
             "alt": "Мастеринг: громкость LUFS, интенсивность, ширина стерео, Mono, Phone check, A/B и Export."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "banner": "/assets/updates/115/en/00-feature.jpg",
+        "bannerAlt": "Версия 1.15 в Google Play: обзор Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer и Mastering."
       },
       {
         "id": "app-1-14-in-development",
@@ -2059,7 +2059,6 @@
             ]
           }
         ],
-        "imagesCarousel": true,
         "stills": [
           {
             "image": "/assets/updates/genre-random-114.jpg",
@@ -2113,7 +2112,8 @@
             "image": "/assets/updates/mic-editor-114.jpg",
             "alt": "Версия 1.14: MIC EDITOR с COPY и PASTE, полосами TRIM и LOOP и ручками FADE IN и FADE OUT."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -2121,8 +2121,6 @@
         "title": "Версия 1.13 с настоящим эффектом FM, новым окном Sound FX и EQ в dB",
         "ticker": "Версия 1.13 с 4-операторным FM, страницами Sound FX и EQ в dB",
         "summary": "Версия 1.13 принесла эти изменения в Google Play. В ней настоящий эффект FM с 4 операторами и 8 алгоритмами, новое окно Sound FX со страницами, ручки во всех окнах эффектов и EQ в dB.",
-        "href": "/guide",
-        "cta": "Открыть руководство",
         "sections": [
           {
             "title": "FM",
@@ -2182,12 +2180,15 @@
             "image": "/assets/updates/sound-fx-113-algos.jpg",
             "alt": "Плитки алгоритмов FM в версии 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (выбран), A6 1 to 3, A7 Stack+2 и A8 Organ."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "Открыть руководство"
       },
       {
         "id": "app-1-12-mixer-demo",
         "status": "shipped",
         "title": "Версия 1.12 с аналоговым микшером и окном мастеринга",
+        "ticker": "Версия 1.12 с аналоговым микшером и окном мастеринга",
         "summary": "",
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Видео: аналоговый микшер в версии 1.12",
@@ -2265,17 +2266,19 @@
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
           ]
-        },
-        "ticker": "Версия 1.12 с аналоговым микшером и окном мастеринга"
+        }
       },
       {
         "id": "app-1-11-loaded-keep-playing",
         "status": "shipped",
         "title": "С версии 1.11, теперь в Google Play: свои сэмплы в ударных, Keep playing и октава для каждой волны",
         "ticker": "Теперь в Google Play: до 88 своих сэмплов в каждом ряду ударных, с обрезкой",
+        "tickerMore": [
+          "Теперь в Google Play: Keep playing в редакторах Loop и Mic, чтобы запись доигрывала до конца",
+          "Теперь в Google Play: своя октава для каждой волны, долгим нажатием на клавишу волны",
+          "Теперь в Google Play: повторы паттерна до 88 и смена наборов ударных в LIVE"
+        ],
         "summary": "С версии 1.11, теперь в Google Play с версией 1.15: банк LOADED до 88 своих сэмплов в каждом ряду ударных, с обрезкой и сохранёнными регуляторами для каждого сэмпла. А также Keep playing в редакторах Loop и Mic, повторы паттерна до 88, своя октава для каждой волны и смена наборов ударных в LIVE. Сессии переносят загруженные сэмплы на другой телефон.",
-        "href": "/guide",
-        "cta": "Открыть руководство",
         "sections": [
           {
             "title": "Ударные",
@@ -2328,11 +2331,6 @@
             ]
           }
         ],
-        "tickerMore": [
-          "Теперь в Google Play: Keep playing в редакторах Loop и Mic, чтобы запись доигрывала до конца",
-          "Теперь в Google Play: своя октава для каждой волны, долгим нажатием на клавишу волны",
-          "Теперь в Google Play: повторы паттерна до 88 и смена наборов ударных в LIVE"
-        ],
         "stills": [
           {
             "image": "/assets/guide/drum-loaded-trim-phone.jpg",
@@ -2342,16 +2340,22 @@
             "image": "/assets/guide/keep-playing-phone.jpg",
             "alt": "Окно PATTERN REPEATS 1, открытое из ячейки ритма в Loop Editor: клавиши от 1 до 10, поле с надписью 1-88, горящая бесконечность, DEFAULT, KEEP PLAYING с горящим золотым огоньком и CLOSE."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "Открыть руководство"
       },
       {
         "id": "app-1-10-loop-editor-drums",
         "status": "shipped",
         "title": "С версии 1.10, теперь в Google Play: Loop Editor, запись до 30 минут и полное сохранение сессии",
         "ticker": "Теперь в Google Play: новый редактор лупов, в том числе для Mic, с обрезкой, EQ и выбором, какой ритм ударных играет вместе с лупом и сколько раз он повторяется",
+        "tickerMore": [
+          "Теперь в Google Play: переключение наборов ударных вживую или во время записи, без щелчков",
+          "Теперь в Google Play: Load Console и реальный прогресс в процентах при сохранении и загрузке сессии",
+          "Теперь в Google Play: S (solo) на каждом канале лупера и Mic, а STOP действительно останавливает канал до нажатия PLAY",
+          "Теперь в Google Play: заметно меньше памяти и приветственный звук"
+        ],
         "summary": "С версии 1.10, теперь в Google Play с версией 1.15: новый редактор лупов и тот же Mic Editor, запись до 30 минут, полное сохранение сессии с New session, пресеты в окне Custom Frequency, выбор сэмплов ударных с Factory, Exclusive и Authentic для Voice, и сэмплы на каждый ритм с автосохранением. А также шесть ручек звука на каждом ряду ударных, копирование и вставка ритмов, Clear и Redo на ударных и новые клавиши и окна в аппаратном стиле. А также Mute и Solo в каналах Looper и Mic, Load Console с LOAD, SAVE, EDIT и удалением для каждой сессии и реальный прогресс при сохранении и загрузке. Также заметно меньше памяти.",
-        "href": "/guide",
-        "cta": "Открыть руководство",
         "sections": [
           {
             "title": "Лупер",
@@ -2440,12 +2444,8 @@
             ]
           }
         ],
-        "tickerMore": [
-          "Теперь в Google Play: переключение наборов ударных вживую или во время записи, без щелчков",
-          "Теперь в Google Play: Load Console и реальный прогресс в процентах при сохранении и загрузке сессии",
-          "Теперь в Google Play: S (solo) на каждом канале лупера и Mic, а STOP действительно останавливает канал до нажатия PLAY",
-          "Теперь в Google Play: заметно меньше памяти и приветственный звук"
-        ]
+        "href": "/guide",
+        "cta": "Открыть руководство"
       },
       {
         "id": "app-1-09-waves-drums",
@@ -2471,14 +2471,14 @@
         "title": "Эксклюзивные паки в Pro",
         "ticker": "Exclusive в Pro",
         "summary": "С версии 1.08: кто покупает Pro, получает пак Exclusive без доплаты. Это 11 эксклюзивных наборов ударных в приложении, в дополнение к Factory 64. Кнопки скачивания нет. Сайт только описывает паки.",
-        "href": "/exclusive",
-        "cta": "Открыть Exclusive",
         "stills": [
           {
             "image": "/assets/updates/exclusive-packs-poster.jpg",
             "alt": "Постер Exclusive для Pro: 11 наборов ударных, открытие внутри приложения."
           }
-        ]
+        ],
+        "href": "/exclusive",
+        "cta": "Открыть Exclusive"
       },
       {
         "id": "studio-workflow-refresh",
@@ -2496,8 +2496,6 @@
         "status": "shipped",
         "title": "الإصدار 1.21 متاح الآن على Google Play",
         "ticker": "الإصدار 1.21 متاح الآن على Google Play",
-        "summary": "الإصدار 1.21 متاح الآن على Google Play. صفحة ثانية في اللوح مع أسطوانة فينيل، وKEEP PLAYING في الإيقاع الأخير، وساعة للطبول، وقناة ميكسر للمفاتيح.",
-        "imagesCarousel": true,
         "tickerMore": [
           "أسطوانة فينيل في الصفحة الثانية من اللوح",
           "KEEP PLAYING في الإيقاع الأخير",
@@ -2505,6 +2503,7 @@
           "للمفاتيح قناتها في الميكسر",
           "لوحة الجزيئات ترسم النوتة التي تعزفها"
         ],
+        "summary": "الإصدار 1.21 متاح الآن على Google Play. صفحة ثانية في اللوح مع أسطوانة فينيل، وKEEP PLAYING في الإيقاع الأخير، وساعة للطبول، وقناة ميكسر للمفاتيح.",
         "sections": [
           {
             "title": "اللوح",
@@ -2560,13 +2559,22 @@
             "image": "/assets/updates/121/phone/keep-playing.jpg",
             "alt": "Pattern repeats في الإيقاع الأخير، مع KEEP PLAYING."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-20",
         "status": "shipped",
         "title": "الآن على Google Play: الإصدار 1.20، شراء واحد مع 20 عالماً في Sound FX و4754 عيّنة طبول",
         "ticker": "الإصدار 1.20 متاح الآن على Google Play",
+        "tickerMore": [
+          "عشرون عالماً في Sound FX، حتى أربعة في سلسلة، ولكل واحد EQ خاص به",
+          "4754 عيّنة طبول على الجهاز، في 16 أسلوباً",
+          "ثماني قنوات طبول: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
+          "اللوبر يسجّل بالضبط ما تسمعه",
+          "الماسترنغ يصدّر WAV, FLAC, MP3 320",
+          "شراء واحد: بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت"
+        ],
         "summary": "الإصدار 1.20 متاح الآن على Google Play. شراء بدفعة واحدة: بلا اشتراك وبلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال.",
         "sections": [
           {
@@ -2599,14 +2607,6 @@
               "64 إعداد Factory و128 إعداد Exclusive."
             ]
           }
-        ],
-        "tickerMore": [
-          "عشرون عالماً في Sound FX، حتى أربعة في سلسلة، ولكل واحد EQ خاص به",
-          "4754 عيّنة طبول على الجهاز، في 16 أسلوباً",
-          "ثماني قنوات طبول: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice",
-          "اللوبر يسجّل بالضبط ما تسمعه",
-          "الماسترنغ يصدّر WAV, FLAC, MP3 320",
-          "شراء واحد: بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت"
         ]
       },
       {
@@ -2614,8 +2614,16 @@
         "status": "shipped",
         "title": "الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
         "ticker": "الإصدار 1.19 على Google Play",
+        "tickerMore": [
+          "أربعة عوالم Sound FX جديدة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb",
+          "عشرون عالماً في Sound FX، حتى أربعة معاً",
+          "Trance Gate يقطّع الصوت إلى 16 خطوة، ويمكن ربطه بإيقاع الطبول",
+          "Shimmer Reverb يرفع ذيل الصدى أو يخفضه بالفاصل الذي تختاره",
+          "لكل عيّنة طبول Low وMid وHigh، مع قطع للترددات ومستوى كسب",
+          "Copy وPaste لعيّنات الطبول مع مقابضها",
+          "128 إعداداً من Exclusive في 16 أسلوباً"
+        ],
         "summary": "الإصدار 1.19 على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "أربعة عوالم Sound FX جديدة",
@@ -2644,17 +2652,6 @@
             ]
           }
         ],
-        "href": "/exclusive-presets",
-        "cta": "كل الأساليب الـ 16",
-        "tickerMore": [
-          "أربعة عوالم Sound FX جديدة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb",
-          "عشرون عالماً في Sound FX، حتى أربعة معاً",
-          "Trance Gate يقطّع الصوت إلى 16 خطوة، ويمكن ربطه بإيقاع الطبول",
-          "Shimmer Reverb يرفع ذيل الصدى أو يخفضه بالفاصل الذي تختاره",
-          "لكل عيّنة طبول Low وMid وHigh، مع قطع للترددات ومستوى كسب",
-          "Copy وPaste لعيّنات الطبول مع مقابضها",
-          "128 إعداداً من Exclusive في 16 أسلوباً"
-        ],
         "stills": [
           {
             "image": "/assets/updates/119/sound-fx.jpg",
@@ -2668,7 +2665,10 @@
             "image": "/assets/updates/119/presets.jpg",
             "alt": "إعدادات Exclusive في الإصدار 1.19: صفحة Psytrance، ثمانية إعدادات، وMind Lead مفتوح."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "href": "/exclusive-presets",
+        "cta": "كل الأساليب الـ 16"
       },
       {
         "id": "app-1-18",
@@ -2715,7 +2715,6 @@
         "title": "الإصدار 1.16 مع أربعة عوالم Sound FX جديدة",
         "ticker": "الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات",
         "summary": "صدر الإصدار 1.16 على Google Play في 19 نوفمبر 2026. يضيف أربعة عوالم Sound FX: Analog Delay وBitcrusher وRing Mod وGranular، ويمكن جمع حتى أربعة معاً في سلسلة واحدة. أُعيد تصميم إعدادات Factory 64 المسبقة حول التأثيرات الجديدة، وأُضيف بنك Custom. في الطبول حتى 33 إيقاعاً في كل طقم، وPan وPitch في كل قناة، وتبديل الطقم أثناء العزف. Auto في اختيار النمط يضبط BPM وSwing وRatchet وHumanize. صف إدخال الميكروفون يشكّل التسجيل الآن، ويمكن حفظ قناة لوبر أو ميكروفون كما تُسمع. في الإعدادات توجد Panic، مع إصلاحات للعرض والاستقرار.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "Sound FX",
@@ -2776,7 +2775,8 @@
             "image": "/assets/updates/116/granular-w630.jpg",
             "alt": "Granular، عالم Sound FX 16 في الإصدار 1.16: حتى ثماني حبّات، وFreeze يثبّت المخزن."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-15-in-development",
@@ -2784,7 +2784,6 @@
         "title": "الإصدار 1.15 مع Humanize وRatchet وأطقم طبول مخصصة",
         "ticker": "الإصدار 1.15 مع Humanize وRatchet وأطقم طبول مخصصة",
         "summary": "الإصدار 1.15 يضم مقبضي Humanize وRatchet في نافذة الطبول، وأنماط Custom مع زر New، وتخطيطات تناسب الهواتف والأجهزة اللوحية بلا قص، وعينات أنواع منظّفة، وحفظاً لمرة واحدة باسم Last Auto save 1.14 عند التحديث من 1.14، وتبديلاً أكثر ثباتاً لأطقم الطبول.",
-        "imagesCarousel": true,
         "sections": [
           {
             "title": "في الإصدار 1.15",
@@ -2800,8 +2799,6 @@
             ]
           }
         ],
-        "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "الإصدار 1.15 على Google Play: نظرة على Sound وSound FX وPad وLooper وMic وDrums وMixer وMastering.",
         "stills": [
           {
             "image": "/assets/updates/115/en/01-sound.jpg",
@@ -2835,7 +2832,10 @@
             "image": "/assets/updates/115/en/08-mastering.jpg",
             "alt": "الماسترنغ: ارتفاع LUFS، والشدة، وعرض الستيريو، وMono، وPhone check، وA/B، والتصدير."
           }
-        ]
+        ],
+        "imagesCarousel": true,
+        "banner": "/assets/updates/115/en/00-feature.jpg",
+        "bannerAlt": "الإصدار 1.15 على Google Play: نظرة على Sound وSound FX وPad وLooper وMic وDrums وMixer وMastering."
       },
       {
         "id": "app-1-14-in-development",
@@ -2889,7 +2889,6 @@
             ]
           }
         ],
-        "imagesCarousel": true,
         "stills": [
           {
             "image": "/assets/updates/genre-random-114.jpg",
@@ -2943,7 +2942,8 @@
             "image": "/assets/updates/mic-editor-114.jpg",
             "alt": "الإصدار 1.14: MIC EDITOR مع COPY وPASTE وشريطي TRIM وLOOP ومقبضي FADE IN وFADE OUT."
           }
-        ]
+        ],
+        "imagesCarousel": true
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -2951,8 +2951,6 @@
         "title": "الإصدار 1.13 مع مؤثر FM حقيقي، ونافذة Sound FX جديدة، وEQ بوحدة dB",
         "ticker": "الإصدار 1.13 مع FM بأربعة مشغلات، وصفحات في Sound FX، وEQ بوحدة dB",
         "summary": "الإصدار 1.13 أضاف هذه التغييرات على Google Play. يضم مؤثر FM حقيقياً بأربعة مشغلات و8 خوارزميات، ونافذة Sound FX جديدة بصفحات، ومقابض في كل نوافذ المؤثرات، وEQ بوحدة dB.",
-        "href": "/guide",
-        "cta": "افتح الدليل",
         "sections": [
           {
             "title": "FM",
@@ -3012,12 +3010,15 @@
             "image": "/assets/updates/sound-fx-113-algos.jpg",
             "alt": "مربعات خوارزميات FM في الإصدار 1.13: A1 Stack وA2 Y وA3 Branch وA4 Twin mod وA5 2 Stacks (محدد) وA6 1 to 3 وA7 Stack+2 وA8 Organ."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "افتح الدليل"
       },
       {
         "id": "app-1-12-mixer-demo",
         "status": "shipped",
         "title": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ",
+        "ticker": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ",
         "summary": "",
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "فيديو: مازج تناظري في الإصدار 1.12",
@@ -3095,17 +3096,19 @@
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
           ]
-        },
-        "ticker": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ"
+        }
       },
       {
         "id": "app-1-11-loaded-keep-playing",
         "status": "shipped",
         "title": "منذ الإصدار 1.11، الآن على Google Play: عيناتك الخاصة في الطبول وKeep playing وأوكتاف لكل موجة",
         "ticker": "الآن على Google Play: حتى 88 من عيناتك في كل صف طبول، مع القص",
+        "tickerMore": [
+          "الآن على Google Play: Keep playing في محرري Loop وMic، ليُعزف التسجيل حتى نهايته",
+          "الآن على Google Play: أوكتاف لكل موجة، بضغط مطوّل على مفتاح الموجة",
+          "الآن على Google Play: تكرار النمط حتى 88، وتبديل أطقم الطبول في LIVE"
+        ],
         "summary": "منذ الإصدار 1.11، الآن على Google Play مع الإصدار 1.15: بنك LOADED يصل إلى 88 من عيناتك في كل صف طبول، مع القص ومقابض محفوظة لكل عينة. وأيضاً Keep playing في محرري Loop وMic، وتكرار النمط حتى 88، وأوكتاف لكل موجة، وتبديل أطقم الطبول في LIVE. والجلسات تنقل العينات المحمّلة إلى هاتف آخر.",
-        "href": "/guide",
-        "cta": "افتح الدليل",
         "sections": [
           {
             "title": "الطبول",
@@ -3158,11 +3161,6 @@
             ]
           }
         ],
-        "tickerMore": [
-          "الآن على Google Play: Keep playing في محرري Loop وMic، ليُعزف التسجيل حتى نهايته",
-          "الآن على Google Play: أوكتاف لكل موجة، بضغط مطوّل على مفتاح الموجة",
-          "الآن على Google Play: تكرار النمط حتى 88، وتبديل أطقم الطبول في LIVE"
-        ],
         "stills": [
           {
             "image": "/assets/guide/drum-loaded-trim-phone.jpg",
@@ -3172,16 +3170,22 @@
             "image": "/assets/guide/keep-playing-phone.jpg",
             "alt": "نافذة PATTERN REPEATS 1 مفتوحة من مربع إيقاع في Loop Editor: المفاتيح من 1 إلى 10، وخانة مكتوب فيها 1-88، واللانهاية مضاءة، وDEFAULT، وKEEP PLAYING بضوئه الذهبي مضاءً، وCLOSE."
           }
-        ]
+        ],
+        "href": "/guide",
+        "cta": "افتح الدليل"
       },
       {
         "id": "app-1-10-loop-editor-drums",
         "status": "shipped",
         "title": "منذ الإصدار 1.10، الآن على Google Play: Loop Editor، وتسجيل حتى 30 دقيقة، وحفظ كامل للجلسة",
         "ticker": "الآن على Google Play: محرر لوب جديد، ولقنوات Mic أيضاً، مع القص وEQ واختيار أي إيقاع طبول يعزف مع اللوب وكم مرة يتكرر",
+        "tickerMore": [
+          "الآن على Google Play: تبديل مجموعات الطبول أثناء العزف أو التسجيل، بلا نقرات",
+          "الآن على Google Play: Load Console وتقدّم حقيقي بالنسبة المئوية عند حفظ الجلسة أو تحميلها",
+          "الآن على Google Play: زر S (انفراد) في كل قناة لوبر وMic، وزر STOP يوقف القناة فعلاً حتى تضغط PLAY",
+          "الآن على Google Play: استهلاك أقل بكثير للذاكرة، وصوت ترحيب"
+        ],
         "summary": "منذ الإصدار 1.10، الآن على Google Play مع الإصدار 1.15: محرر لوب جديد ونفس Mic Editor، وتسجيل حتى 30 دقيقة، وحفظ كامل للجلسة مع New session، وإعدادات في نافذة Custom Frequency، ومنتقي عينات للطبول مع Factory وExclusive وAuthentic لـ Voice، وعيّنات لكل إيقاع مع حفظ تلقائي. وأيضًا ستة مقابض صوت في كل صف طبول، ونسخ ولصق الإيقاعات، وClear وRedo في الطبول، ومفاتيح ونوافذ جديدة بنمط الأجهزة. وأيضاً كتم وانفراد في قنوات Looper وMic، وLoad Console مع LOAD وSAVE وEDIT وحذف لكل جلسة، وتقدّم حقيقي عند الحفظ والتحميل. كما أن استهلاك الذاكرة أقل بكثير.",
-        "href": "/guide",
-        "cta": "افتح الدليل",
         "sections": [
           {
             "title": "اللوبر",
@@ -3270,12 +3274,8 @@
             ]
           }
         ],
-        "tickerMore": [
-          "الآن على Google Play: تبديل مجموعات الطبول أثناء العزف أو التسجيل، بلا نقرات",
-          "الآن على Google Play: Load Console وتقدّم حقيقي بالنسبة المئوية عند حفظ الجلسة أو تحميلها",
-          "الآن على Google Play: زر S (انفراد) في كل قناة لوبر وMic، وزر STOP يوقف القناة فعلاً حتى تضغط PLAY",
-          "الآن على Google Play: استهلاك أقل بكثير للذاكرة، وصوت ترحيب"
-        ]
+        "href": "/guide",
+        "cta": "افتح الدليل"
       },
       {
         "id": "app-1-09-waves-drums",
@@ -3301,14 +3301,14 @@
         "title": "حزم Exclusive في Pro",
         "ticker": "Exclusive في Pro",
         "summary": "منذ الإصدار 1.08: من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية. ذلك 11 حزمة طبول Exclusive داخل التطبيق، إضافة إلى Factory 64. لا يوجد زر تنزيل. الموقع يصف الحزم فقط.",
-        "href": "/exclusive",
-        "cta": "عرض Exclusive",
         "stills": [
           {
             "image": "/assets/updates/exclusive-packs-poster.jpg",
             "alt": "ملصق Exclusive لـ Pro: 11 حزمة طبول، والفتح داخل التطبيق."
           }
-        ]
+        ],
+        "href": "/exclusive",
+        "cta": "عرض Exclusive"
       },
       {
         "id": "studio-workflow-refresh",

@@ -2,12 +2,6 @@
   "he": {
     "id": "pad",
     "title": "Pad",
-    "tipsBeginner": [
-      "מחזיקים תו קודם ורק אז גוררים על הפד. הסאונד עוקב אחרי האצבע כל עוד התו מנגן.",
-      "כשמרימים את האצבע, הפד חוזר בהחלקה למרכז, והסאונד חוזר לרגיל מעצמו.",
-      "כשהמקלדת השנייה פתוחה, הנובים WAH, OCT וגם Vibrato מוסתרים כדי לתת מקום למקשים. סוגרים אותה כדי להחזיר אותם."
-    ],
-    "tipAdvanced": "מדליקים גם LOOP וגם DRUM בנוסף ל KEY. החזקת חלוקה חוזרת אז על התופים ועל הלופים יחד, בקצב BPM של התופים, והחזקת STOP מנמיכה גם אותם.",
     "steps": [
       {
         "text": "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין LIVE PERFORMANCE PAD ל VINYL RECORD. האפליקציה נפתחת על פד ההופעה.",
@@ -57,17 +51,17 @@
         "text": "הקשה על +, ליד שורת הקולות, פותחת מקלדת שנייה מעל הראשונה, אוקטבה אחת גבוה יותר. אותו + נמצא גם במסך Sound, והמקלדת השנייה נשארת פתוחה כשעוברים בין Pad ל Sound. הקשה נוספת סוגרת אותה.",
         "img": "/assets/guide/c/pad16-dual.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "מחזיקים תו קודם ורק אז גוררים על הפד. הסאונד עוקב אחרי האצבע כל עוד התו מנגן.",
+      "כשמרימים את האצבע, הפד חוזר בהחלקה למרכז, והסאונד חוזר לרגיל מעצמו.",
+      "כשהמקלדת השנייה פתוחה, הנובים WAH, OCT וגם Vibrato מוסתרים כדי לתת מקום למקשים. סוגרים אותה כדי להחזיר אותם."
+    ],
+    "tipAdvanced": "מדליקים גם LOOP וגם DRUM בנוסף ל KEY. החזקת חלוקה חוזרת אז על התופים ועל הלופים יחד, בקצב BPM של התופים, והחזקת STOP מנמיכה גם אותם."
   },
   "en": {
     "id": "pad",
     "title": "Pad",
-    "tipsBeginner": [
-      "Hold a note first, then drag on the pad. The sound follows your finger while the note plays.",
-      "When you lift your finger, the pad glides back to the center, so the sound returns to normal by itself.",
-      "With the second keyboard open, the WAH, OCT, and Vibrato knobs hide to give the keys room. Close it to get them back."
-    ],
-    "tipAdvanced": "Turn on LOOP and DRUM as well as KEY. Holding a division then stutters the drums and your loops together, in time with the drum BPM, and holding STOP drops them out too.",
     "steps": [
       {
         "text": "Two pages. The arrows on the title, or a swipe of the title row, move between LIVE PERFORMANCE PAD and VINYL RECORD. The app opens on the live pad.",
@@ -117,17 +111,17 @@
         "text": "A tap on +, next to the voice row, opens a second keyboard above the first, one octave higher. The same + is on the Sound screen, and the second keyboard stays open when you switch between Pad and Sound. Another tap closes it.",
         "img": "/assets/guide/c/pad16-dual.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Hold a note first, then drag on the pad. The sound follows your finger while the note plays.",
+      "When you lift your finger, the pad glides back to the center, so the sound returns to normal by itself.",
+      "With the second keyboard open, the WAH, OCT, and Vibrato knobs hide to give the keys room. Close it to get them back."
+    ],
+    "tipAdvanced": "Turn on LOOP and DRUM as well as KEY. Holding a division then stutters the drums and your loops together, in time with the drum BPM, and holding STOP drops them out too."
   },
   "ru": {
     "id": "pad",
     "title": "Pad",
-    "tipsBeginner": [
-      "Сначала удерживайте ноту, потом ведите пальцем по паду. Звук следует за пальцем, пока нота играет.",
-      "Когда вы убираете палец, пад плавно возвращается в центр, и звук сам становится обычным.",
-      "Когда вторая клавиатура открыта, регуляторы WAH, OCT и Vibrato скрываются, чтобы клавишам хватило места. Закройте её, чтобы вернуть их."
-    ],
-    "tipAdvanced": "Включите LOOP и DRUM вместе с KEY. Тогда удержание деления повторяет ударные и лупы вместе, в темпе BPM ударных, а удержание STOP заглушает и их.",
     "steps": [
       {
         "text": "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают LIVE PERFORMANCE PAD и VINYL RECORD. Приложение открывается на живом пэде.",
@@ -177,17 +171,17 @@
         "text": "Нажатие на +, рядом с рядом голосов, открывает вторую клавиатуру над первой, на октаву выше. Тот же + есть на экране Sound, и вторая клавиатура остаётся открытой при переходе между Pad и Sound. Ещё одно нажатие закрывает её.",
         "img": "/assets/guide/c/pad16-dual.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Сначала удерживайте ноту, потом ведите пальцем по паду. Звук следует за пальцем, пока нота играет.",
+      "Когда вы убираете палец, пад плавно возвращается в центр, и звук сам становится обычным.",
+      "Когда вторая клавиатура открыта, регуляторы WAH, OCT и Vibrato скрываются, чтобы клавишам хватило места. Закройте её, чтобы вернуть их."
+    ],
+    "tipAdvanced": "Включите LOOP и DRUM вместе с KEY. Тогда удержание деления повторяет ударные и лупы вместе, в темпе BPM ударных, а удержание STOP заглушает и их."
   },
   "ar": {
     "id": "pad",
     "title": "Pad",
-    "tipsBeginner": [
-      "أمسك نوتة أولاً، ثم اسحب على اللوحة. يتبع الصوت إصبعك ما دامت النوتة تُعزف.",
-      "عند رفع إصبعك تعود اللوحة بانسياب إلى المركز، فيعود الصوت إلى طبيعته من تلقاء نفسه.",
-      "عند فتح لوحة المفاتيح الثانية تختفي المقابض WAH وOCT وVibrato لإفساح المجال للمفاتيح. أغلقها لتعود."
-    ],
-    "tipAdvanced": "شغّل LOOP وDRUM مع KEY. عندها يكرّر إمساك أحد التقسيمات الطبول واللوبات معاً، بحسب BPM الطبول، وإمساك STOP يخفتها أيضاً.",
     "steps": [
       {
         "text": "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين LIVE PERFORMANCE PAD وVINYL RECORD. يفتح التطبيق على لوح العزف.",
@@ -237,6 +231,12 @@
         "text": "الضغط على +، بجانب صف الأصوات، يفتح لوحة مفاتيح ثانية فوق الأولى، أوكتافاً أعلى. نفس الـ + موجود على شاشة Sound، وتبقى لوحة المفاتيح الثانية مفتوحة عند التنقل بين Pad وSound. ضغط آخر يغلقها.",
         "img": "/assets/guide/c/pad16-dual.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "أمسك نوتة أولاً، ثم اسحب على اللوحة. يتبع الصوت إصبعك ما دامت النوتة تُعزف.",
+      "عند رفع إصبعك تعود اللوحة بانسياب إلى المركز، فيعود الصوت إلى طبيعته من تلقاء نفسه.",
+      "عند فتح لوحة المفاتيح الثانية تختفي المقابض WAH وOCT وVibrato لإفساح المجال للمفاتيح. أغلقها لتعود."
+    ],
+    "tipAdvanced": "شغّل LOOP وDRUM مع KEY. عندها يكرّر إمساك أحد التقسيمات الطبول واللوبات معاً، بحسب BPM الطبول، وإمساك STOP يخفتها أيضاً."
   }
 }

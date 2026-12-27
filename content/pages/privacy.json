@@ -3,17 +3,13 @@
     "eyebrow": "TRUST / TRANSPARENCY / LOCAL-FIRST",
     "titleTop": "מדיניות",
     "titleEm": "פרטיות.",
-    "back": "חזרה לאתר",
-    "home": "דף הבית",
-    "features": "יכולות",
-    "architecture": "איך זה עובד",
-    "guide": "מדריך למשתמש",
-    "terms": "תנאי שימוש",
     "hero": "העמוד הזה מסביר בפשטות איך L Studio מתייחסת להרשאות, לאודיו ולמידע שנוצר בזמן היצירה.",
-    "intro": "L Studio בנויה כתחנת עבודה מקומית. האודיו שלך, הפריסטים שלך והסשנים שלך לא צריכים לעבור דרך שרת כדי להפוך לרגע מוזיקלי.",
     "date": "עודכן לאחרונה: 8 באוקטובר 2026",
     "principle": "עיקרון ראשון: הכל נשאר אצלך.",
     "principleBody": "L Studio בנויה כתחנת עבודה מקומית. האודיו שלך, הפריסטים שלך והסשנים שלך לא צריכים לעבור דרך שרת כדי להפוך לרגע מוזיקלי.",
+    "badgeTop": "LOCAL",
+    "badgeBottom": "PROCESSING",
+    "scopeKicker": "SCOPE",
     "scope": "היקף המדיניות",
     "scopeTitle": "התחייבות",
     "scopeBody": "מדיניות זו חלה על אפליקציית L Studio לאנדרואיד ועל האתר הנלווה בכתובת l-studio.studio. האפליקציה מקומית. האתר סופר צפיות בעמודים ושומר את ההרשמות לגישה מוקדמת שכבר נאספו, כפי שמתואר למטה.",
@@ -23,6 +19,7 @@
       "ללא אנליטיקה באפליקציה",
       "ללא העלאת אודיו אוטומטית"
     ],
+    "intro": "L Studio בנויה כתחנת עבודה מקומית. האודיו שלך, הפריסטים שלך והסשנים שלך לא צריכים לעבור דרך שרת כדי להפוך לרגע מוזיקלי.",
     "sections": [
       {
         "title": "איזה מידע נאסף",
@@ -62,29 +59,28 @@
         "body": "רכישה בתשלום של L Studio Pro אינה מוצעת באתר הזה כרגע. אין באתר קופה או תשלום בכרטיס. אם הרכישה תחזור בהמשך, המדיניות הזו תעודכן."
       }
     ],
+    "privacyLabel": "פרטיות",
+    "contactKicker": "CONTACT",
     "contact": "יש לך שאלה?",
     "contactBody": "לשאלות פרטיות בנוגע ל L Studio, פנו אל",
-    "privacyLabel": "פרטיות",
-    "badgeTop": "LOCAL",
-    "badgeBottom": "PROCESSING",
-    "scopeKicker": "SCOPE",
-    "contactKicker": "CONTACT"
+    "back": "חזרה לאתר",
+    "home": "דף הבית",
+    "features": "יכולות",
+    "architecture": "איך זה עובד",
+    "guide": "מדריך למשתמש",
+    "terms": "תנאי שימוש"
   },
   "en": {
     "eyebrow": "TRUST / TRANSPARENCY / LOCAL-FIRST",
     "titleTop": "Privacy",
     "titleEm": "policy.",
-    "back": "Back to site",
-    "home": "Home",
-    "features": "Features",
-    "architecture": "How it works",
-    "guide": "User guide",
-    "terms": "Terms",
     "hero": "This page explains, in plain language, how L Studio handles permissions, audio and the information created while you work.",
-    "intro": "L Studio is designed as a local workstation. Your audio, presets and sessions do not need to pass through a server to become a musical moment.",
     "date": "Last updated: October 8, 2026",
     "principle": "First principle: it stays with you.",
     "principleBody": "L Studio is designed as a local workstation. Your audio, presets and sessions do not need to pass through a server to become a musical moment.",
+    "badgeTop": "LOCAL",
+    "badgeBottom": "PROCESSING",
+    "scopeKicker": "SCOPE",
     "scope": "Policy scope",
     "scopeTitle": "A clear promise.",
     "scopeBody": "This policy applies to the L Studio Android application and to the companion website at l-studio.studio. The app is local-first. The website counts page views and keeps the Early Access signups it already collected, as described below.",
@@ -94,6 +90,7 @@
       "No analytics in the app",
       "No automatic audio upload"
     ],
+    "intro": "L Studio is designed as a local workstation. Your audio, presets and sessions do not need to pass through a server to become a musical moment.",
     "sections": [
       {
         "title": "What information is collected",
@@ -133,29 +130,28 @@
         "body": "Paid L Studio Pro is not offered for purchase on this website at this time. There is no card checkout on the site. If purchasing returns later, this policy will be updated."
       }
     ],
+    "privacyLabel": "Privacy",
+    "contactKicker": "CONTACT",
     "contact": "Have a question?",
     "contactBody": "For privacy questions about L Studio, contact",
-    "privacyLabel": "Privacy",
-    "badgeTop": "LOCAL",
-    "badgeBottom": "PROCESSING",
-    "scopeKicker": "SCOPE",
-    "contactKicker": "CONTACT"
+    "back": "Back to site",
+    "home": "Home",
+    "features": "Features",
+    "architecture": "How it works",
+    "guide": "User guide",
+    "terms": "Terms"
   },
   "ru": {
     "eyebrow": "TRUST / TRANSPARENCY / LOCAL-FIRST",
     "titleTop": "Политика",
     "titleEm": "приватности.",
-    "back": "Вернуться на сайт",
-    "home": "Главная",
-    "features": "Возможности",
-    "architecture": "Как это работает",
-    "guide": "Руководство",
-    "terms": "Условия",
     "hero": "Здесь простыми словами объясняется, как L Studio работает с разрешениями, аудио и данными, которые создаются во время работы.",
-    "intro": "L Studio создана как локальная рабочая станция. Вашему аудио, пресетам и сессиям не нужно проходить через сервер.",
     "date": "Обновлено: 8 октября 2026",
     "principle": "Главный принцип: всё остаётся у вас.",
     "principleBody": "L Studio создана как локальная рабочая станция. Вашему аудио, пресетам и сессиям не нужно проходить через сервер.",
+    "badgeTop": "LOCAL",
+    "badgeBottom": "PROCESSING",
+    "scopeKicker": "SCOPE",
     "scope": "Область политики",
     "scopeTitle": "Чёткое обещание.",
     "scopeBody": "Эта политика относится к Android-приложению L Studio и к сопутствующему сайту l-studio.studio. Приложение работает локально. Сайт считает просмотры страниц и хранит уже собранные заявки Early Access, как описано ниже.",
@@ -165,6 +161,7 @@
       "Без аналитики в приложении",
       "Без автоматической загрузки аудио"
     ],
+    "intro": "L Studio создана как локальная рабочая станция. Вашему аудио, пресетам и сессиям не нужно проходить через сервер.",
     "sections": [
       {
         "title": "Какие данные собираются",
@@ -204,29 +201,28 @@
         "body": "Платная покупка L Studio Pro на этом сайте сейчас не предлагается. На сайте нет оплаты картой. Если покупка появится позже, эта политика будет обновлена."
       }
     ],
+    "privacyLabel": "Приватность",
+    "contactKicker": "CONTACT",
     "contact": "Есть вопрос?",
     "contactBody": "По вопросам конфиденциальности L Studio пишите на",
-    "privacyLabel": "Приватность",
-    "badgeTop": "LOCAL",
-    "badgeBottom": "PROCESSING",
-    "scopeKicker": "SCOPE",
-    "contactKicker": "CONTACT"
+    "back": "Вернуться на сайт",
+    "home": "Главная",
+    "features": "Возможности",
+    "architecture": "Как это работает",
+    "guide": "Руководство",
+    "terms": "Условия"
   },
   "ar": {
     "eyebrow": "TRUST / TRANSPARENCY / LOCAL-FIRST",
     "titleTop": "سياسة",
     "titleEm": "الخصوصية.",
-    "back": "العودة إلى الموقع",
-    "home": "الرئيسية",
-    "features": "المزايا",
-    "architecture": "كيف يعمل",
-    "guide": "دليل المستخدم",
-    "terms": "الشروط",
     "hero": "تشرح هذه الصفحة ببساطة كيف تتعامل L Studio مع الأذونات والصوت والمعلومات التي يتم إنشاؤها أثناء العمل.",
-    "intro": "صُممت L Studio كمحطة عمل محلية. لا يحتاج صوتك وإعداداتك وجلساتك إلى المرور عبر خادم.",
     "date": "آخر تحديث: 8 أكتوبر 2026",
     "principle": "المبدأ الأول: كل شيء يبقى لديك.",
     "principleBody": "صُممت L Studio كمحطة عمل محلية. لا يحتاج صوتك وإعداداتك وجلساتك إلى المرور عبر خادم.",
+    "badgeTop": "LOCAL",
+    "badgeBottom": "PROCESSING",
+    "scopeKicker": "SCOPE",
     "scope": "نطاق السياسة",
     "scopeTitle": "وعد واضح.",
     "scopeBody": "تنطبق هذه السياسة على تطبيق L Studio لنظام Android وعلى الموقع المصاحب l-studio.studio. التطبيق محلي أولاً. يحصي الموقع مشاهدات الصفحات ويحتفظ بتسجيلات الوصول المبكر التي جُمعت سابقاً، كما هو موضح أدناه.",
@@ -236,6 +232,7 @@
       "بلا تحليلات في التطبيق",
       "بلا رفع تلقائي للصوت"
     ],
+    "intro": "صُممت L Studio كمحطة عمل محلية. لا يحتاج صوتك وإعداداتك وجلساتك إلى المرور عبر خادم.",
     "sections": [
       {
         "title": "ما المعلومات التي يتم جمعها",
@@ -275,12 +272,15 @@
         "body": "لا يُعرض شراء L Studio Pro المدفوع على هذا الموقع في الوقت الحالي. لا توجد عملية دفع بالبطاقة على الموقع. إذا عاد الشراء لاحقاً، ستُحدَّث هذه السياسة."
       }
     ],
+    "privacyLabel": "الخصوصية",
+    "contactKicker": "CONTACT",
     "contact": "هل لديك سؤال؟",
     "contactBody": "لأسئلة الخصوصية حول L Studio، تواصل عبر",
-    "privacyLabel": "الخصوصية",
-    "badgeTop": "LOCAL",
-    "badgeBottom": "PROCESSING",
-    "scopeKicker": "SCOPE",
-    "contactKicker": "CONTACT"
+    "back": "العودة إلى الموقع",
+    "home": "الرئيسية",
+    "features": "المزايا",
+    "architecture": "كيف يعمل",
+    "guide": "دليل المستخدم",
+    "terms": "الشروط"
   }
 }

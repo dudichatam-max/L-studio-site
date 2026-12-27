@@ -200,12 +200,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "אפשר לשנות צעדים בזמן שהתבנית מנגנת. אין צורך לעצור. מתחילים לנגן ואז מתקנים מה שלא מרגיש נכון.",
-      "עבודת התופים נשמרת מעצמה: כשעוברים למקצב או לקיט אחר, יוצאים ממסך Drum, שולחים את האפליקציה לרקע או שומרים סשן.",
-      "Random בונה תבנית לפי הכללים של הז'אנר שנבחר, לא סתם רעש. בוחרים ז'אנר בלחיצה ארוכה על Drum Kits, מקישים RANDOM ומתקנים רק מה שלא מרגיש נכון."
-    ],
-    "tipAdvanced": "אפשר לשרשר מקצבים לשיר. נותנים למקצבים 1, 2 וגם 3 מספר חזרות, למשל 4. התופים מנגנים את מקצב 1 ארבע פעמים, אחר כך 2, אחר כך 3, ואז חוזרים ל 1. מקצבים שנשארו ב Default מדולגים כשהתופים ממשיכים הלאה, ואינסוף נשאר על המקצב עד שמשנים.",
     "steps": [
       {
         "text": "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות. בזמן הקלטת WAV או MIDI השעון הזהוב של ההקלטה תופס את מקומו.",
@@ -255,7 +249,13 @@
         "text": "REDO, בשורה העליונה של התופים, חוזר אחורה בשינויים שעשיתם בתופים: צעדים, סאמפלים, עוצמות, שמאל וימין, כפתורי הסאונד והקצב. כל הקשה חוזרת צעד אחד.",
         "img": "/assets/guide/c/drum-head.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "אפשר לשנות צעדים בזמן שהתבנית מנגנת. אין צורך לעצור. מתחילים לנגן ואז מתקנים מה שלא מרגיש נכון.",
+      "עבודת התופים נשמרת מעצמה: כשעוברים למקצב או לקיט אחר, יוצאים ממסך Drum, שולחים את האפליקציה לרקע או שומרים סשן.",
+      "Random בונה תבנית לפי הכללים של הז'אנר שנבחר, לא סתם רעש. בוחרים ז'אנר בלחיצה ארוכה על Drum Kits, מקישים RANDOM ומתקנים רק מה שלא מרגיש נכון."
+    ],
+    "tipAdvanced": "אפשר לשרשר מקצבים לשיר. נותנים למקצבים 1, 2 וגם 3 מספר חזרות, למשל 4. התופים מנגנים את מקצב 1 ארבע פעמים, אחר כך 2, אחר כך 3, ואז חוזרים ל 1. מקצבים שנשארו ב Default מדולגים כשהתופים ממשיכים הלאה, ואינסוף נשאר על המקצב עד שמשנים."
   },
   "en": {
     "id": "drum",
@@ -458,12 +458,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "You can change steps while the pattern plays. You do not need to stop. Start the drums, then fix what feels off.",
-      "Your drum work saves itself: when you switch rhythm or kit, leave the Drum screen, send the app to the background, or save a session.",
-      "Random builds a pattern from the rules of the chosen genre. It is not pure noise. Pick a genre with a long-press on Drum Kits, tap RANDOM, and edit only what feels off."
-    ],
-    "tipAdvanced": "Chain rhythms into a song. Give rhythms 1, 2, and 3 a repeat count, such as 4. The drums play rhythm 1 four times, then 2, then 3, then back to 1. Rhythms left on Default are skipped when the drums move on, and infinity stays on a rhythm until you change it.",
     "steps": [
       {
         "text": "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed. While WAV or MIDI is recording, the gold recording clock takes its place.",
@@ -513,7 +507,13 @@
         "text": "REDO, in the drum header, steps back through your drum changes: steps, samples, volumes, left and right, the sound knobs, and the rhythm. Each tap goes back one step.",
         "img": "/assets/guide/c/drum-head.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "You can change steps while the pattern plays. You do not need to stop. Start the drums, then fix what feels off.",
+      "Your drum work saves itself: when you switch rhythm or kit, leave the Drum screen, send the app to the background, or save a session.",
+      "Random builds a pattern from the rules of the chosen genre. It is not pure noise. Pick a genre with a long-press on Drum Kits, tap RANDOM, and edit only what feels off."
+    ],
+    "tipAdvanced": "Chain rhythms into a song. Give rhythms 1, 2, and 3 a repeat count, such as 4. The drums play rhythm 1 four times, then 2, then 3, then back to 1. Rhythms left on Default are skipped when the drums move on, and infinity stays on a rhythm until you change it."
   },
   "ru": {
     "id": "drum",
@@ -716,12 +716,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Шаги можно менять, пока паттерн играет. Останавливать не нужно. Запустите ударные и поправьте то, что звучит не так.",
-      "Работа с ударными сохраняется сама: когда вы меняете ритм или набор, уходите с экрана Drum, сворачиваете приложение или сохраняете сессию.",
-      "Random строит паттерн по правилам выбранного жанра, а не просто шум. Выберите жанр долгим нажатием на Drum Kits, нажмите RANDOM и правьте только то, что не нравится."
-    ],
-    "tipAdvanced": "Соедините ритмы в песню. Задайте ритмам 1, 2 и 3 число повторов, например 4. Ударные сыграют ритм 1 четыре раза, потом 2, потом 3 и вернутся к 1. Ритмы с Default пропускаются, когда ударные идут дальше, а бесконечность остаётся на ритме, пока вы его не смените.",
     "steps": [
       {
         "text": "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы. Во время записи WAV или MIDI их место занимают золотые часы записи.",
@@ -771,7 +765,13 @@
         "text": "REDO в верхней строке ударных возвращает назад ваши изменения: шаги, сэмплы, громкости, панораму, ручки звука и ритм. Каждое нажатие возвращает один шаг.",
         "img": "/assets/guide/c/drum-head.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Шаги можно менять, пока паттерн играет. Останавливать не нужно. Запустите ударные и поправьте то, что звучит не так.",
+      "Работа с ударными сохраняется сама: когда вы меняете ритм или набор, уходите с экрана Drum, сворачиваете приложение или сохраняете сессию.",
+      "Random строит паттерн по правилам выбранного жанра, а не просто шум. Выберите жанр долгим нажатием на Drum Kits, нажмите RANDOM и правьте только то, что не нравится."
+    ],
+    "tipAdvanced": "Соедините ритмы в песню. Задайте ритмам 1, 2 и 3 число повторов, например 4. Ударные сыграют ритм 1 четыре раза, потом 2, потом 3 и вернутся к 1. Ритмы с Default пропускаются, когда ударные идут дальше, а бесконечность остаётся на ритме, пока вы его не смените."
   },
   "ar": {
     "id": "drum",
@@ -974,12 +974,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "يمكنك تغيير الخطوات أثناء عزف النمط. لا حاجة للإيقاف. شغّل الطبول ثم صحّح ما لا يبدو مناسباً.",
-      "عملك على الطبول يُحفظ تلقائياً: عند تبديل الإيقاع أو الطقم، أو مغادرة شاشة Drum، أو إرسال التطبيق إلى الخلفية، أو حفظ جلسة.",
-      "Random يبني نمطاً وفق قواعد النوع المختار، وليس ضوضاء عشوائية. اختر النوع بضغط مطوّل على Drum Kits، ثم اضغط RANDOM وعدّل فقط ما لا يعجبك."
-    ],
-    "tipAdvanced": "اربط الإيقاعات في أغنية. أعطِ الإيقاعات 1 و2 و3 عدد تكرار، مثل 4. تعزف الطبول الإيقاع 1 أربع مرات، ثم 2، ثم 3، ثم تعود إلى 1. الإيقاعات على Default تُتجاوز عندما تنتقل الطبول، واللانهاية تبقى على الإيقاع حتى تغيّره.",
     "steps": [
       {
         "text": "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة. أثناء تسجيل WAV أو MIDI تأخذ ساعة التسجيل الذهبية مكانها.",
@@ -1029,6 +1023,12 @@
         "text": "REDO، في الصف العلوي للطبول، يعود خطوة إلى الوراء في تغييرات الطبول: الخطوات والعينات ومستويات الصوت واليسار واليمين ومقابض الصوت والإيقاع. كل نقرة تعود خطوة واحدة.",
         "img": "/assets/guide/c/drum-head.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "يمكنك تغيير الخطوات أثناء عزف النمط. لا حاجة للإيقاف. شغّل الطبول ثم صحّح ما لا يبدو مناسباً.",
+      "عملك على الطبول يُحفظ تلقائياً: عند تبديل الإيقاع أو الطقم، أو مغادرة شاشة Drum، أو إرسال التطبيق إلى الخلفية، أو حفظ جلسة.",
+      "Random يبني نمطاً وفق قواعد النوع المختار، وليس ضوضاء عشوائية. اختر النوع بضغط مطوّل على Drum Kits، ثم اضغط RANDOM وعدّل فقط ما لا يعجبك."
+    ],
+    "tipAdvanced": "اربط الإيقاعات في أغنية. أعطِ الإيقاعات 1 و2 و3 عدد تكرار، مثل 4. تعزف الطبول الإيقاع 1 أربع مرات، ثم 2، ثم 3، ثم تعود إلى 1. الإيقاعات على Default تُتجاوز عندما تنتقل الطبول، واللانهاية تبقى على الإيقاع حتى تغيّره."
   }
 }

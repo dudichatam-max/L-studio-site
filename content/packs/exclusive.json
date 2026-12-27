@@ -1,20 +1,19 @@
 {
   "he": {
-    "navLabel": "בלעדי",
     "eyebrow": "L-STUDIO / EXCLUSIVE",
     "title": "אחת עשרה חבילות.",
     "titleEm": "כלול ב Pro.",
     "intro": "קו נפרד משמונה ערכות התופים של Factory. אחת עשרה חבילות תופים, ובכל אחת 8 ערוצים וגם 8 סגנונות. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה.",
-    "imageAlt": "כרזת חבילת תופים בלעדית",
     "comingSoon": "כלול ב Pro",
-    "stylesHeading": "סגנונות",
-    "demoLabel": "סרטון",
+    "presetsButton": "128 פריסטים",
+    "imageAlt": "כרזת חבילת תופים בלעדית",
     "packs": [
       {
         "id": "afro-techno",
         "name": "Afro Techno",
         "tagline": "DESERT. GROOVE. DROP.",
         "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/09-afro-techno.jpg",
         "styles": [
           "Sahara Pulse",
           "Gnawa Step",
@@ -25,7 +24,6 @@
           "Desert Peak",
           "Night Medina"
         ],
-        "image": "/assets/exclusive/09-afro-techno.jpg",
         "demos": []
       },
       {
@@ -33,6 +31,7 @@
         "name": "Victory Peak",
         "tagline": "UNITY. FIRE. PEAK.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/10-victory-peak.jpg",
         "styles": [
           "War Horn",
           "Bone March",
@@ -43,7 +42,6 @@
           "Summit Choir",
           "Eternal Peak"
         ],
-        "image": "/assets/exclusive/10-victory-peak.jpg",
         "demos": [
           {
             "style": "Bone March",
@@ -56,6 +54,7 @@
         "name": "Healing Journey",
         "tagline": "BREATH. LIGHT. RETURN.",
         "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/11-healing-journey.jpg",
         "styles": [
           "Safe Room",
           "Soft Breath",
@@ -66,7 +65,6 @@
           "Clear Sky",
           "Soft Return"
         ],
-        "image": "/assets/exclusive/11-healing-journey.jpg",
         "demos": [
           {
             "style": "Deep Roots",
@@ -79,6 +77,7 @@
         "name": "Deep Ocean",
         "tagline": "PRESSURE. HUNT. SURFACE.",
         "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "styles": [
           "Pressure Drop",
           "Blue Abyss",
@@ -89,7 +88,6 @@
           "Predator Circle",
           "Surface Break"
         ],
-        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "demos": []
       },
       {
@@ -97,6 +95,7 @@
         "name": "Kreepy Bastard",
         "tagline": "MOLD. DROP. FULL KREEP.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "styles": [
           "Mold Room",
           "Twisted Spores",
@@ -107,7 +106,6 @@
           "Night Crawl",
           "Full Kreep"
         ],
-        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "demos": [
           {
             "style": "Twisted Spores",
@@ -120,6 +118,7 @@
         "name": "Brazilian Trap",
         "tagline": "ORISHA. BATIDA. DROP.",
         "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "styles": [
           "Iemanjá Drift",
           "Exu Crossroads",
@@ -130,7 +129,6 @@
           "Yansã Storm",
           "Zumbi Ember"
         ],
-        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "demos": []
       },
       {
@@ -138,6 +136,7 @@
         "name": "Lofi Desert",
         "tagline": "DUST. VEIL. HORIZON.",
         "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "styles": [
           "Sphinx Dust",
           "Isis Veil",
@@ -148,7 +147,6 @@
           "Nut of Stars",
           "Horizon of Horus"
         ],
-        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "demos": []
       },
       {
@@ -156,6 +154,7 @@
         "name": "Middle Tech",
         "tagline": "JINN. LASER. SEAL.",
         "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/16-middle-tech.jpg",
         "styles": [
           "Jinn Signal",
           "Ifrit Drive",
@@ -166,7 +165,6 @@
           "Chrome Simurgh",
           "Seal of Solomon"
         ],
-        "image": "/assets/exclusive/16-middle-tech.jpg",
         "demos": []
       },
       {
@@ -174,6 +172,7 @@
         "name": "Organic Steps",
         "tagline": "ROOT. GROWL. STEP.",
         "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/17-organic-steps.jpg",
         "styles": [
           "Arena Wobble",
           "Garage Riddim",
@@ -184,7 +183,6 @@
           "Riddim Wood",
           "Scrap Metal"
         ],
-        "image": "/assets/exclusive/17-organic-steps.jpg",
         "demos": []
       },
       {
@@ -192,6 +190,7 @@
         "name": "Ithaca Road",
         "tagline": "HARBOR. BRONZE. RETURN.",
         "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "styles": [
           "Harbor Longing 82",
           "Fleet Rising 96",
@@ -202,7 +201,6 @@
           "Lure Thread 88",
           "Threshold Return 92"
         ],
-        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "demos": []
       },
       {
@@ -210,6 +208,7 @@
         "name": "Ithaca Remains",
         "tagline": "ROOT. GLASS. REMAIN.",
         "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "styles": [
           "Harbor Deep 140",
           "Cedar Oar 141",
@@ -220,28 +219,28 @@
           "Glass Siren 142",
           "Threshold Peak 143"
         ],
-        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "demos": []
       }
     ],
-    "presetsButton": "128 פריסטים"
+    "stylesHeading": "סגנונות",
+    "demoLabel": "סרטון",
+    "navLabel": "בלעדי"
   },
   "en": {
-    "navLabel": "Exclusive",
     "eyebrow": "L-STUDIO / EXCLUSIVE",
     "title": "Eleven packs.",
     "titleEm": "Included with Pro.",
     "intro": "A separate line from the eight Factory Drums kits. Eleven drum packs, each with 8 channels and 8 styles. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button.",
-    "imageAlt": "Exclusive drum pack poster",
     "comingSoon": "Included with Pro",
-    "stylesHeading": "Styles",
-    "demoLabel": "Video",
+    "presetsButton": "128 presets",
+    "imageAlt": "Exclusive drum pack poster",
     "packs": [
       {
         "id": "afro-techno",
         "name": "Afro Techno",
         "tagline": "DESERT. GROOVE. DROP.",
         "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/09-afro-techno.jpg",
         "styles": [
           "Sahara Pulse",
           "Gnawa Step",
@@ -252,7 +251,6 @@
           "Desert Peak",
           "Night Medina"
         ],
-        "image": "/assets/exclusive/09-afro-techno.jpg",
         "demos": []
       },
       {
@@ -260,6 +258,7 @@
         "name": "Victory Peak",
         "tagline": "UNITY. FIRE. PEAK.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/10-victory-peak.jpg",
         "styles": [
           "War Horn",
           "Bone March",
@@ -270,7 +269,6 @@
           "Summit Choir",
           "Eternal Peak"
         ],
-        "image": "/assets/exclusive/10-victory-peak.jpg",
         "demos": [
           {
             "style": "Bone March",
@@ -283,6 +281,7 @@
         "name": "Healing Journey",
         "tagline": "BREATH. LIGHT. RETURN.",
         "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/11-healing-journey.jpg",
         "styles": [
           "Safe Room",
           "Soft Breath",
@@ -293,7 +292,6 @@
           "Clear Sky",
           "Soft Return"
         ],
-        "image": "/assets/exclusive/11-healing-journey.jpg",
         "demos": [
           {
             "style": "Deep Roots",
@@ -306,6 +304,7 @@
         "name": "Deep Ocean",
         "tagline": "PRESSURE. HUNT. SURFACE.",
         "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "styles": [
           "Pressure Drop",
           "Blue Abyss",
@@ -316,7 +315,6 @@
           "Predator Circle",
           "Surface Break"
         ],
-        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "demos": []
       },
       {
@@ -324,6 +322,7 @@
         "name": "Kreepy Bastard",
         "tagline": "MOLD. DROP. FULL KREEP.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "styles": [
           "Mold Room",
           "Twisted Spores",
@@ -334,7 +333,6 @@
           "Night Crawl",
           "Full Kreep"
         ],
-        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "demos": [
           {
             "style": "Twisted Spores",
@@ -347,6 +345,7 @@
         "name": "Brazilian Trap",
         "tagline": "ORISHA. BATIDA. DROP.",
         "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "styles": [
           "Iemanjá Drift",
           "Exu Crossroads",
@@ -357,7 +356,6 @@
           "Yansã Storm",
           "Zumbi Ember"
         ],
-        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "demos": []
       },
       {
@@ -365,6 +363,7 @@
         "name": "Lofi Desert",
         "tagline": "DUST. VEIL. HORIZON.",
         "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "styles": [
           "Sphinx Dust",
           "Isis Veil",
@@ -375,7 +374,6 @@
           "Nut of Stars",
           "Horizon of Horus"
         ],
-        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "demos": []
       },
       {
@@ -383,6 +381,7 @@
         "name": "Middle Tech",
         "tagline": "JINN. LASER. SEAL.",
         "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/16-middle-tech.jpg",
         "styles": [
           "Jinn Signal",
           "Ifrit Drive",
@@ -393,7 +392,6 @@
           "Chrome Simurgh",
           "Seal of Solomon"
         ],
-        "image": "/assets/exclusive/16-middle-tech.jpg",
         "demos": []
       },
       {
@@ -401,6 +399,7 @@
         "name": "Organic Steps",
         "tagline": "ROOT. GROWL. STEP.",
         "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/17-organic-steps.jpg",
         "styles": [
           "Arena Wobble",
           "Garage Riddim",
@@ -411,7 +410,6 @@
           "Riddim Wood",
           "Scrap Metal"
         ],
-        "image": "/assets/exclusive/17-organic-steps.jpg",
         "demos": []
       },
       {
@@ -419,6 +417,7 @@
         "name": "Ithaca Road",
         "tagline": "HARBOR. BRONZE. RETURN.",
         "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "styles": [
           "Harbor Longing 82",
           "Fleet Rising 96",
@@ -429,7 +428,6 @@
           "Lure Thread 88",
           "Threshold Return 92"
         ],
-        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "demos": []
       },
       {
@@ -437,6 +435,7 @@
         "name": "Ithaca Remains",
         "tagline": "ROOT. GLASS. REMAIN.",
         "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "styles": [
           "Harbor Deep 140",
           "Cedar Oar 141",
@@ -447,28 +446,28 @@
           "Glass Siren 142",
           "Threshold Peak 143"
         ],
-        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "demos": []
       }
     ],
-    "presetsButton": "128 presets"
+    "stylesHeading": "Styles",
+    "demoLabel": "Video",
+    "navLabel": "Exclusive"
   },
   "ru": {
-    "navLabel": "Эксклюзив",
     "eyebrow": "L-STUDIO / EXCLUSIVE",
     "title": "Одиннадцать паков.",
     "titleEm": "Входит в Pro.",
     "intro": "Отдельная линейка, не восемь наборов Factory Drums. Одиннадцать ударных паков, в каждом 8 каналов и 8 стилей. Кто покупает Pro, получает пак Exclusive без доплаты, и кнопки скачивания нет.",
-    "imageAlt": "Постер эксклюзивного ударного пака",
     "comingSoon": "Входит в Pro",
-    "stylesHeading": "Стили",
-    "demoLabel": "Видео",
+    "presetsButton": "128 пресетов",
+    "imageAlt": "Постер эксклюзивного ударного пака",
     "packs": [
       {
         "id": "afro-techno",
         "name": "Afro Techno",
         "tagline": "DESERT. GROOVE. DROP.",
         "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/09-afro-techno.jpg",
         "styles": [
           "Sahara Pulse",
           "Gnawa Step",
@@ -479,7 +478,6 @@
           "Desert Peak",
           "Night Medina"
         ],
-        "image": "/assets/exclusive/09-afro-techno.jpg",
         "demos": []
       },
       {
@@ -487,6 +485,7 @@
         "name": "Victory Peak",
         "tagline": "UNITY. FIRE. PEAK.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/10-victory-peak.jpg",
         "styles": [
           "War Horn",
           "Bone March",
@@ -497,7 +496,6 @@
           "Summit Choir",
           "Eternal Peak"
         ],
-        "image": "/assets/exclusive/10-victory-peak.jpg",
         "demos": [
           {
             "style": "Bone March",
@@ -510,6 +508,7 @@
         "name": "Healing Journey",
         "tagline": "BREATH. LIGHT. RETURN.",
         "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/11-healing-journey.jpg",
         "styles": [
           "Safe Room",
           "Soft Breath",
@@ -520,7 +519,6 @@
           "Clear Sky",
           "Soft Return"
         ],
-        "image": "/assets/exclusive/11-healing-journey.jpg",
         "demos": [
           {
             "style": "Deep Roots",
@@ -533,6 +531,7 @@
         "name": "Deep Ocean",
         "tagline": "PRESSURE. HUNT. SURFACE.",
         "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "styles": [
           "Pressure Drop",
           "Blue Abyss",
@@ -543,7 +542,6 @@
           "Predator Circle",
           "Surface Break"
         ],
-        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "demos": []
       },
       {
@@ -551,6 +549,7 @@
         "name": "Kreepy Bastard",
         "tagline": "MOLD. DROP. FULL KREEP.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "styles": [
           "Mold Room",
           "Twisted Spores",
@@ -561,7 +560,6 @@
           "Night Crawl",
           "Full Kreep"
         ],
-        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "demos": [
           {
             "style": "Twisted Spores",
@@ -574,6 +572,7 @@
         "name": "Brazilian Trap",
         "tagline": "ORISHA. BATIDA. DROP.",
         "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "styles": [
           "Iemanjá Drift",
           "Exu Crossroads",
@@ -584,7 +583,6 @@
           "Yansã Storm",
           "Zumbi Ember"
         ],
-        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "demos": []
       },
       {
@@ -592,6 +590,7 @@
         "name": "Lofi Desert",
         "tagline": "DUST. VEIL. HORIZON.",
         "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "styles": [
           "Sphinx Dust",
           "Isis Veil",
@@ -602,7 +601,6 @@
           "Nut of Stars",
           "Horizon of Horus"
         ],
-        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "demos": []
       },
       {
@@ -610,6 +608,7 @@
         "name": "Middle Tech",
         "tagline": "JINN. LASER. SEAL.",
         "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/16-middle-tech.jpg",
         "styles": [
           "Jinn Signal",
           "Ifrit Drive",
@@ -620,7 +619,6 @@
           "Chrome Simurgh",
           "Seal of Solomon"
         ],
-        "image": "/assets/exclusive/16-middle-tech.jpg",
         "demos": []
       },
       {
@@ -628,6 +626,7 @@
         "name": "Organic Steps",
         "tagline": "ROOT. GROWL. STEP.",
         "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/17-organic-steps.jpg",
         "styles": [
           "Arena Wobble",
           "Garage Riddim",
@@ -638,7 +637,6 @@
           "Riddim Wood",
           "Scrap Metal"
         ],
-        "image": "/assets/exclusive/17-organic-steps.jpg",
         "demos": []
       },
       {
@@ -646,6 +644,7 @@
         "name": "Ithaca Road",
         "tagline": "HARBOR. BRONZE. RETURN.",
         "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "styles": [
           "Harbor Longing 82",
           "Fleet Rising 96",
@@ -656,7 +655,6 @@
           "Lure Thread 88",
           "Threshold Return 92"
         ],
-        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "demos": []
       },
       {
@@ -664,6 +662,7 @@
         "name": "Ithaca Remains",
         "tagline": "ROOT. GLASS. REMAIN.",
         "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "styles": [
           "Harbor Deep 140",
           "Cedar Oar 141",
@@ -674,28 +673,28 @@
           "Glass Siren 142",
           "Threshold Peak 143"
         ],
-        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "demos": []
       }
     ],
-    "presetsButton": "128 пресетов"
+    "stylesHeading": "Стили",
+    "demoLabel": "Видео",
+    "navLabel": "Эксклюзив"
   },
   "ar": {
-    "navLabel": "حصري",
     "eyebrow": "L-STUDIO / EXCLUSIVE",
     "title": "إحدى عشرة حزمة.",
     "titleEm": "مع Pro.",
     "intro": "خط منفصل عن حزم الطبول الثماني في Factory. إحدى عشرة حزمة طبول، وفي كل واحدة 8 قنوات و8 أساليب. من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل.",
-    "imageAlt": "ملصق حزمة طبول حصرية",
     "comingSoon": "مع Pro",
-    "stylesHeading": "الأساليب",
-    "demoLabel": "فيديو",
+    "presetsButton": "128 إعداداً",
+    "imageAlt": "ملصق حزمة طبول حصرية",
     "packs": [
       {
         "id": "afro-techno",
         "name": "Afro Techno",
         "tagline": "DESERT. GROOVE. DROP.",
         "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/09-afro-techno.jpg",
         "styles": [
           "Sahara Pulse",
           "Gnawa Step",
@@ -706,7 +705,6 @@
           "Desert Peak",
           "Night Medina"
         ],
-        "image": "/assets/exclusive/09-afro-techno.jpg",
         "demos": []
       },
       {
@@ -714,6 +712,7 @@
         "name": "Victory Peak",
         "tagline": "UNITY. FIRE. PEAK.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/10-victory-peak.jpg",
         "styles": [
           "War Horn",
           "Bone March",
@@ -724,7 +723,6 @@
           "Summit Choir",
           "Eternal Peak"
         ],
-        "image": "/assets/exclusive/10-victory-peak.jpg",
         "demos": [
           {
             "style": "Bone March",
@@ -737,6 +735,7 @@
         "name": "Healing Journey",
         "tagline": "BREATH. LIGHT. RETURN.",
         "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/11-healing-journey.jpg",
         "styles": [
           "Safe Room",
           "Soft Breath",
@@ -747,7 +746,6 @@
           "Clear Sky",
           "Soft Return"
         ],
-        "image": "/assets/exclusive/11-healing-journey.jpg",
         "demos": [
           {
             "style": "Deep Roots",
@@ -760,6 +758,7 @@
         "name": "Deep Ocean",
         "tagline": "PRESSURE. HUNT. SURFACE.",
         "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "styles": [
           "Pressure Drop",
           "Blue Abyss",
@@ -770,7 +769,6 @@
           "Predator Circle",
           "Surface Break"
         ],
-        "image": "/assets/exclusive/12-deep-ocean.jpg",
         "demos": []
       },
       {
@@ -778,6 +776,7 @@
         "name": "Kreepy Bastard",
         "tagline": "MOLD. DROP. FULL KREEP.",
         "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "styles": [
           "Mold Room",
           "Twisted Spores",
@@ -788,7 +787,6 @@
           "Night Crawl",
           "Full Kreep"
         ],
-        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
         "demos": [
           {
             "style": "Twisted Spores",
@@ -801,6 +799,7 @@
         "name": "Brazilian Trap",
         "tagline": "ORISHA. BATIDA. DROP.",
         "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "styles": [
           "Iemanjá Drift",
           "Exu Crossroads",
@@ -811,7 +810,6 @@
           "Yansã Storm",
           "Zumbi Ember"
         ],
-        "image": "/assets/exclusive/14-brazilian-trap.jpg",
         "demos": []
       },
       {
@@ -819,6 +817,7 @@
         "name": "Lofi Desert",
         "tagline": "DUST. VEIL. HORIZON.",
         "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "styles": [
           "Sphinx Dust",
           "Isis Veil",
@@ -829,7 +828,6 @@
           "Nut of Stars",
           "Horizon of Horus"
         ],
-        "image": "/assets/exclusive/15-lofi-desert.jpg",
         "demos": []
       },
       {
@@ -837,6 +835,7 @@
         "name": "Middle Tech",
         "tagline": "JINN. LASER. SEAL.",
         "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/16-middle-tech.jpg",
         "styles": [
           "Jinn Signal",
           "Ifrit Drive",
@@ -847,7 +846,6 @@
           "Chrome Simurgh",
           "Seal of Solomon"
         ],
-        "image": "/assets/exclusive/16-middle-tech.jpg",
         "demos": []
       },
       {
@@ -855,6 +853,7 @@
         "name": "Organic Steps",
         "tagline": "ROOT. GROWL. STEP.",
         "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/17-organic-steps.jpg",
         "styles": [
           "Arena Wobble",
           "Garage Riddim",
@@ -865,7 +864,6 @@
           "Riddim Wood",
           "Scrap Metal"
         ],
-        "image": "/assets/exclusive/17-organic-steps.jpg",
         "demos": []
       },
       {
@@ -873,6 +871,7 @@
         "name": "Ithaca Road",
         "tagline": "HARBOR. BRONZE. RETURN.",
         "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "styles": [
           "Harbor Longing 82",
           "Fleet Rising 96",
@@ -883,7 +882,6 @@
           "Lure Thread 88",
           "Threshold Return 92"
         ],
-        "image": "/assets/exclusive/18-ithaca-road.jpg",
         "demos": []
       },
       {
@@ -891,6 +889,7 @@
         "name": "Ithaca Remains",
         "tagline": "ROOT. GLASS. REMAIN.",
         "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "styles": [
           "Harbor Deep 140",
           "Cedar Oar 141",
@@ -901,10 +900,11 @@
           "Glass Siren 142",
           "Threshold Peak 143"
         ],
-        "image": "/assets/exclusive/19-ithaca-remains.jpg",
         "demos": []
       }
     ],
-    "presetsButton": "128 إعداداً"
+    "stylesHeading": "الأساليب",
+    "demoLabel": "فيديو",
+    "navLabel": "حصري"
   }
 }

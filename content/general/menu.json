@@ -3,52 +3,52 @@
     "features": "מה יש בפנים",
     "architecture": "איך זה עובד",
     "vision": "החזון",
-    "privacy": "פרטיות",
     "cta": "להכיר את L-Studio",
     "faq": "שאלות ותשובות",
     "guide": "מדריך למשתמש",
-    "terms": "תנאי שימוש",
+    "updates": "עדכונים",
     "pro": "Pro",
     "exclusive": "בלעדי",
-    "updates": "עדכונים"
+    "privacy": "פרטיות",
+    "terms": "תנאי שימוש"
   },
   "en": {
     "features": "What's inside",
     "architecture": "How it works",
     "vision": "Vision",
-    "privacy": "Privacy",
     "cta": "Meet L-Studio",
     "faq": "FAQ",
     "guide": "User guide",
-    "terms": "Terms",
+    "updates": "Updates",
     "pro": "Pro",
     "exclusive": "Exclusive",
-    "updates": "Updates"
+    "privacy": "Privacy",
+    "terms": "Terms"
   },
   "ru": {
     "features": "Что внутри",
     "architecture": "Как это работает",
     "vision": "Видение",
-    "privacy": "Приватность",
     "cta": "Познакомиться с L-Studio",
     "faq": "Вопросы и ответы",
     "guide": "Руководство",
-    "terms": "Условия",
+    "updates": "Обновления",
     "pro": "Pro",
     "exclusive": "Эксклюзив",
-    "updates": "Обновления"
+    "privacy": "Приватность",
+    "terms": "Условия"
   },
   "ar": {
     "features": "ما بداخلها",
     "architecture": "كيف يعمل",
     "vision": "الرؤية",
-    "privacy": "الخصوصية",
     "cta": "تعرّف على L-Studio",
     "faq": "أسئلة وأجوبة",
     "guide": "دليل المستخدم",
-    "terms": "الشروط",
+    "updates": "التحديثات",
     "pro": "Pro",
     "exclusive": "حصري",
-    "updates": "التحديثات"
+    "privacy": "الخصوصية",
+    "terms": "الشروط"
   }
 }

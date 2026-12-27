@@ -40,12 +40,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "מתחילים מהפיידרים. מורידים את הערוץ הכי חזק לפני שמסובבים משהו אחר.",
-      "MIX MAP מראה איפה שני ערוצים נלחמים על אותם תדרים. מורידים קצת עם MID או LOW באחד מהם, והשני נפתח.",
-      "M משתיק ערוץ וגם S משמיע אותו לבד, כך ששומעים ערוץ אחד בזמן שמכוונים אותו."
-    ],
-    "tipAdvanced": "אם BUS היה דולק כשהקלטתם, חלון המאסטרינג מזהיר שההקלטה תידחס פעמיים, ומציע Master comp off או Keep both.",
     "steps": [
       {
         "text": "הקשה על הסקופים למעלה (LIVE SCOPE וגם DRUM SCOPE) פותחת את ANALOG MIXER. ‏CLOSE סוגר אותו ושומר את ההגדרות.",
@@ -79,7 +73,13 @@
         "text": "BUS מתחיל כבוי, וסיבוב כפתור BUS כשהוא כבוי מדליק אותו. LIMIT נדלק כשהלימיטר הסופי עובד. CLIP נדלק כשהמיקס היה נחתך בלי הלימיטר, והקשה על CLIP מנקה אותו.",
         "img": "/assets/guide/c/mx-bus.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "מתחילים מהפיידרים. מורידים את הערוץ הכי חזק לפני שמסובבים משהו אחר.",
+      "MIX MAP מראה איפה שני ערוצים נלחמים על אותם תדרים. מורידים קצת עם MID או LOW באחד מהם, והשני נפתח.",
+      "M משתיק ערוץ וגם S משמיע אותו לבד, כך ששומעים ערוץ אחד בזמן שמכוונים אותו."
+    ],
+    "tipAdvanced": "אם BUS היה דולק כשהקלטתם, חלון המאסטרינג מזהיר שההקלטה תידחס פעמיים, ומציע Master comp off או Keep both."
   },
   "en": {
     "id": "mixer",
@@ -122,12 +122,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Start with the faders. Bring the loudest channel down before you turn anything else.",
-      "MIX MAP shows where two channels fight for the same frequencies. Cut a little with MID or LOW on one of them, and the other one opens up.",
-      "M mutes a strip and S solos it, so you can hear one channel alone while you set it."
-    ],
-    "tipAdvanced": "If BUS was on when you recorded a take, the Mastering window warns that the take would be compressed twice, and offers Master comp off or Keep both.",
     "steps": [
       {
         "text": "A tap on the scopes at the top (LIVE SCOPE and DRUM SCOPE) opens ANALOG MIXER. CLOSE closes it and keeps its settings.",
@@ -161,7 +155,13 @@
         "text": "BUS starts OFF, and turning the BUS knob while it is off turns it on. LIMIT lights when the final limiter works. CLIP lights when the mix would clip without the limiter, and a tap on CLIP clears it.",
         "img": "/assets/guide/c/mx-bus.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Start with the faders. Bring the loudest channel down before you turn anything else.",
+      "MIX MAP shows where two channels fight for the same frequencies. Cut a little with MID or LOW on one of them, and the other one opens up.",
+      "M mutes a strip and S solos it, so you can hear one channel alone while you set it."
+    ],
+    "tipAdvanced": "If BUS was on when you recorded a take, the Mastering window warns that the take would be compressed twice, and offers Master comp off or Keep both."
   },
   "ru": {
     "id": "mixer",
@@ -204,12 +204,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Начните с фейдеров. Убавьте самый громкий канал, прежде чем крутить что-то ещё.",
-      "MIX MAP показывает, где два канала спорят за одни частоты. Немного уберите MID или LOW на одном из них, и другой раскроется.",
-      "M глушит канал, а S включает соло, чтобы слышать один канал, пока вы его настраиваете."
-    ],
-    "tipAdvanced": "Если при записи был включён BUS, окно мастеринга предупредит, что запись сожмётся дважды, и предложит Master comp off или Keep both.",
     "steps": [
       {
         "text": "Нажатие на осциллографы вверху (LIVE SCOPE и DRUM SCOPE) открывает ANALOG MIXER. CLOSE закрывает его и сохраняет настройки.",
@@ -243,7 +237,13 @@
         "text": "BUS сначала выключен, и поворот ручки BUS включает его. LIMIT загорается, когда работает финальный лимитер. CLIP загорается, когда микс клиповал бы без лимитера, а нажатие на CLIP сбрасывает его.",
         "img": "/assets/guide/c/mx-bus.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Начните с фейдеров. Убавьте самый громкий канал, прежде чем крутить что-то ещё.",
+      "MIX MAP показывает, где два канала спорят за одни частоты. Немного уберите MID или LOW на одном из них, и другой раскроется.",
+      "M глушит канал, а S включает соло, чтобы слышать один канал, пока вы его настраиваете."
+    ],
+    "tipAdvanced": "Если при записи был включён BUS, окно мастеринга предупредит, что запись сожмётся дважды, и предложит Master comp off или Keep both."
   },
   "ar": {
     "id": "mixer",
@@ -286,12 +286,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "ابدأ بالمنزلقات. اخفض أعلى قناة قبل أن تدير أي شيء آخر.",
-      "يُظهر MIX MAP أين تتنافس قناتان على الترددات نفسها. اخفض قليلاً بـ MID أو LOW في إحداهما، فتنفتح الأخرى.",
-      "M يكتم القناة وS يُفردها، فتسمع قناة واحدة وحدها أثناء ضبطها."
-    ],
-    "tipAdvanced": "إذا كان BUS مفعّلاً عند التسجيل، تحذّر نافذة الماسترنغ من أن التسجيل سيُضغط مرتين، وتعرض Master comp off أو Keep both.",
     "steps": [
       {
         "text": "النقر على شاشات الموجة في الأعلى (LIVE SCOPE وDRUM SCOPE) يفتح ANALOG MIXER. ‏CLOSE يغلقه ويحفظ إعداداته.",
@@ -325,6 +319,12 @@
         "text": "يبدأ BUS مطفأً، وتدوير مقبض BUS وهو مطفأ يشغّله. يضيء LIMIT عندما يعمل المحدد النهائي. يضيء CLIP عندما كان المزيج سيتشوّه بدون المحدد، والنقر على CLIP يمحوه.",
         "img": "/assets/guide/c/mx-bus.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "ابدأ بالمنزلقات. اخفض أعلى قناة قبل أن تدير أي شيء آخر.",
+      "يُظهر MIX MAP أين تتنافس قناتان على الترددات نفسها. اخفض قليلاً بـ MID أو LOW في إحداهما، فتنفتح الأخرى.",
+      "M يكتم القناة وS يُفردها، فتسمع قناة واحدة وحدها أثناء ضبطها."
+    ],
+    "tipAdvanced": "إذا كان BUS مفعّلاً عند التسجيل، تحذّر نافذة الماسترنغ من أن التسجيل سيُضغط مرتين، وتعرض Master comp off أو Keep both."
   }
 }

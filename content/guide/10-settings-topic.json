@@ -69,12 +69,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Preset שומר סאונד אחד. סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים וגם Presets.",
-      "לא בטוחים מאיפה להתחיל? פותחים את Settings ומקישים על Show tutorial לסיור מודרך קצר.",
-      "Export all יוצר קובץ אחד עם כל הסשנים. שומרים אותו כגיבוי, או משתמשים בו כדי לעבור לטלפון אחר עם Import all."
-    ],
-    "tipAdvanced": "שחזור Factory 64 דורס כל שינוי שעשיתם בפריסטים של Factory ובחבילות התופים של Style וגם Exclusive. קבלו את ההצעה להעתיק את הפריסטים ל Custom, או שמרו קודם סשן: הוא שומר את הפריסטים ואת בנקי התופים, כך שאפשר לטעון את הגרסה שלכם בחזרה.",
     "steps": [
       {
         "text": "הקשה על Language סוגרת את Settings ופותחת את Choose language. Continue מחיל את השפה.",
@@ -100,7 +94,13 @@
         "text": "השורה Panic היא האחרונה. הקשה עליה עוצרת כל צליל בבת אחת: התווים, התופים, הלופים והמיקרופון. שום דבר לא נמחק.",
         "img": "/assets/guide/c/set16-panic.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Preset שומר סאונד אחד. סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים וגם Presets.",
+      "לא בטוחים מאיפה להתחיל? פותחים את Settings ומקישים על Show tutorial לסיור מודרך קצר.",
+      "Export all יוצר קובץ אחד עם כל הסשנים. שומרים אותו כגיבוי, או משתמשים בו כדי לעבור לטלפון אחר עם Import all."
+    ],
+    "tipAdvanced": "שחזור Factory 64 דורס כל שינוי שעשיתם בפריסטים של Factory ובחבילות התופים של Style וגם Exclusive. קבלו את ההצעה להעתיק את הפריסטים ל Custom, או שמרו קודם סשן: הוא שומר את הפריסטים ואת בנקי התופים, כך שאפשר לטעון את הגרסה שלכם בחזרה."
   },
   "en": {
     "id": "settings-topic",
@@ -172,12 +172,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "A Preset keeps one sound. A session keeps the whole project: the loops, the Mic channels, the drums, and the presets.",
-      "Not sure where to start? Open Settings and tap Show tutorial for a short guided tour.",
-      "Export all makes one file with every session. Keep it as a backup, or use it to move to another phone with Import all."
-    ],
-    "tipAdvanced": "Restore Factory 64 overwrites any changes you made in the Factory presets and in the Style and Exclusive drum packs. Take the offer to copy your presets into Custom, or save a session first: it keeps your presets and drum banks, so you can load your version back.",
     "steps": [
       {
         "text": "A tap on Language closes Settings and opens Choose language. Continue applies the language.",
@@ -203,7 +197,13 @@
         "text": "Panic is the last row. A tap stops every sound at once: the notes, the drums, the loops, and the mic. Nothing is deleted.",
         "img": "/assets/guide/c/set16-panic.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "A Preset keeps one sound. A session keeps the whole project: the loops, the Mic channels, the drums, and the presets.",
+      "Not sure where to start? Open Settings and tap Show tutorial for a short guided tour.",
+      "Export all makes one file with every session. Keep it as a backup, or use it to move to another phone with Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 overwrites any changes you made in the Factory presets and in the Style and Exclusive drum packs. Take the offer to copy your presets into Custom, or save a session first: it keeps your presets and drum banks, so you can load your version back."
   },
   "ru": {
     "id": "settings-topic",
@@ -275,12 +275,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Preset хранит один звук. Сессия хранит весь проект: лупы, каналы Mic, ударные и пресеты.",
-      "Не знаете, с чего начать? Откройте Settings и нажмите Show tutorial, чтобы пройти короткий тур.",
-      "Export all создаёт один файл со всеми сессиями. Храните его как резервную копию или перенесите всё на другой телефон через Import all."
-    ],
-    "tipAdvanced": "Restore Factory 64 перезаписывает все изменения в пресетах Factory и в наборах ударных Style и Exclusive. Примите предложение скопировать пресеты в Custom или сначала сохраните сессию: она хранит ваши пресеты и банки ударных, и вашу версию можно загрузить обратно.",
     "steps": [
       {
         "text": "Нажатие на Language закрывает Settings и открывает Choose language. Continue применяет язык.",
@@ -306,7 +300,13 @@
         "text": "Panic это последняя строка. Нажатие сразу останавливает весь звук: ноты, ударные, лупы и микрофон. Ничего не удаляется.",
         "img": "/assets/guide/c/set16-panic.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Preset хранит один звук. Сессия хранит весь проект: лупы, каналы Mic, ударные и пресеты.",
+      "Не знаете, с чего начать? Откройте Settings и нажмите Show tutorial, чтобы пройти короткий тур.",
+      "Export all создаёт один файл со всеми сессиями. Храните его как резервную копию или перенесите всё на другой телефон через Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 перезаписывает все изменения в пресетах Factory и в наборах ударных Style и Exclusive. Примите предложение скопировать пресеты в Custom или сначала сохраните сессию: она хранит ваши пресеты и банки ударных, и вашу версию можно загрузить обратно."
   },
   "ar": {
     "id": "settings-topic",
@@ -378,12 +378,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "الـ Preset يحفظ صوتاً واحداً. الجلسة تحفظ المشروع كله: اللوبات وقنوات Mic والطبول والـ Presets.",
-      "لا تعرف من أين تبدأ؟ افتح Settings واضغط Show tutorial لجولة قصيرة في التطبيق.",
-      "Export all ينشئ ملفاً واحداً بكل الجلسات. احتفظ به كنسخة احتياطية، أو استخدمه للانتقال إلى هاتف آخر عبر Import all."
-    ],
-    "tipAdvanced": "Restore Factory 64 يكتب فوق أي تغييرات أجريتها في إعدادات Factory وفي حزم طبول Style وExclusive. اقبل عرض نسخ إعداداتك إلى Custom، أو احفظ جلسة أولاً: فهي تحفظ إعداداتك وبنوك الطبول، فيمكنك تحميل نسختك من جديد.",
     "steps": [
       {
         "text": "الضغط على Language يغلق Settings ويفتح Choose language. Continue يطبّق اللغة.",
@@ -409,6 +403,12 @@
         "text": "Panic هو الصف الأخير. الضغط عليه يوقف كل صوت دفعة واحدة: النغمات والطبول واللوبات والميكروفون. لا يُحذف شيء.",
         "img": "/assets/guide/c/set16-panic.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "الـ Preset يحفظ صوتاً واحداً. الجلسة تحفظ المشروع كله: اللوبات وقنوات Mic والطبول والـ Presets.",
+      "لا تعرف من أين تبدأ؟ افتح Settings واضغط Show tutorial لجولة قصيرة في التطبيق.",
+      "Export all ينشئ ملفاً واحداً بكل الجلسات. احتفظ به كنسخة احتياطية، أو استخدمه للانتقال إلى هاتف آخر عبر Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 يكتب فوق أي تغييرات أجريتها في إعدادات Factory وفي حزم طبول Style وExclusive. اقبل عرض نسخ إعداداتك إلى Custom، أو احفظ جلسة أولاً: فهي تحفظ إعداداتك وبنوك الطبول، فيمكنك تحميل نسختك من جديد."
   }
 }

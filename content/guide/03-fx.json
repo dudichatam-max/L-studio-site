@@ -5,8 +5,8 @@
     "sections": [
       {
         "id": "fx-carousel-1",
-        "carousel": true,
         "title": "קרוסלה 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+        "carousel": true,
         "steps": [
           {
             "text": "Sub Forge. אוקטבה למטה, עם חום של טייפ.",
@@ -32,8 +32,8 @@
       },
       {
         "id": "fx-carousel-2",
-        "carousel": true,
         "title": "קרוסלה 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+        "carousel": true,
         "steps": [
           {
             "text": "Iron Growl. גל מקופל, עם תנועה בתוכו.",
@@ -59,8 +59,8 @@
       },
       {
         "id": "fx-carousel-3",
-        "carousel": true,
         "title": "קרוסלה 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+        "carousel": true,
         "steps": [
           {
             "text": "Step Ladder. שישה עשר צעדים של פילטר.",
@@ -86,8 +86,8 @@
       },
       {
         "id": "fx-carousel-4",
-        "carousel": true,
         "title": "קרוסלה 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+        "carousel": true,
         "steps": [
           {
             "text": "Analog Delay. הדים שהולכים ומחשיכים.",
@@ -113,8 +113,8 @@
       },
       {
         "id": "fx-carousel-5",
-        "carousel": true,
         "title": "קרוסלה 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+        "carousel": true,
         "steps": [
           {
             "text": "Vowel Morph. תנועה שזזה על הביט.",
@@ -139,17 +139,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "עשרים עולמות. עד ארבעה דולקים יחד, בסדר שבו מדליקים אותם. חמש קרוסלות, ארבעה אפקטים בכל אחת. האות על השקופית יושבת על הכפתור, השרשרת היא סדר ההדלקה, וטיפ ה EQ הוא נקודת התחלה לאפקט הזה בלבד."
+      }
+    ],
     "tipsBeginner": [
       "טבעת זהב אומרת שהאפקט דולק. טבעת ירוקה היא הצעה, והיא לא דולקת עד שלוחצים.",
       "סדר ההדלקה הוא הסדר שהצליל עובר בו. אפשר להדליק עד ארבעה אפקטים יחד.",
       "ב Amount, ‏0% הוא התו היבש. האפקט דולק לגמרי ב 72%, ומעבר לזה הוא נשאר דולק ודוחף יותר."
     ],
-    "tipAdvanced": "שני אפקטי זמן הם הגבול: Mirror Tape, Analog Delay, Granular וגם Shimmer. אפקט זמן שלישי נדחה.",
-    "steps": [
-      {
-        "text": "עשרים עולמות. עד ארבעה דולקים יחד, בסדר שבו מדליקים אותם. חמש קרוסלות, ארבעה אפקטים בכל אחת. האות על השקופית יושבת על הכפתור, השרשרת היא סדר ההדלקה, וטיפ ה EQ הוא נקודת התחלה לאפקט הזה בלבד."
-      }
-    ]
+    "tipAdvanced": "שני אפקטי זמן הם הגבול: Mirror Tape, Analog Delay, Granular וגם Shimmer. אפקט זמן שלישי נדחה."
   },
   "en": {
     "id": "fx",
@@ -157,8 +157,8 @@
     "sections": [
       {
         "id": "fx-carousel-1",
-        "carousel": true,
         "title": "Carousel 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+        "carousel": true,
         "steps": [
           {
             "text": "Sub Forge. One octave down, warmed on tape.",
@@ -184,8 +184,8 @@
       },
       {
         "id": "fx-carousel-2",
-        "carousel": true,
         "title": "Carousel 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+        "carousel": true,
         "steps": [
           {
             "text": "Iron Growl. A folded wave with a vowel in it.",
@@ -211,8 +211,8 @@
       },
       {
         "id": "fx-carousel-3",
-        "carousel": true,
         "title": "Carousel 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+        "carousel": true,
         "steps": [
           {
             "text": "Step Ladder. Sixteen steps of filter.",
@@ -238,8 +238,8 @@
       },
       {
         "id": "fx-carousel-4",
-        "carousel": true,
         "title": "Carousel 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+        "carousel": true,
         "steps": [
           {
             "text": "Analog Delay. Echoes that get darker.",
@@ -265,8 +265,8 @@
       },
       {
         "id": "fx-carousel-5",
-        "carousel": true,
         "title": "Carousel 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+        "carousel": true,
         "steps": [
           {
             "text": "Vowel Morph. A vowel that moves on the beat.",
@@ -291,17 +291,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "Twenty worlds. Up to four are on at once, in the order you turn them on. Five carousels, four effects in each. The letter on the slide sits on the control, the chain is the turn-on order, and the EQ tip is a starting point for that effect only."
+      }
+    ],
     "tipsBeginner": [
       "A gold ring means the effect is on. A green ring is a suggestion, and it is not on until you tap.",
       "Turn-on order is the order the sound passes through. Up to four effects can be on at once.",
       "On Amount, 0% is the dry note. The effect is fully on at 72%, and past that it stays on and pushes harder."
     ],
-    "tipAdvanced": "Two time effects is the limit: Mirror Tape, Analog Delay, Granular, and Shimmer. A third time effect is refused.",
-    "steps": [
-      {
-        "text": "Twenty worlds. Up to four are on at once, in the order you turn them on. Five carousels, four effects in each. The letter on the slide sits on the control, the chain is the turn-on order, and the EQ tip is a starting point for that effect only."
-      }
-    ]
+    "tipAdvanced": "Two time effects is the limit: Mirror Tape, Analog Delay, Granular, and Shimmer. A third time effect is refused."
   },
   "ru": {
     "id": "fx",
@@ -309,8 +309,8 @@
     "sections": [
       {
         "id": "fx-carousel-1",
-        "carousel": true,
         "title": "Карусель 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+        "carousel": true,
         "steps": [
           {
             "text": "Sub Forge. Октава ниже, с теплом плёнки.",
@@ -336,8 +336,8 @@
       },
       {
         "id": "fx-carousel-2",
-        "carousel": true,
         "title": "Карусель 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+        "carousel": true,
         "steps": [
           {
             "text": "Iron Growl. Сложенная волна, с гласной внутри.",
@@ -363,8 +363,8 @@
       },
       {
         "id": "fx-carousel-3",
-        "carousel": true,
         "title": "Карусель 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+        "carousel": true,
         "steps": [
           {
             "text": "Step Ladder. Шестнадцать шагов фильтра.",
@@ -390,8 +390,8 @@
       },
       {
         "id": "fx-carousel-4",
-        "carousel": true,
         "title": "Карусель 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+        "carousel": true,
         "steps": [
           {
             "text": "Analog Delay. Эхо, которое темнеет.",
@@ -417,8 +417,8 @@
       },
       {
         "id": "fx-carousel-5",
-        "carousel": true,
         "title": "Карусель 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+        "carousel": true,
         "steps": [
           {
             "text": "Vowel Morph. Гласная, которая движется на доле.",
@@ -443,17 +443,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "Двадцать миров. До четырёх включены сразу, в том порядке, в котором их включают. Пять каруселей, по четыре эффекта. Буква на слайде сидит на ручке, цепочка это порядок включения, а совет EQ это точка старта только для этого эффекта."
+      }
+    ],
     "tipsBeginner": [
       "Золотое кольцо значит, что эффект включён. Зелёное кольцо это подсказка, и оно не включено, пока не коснётесь.",
       "Порядок включения это порядок, которым проходит звук. Вместе можно включить до четырёх эффектов.",
       "На Amount 0% это сухая нота. Эффект полностью включён на 72%, а дальше он остаётся включён и давит сильнее."
     ],
-    "tipAdvanced": "Два эффекта времени это предел: Mirror Tape, Analog Delay, Granular и Shimmer. Третий эффект времени отклоняется.",
-    "steps": [
-      {
-        "text": "Двадцать миров. До четырёх включены сразу, в том порядке, в котором их включают. Пять каруселей, по четыре эффекта. Буква на слайде сидит на ручке, цепочка это порядок включения, а совет EQ это точка старта только для этого эффекта."
-      }
-    ]
+    "tipAdvanced": "Два эффекта времени это предел: Mirror Tape, Analog Delay, Granular и Shimmer. Третий эффект времени отклоняется."
   },
   "ar": {
     "id": "fx",
@@ -461,8 +461,8 @@
     "sections": [
       {
         "id": "fx-carousel-1",
-        "carousel": true,
         "title": "شريط 1 · Sub Forge, Depth Drop, Bass Clamp, Floor Pump",
+        "carousel": true,
         "steps": [
           {
             "text": "Sub Forge. أوكتاف إلى الأسفل، مع دفء الشريط.",
@@ -488,8 +488,8 @@
       },
       {
         "id": "fx-carousel-2",
-        "carousel": true,
         "title": "شريط 2 · Iron Growl, Psy Orbit, Thick Vein, Kick Bond",
+        "carousel": true,
         "steps": [
           {
             "text": "Iron Growl. موجة مطوية، وفيها حركة.",
@@ -515,8 +515,8 @@
       },
       {
         "id": "fx-carousel-3",
-        "carousel": true,
         "title": "شريط 3 · Step Ladder, Velvet Rotor, Mirror Tape, FM",
+        "carousel": true,
         "steps": [
           {
             "text": "Step Ladder. ست عشرة خطوة من المرشح.",
@@ -542,8 +542,8 @@
       },
       {
         "id": "fx-carousel-4",
-        "carousel": true,
         "title": "شريط 4 · Analog Delay, Bitcrusher, Ring Mod, Granular",
+        "carousel": true,
         "steps": [
           {
             "text": "Analog Delay. أصداء تزداد عتمة.",
@@ -569,8 +569,8 @@
       },
       {
         "id": "fx-carousel-5",
-        "carousel": true,
         "title": "شريط 5 · Vowel Morph, Worn Tape, Trance Gate, Shimmer Reverb",
+        "carousel": true,
         "steps": [
           {
             "text": "Vowel Morph. حركة تتحرك على الضربة.",
@@ -595,16 +595,16 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "عشرون عالمًا. حتى أربعة تعمل معًا، بترتيب تشغيلها. خمسة أشرطة، أربعة مؤثرات في كل واحد. الحرف على الشريحة يجلس على الزر، والسلسلة هي ترتيب التشغيل، ونصيحة EQ نقطة بداية لهذا المؤثر فقط."
+      }
+    ],
     "tipsBeginner": [
       "الحلقة الذهبية تعني أن المؤثر يعمل. الحلقة الخضراء اقتراح، ولا يعمل حتى تضغط.",
       "ترتيب التشغيل هو ترتيب مرور الصوت. يمكن تشغيل حتى أربعة مؤثرات معًا.",
       "في Amount، ‏0% هي النغمة الجافة. المؤثر يعمل كاملًا عند 72%، وبعد ذلك يبقى يعمل ويدفع أكثر."
     ],
-    "tipAdvanced": "مؤثرا زمن هما الحد: Mirror Tape و Analog Delay و Granular و Shimmer. مؤثر زمن ثالث يُرفض.",
-    "steps": [
-      {
-        "text": "عشرون عالمًا. حتى أربعة تعمل معًا، بترتيب تشغيلها. خمسة أشرطة، أربعة مؤثرات في كل واحد. الحرف على الشريحة يجلس على الزر، والسلسلة هي ترتيب التشغيل، ونصيحة EQ نقطة بداية لهذا المؤثر فقط."
-      }
-    ]
+    "tipAdvanced": "مؤثرا زمن هما الحد: Mirror Tape و Analog Delay و Granular و Shimmer. مؤثر زمن ثالث يُرفض."
   }
 }

@@ -266,12 +266,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "RIP מבהיר את הקצה החד העליון. FUZZ מוסיף עיוות מלוכלך. PHAZ מוסיף מערבולת רוחשת. PIANO מקרב את הטון לפסנתר. מדליקים אחד, מנגנים ומקשיבים.",
-      "Attack קובע כמה מהר התו מתחיל. Release קובע כמה זמן הוא דועך אחרי שעוזבים. Cutoff קובע כמה הסאונד בהיר, וגם Resonance מוסיף צבע חד ליד Cutoff, אז מסובבים אותו רק קצת. Glide גורם לתווים להחליק מאחד לשני.",
-      "סקאלה רק מסמנת את המקשים ששייכים אליה. היא לא משנה את התדרים. Oct מזיז את כל המקלדת למעלה או למטה ושומר על היחסים בין המקשים. גל עם אוקטבה משלו נשאר איפה שקבעתם."
-    ],
-    "tipAdvanced": "Sound FX נמצא אחרי WARM ואחרי המקשים C, G וגם F, ולפני Drive. לכן Drive דוחף גם את האפקט. הרמקולים, הלופר והקלטת WAV שומעים את אותה תוצאה.",
     "steps": [
       {
         "text": "Sine, Square, Triangle, Saw וגם Noise נמצאים מתחת לסקופים. הקשה מדליקה או מכבה גל. הקישו על גלים נוספים כדי להוסיף או להסיר אותם, כך שכמה גלים נשמעים יחד.",
@@ -314,7 +308,13 @@
         "text": "החצים ליד DRUM KIT טוענים את הקיט הבא או הקודם. הם עובדים גם ב LIVE.",
         "img": "/assets/guide/c/sound-kit.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "RIP מבהיר את הקצה החד העליון. FUZZ מוסיף עיוות מלוכלך. PHAZ מוסיף מערבולת רוחשת. PIANO מקרב את הטון לפסנתר. מדליקים אחד, מנגנים ומקשיבים.",
+      "Attack קובע כמה מהר התו מתחיל. Release קובע כמה זמן הוא דועך אחרי שעוזבים. Cutoff קובע כמה הסאונד בהיר, וגם Resonance מוסיף צבע חד ליד Cutoff, אז מסובבים אותו רק קצת. Glide גורם לתווים להחליק מאחד לשני.",
+      "סקאלה רק מסמנת את המקשים ששייכים אליה. היא לא משנה את התדרים. Oct מזיז את כל המקלדת למעלה או למטה ושומר על היחסים בין המקשים. גל עם אוקטבה משלו נשאר איפה שקבעתם."
+    ],
+    "tipAdvanced": "Sound FX נמצא אחרי WARM ואחרי המקשים C, G וגם F, ולפני Drive. לכן Drive דוחף גם את האפקט. הרמקולים, הלופר והקלטת WAV שומעים את אותה תוצאה."
   },
   "en": {
     "id": "sound",
@@ -583,12 +583,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "RIP brightens the sharp top edge. FUZZ adds dirty distortion. PHAZ adds a whooshy swirl. PIANO moves the tone toward a piano. Turn one on, play, and listen.",
-      "Attack is how fast a note starts. Release is how long it fades after you let go. Cutoff sets how bright the sound is, and Resonance adds a sharp color near the cutoff, so turn it only a little. Glide slides from note to note.",
-      "A scale only marks the keys that belong to it. It does not change the frequencies. Oct moves the whole keyboard up or down and keeps the relations between the keys. A wave with its own octave stays where you set it."
-    ],
-    "tipAdvanced": "Sound FX comes after WARM and after the C, G, and F keys, and before Drive. So Drive pushes the effect too. The speakers, the looper, and a WAV recording all hear the same result.",
     "steps": [
       {
         "text": "Sine, Square, Triangle, Saw, and Noise sit under the scopes. A tap turns a wave on or off. Tap others to add or remove them, so several waves sound together.",
@@ -631,7 +625,13 @@
         "text": "The arrows beside DRUM KIT load the next or previous kit. They work in LIVE too.",
         "img": "/assets/guide/c/sound-kit.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "RIP brightens the sharp top edge. FUZZ adds dirty distortion. PHAZ adds a whooshy swirl. PIANO moves the tone toward a piano. Turn one on, play, and listen.",
+      "Attack is how fast a note starts. Release is how long it fades after you let go. Cutoff sets how bright the sound is, and Resonance adds a sharp color near the cutoff, so turn it only a little. Glide slides from note to note.",
+      "A scale only marks the keys that belong to it. It does not change the frequencies. Oct moves the whole keyboard up or down and keeps the relations between the keys. A wave with its own octave stays where you set it."
+    ],
+    "tipAdvanced": "Sound FX comes after WARM and after the C, G, and F keys, and before Drive. So Drive pushes the effect too. The speakers, the looper, and a WAV recording all hear the same result."
   },
   "ru": {
     "id": "sound",
@@ -900,12 +900,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "RIP делает острый верхний край ярче. FUZZ добавляет грязное искажение. PHAZ добавляет шипящий вихрь. PIANO приближает тон к пианино. Включите один, поиграйте и послушайте.",
-      "Attack задаёт, как быстро начинается нота. Release задаёт, как долго она затихает после отпускания. Cutoff задаёт яркость звука, а Resonance добавляет резкий оттенок около среза, поэтому крутите его совсем немного. Glide плавно переводит звук от ноты к ноте.",
-      "Гамма только отмечает клавиши, которые к ней относятся. Она не меняет частоты. Oct сдвигает всю клавиатуру вверх или вниз и сохраняет соотношения между клавишами. Волна со своей октавой остаётся там, где вы её поставили."
-    ],
-    "tipAdvanced": "Sound FX стоит после WARM и после клавиш C, G и F, и перед Drive. Поэтому Drive усиливает и эффект. Динамики, лупер и запись WAV слышат один и тот же результат.",
     "steps": [
       {
         "text": "Sine, Square, Triangle, Saw и Noise находятся под осциллографами. Нажатие включает или выключает волну. Нажимайте другие, чтобы добавить или убрать их, и несколько волн зазвучат вместе.",
@@ -948,7 +942,13 @@
         "text": "Стрелки рядом с DRUM KIT загружают следующий или предыдущий набор. Они работают и в LIVE.",
         "img": "/assets/guide/c/sound-kit.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "RIP делает острый верхний край ярче. FUZZ добавляет грязное искажение. PHAZ добавляет шипящий вихрь. PIANO приближает тон к пианино. Включите один, поиграйте и послушайте.",
+      "Attack задаёт, как быстро начинается нота. Release задаёт, как долго она затихает после отпускания. Cutoff задаёт яркость звука, а Resonance добавляет резкий оттенок около среза, поэтому крутите его совсем немного. Glide плавно переводит звук от ноты к ноте.",
+      "Гамма только отмечает клавиши, которые к ней относятся. Она не меняет частоты. Oct сдвигает всю клавиатуру вверх или вниз и сохраняет соотношения между клавишами. Волна со своей октавой остаётся там, где вы её поставили."
+    ],
+    "tipAdvanced": "Sound FX стоит после WARM и после клавиш C, G и F, и перед Drive. Поэтому Drive усиливает и эффект. Динамики, лупер и запись WAV слышат один и тот же результат."
   },
   "ar": {
     "id": "sound",
@@ -1217,12 +1217,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "RIP يجعل الحافة الحادة العليا أكثر سطوعاً. FUZZ يضيف تشويهاً خشناً. PHAZ يضيف دوامة تشبه الهسهسة. PIANO يقرّب النغمة من البيانو. شغّل واحداً، واعزف، واستمع.",
-      "Attack يحدد سرعة بدء النوتة. Release يحدد مدة خفوتها بعد أن تتركها. Cutoff يحدد سطوع الصوت، وResonance يضيف لوناً حاداً قرب القطع، لذا حرّكه قليلاً فقط. Glide ينزلق من نوتة إلى أخرى.",
-      "السلّم يضع علامة فقط على المفاتيح التابعة له، ولا يغيّر الترددات. Oct يحرّك لوحة المفاتيح كلها لأعلى أو لأسفل ويحافظ على النسب بين المفاتيح. والموجة التي لها أوكتاف خاص تبقى حيث ضبطتها."
-    ],
-    "tipAdvanced": "Sound FX يأتي بعد WARM وبعد المفاتيح C وG وF، وقبل Drive. لذلك يدفع Drive التأثير أيضاً. السماعات واللوبر وتسجيل WAV تسمع النتيجة نفسها.",
     "steps": [
       {
         "text": "توجد Sine وSquare وTriangle وSaw وNoise تحت شاشات الموجة. النقر يشغّل الموجة أو يطفئها. انقر على موجات أخرى لإضافتها أو إزالتها، فتعزف عدة موجات معًا.",
@@ -1265,6 +1259,12 @@
         "text": "الأسهم بجانب DRUM KIT تحمّل الطقم التالي أو السابق. وهي تعمل في LIVE أيضاً.",
         "img": "/assets/guide/c/sound-kit.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "RIP يجعل الحافة الحادة العليا أكثر سطوعاً. FUZZ يضيف تشويهاً خشناً. PHAZ يضيف دوامة تشبه الهسهسة. PIANO يقرّب النغمة من البيانو. شغّل واحداً، واعزف، واستمع.",
+      "Attack يحدد سرعة بدء النوتة. Release يحدد مدة خفوتها بعد أن تتركها. Cutoff يحدد سطوع الصوت، وResonance يضيف لوناً حاداً قرب القطع، لذا حرّكه قليلاً فقط. Glide ينزلق من نوتة إلى أخرى.",
+      "السلّم يضع علامة فقط على المفاتيح التابعة له، ولا يغيّر الترددات. Oct يحرّك لوحة المفاتيح كلها لأعلى أو لأسفل ويحافظ على النسب بين المفاتيح. والموجة التي لها أوكتاف خاص تبقى حيث ضبطتها."
+    ],
+    "tipAdvanced": "Sound FX يأتي بعد WARM وبعد المفاتيح C وG وF، وقبل Drive. لذلك يدفع Drive التأثير أيضاً. السماعات واللوبر وتسجيل WAV تسمع النتيجة نفسها."
   }
 }

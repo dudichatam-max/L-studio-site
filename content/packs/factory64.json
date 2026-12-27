@@ -9,27 +9,15 @@
       "נבנה לטראנס, טכנו, ראפ, טראפ ומטאל. בלי חריצי \"init\" גנריים. כל עמוד הוא משימה מוזיקלית אחת."
     ],
     "includes": "8 עמודי JSON · 64 פריסטים עם שם · מוכנים לייבוא מ Preset",
+    "coverImage": "/assets/factory-64-cover.png",
     "coverAlt": "רשת שמונת עמודי הפריסטים של L Studio Factory Pack: Black Well, Gold Hammer, Light Knife, Gray Engine, Low Snake, Saw Teeth, Gold Fog, Spikes",
-    "back": "חזרה לאתר",
-    "home": "דף הבית",
-    "features": "יכולות",
-    "architecture": "איך זה עובד",
-    "guide": "מדריך למשתמש",
-    "privacy": "פרטיות",
-    "terms": "תנאי שימוש",
-    "navLabel": "Factory 64",
-    "onThisPage": "בעמוד הזה",
-    "pagesMeta": "8 עמודים",
-    "voicesMeta": "64 קולות",
-    "presetsHeading": "פריסטים",
-    "oneLineList": "BLACK WELL - סאבים · GOLD HAMMER - מכות · LIGHT KNIFE - לידים לטראנס · GRAY ENGINE - טכנו · LOW SNAKE - 808 / טראפ · SAW TEETH - מטאל · GOLD FOG - פדים · SPIKES - פלאקים",
-    "storeBlurb": "L Studio Factory Pack - 8 עמודים, 64 קולות. Black Well לסאב ומשקל. Gold Hammer למכות. Light Knife ללידים בטראנס. Gray Engine ללולאות טכנו. Low Snake ל 808 וסלייד. Saw Teeth לריפי מטאל. Gold Fog לפדים. Spikes לפלאקים וסטאבים. מייבאים עמוד אחד בכל פעם מ Preset. עם שם, מכוונים ומעוצבים לכלי עצמו - לא מומרים מסינתיסייזר אחר. בנוסף: 8 ערכות תופים ב Pro, כולל Experimental עם 8 ערוצים טעונים.",
     "pages": [
       {
         "id": "black-well",
         "name": "BLACK WELL",
         "tagline": "לואו אנד. משקל. רצפה.",
         "body": "סאבים של סינוס ומשולש באוקטבה -2 (מקש אחד יושב על 55.5 Hz), ועוד באסים מסור עם פילטר סגור. ריליס ארוך, מעט אקו, גלייד רק איפה שהתו צריך לזחול.",
+        "image": "/assets/factory/01-black-well.jpg",
         "presets": [
           {
             "name": "WELL",
@@ -63,14 +51,14 @@
             "name": "CAVE",
             "blurb": "סאב רחב עם מרחב"
           }
-        ],
-        "image": "/assets/factory/01-black-well.jpg"
+        ]
       },
       {
         "id": "gold-hammer",
         "name": "GOLD HAMMER",
         "tagline": "מכות. עץ. מתכת. סנאפ.",
         "body": "פרקשן סינתטי. רעש וריבוע, אטאק ב 5-6 מ״ש, סוסטיין כמעט אפס. הקאטאוף הוא החומר: דלת ב 700 Hz, פטיש ב 1400, עץ ב 1900, פח ב 3400, שוט ב 4800, זכוכית ב 7800.",
+        "image": "/assets/factory/02-gold-hammer.jpg",
         "presets": [
           {
             "name": "HAMMER",
@@ -104,14 +92,14 @@
             "name": "CHIME",
             "blurb": "צלצול קצר עם זנב"
           }
-        ],
-        "image": "/assets/factory/02-gold-hammer.jpg"
+        ]
       },
       {
         "id": "light-knife",
         "name": "LIGHT KNIFE",
         "tagline": "לידים לטראנס. קצה ואוויר.",
         "body": "לידים פתוחים של מסור וריבוע. קאטאוף גבוה, סוסטיין גבוה, אקו כמו אולם ולא כמו שטיפה. אוקטבה +1 על הקול העליון. Rise וגם Pull משתמשים באטאק ובגלייד איטיים יותר.",
+        "image": "/assets/factory/03-light-knife.jpg",
         "presets": [
           {
             "name": "KNIFE",
@@ -145,14 +133,14 @@
             "name": "HALO",
             "blurb": "ליד עם פריחת אקו"
           }
-        ],
-        "image": "/assets/factory/03-light-knife.jpg"
+        ]
       },
       {
         "id": "gray-engine",
         "name": "GRAY ENGINE",
         "tagline": "טכנו. יבש. מוכן ללולאה.",
         "body": "אוסילטורים יציבים לדוגמאות. הקאטאוף נשאר בטווח העבודה 900-2800 Hz כדי שהפילטר עדיין יזוז. הרזוננס הוא האופי, לא קישוט.",
+        "image": "/assets/factory/04-gray-engine.jpg",
         "presets": [
           {
             "name": "ENGINE",
@@ -186,14 +174,14 @@
             "name": "SHIFT",
             "blurb": "מצע טכנו ארוך"
           }
-        ],
-        "image": "/assets/factory/04-gray-engine.jpg"
+        ]
       },
       {
         "id": "low-snake",
         "name": "LOW SNAKE",
         "tagline": "טראפ וראפ. 808, סלייד, פלאק כהה.",
         "body": "סינוס 808 ב 55.5 Hz. הזנב הוא ריליס, לא דיקיי. הסלייד הוא גלייד של 160 מ״ש. Concrete הוא החיתוך היבש. Whisper הוא באס המיקס השקט.",
+        "image": "/assets/factory/05-low-snake.jpg",
         "presets": [
           {
             "name": "SNAKE",
@@ -227,14 +215,14 @@
             "name": "WHISPER",
             "blurb": "סאב מדויק ברמה נמוכה"
           }
-        ],
-        "image": "/assets/factory/05-low-snake.jpg"
+        ]
       },
       {
         "id": "saw-teeth",
         "name": "SAW TEETH",
         "tagline": "מטאל וטכנו כהה. להב גולמי.",
         "body": "מסור, ריבוע ורעש. קאטאוף בינוני נמוך, רזוננס 0.36-0.58. וויסינג מוכוון דרייב. ריפים נמוכים באוקטבות ‎-1/-2, ניצוצות למעלה.",
+        "image": "/assets/factory/06-saw-teeth.jpg",
         "presets": [
           {
             "name": "SAW",
@@ -268,14 +256,14 @@
             "name": "ABYSS",
             "blurb": "המסור הנמוך והכהה ביותר"
           }
-        ],
-        "image": "/assets/factory/06-saw-teeth.jpg"
+        ]
       },
       {
         "id": "gold-fog",
         "name": "GOLD FOG",
         "tagline": "פדים ואווירה.",
         "body": "אטאק איטי (180-420 מ״ש), ריליס ארוך (900-1800 מ״ש), אקו 0.20-0.38. סינוס ומשולש. הווליום נשאר נמוך כי סינוס פוגע חזק יותר במנוע הזה.",
+        "image": "/assets/factory/07-gold-fog.jpg",
         "presets": [
           {
             "name": "FOG",
@@ -309,14 +297,14 @@
             "name": "BREATH",
             "blurb": "ריליס ארוך אחרי האקורד"
           }
-        ],
-        "image": "/assets/factory/07-gold-fog.jpg"
+        ]
       },
       {
         "id": "spikes",
         "name": "SPIKES",
         "tagline": "פלאקים וסטאבים. כל ז'אנר.",
         "body": "אטאק 5-6 מ״ש, סוסטיין 0.06-0.16. תווים קצרים שמדברים על הגריד: בולט לטראנס, סטפ לטכנו, אמר לטראפ, זנב פעמון.",
+        "image": "/assets/factory/08-spikes.jpg",
         "presets": [
           {
             "name": "SPIKE",
@@ -350,16 +338,28 @@
             "name": "GOLD BELL",
             "blurb": "פעמון קצר עם אקו"
           }
-        ],
-        "image": "/assets/factory/08-spikes.jpg"
+        ]
       }
     ],
+    "presetsHeading": "פריסטים",
+    "presetsButton": "128 פריסטים",
+    "pagesMeta": "8 עמודים",
+    "voicesMeta": "64 קולות",
+    "oneLineList": "BLACK WELL - סאבים · GOLD HAMMER - מכות · LIGHT KNIFE - לידים לטראנס · GRAY ENGINE - טכנו · LOW SNAKE - 808 / טראפ · SAW TEETH - מטאל · GOLD FOG - פדים · SPIKES - פלאקים",
+    "storeBlurb": "L Studio Factory Pack - 8 עמודים, 64 קולות. Black Well לסאב ומשקל. Gold Hammer למכות. Light Knife ללידים בטראנס. Gray Engine ללולאות טכנו. Low Snake ל 808 וסלייד. Saw Teeth לריפי מטאל. Gold Fog לפדים. Spikes לפלאקים וסטאבים. מייבאים עמוד אחד בכל פעם מ Preset. עם שם, מכוונים ומעוצבים לכלי עצמו - לא מומרים מסינתיסייזר אחר. בנוסף: 8 ערכות תופים ב Pro, כולל Experimental עם 8 ערוצים טעונים.",
     "listenNote": "תדרים נמוכים כמעט לא נשמעים ברמקולים של הטלפון. לחוויה מלאה השתמשו באוזניות או ברמקולים מתאימים.",
     "synthsHeading": "עמודי הפריסטים",
     "synthsIntro": "שמונה עמודי פריסטים לסינתיסייזר. כל עמוד הוא משימה מוזיקלית אחת, שמונה קולות עם שם.",
     "launchNote": "זמין עכשיו בחנות Google Play. L Studio Pro.",
-    "coverImage": "/assets/factory-64-cover.png",
-    "presetsButton": "128 פריסטים"
+    "navLabel": "Factory 64",
+    "onThisPage": "בעמוד הזה",
+    "back": "חזרה לאתר",
+    "home": "דף הבית",
+    "features": "יכולות",
+    "architecture": "איך זה עובד",
+    "guide": "מדריך למשתמש",
+    "privacy": "פרטיות",
+    "terms": "תנאי שימוש"
   },
   "en": {
     "eyebrow": "L-STUDIO / FACTORY PACK / 64 VOICES",
@@ -371,27 +371,15 @@
       "Built for trance, techno, rap, trap, and metal. No generic \"init\" slots. Each page is a single musical job."
     ],
     "includes": "8 JSON pages · 64 named presets · ready to import from Preset",
+    "coverImage": "/assets/factory-64-cover.png",
     "coverAlt": "L Studio Factory Pack eight preset pages grid: Black Well, Gold Hammer, Light Knife, Gray Engine, Low Snake, Saw Teeth, Gold Fog, Spikes",
-    "back": "Back to site",
-    "home": "Home",
-    "features": "Features",
-    "architecture": "How it works",
-    "guide": "User guide",
-    "privacy": "Privacy",
-    "terms": "Terms",
-    "navLabel": "Factory 64",
-    "onThisPage": "On this page",
-    "pagesMeta": "8 PAGES",
-    "voicesMeta": "64 VOICES",
-    "presetsHeading": "Presets",
-    "oneLineList": "BLACK WELL - subs · GOLD HAMMER - hits · LIGHT KNIFE - trance leads · GRAY ENGINE - techno · LOW SNAKE - 808 / trap · SAW TEETH - metal · GOLD FOG - pads · SPIKES - plucks",
-    "storeBlurb": "L Studio Factory Pack - 8 pages, 64 voices. Black Well for sub and weight. Gold Hammer for hits. Light Knife for trance leads. Gray Engine for techno loops. Low Snake for 808 and slide. Saw Teeth for metal riffs. Gold Fog for pads. Spikes for plucks and stabs. Import one page at a time from Preset. Named, tuned, and voiced for the instrument - not converted from another synth. Plus: 8 Pro drum kits, including Experimental with 8 loaded channels.",
     "pages": [
       {
         "id": "black-well",
         "name": "BLACK WELL",
         "tagline": "Low-end. Weight. Floor.",
         "body": "Sine and triangle subs at octave -2 (key one sits at 55.5 Hz), plus saw basses with the filter shut. Long release, little echo, glide only where the note should crawl.",
+        "image": "/assets/factory/01-black-well.jpg",
         "presets": [
           {
             "name": "WELL",
@@ -425,14 +413,14 @@
             "name": "CAVE",
             "blurb": "wider sub with space"
           }
-        ],
-        "image": "/assets/factory/01-black-well.jpg"
+        ]
       },
       {
         "id": "gold-hammer",
         "name": "GOLD HAMMER",
         "tagline": "Hits. Wood. Metal. Snap.",
         "body": "Synthetic percussion. Noise and square, attack at 5-6 ms, sustain near zero. Cutoff is the material: door at 700 Hz, hammer at 1400, wood at 1900, tin at 3400, whip at 4800, glass at 7800.",
+        "image": "/assets/factory/02-gold-hammer.jpg",
         "presets": [
           {
             "name": "HAMMER",
@@ -466,14 +454,14 @@
             "name": "CHIME",
             "blurb": "short ring with tail"
           }
-        ],
-        "image": "/assets/factory/02-gold-hammer.jpg"
+        ]
       },
       {
         "id": "light-knife",
         "name": "LIGHT KNIFE",
         "tagline": "Trance leads. Edge and air.",
         "body": "Open saw and square leads. High cutoff, high sustain, echo as hall not wash. Octave +1 on the top voice. Rise and pull use slower attack and glide.",
+        "image": "/assets/factory/03-light-knife.jpg",
         "presets": [
           {
             "name": "KNIFE",
@@ -507,14 +495,14 @@
             "name": "HALO",
             "blurb": "lead with echo bloom"
           }
-        ],
-        "image": "/assets/factory/03-light-knife.jpg"
+        ]
       },
       {
         "id": "gray-engine",
         "name": "GRAY ENGINE",
         "tagline": "Techno. Dry. Loop-ready.",
         "body": "Stable oscillators for patterns. Cutoff stays in the 900-2800 Hz working band so the filter still moves. Resonance is the character, not decoration.",
+        "image": "/assets/factory/04-gray-engine.jpg",
         "presets": [
           {
             "name": "ENGINE",
@@ -548,14 +536,14 @@
             "name": "SHIFT",
             "blurb": "long techno bed"
           }
-        ],
-        "image": "/assets/factory/04-gray-engine.jpg"
+        ]
       },
       {
         "id": "low-snake",
         "name": "LOW SNAKE",
         "tagline": "Trap and rap. 808, slide, dark pluck.",
         "body": "Sine 808s at 55.5 Hz. The tail is release, not decay. Slide is 160 ms glide. Concrete is the dry cut. Whisper is the quiet mix bass.",
+        "image": "/assets/factory/05-low-snake.jpg",
         "presets": [
           {
             "name": "SNAKE",
@@ -589,14 +577,14 @@
             "name": "WHISPER",
             "blurb": "low-level precision sub"
           }
-        ],
-        "image": "/assets/factory/05-low-snake.jpg"
+        ]
       },
       {
         "id": "saw-teeth",
         "name": "SAW TEETH",
         "tagline": "Metal and dark techno. Raw blade.",
         "body": "Saw, square, and noise. Mid-low cutoff, resonance 0.36-0.58. Drive-oriented voicing. Low riffs at -1/-2, sparks at the top.",
+        "image": "/assets/factory/06-saw-teeth.jpg",
         "presets": [
           {
             "name": "SAW",
@@ -630,14 +618,14 @@
             "name": "ABYSS",
             "blurb": "darkest low saw"
           }
-        ],
-        "image": "/assets/factory/06-saw-teeth.jpg"
+        ]
       },
       {
         "id": "gold-fog",
         "name": "GOLD FOG",
         "tagline": "Pads and atmosphere.",
         "body": "Slow attack (180-420 ms), long release (900-1800 ms), echo 0.20-0.38. Sine and triangle. Volume kept down because sine hits harder in this engine.",
+        "image": "/assets/factory/07-gold-fog.jpg",
         "presets": [
           {
             "name": "FOG",
@@ -671,14 +659,14 @@
             "name": "BREATH",
             "blurb": "long release after the chord"
           }
-        ],
-        "image": "/assets/factory/07-gold-fog.jpg"
+        ]
       },
       {
         "id": "spikes",
         "name": "SPIKES",
         "tagline": "Plucks and stabs. Every genre.",
         "body": "Attack 5-6 ms, sustain 0.06-0.16. Short notes that speak on the grid: trance bolt, techno step, trap ember, bell tail.",
+        "image": "/assets/factory/08-spikes.jpg",
         "presets": [
           {
             "name": "SPIKE",
@@ -712,16 +700,28 @@
             "name": "GOLD BELL",
             "blurb": "short bell with echo"
           }
-        ],
-        "image": "/assets/factory/08-spikes.jpg"
+        ]
       }
     ],
+    "presetsHeading": "Presets",
+    "presetsButton": "128 presets",
+    "pagesMeta": "8 PAGES",
+    "voicesMeta": "64 VOICES",
+    "oneLineList": "BLACK WELL - subs · GOLD HAMMER - hits · LIGHT KNIFE - trance leads · GRAY ENGINE - techno · LOW SNAKE - 808 / trap · SAW TEETH - metal · GOLD FOG - pads · SPIKES - plucks",
+    "storeBlurb": "L Studio Factory Pack - 8 pages, 64 voices. Black Well for sub and weight. Gold Hammer for hits. Light Knife for trance leads. Gray Engine for techno loops. Low Snake for 808 and slide. Saw Teeth for metal riffs. Gold Fog for pads. Spikes for plucks and stabs. Import one page at a time from Preset. Named, tuned, and voiced for the instrument - not converted from another synth. Plus: 8 Pro drum kits, including Experimental with 8 loaded channels.",
     "listenNote": "Low frequencies are barely audible on phone speakers. For the full experience, use headphones or suitable speakers.",
     "synthsHeading": "Preset pages",
     "synthsIntro": "Eight synth preset pages. Each page is one musical job, eight named voices.",
     "launchNote": "Available now on Google Play. L Studio Pro.",
-    "coverImage": "/assets/factory-64-cover.png",
-    "presetsButton": "128 presets"
+    "navLabel": "Factory 64",
+    "onThisPage": "On this page",
+    "back": "Back to site",
+    "home": "Home",
+    "features": "Features",
+    "architecture": "How it works",
+    "guide": "User guide",
+    "privacy": "Privacy",
+    "terms": "Terms"
   },
   "ru": {
     "eyebrow": "L-STUDIO / FACTORY PACK / 64 VOICES",
@@ -733,27 +733,15 @@
       "Собрано для транса, техно, рэпа, трэпа и метала. Без безликих слотов \"init\". Каждая страница это одна музыкальная задача."
     ],
     "includes": "8 JSON-страниц · 64 именованных пресета · готовы к импорту из Preset",
+    "coverImage": "/assets/factory-64-cover.png",
     "coverAlt": "Сетка восьми страниц пресетов L Studio Factory Pack: Black Well, Gold Hammer, Light Knife, Gray Engine, Low Snake, Saw Teeth, Gold Fog, Spikes",
-    "back": "Вернуться на сайт",
-    "home": "Главная",
-    "features": "Возможности",
-    "architecture": "Как это работает",
-    "guide": "Руководство",
-    "privacy": "Приватность",
-    "terms": "Условия",
-    "navLabel": "Factory 64",
-    "onThisPage": "На этой странице",
-    "pagesMeta": "8 СТРАНИЦ",
-    "voicesMeta": "64 ГОЛОСА",
-    "presetsHeading": "Пресеты",
-    "oneLineList": "BLACK WELL - сабы · GOLD HAMMER - удары · LIGHT KNIFE - транс-лиды · GRAY ENGINE - техно · LOW SNAKE - 808 / трэп · SAW TEETH - метал · GOLD FOG - пэды · SPIKES - плаки",
-    "storeBlurb": "L Studio Factory Pack - 8 страниц, 64 голоса. Black Well для саба и веса. Gold Hammer для ударов. Light Knife для транс-лидов. Gray Engine для техно-лупов. Low Snake для 808 и слайда. Saw Teeth для метал-риффов. Gold Fog для пэдов. Spikes для плаков и стабов. Импортируй по одной странице из Preset. С именами, настроены и озвучены под этот инструмент - не конвертированы с другого синтезатора. Плюс: 8 барабанных наборов Pro, включая Experimental с 8 загруженными каналами.",
     "pages": [
       {
         "id": "black-well",
         "name": "BLACK WELL",
         "tagline": "Низ. Вес. Пол.",
         "body": "Синусоидальные и треугольные сабы на октаве -2 (первая клавиша сидит на 55.5 Hz), плюс пилообразные басы с закрытым фильтром. Длинный релиз, мало эха, глайд только там, где нота должна ползти.",
+        "image": "/assets/factory/01-black-well.jpg",
         "presets": [
           {
             "name": "WELL",
@@ -787,14 +775,14 @@
             "name": "CAVE",
             "blurb": "более широкий саб с пространством"
           }
-        ],
-        "image": "/assets/factory/01-black-well.jpg"
+        ]
       },
       {
         "id": "gold-hammer",
         "name": "GOLD HAMMER",
         "tagline": "Удары. Дерево. Металл. Щелчок.",
         "body": "Синтетическая перкуссия. Шум и квадрат, атака 5-6 мс, сустейн почти ноль. Катофф и есть материал: дверь на 700 Hz, молот на 1400, дерево на 1900, жесть на 3400, хлыст на 4800, стекло на 7800.",
+        "image": "/assets/factory/02-gold-hammer.jpg",
         "presets": [
           {
             "name": "HAMMER",
@@ -828,14 +816,14 @@
             "name": "CHIME",
             "blurb": "короткий звон с хвостом"
           }
-        ],
-        "image": "/assets/factory/02-gold-hammer.jpg"
+        ]
       },
       {
         "id": "light-knife",
         "name": "LIGHT KNIFE",
         "tagline": "Транс-лиды. Край и воздух.",
         "body": "Открытые пилообразные и квадратные лиды. Высокий катофф, высокий сустейн, эхо как зал, а не как размытие. Октава +1 на верхнем голосе. Rise и Pull используют более медленную атаку и глайд.",
+        "image": "/assets/factory/03-light-knife.jpg",
         "presets": [
           {
             "name": "KNIFE",
@@ -869,14 +857,14 @@
             "name": "HALO",
             "blurb": "лид с цветением эха"
           }
-        ],
-        "image": "/assets/factory/03-light-knife.jpg"
+        ]
       },
       {
         "id": "gray-engine",
         "name": "GRAY ENGINE",
         "tagline": "Техно. Сухо. Готово к лупу.",
         "body": "Стабильные осцилляторы для паттернов. Катофф держится в рабочем диапазоне 900-2800 Hz, чтобы фильтр ещё двигался. Резонанс это характер, а не украшение.",
+        "image": "/assets/factory/04-gray-engine.jpg",
         "presets": [
           {
             "name": "ENGINE",
@@ -910,14 +898,14 @@
             "name": "SHIFT",
             "blurb": "длинное техно-ложе"
           }
-        ],
-        "image": "/assets/factory/04-gray-engine.jpg"
+        ]
       },
       {
         "id": "low-snake",
         "name": "LOW SNAKE",
         "tagline": "Трэп и рэп. 808, слайд, тёмный плак.",
         "body": "Синусоидальные 808 на 55.5 Hz. Хвост это релиз, не декей. Слайд это глайд 160 мс. Concrete это сухой срез. Whisper это тихий бас в миксе.",
+        "image": "/assets/factory/05-low-snake.jpg",
         "presets": [
           {
             "name": "SNAKE",
@@ -951,14 +939,14 @@
             "name": "WHISPER",
             "blurb": "точный саб на низкой громкости"
           }
-        ],
-        "image": "/assets/factory/05-low-snake.jpg"
+        ]
       },
       {
         "id": "saw-teeth",
         "name": "SAW TEETH",
         "tagline": "Метал и тёмное техно. Сырое лезвие.",
         "body": "Пил, квадрат и шум. Средне-низкий катофф, резонанс 0.36-0.58. Войсинг под драйв. Низкие риффы на -1/-2, искры сверху.",
+        "image": "/assets/factory/06-saw-teeth.jpg",
         "presets": [
           {
             "name": "SAW",
@@ -992,14 +980,14 @@
             "name": "ABYSS",
             "blurb": "самый тёмный низкий пил"
           }
-        ],
-        "image": "/assets/factory/06-saw-teeth.jpg"
+        ]
       },
       {
         "id": "gold-fog",
         "name": "GOLD FOG",
         "tagline": "Пэды и атмосфера.",
         "body": "Медленная атака (180-420 мс), длинный релиз (900-1800 мс), эхо 0.20-0.38. Синус и треугольник. Громкость держат ниже, потому что синус бьёт сильнее в этом движке.",
+        "image": "/assets/factory/07-gold-fog.jpg",
         "presets": [
           {
             "name": "FOG",
@@ -1033,14 +1021,14 @@
             "name": "BREATH",
             "blurb": "длинный релиз после аккорда"
           }
-        ],
-        "image": "/assets/factory/07-gold-fog.jpg"
+        ]
       },
       {
         "id": "spikes",
         "name": "SPIKES",
         "tagline": "Плаки и стабы. Любой жанр.",
         "body": "Атака 5-6 мс, сустейн 0.06-0.16. Короткие ноты, которые говорят на сетке: транс-болт, техно-степ, трэп-эмбер, хвост колокола.",
+        "image": "/assets/factory/08-spikes.jpg",
         "presets": [
           {
             "name": "SPIKE",
@@ -1074,16 +1062,28 @@
             "name": "GOLD BELL",
             "blurb": "короткий колокол с эхом"
           }
-        ],
-        "image": "/assets/factory/08-spikes.jpg"
+        ]
       }
     ],
+    "presetsHeading": "Пресеты",
+    "presetsButton": "128 пресетов",
+    "pagesMeta": "8 СТРАНИЦ",
+    "voicesMeta": "64 ГОЛОСА",
+    "oneLineList": "BLACK WELL - сабы · GOLD HAMMER - удары · LIGHT KNIFE - транс-лиды · GRAY ENGINE - техно · LOW SNAKE - 808 / трэп · SAW TEETH - метал · GOLD FOG - пэды · SPIKES - плаки",
+    "storeBlurb": "L Studio Factory Pack - 8 страниц, 64 голоса. Black Well для саба и веса. Gold Hammer для ударов. Light Knife для транс-лидов. Gray Engine для техно-лупов. Low Snake для 808 и слайда. Saw Teeth для метал-риффов. Gold Fog для пэдов. Spikes для плаков и стабов. Импортируй по одной странице из Preset. С именами, настроены и озвучены под этот инструмент - не конвертированы с другого синтезатора. Плюс: 8 барабанных наборов Pro, включая Experimental с 8 загруженными каналами.",
     "listenNote": "Низкие частоты почти не слышны в динамиках телефона. Для полного звучания используйте наушники или подходящие колонки.",
     "synthsHeading": "Страницы пресетов",
     "synthsIntro": "Восемь страниц пресетов синтезатора. Каждая страница - одна музыкальная задача, восемь голосов с именами.",
     "launchNote": "Уже в Google Play. L Studio Pro.",
-    "coverImage": "/assets/factory-64-cover.png",
-    "presetsButton": "128 пресетов"
+    "navLabel": "Factory 64",
+    "onThisPage": "На этой странице",
+    "back": "Вернуться на сайт",
+    "home": "Главная",
+    "features": "Возможности",
+    "architecture": "Как это работает",
+    "guide": "Руководство",
+    "privacy": "Приватность",
+    "terms": "Условия"
   },
   "ar": {
     "eyebrow": "L-STUDIO / FACTORY PACK / 64 VOICES",
@@ -1095,27 +1095,15 @@
       "مبني للترانس والتكنو والراب والتراب والميتال. بلا خانات \"init\" عامة. كل صفحة مهمة موسيقية واحدة."
     ],
     "includes": "8 صفحات JSON · 64 إعداداً مسبقاً مسمى · جاهزة للاستيراد من Preset",
+    "coverImage": "/assets/factory-64-cover.png",
     "coverAlt": "شبكة صفحات الإعدادات الثماني لـ L Studio Factory Pack: Black Well, Gold Hammer, Light Knife, Gray Engine, Low Snake, Saw Teeth, Gold Fog, Spikes",
-    "back": "العودة إلى الموقع",
-    "home": "الرئيسية",
-    "features": "المزايا",
-    "architecture": "كيف يعمل",
-    "guide": "دليل المستخدم",
-    "privacy": "الخصوصية",
-    "terms": "الشروط",
-    "navLabel": "Factory 64",
-    "onThisPage": "في هذه الصفحة",
-    "pagesMeta": "8 صفحات",
-    "voicesMeta": "64 صوتاً",
-    "presetsHeading": "إعدادات مسبقة",
-    "oneLineList": "BLACK WELL - سابات · GOLD HAMMER - ضربات · LIGHT KNIFE - ليدز ترانس · GRAY ENGINE - تكنو · LOW SNAKE - 808 / تراب · SAW TEETH - ميتال · GOLD FOG - بادات · SPIKES - بلاكس",
-    "storeBlurb": "L Studio Factory Pack - 8 صفحات، 64 صوتاً. Black Well للساب والوزن. Gold Hammer للضربات. Light Knife لليدز الترانس. Gray Engine لحلقات التكنو. Low Snake لـ808 والسلايد. Saw Teeth لريفات الميتال. Gold Fog للبادات. Spikes للبلاكس والطعَنات. استورد صفحة واحدة في كل مرة من Preset. مسماة ومضبوطة ومصوغة للآلة نفسها - لا محوّلة من سنث آخر. إضافةً: 8 حزم طبول في Pro، بما فيها Experimental بثماني قنوات محمّلة.",
     "pages": [
       {
         "id": "black-well",
         "name": "BLACK WELL",
         "tagline": "لو-إند. وزن. أرضية.",
         "body": "سابات ساين ومثلث على الأوكتاف -2 (المفتاح الأول عند 55.5 Hz)، مع باسات منشار بفلتر مغلق. إطلاق طويل، صدى قليل، غلايد فقط حيث يجب أن تزحف النغمة.",
+        "image": "/assets/factory/01-black-well.jpg",
         "presets": [
           {
             "name": "WELL",
@@ -1149,14 +1137,14 @@
             "name": "CAVE",
             "blurb": "ساب أوسع مع مساحة"
           }
-        ],
-        "image": "/assets/factory/01-black-well.jpg"
+        ]
       },
       {
         "id": "gold-hammer",
         "name": "GOLD HAMMER",
         "tagline": "ضربات. خشب. معدن. طقطقة.",
         "body": "إيقاع اصطناعي. ضوضاء ومربع، هجوم عند 5-6 مللي ثانية، استدامة قرب الصفر. الكات أوف هو المادة: باب عند 700 Hz، مطرقة عند 1400، خشب عند 1900، قصدير عند 3400، سوط عند 4800، زجاج عند 7800.",
+        "image": "/assets/factory/02-gold-hammer.jpg",
         "presets": [
           {
             "name": "HAMMER",
@@ -1190,14 +1178,14 @@
             "name": "CHIME",
             "blurb": "رنين قصير بذيل"
           }
-        ],
-        "image": "/assets/factory/02-gold-hammer.jpg"
+        ]
       },
       {
         "id": "light-knife",
         "name": "LIGHT KNIFE",
         "tagline": "ليدز للترانس. حافة وهواء.",
         "body": "ليدز منشار ومربع مفتوحة. كات أوف عالٍ، استدامة عالية، صدى كقاعة لا كغسل. أوكتاف +1 على الصوت الأعلى. Rise وPull يستخدمان هجوماً وغلايداً أبطأ.",
+        "image": "/assets/factory/03-light-knife.jpg",
         "presets": [
           {
             "name": "KNIFE",
@@ -1231,14 +1219,14 @@
             "name": "HALO",
             "blurb": "ليد مع ازدهار صدى"
           }
-        ],
-        "image": "/assets/factory/03-light-knife.jpg"
+        ]
       },
       {
         "id": "gray-engine",
         "name": "GRAY ENGINE",
         "tagline": "تكنو. جاف. جاهز للحلقة.",
         "body": "مذبذبات مستقرة للأنماط. الكات أوف يبقى في نطاق العمل 900-2800 Hz حتى يتحرك الفلتر. الرنين هو الطابع، لا الزخرفة.",
+        "image": "/assets/factory/04-gray-engine.jpg",
         "presets": [
           {
             "name": "ENGINE",
@@ -1272,14 +1260,14 @@
             "name": "SHIFT",
             "blurb": "قاع تكنو طويل"
           }
-        ],
-        "image": "/assets/factory/04-gray-engine.jpg"
+        ]
       },
       {
         "id": "low-snake",
         "name": "LOW SNAKE",
         "tagline": "تراب وراب. 808، سلايد، بلاك داكن.",
         "body": "ساين 808 عند 55.5 Hz. الذيل إطلاق، لا تضاؤل. السلايد غلايد 160 مللي ثانية. Concrete هو القطع الجاف. Whisper باس المكساج الهادئ.",
+        "image": "/assets/factory/05-low-snake.jpg",
         "presets": [
           {
             "name": "SNAKE",
@@ -1313,14 +1301,14 @@
             "name": "WHISPER",
             "blurb": "ساب دقيق بمستوى منخفض"
           }
-        ],
-        "image": "/assets/factory/05-low-snake.jpg"
+        ]
       },
       {
         "id": "saw-teeth",
         "name": "SAW TEETH",
         "tagline": "ميتال وتكنو داكن. نصل خام.",
         "body": "منشار ومربع وضوضاء. كات أوف متوسط-منخفض، رنين 0.36-0.58. صياغة موجّهة للدرايف. ريفات منخفضة عند -1/-2، شرارات في الأعلى.",
+        "image": "/assets/factory/06-saw-teeth.jpg",
         "presets": [
           {
             "name": "SAW",
@@ -1354,14 +1342,14 @@
             "name": "ABYSS",
             "blurb": "أظلم منشار منخفض"
           }
-        ],
-        "image": "/assets/factory/06-saw-teeth.jpg"
+        ]
       },
       {
         "id": "gold-fog",
         "name": "GOLD FOG",
         "tagline": "بادات وأجواء.",
         "body": "هجوم بطيء (180-420 مللي ثانية)، إطلاق طويل (900-1800 مللي ثانية)، صدى 0.20-0.38. ساين ومثلث. يُبقى مستوى الصوت منخفضاً لأن الساين يضرب أقوى في هذا المحرك.",
+        "image": "/assets/factory/07-gold-fog.jpg",
         "presets": [
           {
             "name": "FOG",
@@ -1395,14 +1383,14 @@
             "name": "BREATH",
             "blurb": "إطلاق طويل بعد الوتر"
           }
-        ],
-        "image": "/assets/factory/07-gold-fog.jpg"
+        ]
       },
       {
         "id": "spikes",
         "name": "SPIKES",
         "tagline": "بلاكس وطعَنات. كل الأنواع.",
         "body": "هجوم 5-6 مللي ثانية، استدامة 0.06-0.16. نغمات قصيرة تتكلم على الشبكة: بولت للترانس، ستيب للتكنو، إمبر للتراب، ذيل جرس.",
+        "image": "/assets/factory/08-spikes.jpg",
         "presets": [
           {
             "name": "SPIKE",
@@ -1436,15 +1424,27 @@
             "name": "GOLD BELL",
             "blurb": "جرس قصير مع صدى"
           }
-        ],
-        "image": "/assets/factory/08-spikes.jpg"
+        ]
       }
     ],
+    "presetsHeading": "إعدادات مسبقة",
+    "presetsButton": "128 إعداداً",
+    "pagesMeta": "8 صفحات",
+    "voicesMeta": "64 صوتاً",
+    "oneLineList": "BLACK WELL - سابات · GOLD HAMMER - ضربات · LIGHT KNIFE - ليدز ترانس · GRAY ENGINE - تكنو · LOW SNAKE - 808 / تراب · SAW TEETH - ميتال · GOLD FOG - بادات · SPIKES - بلاكس",
+    "storeBlurb": "L Studio Factory Pack - 8 صفحات، 64 صوتاً. Black Well للساب والوزن. Gold Hammer للضربات. Light Knife لليدز الترانس. Gray Engine لحلقات التكنو. Low Snake لـ808 والسلايد. Saw Teeth لريفات الميتال. Gold Fog للبادات. Spikes للبلاكس والطعَنات. استورد صفحة واحدة في كل مرة من Preset. مسماة ومضبوطة ومصوغة للآلة نفسها - لا محوّلة من سنث آخر. إضافةً: 8 حزم طبول في Pro، بما فيها Experimental بثماني قنوات محمّلة.",
     "listenNote": "الترددات المنخفضة تكاد لا تُسمع عبر سماعات الهاتف. لتجربة كاملة استخدم سماعات رأس أو مكبرات مناسبة.",
     "synthsHeading": "صفحات الإعدادات المسبقة",
     "synthsIntro": "ثماني صفحات إعدادات للسينث. كل صفحة مهمة موسيقية واحدة، وثمانية أصوات بأسماء.",
     "launchNote": "متاح الآن على Google Play. L Studio Pro.",
-    "coverImage": "/assets/factory-64-cover.png",
-    "presetsButton": "128 إعداداً"
+    "navLabel": "Factory 64",
+    "onThisPage": "في هذه الصفحة",
+    "back": "العودة إلى الموقع",
+    "home": "الرئيسية",
+    "features": "المزايا",
+    "architecture": "كيف يعمل",
+    "guide": "دليل المستخدم",
+    "privacy": "الخصوصية",
+    "terms": "الشروط"
   }
 }

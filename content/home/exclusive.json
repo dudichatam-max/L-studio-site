@@ -4,35 +4,35 @@
     "homeTitle": "אחת עשרה חבילות מיוחדות. כלול ב Pro.",
     "homeBody": "אחת עשרה חבילות תופים בלעדיות יושבות מחוץ לערכות Factory Drums. שמונה ערוצים ושמונה סגנונות בכל חבילה. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה.",
     "homeCta": "לעמוד הבלעדי",
-    "homeImageAlt": "מניפה של תשע כרזות לחבילות תופים בלעדיות של L Studio",
+    "presetsCta": "128 פריסטי Exclusive",
     "homeImage": "/assets/exclusive/exclusive-hero-homepage-fan.jpg",
-    "presetsCta": "128 פריסטי Exclusive"
+    "homeImageAlt": "מניפה של תשע כרזות לחבילות תופים בלעדיות של L Studio"
   },
   "en": {
     "homeKicker": "L-STUDIO / EXCLUSIVE",
     "homeTitle": "Eleven special packs. Included with Pro.",
     "homeBody": "Eleven Exclusive drum packs sit outside the Factory Drums set. Eight channels and eight styles in each pack. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button.",
     "homeCta": "See Exclusive",
-    "homeImageAlt": "Fan of nine L Studio Exclusive drum pack posters",
+    "presetsCta": "128 Exclusive presets",
     "homeImage": "/assets/exclusive/exclusive-hero-homepage-fan.jpg",
-    "presetsCta": "128 Exclusive presets"
+    "homeImageAlt": "Fan of nine L Studio Exclusive drum pack posters"
   },
   "ru": {
     "homeKicker": "L-STUDIO / EXCLUSIVE",
     "homeTitle": "Одиннадцать особых паков. Входит в Pro.",
     "homeBody": "Одиннадцать эксклюзивных ударных паков стоят вне набора Factory Drums. Восемь каналов и восемь стилей в каждом паке. Кто покупает Pro, получает пак Exclusive без доплаты, и кнопки скачивания нет.",
     "homeCta": "Смотреть эксклюзив",
-    "homeImageAlt": "Веер из девяти постеров эксклюзивных ударных паков L Studio",
+    "presetsCta": "128 пресетов Exclusive",
     "homeImage": "/assets/exclusive/exclusive-hero-homepage-fan.jpg",
-    "presetsCta": "128 пресетов Exclusive"
+    "homeImageAlt": "Веер из девяти постеров эксклюзивных ударных паков L Studio"
   },
   "ar": {
     "homeKicker": "L-STUDIO / EXCLUSIVE",
     "homeTitle": "إحدى عشرة حزمة خاصة. مع Pro.",
     "homeBody": "إحدى عشرة حزمة طبول حصرية خارج مجموعة Factory Drums. ثماني قنوات وثمانية أساليب في كل حزمة. من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل.",
     "homeCta": "شاهد الحصري",
-    "homeImageAlt": "مروحة من تسعة ملصقات لحزم طبول حصرية من L Studio",
+    "presetsCta": "128 إعداد Exclusive",
     "homeImage": "/assets/exclusive/exclusive-hero-homepage-fan.jpg",
-    "presetsCta": "128 إعداد Exclusive"
+    "homeImageAlt": "مروحة من تسعة ملصقات لحزم طبول حصرية من L Studio"
   }
 }

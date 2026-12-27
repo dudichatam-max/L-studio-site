@@ -161,17 +161,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "יש 32 ערוצי לופר: 8 עמודים, 1 עד 8, ובכל עמוד 4 ערוצים. הקלטה יכולה להימשך עד 30 דקות. ב 30:00 ההקלטה נעצרת לבד."
+      }
+    ],
     "tipsBeginner": [
       "לופ מקליט את הסאונד של המקלדת כפי שהוא באותו רגע, כולל Sound FX. שינוי גלים, Drive או Detune אחר כך לא משנה הקלטה שכבר הקלטתם.",
       "בזמן שערוץ מקליט, התנועות שלכם על הפד נשמרות איתו. הן חוזרות עם הלופ. כדי לשנות אותן בזמן אמת, מדליקים LOOP בפד ונוגעים בו.",
       "בעורך, GAIN 50 הוא הווליום המקורי. 0 הוא שקט, וגם 100 מוסיף 12 dB."
     ],
-    "tipAdvanced": "כשלפחות תיבת מקצב אחת דולקת, הערוץ מנגן רק כשהתופים על אחד המקצבים האלה, ושותק בשאר. תיבה שמוגדרת ל 3 מנגנת את הלופ 3 פעמים כשהתופים נכנסים למקצב הזה. אינסוף ממשיך כל עוד התופים נשארים שם. עם KEEP PLAYING דולק, ההקלטה תמיד מתנגנת עד הסוף, גם כשהתופים ממשיכים הלאה.",
-    "steps": [
-      {
-        "text": "יש 32 ערוצי לופר: 8 עמודים, 1 עד 8, ובכל עמוד 4 ערוצים. הקלטה יכולה להימשך עד 30 דקות. ב 30:00 ההקלטה נעצרת לבד."
-      }
-    ]
+    "tipAdvanced": "כשלפחות תיבת מקצב אחת דולקת, הערוץ מנגן רק כשהתופים על אחד המקצבים האלה, ושותק בשאר. תיבה שמוגדרת ל 3 מנגנת את הלופ 3 פעמים כשהתופים נכנסים למקצב הזה. אינסוף ממשיך כל עוד התופים נשארים שם. עם KEEP PLAYING דולק, ההקלטה תמיד מתנגנת עד הסוף, גם כשהתופים ממשיכים הלאה."
   },
   "en": {
     "id": "loop",
@@ -335,17 +335,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "There are 32 looper channels: 8 pages, 1 to 8, with 4 channels on each page. A recording can run up to 30 minutes. At 30:00 it stops by itself."
+      }
+    ],
     "tipsBeginner": [
       "A loop records your keyboard sound as it is at that moment, with your Sound FX. Changing waves, Drive, or Detune later does not change a take you already recorded.",
       "While a channel records, your moves on the Pad are recorded with it. They replay with the loop. To change them live, turn on LOOP on the Pad and touch it.",
       "In the editor, GAIN 50 is the original level. 0 is silent, and 100 adds 12 dB."
     ],
-    "tipAdvanced": "With at least one rhythm box on, the channel plays only while the drums are on one of those rhythms, and stays silent on the others. A box set to 3 plays the loop 3 times when the drums enter that rhythm. Infinity keeps it going as long as the drums stay there. With KEEP PLAYING on, the take always plays to its end, even when the drums move on.",
-    "steps": [
-      {
-        "text": "There are 32 looper channels: 8 pages, 1 to 8, with 4 channels on each page. A recording can run up to 30 minutes. At 30:00 it stops by itself."
-      }
-    ]
+    "tipAdvanced": "With at least one rhythm box on, the channel plays only while the drums are on one of those rhythms, and stays silent on the others. A box set to 3 plays the loop 3 times when the drums enter that rhythm. Infinity keeps it going as long as the drums stay there. With KEEP PLAYING on, the take always plays to its end, even when the drums move on."
   },
   "ru": {
     "id": "loop",
@@ -509,17 +509,17 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "Здесь 32 канала лупера: 8 страниц, от 1 до 8, по 4 канала на каждой. Запись может длиться до 30 минут. На 30:00 она останавливается сама."
+      }
+    ],
     "tipsBeginner": [
       "Луп записывает звук клавиатуры таким, какой он в этот момент, вместе с Sound FX. Смена волн, Drive или Detune потом не меняет уже записанную запись.",
       "Пока канал пишет, ваши движения по паду записываются вместе с ним. Они воспроизводятся вместе с лупом. Чтобы менять их вживую, включите LOOP на паде и касайтесь его.",
       "В редакторе GAIN 50 это исходная громкость. 0 это тишина, а 100 добавляет 12 dB."
     ],
-    "tipAdvanced": "Если включена хотя бы одна ячейка ритма, канал играет только пока ударные на одном из этих ритмов, а на остальных молчит. Ячейка со значением 3 играет луп 3 раза, когда ударные входят в этот ритм. Бесконечность продолжает, пока ударные остаются на нём. С включённым KEEP PLAYING запись всегда доигрывает до конца, даже когда ударные идут дальше.",
-    "steps": [
-      {
-        "text": "Здесь 32 канала лупера: 8 страниц, от 1 до 8, по 4 канала на каждой. Запись может длиться до 30 минут. На 30:00 она останавливается сама."
-      }
-    ]
+    "tipAdvanced": "Если включена хотя бы одна ячейка ритма, канал играет только пока ударные на одном из этих ритмов, а на остальных молчит. Ячейка со значением 3 играет луп 3 раза, когда ударные входят в этот ритм. Бесконечность продолжает, пока ударные остаются на нём. С включённым KEEP PLAYING запись всегда доигрывает до конца, даже когда ударные идут дальше."
   },
   "ar": {
     "id": "loop",
@@ -683,16 +683,16 @@
         ]
       }
     ],
+    "steps": [
+      {
+        "text": "فيها 32 قناة لوبر: 8 صفحات، من 1 إلى 8، و4 قنوات في كل صفحة. يمكن أن يستمر التسجيل حتى 30 دقيقة. عند 30:00 يتوقف وحده."
+      }
+    ],
     "tipsBeginner": [
       "اللوب يسجّل صوت لوحة المفاتيح كما هو في تلك اللحظة، مع Sound FX. تغيير الموجات أو Drive أو Detune لاحقاً لا يغيّر تسجيلاً سبق أن سجلته.",
       "أثناء تسجيل قناة، تُسجَّل حركاتك على اللوحة معها. وتُعاد مع اللوب. لتغييرها مباشرة، شغّل LOOP على اللوحة والمسها.",
       "في المحرر، GAIN 50 هو المستوى الأصلي. 0 صمت، و100 يضيف 12 dB."
     ],
-    "tipAdvanced": "عندما يكون مربع إيقاع واحد على الأقل مشغّلاً، تعزف القناة فقط أثناء وجود الطبول على أحد تلك الإيقاعات، وتصمت في البقية. مربع مضبوط على 3 يعزف اللوب 3 مرات عند دخول الطبول ذلك الإيقاع. اللانهاية تواصل ما دامت الطبول باقية فيه. ومع تشغيل KEEP PLAYING، يُعزف التسجيل دائماً حتى نهايته، حتى عندما تنتقل الطبول.",
-    "steps": [
-      {
-        "text": "فيها 32 قناة لوبر: 8 صفحات، من 1 إلى 8، و4 قنوات في كل صفحة. يمكن أن يستمر التسجيل حتى 30 دقيقة. عند 30:00 يتوقف وحده."
-      }
-    ]
+    "tipAdvanced": "عندما يكون مربع إيقاع واحد على الأقل مشغّلاً، تعزف القناة فقط أثناء وجود الطبول على أحد تلك الإيقاعات، وتصمت في البقية. مربع مضبوط على 3 يعزف اللوب 3 مرات عند دخول الطبول ذلك الإيقاع. اللانهاية تواصل ما دامت الطبول باقية فيه. ومع تشغيل KEEP PLAYING، يُعزف التسجيل دائماً حتى نهايته، حتى عندما تنتقل الطبول."
   }
 }

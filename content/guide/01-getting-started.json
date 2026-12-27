@@ -62,12 +62,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "MIDI שומר את הנוטות שניגנתם, כך שאפשר לערוך אותן אחר כך. WAV שומר את הסאונד בדיוק כמו שהוא נשמע, כך שאפשר לשתף אותו.",
-      "הקשת הזהובה של נוב מתחילה למטה משמאל, וגם 12 בשעון הוא אמצע הטווח שלו. בנובים של L/R הקשת מתחילה ב 12, במרכז.",
-      "בפלאפון האפליקציה נשארת זקופה, לאורך. בטאבלט היא יכולה להסתובב."
-    ],
-    "tipAdvanced": "לחלק מהפעולות אין כפתור משלהן, רק לחיצה ארוכה: מקש גל (לוח הגל), מספר מקצב (חזרות), משבצת Sound FX (גוון), Presets (שמירה מהירה), Drum Kits ‏(Random genre), סשן שמור (שינוי שם) ומספר פריסט במיקסר (שינוי שם).",
     "steps": [
       {
         "text": "ב L Studio יש חמישה מסכים: Sound, Pad, Drum, Loop וגם Mic. הלשוניות מתחת לסקופים מחליפות ביניהם.",
@@ -85,7 +79,13 @@
         "text": "מקש שמסומן (HOLD) עושה עוד משהו בלחיצה ארוכה, כמו מקשי הגלים וגם PRESETS במסך Sound, וגם DRUM KITS במסך Drum.",
         "img": "/assets/guide/c/sound-head-waves.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "MIDI שומר את הנוטות שניגנתם, כך שאפשר לערוך אותן אחר כך. WAV שומר את הסאונד בדיוק כמו שהוא נשמע, כך שאפשר לשתף אותו.",
+      "הקשת הזהובה של נוב מתחילה למטה משמאל, וגם 12 בשעון הוא אמצע הטווח שלו. בנובים של L/R הקשת מתחילה ב 12, במרכז.",
+      "בפלאפון האפליקציה נשארת זקופה, לאורך. בטאבלט היא יכולה להסתובב."
+    ],
+    "tipAdvanced": "לחלק מהפעולות אין כפתור משלהן, רק לחיצה ארוכה: מקש גל (לוח הגל), מספר מקצב (חזרות), משבצת Sound FX (גוון), Presets (שמירה מהירה), Drum Kits ‏(Random genre), סשן שמור (שינוי שם) ומספר פריסט במיקסר (שינוי שם)."
   },
   "en": {
     "id": "getting-started",
@@ -150,12 +150,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "MIDI saves the notes you play, so you can edit them later. WAV saves the sound exactly as you hear it, so you can share it.",
-      "A knob's gold arc starts at the lower left, and 12 o'clock is the middle of its range. On L/R knobs the arc starts at 12 o'clock, the center.",
-      "On a phone the app stays upright, in portrait. On a tablet it can rotate."
-    ],
-    "tipAdvanced": "Some actions have no button of their own, only a long-press: a wave key (wave panel), a rhythm number (repeats), a Sound FX slot (tone), Presets (quick save), Drum Kits (Random genre), a saved session (rename), and a mixer preset number (rename).",
     "steps": [
       {
         "text": "L Studio has five screens: Sound, Pad, Drum, Loop, and Mic. The tabs under the scopes switch between them.",
@@ -173,7 +167,13 @@
         "text": "A key marked (HOLD) does one more thing on a long-press, such as the wave keys and PRESETS on the Sound screen, and DRUM KITS on the Drum screen.",
         "img": "/assets/guide/c/sound-head-waves.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "MIDI saves the notes you play, so you can edit them later. WAV saves the sound exactly as you hear it, so you can share it.",
+      "A knob's gold arc starts at the lower left, and 12 o'clock is the middle of its range. On L/R knobs the arc starts at 12 o'clock, the center.",
+      "On a phone the app stays upright, in portrait. On a tablet it can rotate."
+    ],
+    "tipAdvanced": "Some actions have no button of their own, only a long-press: a wave key (wave panel), a rhythm number (repeats), a Sound FX slot (tone), Presets (quick save), Drum Kits (Random genre), a saved session (rename), and a mixer preset number (rename)."
   },
   "ru": {
     "id": "getting-started",
@@ -238,12 +238,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "MIDI сохраняет сыгранные ноты, чтобы потом их править. WAV сохраняет звук ровно таким, каким вы его слышите, чтобы им делиться.",
-      "Золотая дуга регулятора начинается внизу слева, а 12 часов это середина его диапазона. У регуляторов L/R дуга начинается с 12 часов, то есть из центра.",
-      "На телефоне приложение остаётся в портретной ориентации. На планшете оно может поворачиваться."
-    ],
-    "tipAdvanced": "У некоторых действий нет своей кнопки, только долгое нажатие: клавиша волны (панель волны), номер ритма (повторы), ячейка Sound FX (тон), Presets (быстрое сохранение), Drum Kits (Random genre), сохранённая сессия (переименование) и номер пресета микшера (переименование).",
     "steps": [
       {
         "text": "В L Studio пять экранов: Sound, Pad, Drum, Loop и Mic. Вкладки под осциллографами переключают их.",
@@ -261,7 +255,13 @@
         "text": "Клавиша с подписью (HOLD) делает ещё одно действие при долгом нажатии: например, клавиши волн и PRESETS на экране Sound и DRUM KITS на экране Drum.",
         "img": "/assets/guide/c/sound-head-waves.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "MIDI сохраняет сыгранные ноты, чтобы потом их править. WAV сохраняет звук ровно таким, каким вы его слышите, чтобы им делиться.",
+      "Золотая дуга регулятора начинается внизу слева, а 12 часов это середина его диапазона. У регуляторов L/R дуга начинается с 12 часов, то есть из центра.",
+      "На телефоне приложение остаётся в портретной ориентации. На планшете оно может поворачиваться."
+    ],
+    "tipAdvanced": "У некоторых действий нет своей кнопки, только долгое нажатие: клавиша волны (панель волны), номер ритма (повторы), ячейка Sound FX (тон), Presets (быстрое сохранение), Drum Kits (Random genre), сохранённая сессия (переименование) и номер пресета микшера (переименование)."
   },
   "ar": {
     "id": "getting-started",
@@ -326,12 +326,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "MIDI يحفظ النوتات التي عزفتها لتعدّلها لاحقاً. WAV يحفظ الصوت تماماً كما تسمعه لتشاركه.",
-      "القوس الذهبي للمقبض يبدأ من أسفل اليسار، والساعة 12 هي منتصف مداه. في مقابض L/R يبدأ القوس من الساعة 12، أي من المنتصف.",
-      "على الهاتف يبقى التطبيق عمودياً. على الجهاز اللوحي يمكنه أن يدور."
-    ],
-    "tipAdvanced": "بعض الإجراءات ليس لها زر خاص، بل ضغط مطول فقط: مفتاح موجة (لوحة الموجة)، ورقم إيقاع (التكرار)، وخانة Sound FX (النغمة)، وPresets (حفظ سريع)، وDrum Kits ‏(Random genre)، وجلسة محفوظة (إعادة التسمية)، ورقم إعداد في الميكسر (إعادة التسمية).",
     "steps": [
       {
         "text": "في L Studio خمس شاشات: Sound وPad وDrum وLoop وMic. تبدّل علامات التبويب تحت شاشات الموجة بينها.",
@@ -349,6 +343,12 @@
         "text": "المفتاح الذي يحمل (HOLD) يفعل شيئاً إضافياً بالضغط المطول، مثل مفاتيح الموجات وPRESETS في شاشة Sound، وDRUM KITS في شاشة Drum.",
         "img": "/assets/guide/c/sound-head-waves.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "MIDI يحفظ النوتات التي عزفتها لتعدّلها لاحقاً. WAV يحفظ الصوت تماماً كما تسمعه لتشاركه.",
+      "القوس الذهبي للمقبض يبدأ من أسفل اليسار، والساعة 12 هي منتصف مداه. في مقابض L/R يبدأ القوس من الساعة 12، أي من المنتصف.",
+      "على الهاتف يبقى التطبيق عمودياً. على الجهاز اللوحي يمكنه أن يدور."
+    ],
+    "tipAdvanced": "بعض الإجراءات ليس لها زر خاص، بل ضغط مطول فقط: مفتاح موجة (لوحة الموجة)، ورقم إيقاع (التكرار)، وخانة Sound FX (النغمة)، وPresets (حفظ سريع)، وDrum Kits ‏(Random genre)، وجلسة محفوظة (إعادة التسمية)، ورقم إعداد في الميكسر (إعادة التسمية)."
   }
 }

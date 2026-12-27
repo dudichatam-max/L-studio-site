@@ -112,12 +112,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "מקישים על סגנון ולוחצים Play. שומעים אותו מיד. A הוא ההקלטה לפני, B הוא הסגנון.",
-      "משאירים את Match דולק בזמן ההשוואה. הוא מנגן את A וגם B באותה עוצמה, כך ששופטים את הצליל ולא את הווליום.",
-      "אם הקלטה שקטה מאוד, מקליטים אותה חזק יותר. החלון מרים הקלטה שקטה ב 12 dB לכל היותר."
-    ],
-    "tipAdvanced": "מחזיקים את B להשוואה מהירה, ובודקים ב Phone check לפני הייצוא: הרבה מאזינים שומעים שיר קודם ברמקול של פלאפון.",
     "steps": [
       {
         "text": "חלון המאסטרינג מסיים שיר לקראת שירותי הסטרימינג. הוא נפתח אחרי הקלטת WAV עם Master this take, או מ MASTERING ב Settings.",
@@ -137,7 +131,13 @@
         "text": "Trim start, ‏Trim end וגם Full קובעים איזה חלק לעבד. Zoom או צביטה מגדילים את צורת הגל.",
         "img": "/assets/guide/c/ms-take.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "מקישים על סגנון ולוחצים Play. שומעים אותו מיד. A הוא ההקלטה לפני, B הוא הסגנון.",
+      "משאירים את Match דולק בזמן ההשוואה. הוא מנגן את A וגם B באותה עוצמה, כך ששופטים את הצליל ולא את הווליום.",
+      "אם הקלטה שקטה מאוד, מקליטים אותה חזק יותר. החלון מרים הקלטה שקטה ב 12 dB לכל היותר."
+    ],
+    "tipAdvanced": "מחזיקים את B להשוואה מהירה, ובודקים ב Phone check לפני הייצוא: הרבה מאזינים שומעים שיר קודם ברמקול של פלאפון."
   },
   "en": {
     "id": "mastering",
@@ -252,12 +252,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Tap a style and press Play. You hear it at once. A is your take before, B is the style.",
-      "Keep Match on while you compare. It plays A and B at the same loudness, so you judge the sound and not the volume.",
-      "If a take is very quiet, record it louder. The window lifts a quiet take by up to 12 dB only."
-    ],
-    "tipAdvanced": "Hold B for a quick compare, and try Phone check before you export: many listeners first hear a song on a phone speaker.",
     "steps": [
       {
         "text": "The Mastering window finishes a song for streaming. It opens after a WAV recording with Master this take, or from MASTERING in Settings.",
@@ -277,7 +271,13 @@
         "text": "Trim start, Trim end, and Full set the part to master. Zoom or a pinch zooms the waveform.",
         "img": "/assets/guide/c/ms-take.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Tap a style and press Play. You hear it at once. A is your take before, B is the style.",
+      "Keep Match on while you compare. It plays A and B at the same loudness, so you judge the sound and not the volume.",
+      "If a take is very quiet, record it louder. The window lifts a quiet take by up to 12 dB only."
+    ],
+    "tipAdvanced": "Hold B for a quick compare, and try Phone check before you export: many listeners first hear a song on a phone speaker."
   },
   "ru": {
     "id": "mastering",
@@ -392,12 +392,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "Нажмите на стиль и на Play. Вы сразу его услышите. A это запись до обработки, B это стиль.",
-      "Держите Match включённым при сравнении. Он играет A и B на одной громкости, и вы судите о звуке, а не о громкости.",
-      "Если запись очень тихая, запишите её громче. Окно поднимает тихую запись максимум на 12 dB."
-    ],
-    "tipAdvanced": "Удерживайте B для быстрого сравнения и проверьте Phone check перед экспортом: многие слушатели сначала слышат песню из динамика телефона.",
     "steps": [
       {
         "text": "Окно мастеринга доводит песню до стриминга. Оно открывается после записи WAV через Master this take или из MASTERING в Settings.",
@@ -417,7 +411,13 @@
         "text": "Trim start, Trim end и Full задают часть для мастеринга. Zoom или щипок увеличивают волну.",
         "img": "/assets/guide/c/ms-take.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "Нажмите на стиль и на Play. Вы сразу его услышите. A это запись до обработки, B это стиль.",
+      "Держите Match включённым при сравнении. Он играет A и B на одной громкости, и вы судите о звуке, а не о громкости.",
+      "Если запись очень тихая, запишите её громче. Окно поднимает тихую запись максимум на 12 dB."
+    ],
+    "tipAdvanced": "Удерживайте B для быстрого сравнения и проверьте Phone check перед экспортом: многие слушатели сначала слышат песню из динамика телефона."
   },
   "ar": {
     "id": "mastering",
@@ -532,12 +532,6 @@
         ]
       }
     ],
-    "tipsBeginner": [
-      "المس أسلوباً واضغط Play. ستسمعه فوراً. A تسجيلك قبل المعالجة، وB هو الأسلوب.",
-      "أبقِ Match مفعّلاً أثناء المقارنة. يشغّل A وB بالارتفاع نفسه، فتحكم على الصوت لا على مستوى الصوت.",
-      "إذا كان التسجيل هادئاً جداً، فسجّله بصوت أعلى. ترفع النافذة التسجيل الهادئ بحد أقصى 12 dB."
-    ],
-    "tipAdvanced": "اضغط مطولاً على B لمقارنة سريعة، وجرّب Phone check قبل التصدير: كثير من المستمعين يسمعون الأغنية أولاً من سماعة الهاتف.",
     "steps": [
       {
         "text": "نافذة الماسترنغ تُنهي الأغنية لخدمات البث. تُفتح بعد تسجيل WAV عبر Master this take، أو من MASTERING في Settings.",
@@ -557,6 +551,12 @@
         "text": "Trim start وTrim end وFull تحدد الجزء المراد. Zoom أو القرص بإصبعين يكبّر شكل الموجة.",
         "img": "/assets/guide/c/ms-take.jpg"
       }
-    ]
+    ],
+    "tipsBeginner": [
+      "المس أسلوباً واضغط Play. ستسمعه فوراً. A تسجيلك قبل المعالجة، وB هو الأسلوب.",
+      "أبقِ Match مفعّلاً أثناء المقارنة. يشغّل A وB بالارتفاع نفسه، فتحكم على الصوت لا على مستوى الصوت.",
+      "إذا كان التسجيل هادئاً جداً، فسجّله بصوت أعلى. ترفع النافذة التسجيل الهادئ بحد أقصى 12 dB."
+    ],
+    "tipAdvanced": "اضغط مطولاً على B لمقارنة سريعة، وجرّب Phone check قبل التصدير: كثير من المستمعين يسمعون الأغنية أولاً من سماعة الهاتف."
   }
 }
