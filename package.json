@@ -11,6 +11,8 @@
     "preview": "vite preview --host",
     "check": "pnpm content && tsc --noEmit",
     "check:seo": "pnpm content && tsx shared/seo.selfcheck.ts",
+    "cms:config": "tsx scripts/cms-config.ts",
+    "check:cms": "tsx scripts/check-cms.ts",
     "check:commerce": "tsx server/commerce.selfcheck.ts",
     "format": "prettier --write ."
   },
