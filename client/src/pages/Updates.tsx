@@ -7,7 +7,9 @@ import UpdateStillsCarousel from "@/components/UpdateStillsCarousel";
 import UpdatesFilmstrip from "@/components/UpdatesFilmstrip";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLanguage, type Language } from "@/contexts/LanguageContext";
-import { POSTER_VER } from "@/lib/posters";
+import { picture } from "@/lib/images";
+import filmstrip from "@content/home/filmstrip.json";
+import footerContent from "@content/general/footer.json";
 import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { groupUpdates, mergeUpdates, updateScreenshots, type UpdatesCopy } from "@/lib/updatesCopy";
@@ -27,57 +29,6 @@ type ChromeCopy = {
 };
 
 type GuideChrome = Partial<ChromeCopy>;
-
-function assetUrl(path: string) {
-  const version = /^\/?assets\/posters\//.test(path) ? `?v=${POSTER_VER}` : "";
-  return `${import.meta.env.BASE_URL}${path.replace(/^\//, "")}${version}`;
-}
-
-function webpUrl(path: string) {
-  return assetUrl(path.replace(/\.jpe?g$/i, ".webp"));
-}
-
-/** Natural size of each still, so the reserved box matches the file after cropping. */
-const STILL_SIZE: Record<string, { width: number; height: number }> = {
-  "/assets/updates/drum-fx.jpg": { width: 720, height: 1348 },
-  "/assets/guide/drum-loaded-trim-phone.jpg": { width: 720, height: 1472 },
-  "/assets/guide/keep-playing-phone.jpg": { width: 720, height: 1472 },
-  "/assets/updates/looper-back.jpg": { width: 720, height: 1468 },
-  "/assets/updates/looper-fx.jpg": { width: 688, height: 1092 },
-  "/assets/updates/genre-random-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/genre-style-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/drum-main-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/genre-hihat-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/genre-snare-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/genre-bass-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/genre-voice-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/sound-piano-114.jpg": { width: 720, height: 1478 },
-  "/assets/updates/piano-pedal-114.jpg": { width: 720, height: 1470 },
-  "/assets/updates/pad-intensity-114-sub.jpg": { width: 720, height: 1470 },
-  "/assets/updates/pad-intensity-114-warm.jpg": { width: 720, height: 1470 },
-  "/assets/updates/loop-editor-114.jpg": { width: 720, height: 1470 },
-  "/assets/updates/mic-editor-114.jpg": { width: 720, height: 1470 },
-  "/assets/updates/sound-fx-113-fm.jpg": { width: 720, height: 1478 },
-  "/assets/updates/sound-fx-113-algos.jpg": { width: 720, height: 1478 },
-  "/assets/updates/user-guide-style-random.jpg": { width: 640, height: 857 },
-  "/assets/updates/exclusive-packs-poster.jpg": { width: 1024, height: 1536 },
-};
-
-function stillSizeFor(src: string) {
-  if (/\/assets\/updates\/115\/[^/]+\/00-feature\.jpg$/.test(src)) return { width: 1024, height: 500 };
-  if (/\/assets\/updates\/115\//.test(src)) return { width: 1080, height: 1920 };
-  // 1.19 feed posters, 4:5.
-  if (/\/assets\/updates\/119\//.test(src)) return { width: 1080, height: 1350 };
-  if (/\/assets\/updates\/121\/phone\/visualizer\.jpg$/.test(src)) return { width: 676, height: 414 };
-  if (/\/assets\/updates\/121\/phone\//.test(src)) return { width: 720, height: 1464 };
-  // 1.16 Sound FX posters, full 4:5 frame resized to the -w630 variant (630 x 788).
-  if (/\/assets\/updates\/116\//.test(src)) return { width: 630, height: 788 };
-  return /^\/?assets\/posters\//.test(src) ? { width: 630, height: 1120 } : STILL_SIZE[src] ?? { width: 720, height: 1348 };
-}
-
-function stillSize(src: string) {
-  return stillSizeFor(src);
-}
 
 function hashHref(href: string) {
   return href.startsWith("#") || href.startsWith("/#");
@@ -180,7 +131,7 @@ export default function Updates() {
           </nav>
         </section>
 
-        <UpdatesFilmstrip href="#app-1-21" />
+        <UpdatesFilmstrip href={`#${filmstrip[language].href.split("#")[1] ?? ""}`} />
 
         <div className="container updates-groups" dir={dir}>
           {groups.map((group, index) => (
@@ -199,18 +150,18 @@ export default function Updates() {
                     hasMedia ? "updates-card--media" : "",
                     item.banner ? "updates-card--banner" : "",
                   ].filter(Boolean).join(" ");
-                  const bannerSize = item.banner ? stillSize(item.banner) : null;
+                  const banner = item.banner ? picture(item.banner) : null;
                   return (
                     <article className={cardClass} id={item.id} key={item.id}>
-                      {item.banner && bannerSize ? (
+                      {banner ? (
                         <figure className="updates-card-banner">
                           <picture>
-                            {/\.jpe?g$/i.test(item.banner) ? <source srcSet={webpUrl(item.banner)} type="image/webp" /> : null}
+                            {banner.webp ? <source srcSet={banner.webp} type="image/webp" /> : null}
                             <img
-                              src={assetUrl(item.banner)}
+                              src={banner.src}
                               alt={item.bannerAlt || item.title}
-                              width={bannerSize.width}
-                              height={bannerSize.height}
+                              width={banner.width}
+                              height={banner.height}
                               loading="eager"
                               decoding="async"
                             />
@@ -254,10 +205,10 @@ export default function Updates() {
                           {item.carousel ? (
                             <div className="updates-carousel">
                               <PlayCarousel
-                                tab={item.carousel.id}
+                                slides={item.carousel.slides ?? []}
                                 language={language}
                                 isRtl={isRtl}
-                                copy={{ region: item.carousel.label, slides: item.carousel.slides }}
+                                copy={{ region: item.carousel.label }}
                                 className="updates-carousel__inner"
                               />
                             </div>
@@ -280,12 +231,7 @@ export default function Updates() {
                         <div className="updates-card-shots">
                           <div className={`updates-carousel updates-carousel--stills${stillsClass}`}>
                             <UpdateStillsCarousel
-                              slides={shots.map((shot) => ({
-                                src: shot.src,
-                                alt: shot.alt,
-                                width: stillSize(shot.src).width,
-                                height: stillSize(shot.src).height,
-                              }))}
+                              slides={shots}
                               language={language}
                               isRtl={isRtl}
                               label={item.title}
@@ -294,14 +240,17 @@ export default function Updates() {
                         </div>
                       ) : shots.length ? (
                         <div className="updates-card-shots">
-                          {shots.map((shot) => (
-                            <figure className="updates-shot" key={shot.src}>
-                              <picture>
-                                {/\.jpe?g$/i.test(shot.src) ? <source srcSet={webpUrl(shot.src)} type="image/webp" /> : null}
-                                <img src={assetUrl(shot.src)} alt={shot.alt} width={stillSize(shot.src).width} height={stillSize(shot.src).height} loading="lazy" decoding="async" />
-                              </picture>
-                            </figure>
-                          ))}
+                          {shots.map((shot, shotIndex) => {
+                            const image = picture(shot.src);
+                            return (
+                              <figure className="updates-shot" key={`${shotIndex}-${shot.src}`}>
+                                <picture>
+                                  {image.webp ? <source srcSet={image.webp} type="image/webp" /> : null}
+                                  <img src={image.src} alt={shot.alt} width={image.width} height={image.height} loading="lazy" decoding="async" />
+                                </picture>
+                              </figure>
+                            );
+                          })}
                         </div>
                       ) : null}
                       {item.id === SOUND_GUIDE_UPDATE_ID ? (
@@ -329,7 +278,7 @@ export default function Updates() {
             <Link className="nav-exclusive" href="/exclusive">{exclusiveNavLabel[language]}</Link>
             <span>{copy.navLabel}</span>
           </div>
-          <span className="footer-copy">© 2026 L Studio / BUILT FOR SOUND</span>
+          <span className="footer-copy">{footerContent[language].copyrightLong}</span>
         </div>
       </footer>
     </div>

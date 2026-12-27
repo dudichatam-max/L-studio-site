@@ -1,0 +1,78 @@
+{
+  "he": {
+    "label": "PAD",
+    "title": "לשחק עם הסאונד בזמן אמת.",
+    "description": "פד ההופעה שולט בסאונד בזמן הנגינה. על הסינתיסייזר הוא נותן Wah, אוקטבה, Chorus, Vibrato, Stutter, אקורד, חיתוך והקפאה, וגם SUB, WARM וגם VIBE. בתופים, בלופר ובמיקרופון שמסומנים בפד, התזוזה שולטת בימין ושמאל, בעוצמת LFO, בבס ובאפקט Stutter.",
+    "meta": "PAD / PLAY LIVE",
+    "slides": [
+      {
+        "image": "/assets/carousel/he/pad-01-w630.jpg",
+        "title": "משטח נגינה חי",
+        "text": "גוררים והצליל עוקב",
+        "alt": "משטח נגינה חי. גוררים והצליל עוקב."
+      },
+      {
+        "image": "/assets/carousel/he/pad-02-w630.jpg",
+        "title": "פדלי המשטח",
+        "alt": "פדלי המשטח."
+      }
+    ]
+  },
+  "en": {
+    "label": "PAD",
+    "title": "Play with the sound in real time.",
+    "description": "The Performance Pad shapes the sound while you play. On the synth it gives Wah, octave, Chorus, Vibrato, Stutter, chord, chop and freeze, plus SUB, WARM and VIBE. On the drums, looper and mic you select, movement steers pan, LFO, bass and Stutter.",
+    "meta": "PAD / PLAY LIVE",
+    "slides": [
+      {
+        "image": "/assets/carousel/en/pad-01-w630.jpg",
+        "title": "Live pad.",
+        "text": "The sound follows.",
+        "alt": "Live pad. The sound follows."
+      },
+      {
+        "image": "/assets/carousel/en/pad-02-w630.jpg",
+        "title": "Pad pedals.",
+        "alt": "Pad pedals."
+      }
+    ]
+  },
+  "ru": {
+    "label": "PAD",
+    "title": "Играй со звуком в реальном времени.",
+    "description": "Performance Pad формирует звук во время игры. На синтезаторе он даёт Wah, октаву, Chorus, Vibrato, Stutter, аккорд, нарезку и заморозку, а также SUB, WARM и VIBE. На выбранных ударных, лупере и микрофоне движение управляет панорамой, LFO, басом и Stutter.",
+    "meta": "PAD / PLAY LIVE",
+    "slides": [
+      {
+        "image": "/assets/carousel/ru/pad-01-w630.jpg",
+        "title": "Живой пэд.",
+        "text": "Звук следует за вами.",
+        "alt": "Живой пэд. Звук следует за вами."
+      },
+      {
+        "image": "/assets/carousel/ru/pad-02-w630.jpg",
+        "title": "Педали пэда.",
+        "alt": "Педали пэда."
+      }
+    ]
+  },
+  "ar": {
+    "label": "PAD",
+    "title": "العب بالصوت في الوقت الفعلي.",
+    "description": "تشكّل Performance Pad الصوت أثناء العزف. على السنث تمنح Wah والأوكتاف وChorus وVibrato وStutter والكورد والتقطيع والتجميد، إضافة إلى SUB وWARM وVIBE. على الطبول واللوبر والميكروفون المحددة، تتحكم الحركة بالبان وLFO والباس وStutter.",
+    "meta": "PAD / PLAY LIVE",
+    "slides": [
+      {
+        "image": "/assets/carousel/ar/pad-01-w630.jpg",
+        "title": "لوحة العزف الحي.",
+        "text": "الصوت يتبع.",
+        "alt": "لوحة العزف الحي. الصوت يتبع."
+      },
+      {
+        "image": "/assets/carousel/ar/pad-02-w630.jpg",
+        "title": "دواسات Pad.",
+        "alt": "دواسات Pad."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 import type { Language } from "@/contexts/LanguageContext";
-import type { CarouselId } from "@/lib/carousel";
-import fallbackJson from "./updatesFallback.json";
+import pageContent from "@content/updates/page.json";
+import itemsContent from "@content/updates/items.json";
 
 export type UpdateStatus = "in_progress" | "upcoming" | "shipped";
 
@@ -19,27 +19,15 @@ export type UpdateItem = {
   tickerMore?: string[];
   detail?: string;
   dateLabel?: string;
-  /** One screenshot. Site-root path such as `/assets/updates/drum-fx.jpg`. */
-  image?: string;
-  /** Screenshots for the card. Preferred when a card shows one or more stills. */
-  images?: string[];
-  /** Alt for `image`, or a fallback when `imageAlts` has no matching entry. */
-  imageAlt?: string;
-  /** Alts in the same order the card shows `image` (first) and then `images`. */
-  imageAlts?: string[];
+  /** Screenshots for the card, shown in order. */
+  stills?: UpdateStill[];
   /** Optional site path. Shown only together with `cta`. */
   href?: string;
   /** Optional link label, in the same language as the card. */
   cta?: string;
-  /**
-   * Optional poster carousel next to the video (same PlayCarousel as the homepage). `id` is a list in carousel.ts;
-   * `slides[slideId]` holds the title, text and alt of each poster in this language (the caption is baked in).
-   */
+  /** Optional poster carousel next to the video (same PlayCarousel as the homepage). */
   carousel?: UpdateCarousel;
-  /**
-   * When true, `image` / `images` render as the shared play-carousel (swipe, arrows, dots, RTL)
-   * instead of a static grid. Used for the 1.14 updates item stills carousel.
-   */
+  /** When true, `stills` render as a swipe carousel instead of a static grid. */
   imagesCarousel?: boolean;
   /** Optional badge text that overrides the shared status label on the card and ticker. */
   badge?: string;
@@ -51,11 +39,12 @@ export type UpdateItem = {
   sections?: UpdateItemSection[];
 };
 
+export type UpdateStill = { image: string; alt?: string };
+
 export type UpdateCarousel = {
-  id: CarouselId;
   /** Accessible name of the carousel region. */
   label?: string;
-  slides: Record<string, { title?: string; text?: string; alt?: string }>;
+  slides: Array<{ image: string; title?: string; text?: string; alt?: string }>;
 };
 
 export type UpdateItemSection = {
@@ -68,19 +57,10 @@ export type UpdateScreenshot = {
   alt: string;
 };
 
-/** Still paths for a card. `image` is first, then any extra `images` not already listed. */
 export function updateScreenshots(item: UpdateItem): UpdateScreenshot[] {
-  const srcs: string[] = [];
-  const push = (src?: string) => {
-    if (typeof src === "string" && src && !srcs.includes(src)) srcs.push(src);
-  };
-  push(item.image);
-  for (const src of item.images ?? []) push(src);
-  const alts = item.imageAlts ?? [];
-  return srcs.map((src, index) => ({
-    src,
-    alt: alts[index] || item.imageAlt || item.title,
-  }));
+  return (item.stills ?? [])
+    .filter((still) => still.image)
+    .map((still) => ({ src: still.image, alt: still.alt || item.title }));
 }
 
 export type UpdatesCopy = {
@@ -96,7 +76,8 @@ export type UpdatesCopy = {
 
 export const UPDATE_STATUSES: UpdateStatus[] = ["in_progress", "upcoming", "shipped"];
 
-const fallback = fallbackJson as Record<Language, UpdatesCopy>;
+const bundled = (language: Language) => ({ ...pageContent[language], items: itemsContent[language].items }) as UpdatesCopy;
+const fallback: Record<Language, UpdatesCopy> = { he: bundled("he"), en: bundled("en"), ru: bundled("ru"), ar: bundled("ar") };
 
 /** Fallback nav labels. Editable copy lives in content.json under nav.updates. */
 export const updatesNavLabel: Record<Language, string> = {

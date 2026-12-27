@@ -1,84 +1,77 @@
 {
   "he": {
-    "navLabel": "עדכונים",
-    "pageTitle": "מה חדש בתוכנת L Studio?",
-    "pageKicker": "L-STUDIO / עדכונים",
-    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
-    "tickerLabel": "עדכונים",
-    "statusLabels": {
-      "in_progress": "בעבודה",
-      "upcoming": "בקרוב",
-      "shipped": "מוכן"
-    },
-    "sections": {
-      "in_progress": "בעבודה",
-      "upcoming": "בדרך",
-      "shipped": "עלה לאחרונה"
-    },
     "items": [
-                        {
-              "id": "app-1-21",
-              "status": "shipped",
-              "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
-              "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
-              "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. עמוד שני בפד עם תקליט ויניל, KEEP PLAYING במקצב האחרון, שעון לתופים, וערוץ מיקסר לקלידים.",
-              "images": [
-                "/assets/updates/121/phone/visualizer.jpg",
-                "/assets/updates/121/phone/pad.jpg",
-                "/assets/updates/121/phone/vinyl.jpg",
-                "/assets/updates/121/phone/mixer.jpg",
-                "/assets/updates/121/phone/keep-playing.jpg"
-              ],
-              "imagesCarousel": true,
-              "imageAlts": [
-                "ויזואלייזר החלקיקים: צורת הספרה שמונה בתדר 477 הרץ.",
-                "פד ההופעה בגרסה 1.21, עם חצים על שורת הכותרת.",
-                "עמוד תקליט הויניל בגרסה 1.21.",
-                "המיקסר האנלוגי: DRUMS, LOOPER, MIC ו KEY, ו MASTER בשורה אופקית.",
-                "Pattern repeats במקצב האחרון, עם KEEP PLAYING."
-              ],
-              "tickerMore": [
-                "תקליט ויניל בעמוד השני של הפד",
-                "KEEP PLAYING במקצב האחרון",
-                "שעון תופים בשורת הכותרת",
-                "לקלידים יש ערוץ משלהם במיקסר",
-                "פאנל החלקיקים מצייר את התו שמנגנים"
-              ],
-              "sections": [
-                {
-                  "title": "פד",
-                  "bullets": [
-                    "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין פד ההופעה לתקליט הויניל. האפליקציה נפתחת על פד ההופעה.",
-                    "בתקליט גוררים קדימה ואחורה. SYNC מעביר את התופים לטמפו של המקצב הבא. פיידר הפיץ' משנה מהירות וגובה יחד, והוא לא פועל יחד עם SYNC."
-                  ]
-                },
-                {
-                  "title": "תופים",
-                  "bullets": [
-                    "במקצב האחרון, Pattern repeats מוסיף KEEP PLAYING. כשהוא דולק, התופים ממשיכים אחרי החזרה האחרונה. כשהוא כבוי, הם נעצרים, וה PLAY הבא מתחיל במקצב 1.",
-                    "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות."
-                  ]
-                },
-                {
-                  "title": "מיקסר",
-                  "bullets": [
-                    "ארבעה ערוצים אנכיים: DRUMS, LOOPER, MIC וגם KEY. MASTER הוא שורה אופקית מתחתיהם."
-                  ]
-                },
-                {
-                  "title": "התו",
-                  "bullets": [
-                    "פאנל החלקיקים מצייר צורה לתו שמנגנים. ב 477 הרץ הוא מצייר את הספרה שמונה."
-                  ]
-                },
-                {
-                  "title": "סשנים",
-                  "bullets": [
-                    "טעינת סשן שומרת פריסטי Factory ו Exclusive שכבר ערכת. סשן חדש מרענן רק פריסטי Factory שלא נערכו."
-                  ]
-                }
-              ]
-            },
+      {
+        "id": "app-1-21",
+        "status": "shipped",
+        "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+        "ticker": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
+        "summary": "גרסה 1.21 זמינה עכשיו בחנות Google Play. עמוד שני בפד עם תקליט ויניל, KEEP PLAYING במקצב האחרון, שעון לתופים, וערוץ מיקסר לקלידים.",
+        "imagesCarousel": true,
+        "tickerMore": [
+          "תקליט ויניל בעמוד השני של הפד",
+          "KEEP PLAYING במקצב האחרון",
+          "שעון תופים בשורת הכותרת",
+          "לקלידים יש ערוץ משלהם במיקסר",
+          "פאנל החלקיקים מצייר את התו שמנגנים"
+        ],
+        "sections": [
+          {
+            "title": "פד",
+            "bullets": [
+              "שני עמודים. החצים על הכותרת, או החלקה של שורת הכותרת, עוברים בין פד ההופעה לתקליט הויניל. האפליקציה נפתחת על פד ההופעה.",
+              "בתקליט גוררים קדימה ואחורה. SYNC מעביר את התופים לטמפו של המקצב הבא. פיידר הפיץ' משנה מהירות וגובה יחד, והוא לא פועל יחד עם SYNC."
+            ]
+          },
+          {
+            "title": "תופים",
+            "bullets": [
+              "במקצב האחרון, Pattern repeats מוסיף KEEP PLAYING. כשהוא דולק, התופים ממשיכים אחרי החזרה האחרונה. כשהוא כבוי, הם נעצרים, וה PLAY הבא מתחיל במקצב 1.",
+              "שעון בהיר בשורת הכותרת מראה כמה זמן התופים המתוכנתים מנגנים, וסופר לאחור בזמן הנגינה. הוא מוסתר כשאין חזרות מתוכנתות."
+            ]
+          },
+          {
+            "title": "מיקסר",
+            "bullets": [
+              "ארבעה ערוצים אנכיים: DRUMS, LOOPER, MIC וגם KEY. MASTER הוא שורה אופקית מתחתיהם."
+            ]
+          },
+          {
+            "title": "התו",
+            "bullets": [
+              "פאנל החלקיקים מצייר צורה לתו שמנגנים. ב 477 הרץ הוא מצייר את הספרה שמונה."
+            ]
+          },
+          {
+            "title": "סשנים",
+            "bullets": [
+              "טעינת סשן שומרת פריסטי Factory ו Exclusive שכבר ערכת. סשן חדש מרענן רק פריסטי Factory שלא נערכו."
+            ]
+          }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/121/phone/visualizer.jpg",
+            "alt": "ויזואלייזר החלקיקים: צורת הספרה שמונה בתדר 477 הרץ."
+          },
+          {
+            "image": "/assets/updates/121/phone/pad.jpg",
+            "alt": "פד ההופעה בגרסה 1.21, עם חצים על שורת הכותרת."
+          },
+          {
+            "image": "/assets/updates/121/phone/vinyl.jpg",
+            "alt": "עמוד תקליט הויניל בגרסה 1.21."
+          },
+          {
+            "image": "/assets/updates/121/phone/mixer.jpg",
+            "alt": "המיקסר האנלוגי: DRUMS, LOOPER, MIC ו KEY, ו MASTER בשורה אופקית."
+          },
+          {
+            "image": "/assets/updates/121/phone/keep-playing.jpg",
+            "alt": "Pattern repeats במקצב האחרון, עם KEEP PLAYING."
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -132,17 +125,7 @@
         "title": "גרסה 1.19 עם ארבעה עולמות Sound FX חדשים וגם 128 פריסטי Exclusive",
         "ticker": "גרסה 1.19 בחנות Google Play",
         "summary": "גרסה 1.19 בחנות Google Play. עשרים עולמות Sound FX, דגימות תופים שאפשר לעצב, וגם 128 פריסטי Exclusive בשישה עשר סגנונות.",
-        "images": [
-          "/assets/updates/119/sound-fx.jpg",
-          "/assets/updates/119/drums.jpg",
-          "/assets/updates/119/presets.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Sound FX בגרסה 1.19: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כש Shimmer Reverb פתוח.",
-          "דגימת תוף בגרסה 1.19: Low, Mid, High, cutoff וגם gain על קיק Lo-fi, עם Copy וגם Paste.",
-          "פריסטי Exclusive בגרסה 1.19: עמוד Psytrance, שמונה פריסטים, כש Mind Lead פתוח."
-        ],
         "sections": [
           {
             "title": "ארבעה עולמות Sound FX חדשים",
@@ -181,6 +164,20 @@
           "לכל סמפל תופים יש Low, Mid, High, קאטאוף וגיין",
           "Copy וגם Paste לסמפלי תופים, יחד עם הכפתורים שלהם",
           "128 פריסטי Exclusive ב 16 סגנונות"
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/119/sound-fx.jpg",
+            "alt": "Sound FX בגרסה 1.19: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, כש Shimmer Reverb פתוח."
+          },
+          {
+            "image": "/assets/updates/119/drums.jpg",
+            "alt": "דגימת תוף בגרסה 1.19: Low, Mid, High, cutoff וגם gain על קיק Lo-fi, עם Copy וגם Paste."
+          },
+          {
+            "image": "/assets/updates/119/presets.jpg",
+            "alt": "פריסטי Exclusive בגרסה 1.19: עמוד Psytrance, שמונה פריסטים, כש Mind Lead פתוח."
+          }
         ]
       },
       {
@@ -228,19 +225,7 @@
         "title": "גרסה 1.16 עם ארבעה עולמות חדשים ב Sound FX",
         "ticker": "גרסה 1.16 עם Analog Delay, Bitcrusher, Ring Mod וגם Granular, ושרשרת של עד ארבעה אפקטים",
         "summary": "גרסה 1.16 עלתה לחנות Google Play ביום 19 בנובמבר 2026. היא מוסיפה ארבעה עולמות חדשים ל Sound FX, בשם Analog Delay, Bitcrusher, Ring Mod וגם Granular, ואפשר לשרשר עד ארבעה יחד. פריסטי Factory 64 עוצבו מחדש סביב האפקטים החדשים, ונוסף בנק Custom. בתופים יש עד 33 מקצבים בכל ערכה, עם Pan וגם Pitch בכל ערוץ, ואפשר להחליף ערכה תוך כדי נגינה. Auto בבחירת הסגנון קובע את BPM, Swing, Ratchet וגם Humanize. שורת הכניסה של המיקרופון מעצבת את ההקלטה, וערוץ לופר או מיקרופון נשמר כמו שהוא נשמע. בהגדרות יש עצירת חירום בשם Panic, וגם תיקוני תצוגה ויציבות.",
-        "images": [
-          "/assets/updates/116/analog-delay-w630.jpg",
-          "/assets/updates/116/bitcrusher-w630.jpg",
-          "/assets/updates/116/ring-mod-w630.jpg",
-          "/assets/updates/116/granular-w630.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Analog Delay, עולם מספר 13 ב Sound FX בגרסה 1.16. הד משוב שמתכהה.",
-          "Bitcrusher, עולם מספר 14 ב Sound FX בגרסה 1.16. הורדת ביטים והחזקת דגימה.",
-          "Ring Mod, עולם מספר 15 ב Sound FX בגרסה 1.16. הכפלה בגל נושא, עם האפשרות Track.",
-          "Granular, עולם מספר 16 ב Sound FX בגרסה 1.16. עד שמונה גרגרים, והאפשרות Freeze מקפיאה את המאגר."
-        ],
         "sections": [
           {
             "title": "Sound FX",
@@ -283,6 +268,24 @@
               "בתיקוני התצוגה והיציבות, חלון Sound וחלון Pad לא מתרוקנים כשהמקלדת העליונה פתוחה, מסכים קטנים גוללים במקום להיחתך, חלונות צרים לא קורסים, תוויות הקלידים נשארות בשורה אחת, וחלון הפתיחה כהה בלי הבזק לבן."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/116/analog-delay-w630.jpg",
+            "alt": "Analog Delay, עולם מספר 13 ב Sound FX בגרסה 1.16. הד משוב שמתכהה."
+          },
+          {
+            "image": "/assets/updates/116/bitcrusher-w630.jpg",
+            "alt": "Bitcrusher, עולם מספר 14 ב Sound FX בגרסה 1.16. הורדת ביטים והחזקת דגימה."
+          },
+          {
+            "image": "/assets/updates/116/ring-mod-w630.jpg",
+            "alt": "Ring Mod, עולם מספר 15 ב Sound FX בגרסה 1.16. הכפלה בגל נושא, עם האפשרות Track."
+          },
+          {
+            "image": "/assets/updates/116/granular-w630.jpg",
+            "alt": "Granular, עולם מספר 16 ב Sound FX בגרסה 1.16. עד שמונה גרגרים, והאפשרות Freeze מקפיאה את המאגר."
+          }
         ]
       },
       {
@@ -291,27 +294,7 @@
         "title": "גרסה 1.15 עם Humanize, Ratchet וערכות תופים אישיות",
         "ticker": "גרסה 1.15 עם Humanize, Ratchet וערכות תופים אישיות",
         "summary": "גרסה 1.15 הביאה כפתורי Humanize וגם Ratchet בחלון התופים, סגנונות Custom עם כפתור New, חלונות מותאמים לטלפונים ולטאבלטים, ניקוי סאמפלי הז'אנר, שמירה חד פעמית בשם Last Auto save 1.14 בעדכון מגרסה 1.14, והחלפת ערכות תופים יציבה יותר.",
-        "images": [
-          "/assets/updates/115/he/01-sound.jpg",
-          "/assets/updates/115/he/02-sound-fx.jpg",
-          "/assets/updates/115/he/03-pad.jpg",
-          "/assets/updates/115/he/04-looper-live.jpg",
-          "/assets/updates/115/he/05-drum.jpg",
-          "/assets/updates/115/he/06-mic.jpg",
-          "/assets/updates/115/he/07-mixer.jpg",
-          "/assets/updates/115/he/08-mastering.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "חלון Sound: עורך הגל, פדאל ססטיין, Drive, והחזקה על PRESETS לשמירה.",
-          "Sound FX: 12 עולמות אפקטים ב 3 עמודים, כולל FM, עם SYNC לתופים.",
-          "פד הופעה חיה: מזיז KEY, MIC, LOOP או DRUM, ובנוסף SUB, WARM, VIBE ומקלדת שנייה.",
-          "לופר על הבמה: בלי טעינות או מחיקות בטעות, ועורך לופ עם חיתוך ו EQ.",
-          "תופים ב 1.15: Humanize, Ratchet, 16 סגנונות Random Genre, וערכות Exclusive או Custom.",
-          "Mic: שישה ערוצים, Gain, HPF, Gate ו Comp, מילים, ו 8 פריסטים של Mic FX.",
-          "מיקסר אנלוגי: ארבעה פסים ל Drums, Looper, Mic ו Master, עם Spectrum ו Mix Map.",
-          "מאסטרינג: עוצמת LUFS, אינטנסיביות, רוחב סטריאו, Mono, Phone check, A/B וייצוא."
-        ],
         "sections": [
           {
             "title": "בגרסה 1.15",
@@ -328,7 +311,41 @@
           }
         ],
         "banner": "/assets/updates/115/he/00-feature.jpg",
-        "bannerAlt": "גרסה 1.15 בחנות Google Play: סקירה של Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer ו Mastering."
+        "bannerAlt": "גרסה 1.15 בחנות Google Play: סקירה של Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer ו Mastering.",
+        "stills": [
+          {
+            "image": "/assets/updates/115/he/01-sound.jpg",
+            "alt": "חלון Sound: עורך הגל, פדאל ססטיין, Drive, והחזקה על PRESETS לשמירה."
+          },
+          {
+            "image": "/assets/updates/115/he/02-sound-fx.jpg",
+            "alt": "Sound FX: 12 עולמות אפקטים ב 3 עמודים, כולל FM, עם SYNC לתופים."
+          },
+          {
+            "image": "/assets/updates/115/he/03-pad.jpg",
+            "alt": "פד הופעה חיה: מזיז KEY, MIC, LOOP או DRUM, ובנוסף SUB, WARM, VIBE ומקלדת שנייה."
+          },
+          {
+            "image": "/assets/updates/115/he/04-looper-live.jpg",
+            "alt": "לופר על הבמה: בלי טעינות או מחיקות בטעות, ועורך לופ עם חיתוך ו EQ."
+          },
+          {
+            "image": "/assets/updates/115/he/05-drum.jpg",
+            "alt": "תופים ב 1.15: Humanize, Ratchet, 16 סגנונות Random Genre, וערכות Exclusive או Custom."
+          },
+          {
+            "image": "/assets/updates/115/he/06-mic.jpg",
+            "alt": "Mic: שישה ערוצים, Gain, HPF, Gate ו Comp, מילים, ו 8 פריסטים של Mic FX."
+          },
+          {
+            "image": "/assets/updates/115/he/07-mixer.jpg",
+            "alt": "מיקסר אנלוגי: ארבעה פסים ל Drums, Looper, Mic ו Master, עם Spectrum ו Mix Map."
+          },
+          {
+            "image": "/assets/updates/115/he/08-mastering.jpg",
+            "alt": "מאסטרינג: עוצמת LUFS, אינטנסיביות, רוחב סטריאו, Mono, Phone check, A/B וייצוא."
+          }
+        ]
       },
       {
         "id": "app-1-14-in-development",
@@ -336,36 +353,6 @@
         "title": "גרסה 1.14 עם ביטים לפי ז'אנר, פייד ופדל לפסנתר",
         "ticker": "גרסה 1.14 עם ביטים לפי ז'אנר, FADE IN / FADE OUT, פדל לפסנתר",
         "summary": "גרסה 1.14 בחנות Google Play (עודכנה ב 5 בנובמבר 2026). היא מביאה ביטים לפי ז'אנר (4 ז'אנרים, 16 סגנונות, 33 סאמפלים חדשים לכל ערוץ תופים בכל סגנון), Random שבונה ביט לפי הסגנון ושומר את הסאמפלים ואת ה BPM, לשונית Load במקום Loaded, חיתוך Start/End במאסטרינג, FADE IN ו FADE OUT בלופר ובמיקרופון, פדל סוסטיין לפסנתר בלחיצה ארוכה, ו Resonance, WARM ו Sound FX ברורים יותר. קולות התופים (Voice) תואמים לכל סגנון ז'אנר.",
-        "images": [
-          "/assets/updates/genre-random-114.jpg",
-          "/assets/updates/genre-style-114.jpg",
-          "/assets/updates/drum-main-114.jpg",
-          "/assets/updates/genre-hihat-114.jpg",
-          "/assets/updates/genre-snare-114.jpg",
-          "/assets/updates/genre-bass-114.jpg",
-          "/assets/updates/genre-voice-114.jpg",
-          "/assets/updates/sound-piano-114.jpg",
-          "/assets/updates/piano-pedal-114.jpg",
-          "/assets/updates/pad-intensity-114-sub.jpg",
-          "/assets/updates/pad-intensity-114-warm.jpg",
-          "/assets/updates/loop-editor-114.jpg",
-          "/assets/updates/mic-editor-114.jpg"
-        ],
-        "imageAlts": [
-          "גרסה 1.14: Random Genre עם Rock, Trance, Rap ו Techno, ו Drill נבחר תחת Rap.",
-          "גרסה 1.14: רשת Genre Style של 16 סגנונות ב 4 ז'אנרים, ו Drill נבחר תחת Rap.",
-          "גרסה 1.14: מסך התופים עם Style 2-1, HOLD FOR GENRE על Drum Kits, ו LOAD בכל שורה.",
-          "גרסה 1.14: לשונית Genre של Hi-Hat עם 33 סאמפלי Drill, עמוד 2 מתוך 4, ולשונית Load.",
-          "גרסה 1.14: לשונית Genre של Snare עם Snare 01 Drill נבחר ולשונית Load.",
-          "גרסה 1.14: לשונית Genre של Bass עם Bass 22 Trap נבחר ולשונית Load.",
-          "גרסה 1.14: לשונית Genre של Voice עם Voice 16 Drill נבחר ולשונית Load.",
-          "גרסה 1.14: מסך הסאונד עם PIANO דלוק וכפתורי Attack ו Release.",
-          "גרסה 1.14: חלון הסאונד עם PIANO דלוק (HOLD) ופדל SUSTAIN פתוח.",
-          "גרסה 1.14: חלון PAD עם פדל העוצמה של SUB פתוח, ו X לסגירה.",
-          "גרסה 1.14: חלון PAD עם פדל העוצמה של WARM פתוח.",
-          "גרסה 1.14: LOOP EDITOR עם COPY ו PASTE, פסי TRIM ו LOOP, וכפתורי FADE IN ו FADE OUT.",
-          "גרסה 1.14: MIC EDITOR עם COPY ו PASTE, פסי TRIM ו LOOP, וכפתורי FADE IN ו FADE OUT."
-        ],
         "sections": [
           {
             "title": "ביטים לפי ז'אנר",
@@ -412,7 +399,61 @@
             ]
           }
         ],
-        "imagesCarousel": true
+        "imagesCarousel": true,
+        "stills": [
+          {
+            "image": "/assets/updates/genre-random-114.jpg",
+            "alt": "גרסה 1.14: Random Genre עם Rock, Trance, Rap ו Techno, ו Drill נבחר תחת Rap."
+          },
+          {
+            "image": "/assets/updates/genre-style-114.jpg",
+            "alt": "גרסה 1.14: רשת Genre Style של 16 סגנונות ב 4 ז'אנרים, ו Drill נבחר תחת Rap."
+          },
+          {
+            "image": "/assets/updates/drum-main-114.jpg",
+            "alt": "גרסה 1.14: מסך התופים עם Style 2-1, HOLD FOR GENRE על Drum Kits, ו LOAD בכל שורה."
+          },
+          {
+            "image": "/assets/updates/genre-hihat-114.jpg",
+            "alt": "גרסה 1.14: לשונית Genre של Hi-Hat עם 33 סאמפלי Drill, עמוד 2 מתוך 4, ולשונית Load."
+          },
+          {
+            "image": "/assets/updates/genre-snare-114.jpg",
+            "alt": "גרסה 1.14: לשונית Genre של Snare עם Snare 01 Drill נבחר ולשונית Load."
+          },
+          {
+            "image": "/assets/updates/genre-bass-114.jpg",
+            "alt": "גרסה 1.14: לשונית Genre של Bass עם Bass 22 Trap נבחר ולשונית Load."
+          },
+          {
+            "image": "/assets/updates/genre-voice-114.jpg",
+            "alt": "גרסה 1.14: לשונית Genre של Voice עם Voice 16 Drill נבחר ולשונית Load."
+          },
+          {
+            "image": "/assets/updates/sound-piano-114.jpg",
+            "alt": "גרסה 1.14: מסך הסאונד עם PIANO דלוק וכפתורי Attack ו Release."
+          },
+          {
+            "image": "/assets/updates/piano-pedal-114.jpg",
+            "alt": "גרסה 1.14: חלון הסאונד עם PIANO דלוק (HOLD) ופדל SUSTAIN פתוח."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-sub.jpg",
+            "alt": "גרסה 1.14: חלון PAD עם פדל העוצמה של SUB פתוח, ו X לסגירה."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-warm.jpg",
+            "alt": "גרסה 1.14: חלון PAD עם פדל העוצמה של WARM פתוח."
+          },
+          {
+            "image": "/assets/updates/loop-editor-114.jpg",
+            "alt": "גרסה 1.14: LOOP EDITOR עם COPY ו PASTE, פסי TRIM ו LOOP, וכפתורי FADE IN ו FADE OUT."
+          },
+          {
+            "image": "/assets/updates/mic-editor-114.jpg",
+            "alt": "גרסה 1.14: MIC EDITOR עם COPY ו PASTE, פסי TRIM ו LOOP, וכפתורי FADE IN ו FADE OUT."
+          }
+        ]
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -422,14 +463,6 @@
         "summary": "גרסה 1.13 הביאה את השינויים האלה בחנות Google Play. היא מביאה אפקט FM אמיתי עם 4 אופרטורים ו 8 אלגוריתמים, חלון Sound FX חדש עם עמודים, כפתורים מסתובבים בכל חלונות האפקטים ו EQ ב dB.",
         "href": "/guide",
         "cta": "לפתיחת המדריך",
-        "images": [
-          "/assets/updates/sound-fx-113-fm.jpg",
-          "/assets/updates/sound-fx-113-algos.jpg"
-        ],
-        "imageAlts": [
-          "חלון Sound FX בגרסה 1.13 בעמוד 3/3: סולם צעדים, רוטור קטיפה, סרט מראה ו FM, כש FM דולק. מתחת הכפתורים RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b ו MIX 90%, ואחריהם SYNC ו FM | EQ.",
-          "אריחי האלגוריתמים של FM בגרסה 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (נבחר), A6 1 to 3, A7 Stack+2 ו A8 Organ."
-        ],
         "sections": [
           {
             "title": "FM",
@@ -479,6 +512,16 @@
               "קוד האפליקציה עבר אופטימיזציה עם R8."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/sound-fx-113-fm.jpg",
+            "alt": "חלון Sound FX בגרסה 1.13 בעמוד 3/3: סולם צעדים, רוטור קטיפה, סרט מראה ו FM, כש FM דולק. מתחת הכפתורים RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b ו MIX 90%, ואחריהם SYNC ו FM | EQ."
+          },
+          {
+            "image": "/assets/updates/sound-fx-113-algos.jpg",
+            "alt": "אריחי האלגוריתמים של FM בגרסה 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (נבחר), A6 1 to 3, A7 Stack+2 ו A8 Organ."
+          }
         ]
       },
       {
@@ -489,60 +532,79 @@
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "סרטון: מיקסר אנלוגי בגרסה 1.12",
         "carousel": {
-          "id": "update112",
           "label": "צילומי מסך של גרסה 1.12",
-          "slides": {
-            "upd-mixer": {
+          "slides": [
+            {
+              "id": "upd-mixer",
+              "image": "/assets/carousel/he/upd-mixer-w630.jpg",
               "title": "מיקסר אנלוגי",
               "text": "לתופים, ללופר ולמיקרופון יש ערוץ משלהם: דרייב, מסנן, גוון, דחיסה, מיקום ועוצמה, ועוד ערוץ מאסטר. מפת המיקס מראה איפה הם מתנגשים. 8 פריסטים.",
               "alt": "מיקסר אנלוגי. לתופים, ללופר ולמיקרופון יש ערוץ משלהם: דרייב, מסנן, גוון, דחיסה, מיקום ועוצמה, ועוד ערוץ מאסטר. מפת המיקס מראה איפה הם מתנגשים. 8 פריסטים."
             },
-            "upd-wave-eq": {
+            {
+              "id": "upd-wave-eq",
+              "image": "/assets/carousel/he/upd-wave-eq-w630.jpg",
               "title": "גוון לכל גל",
               "text": "לחיצה ארוכה על מקש גל פותחת את הגוון שלו: נמוכים, אמצע, גבוהים, חיתוך נמוך, חיתוך גבוה ועוצמה. כל שינוי נשמע מיד ונשמר.",
               "alt": "גוון לכל גל. לחיצה ארוכה על מקש גל פותחת את הגוון שלו: נמוכים, אמצע, גבוהים, חיתוך נמוך, חיתוך גבוה ועוצמה. כל שינוי נשמע מיד ונשמר."
             },
-            "upd-wave-pages": {
+            {
+              "id": "upd-wave-pages",
+              "image": "/assets/carousel/he/upd-wave-pages-w630.jpg",
               "title": "4 דפים לכל גל",
               "text": "כל דף מוסיף עוד קול של אותו גל. דף 1 תמיד פועל, ודפים 2 עד 4 נדלקים ונכבים ב ON ו OFF. הכפתור DEFAULT מאפס את הדף שעל המסך.",
               "alt": "4 דפים לכל גל. כל דף מוסיף עוד קול של אותו גל. דף 1 תמיד פועל, ודפים 2 עד 4 נדלקים ונכבים ב ON ו OFF. הכפתור DEFAULT מאפס את הדף שעל המסך."
             },
-            "upd-wave-octave": {
+            {
+              "id": "upd-wave-octave",
+              "image": "/assets/carousel/he/upd-wave-octave-w630.jpg",
               "title": "אוקטבה לכל דף",
               "text": "מקשי האוקטבה מורידים או מעלים כל דף עד שתי אוקטבות. מחליקים או לוחצים על החצים כדי לעבור בין הדפים. לחיצה על LIVE SCOPE למעלה פותחת את המיקסר.",
               "alt": "אוקטבה לכל דף. מקשי האוקטבה מורידים או מעלים כל דף עד שתי אוקטבות. מחליקים או לוחצים על החצים כדי לעבור בין הדפים. לחיצה על LIVE SCOPE למעלה פותחת את המיקסר."
             },
-            "upd-master-beginner": {
+            {
+              "id": "upd-master-beginner",
+              "image": "/assets/carousel/he/upd-master-beginner-w630.jpg",
               "title": "מאסטרינג למתחילים",
               "text": "בוחרים סגנון ולוחצים נגן כדי לשמוע מיד. A זה לפני, B זה הסגנון, ו Match משווה את העוצמה. ואז Start mastering.",
               "alt": "מאסטרינג למתחילים. בוחרים סגנון ולוחצים נגן כדי לשמוע מיד. A זה לפני, B זה הסגנון, ו Match משווה את העוצמה. ואז Start mastering."
             },
-            "upd-master-styles": {
+            {
+              "id": "upd-master-styles",
+              "image": "/assets/carousel/he/upd-master-styles-w630.jpg",
               "title": "8 סגנונות",
               "text": "מ Sub Vault ועד Stream Peak, לכל סגנון צליל ויעד עוצמה משלו. האפליקציה מסמנת את הסגנון שהכי מתאים להקלטה. אפשר לשמור סגנון משלכם.",
               "alt": "8 סגנונות. מ Sub Vault ועד Stream Peak, לכל סגנון צליל ויעד עוצמה משלו. האפליקציה מסמנת את הסגנון שהכי מתאים להקלטה. אפשר לשמור סגנון משלכם."
             },
-            "upd-master-advanced": {
+            {
+              "id": "upd-master-advanced",
+              "image": "/assets/carousel/he/upd-master-advanced-w630.jpg",
               "title": "מצב מתקדם",
               "text": "לשוניות גוון, דינמיקה, סטריאו ועוצמה, ובחירה בין עדין, רגיל וחזק. מקבלים אזהרה כשההקלטה הוקלטה חזק מדי.",
               "alt": "מצב מתקדם. לשוניות גוון, דינמיקה, סטריאו ועוצמה, ובחירה בין עדין, רגיל וחזק. מקבלים אזהרה כשההקלטה הוקלטה חזק מדי."
             },
-            "upd-master-tone": {
+            {
+              "id": "upd-master-tone",
+              "image": "/assets/carousel/he/upd-master-tone-w630.jpg",
               "title": "גוון לכל השיר",
               "text": "נמוכים, אמצע וגבוהים לכל השיר. העקומה מראה לפני ואחרי, ותמיד אפשר לבטל ולהחזיר.",
               "alt": "גוון לכל השיר. נמוכים, אמצע וגבוהים לכל השיר. העקומה מראה לפני ואחרי, ותמיד אפשר לבטל ולהחזיר."
             },
-            "upd-master-stereo": {
+            {
+              "id": "upd-master-stereo",
+              "image": "/assets/carousel/he/upd-master-stereo-w630.jpg",
               "title": "בדיקת סטריאו",
               "text": "רוחב ומתאם לכל השיר. Mono ו Phone check משמיעים איך השיר יישמע ברמקול של טלפון.",
               "alt": "בדיקת סטריאו. רוחב ומתאם לכל השיר. Mono ו Phone check משמיעים איך השיר יישמע ברמקול של טלפון."
             },
-            "upd-master-saved": {
+            {
+              "id": "upd-master-saved",
+              "image": "/assets/carousel/he/upd-master-saved-w630.jpg",
               "title": "המאסטר נשמר",
               "text": "מספרים של לפני ואחרי, מול יעד העוצמה של שירותי הסטרימינג. משתפים WAV + MP3, והקבצים נשארים במכשיר.",
               "alt": "המאסטר נשמר. מספרים של לפני ואחרי, מול יעד העוצמה של שירותי הסטרימינג. משתפים WAV + MP3, והקבצים נשארים במכשיר."
             }
-          }
+          ]
         },
         "ticker": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג"
       },
@@ -554,14 +616,6 @@
         "summary": "מאז גרסה 1.11, עכשיו בחנות Google Play עם גרסה 1.15: בנק LOADED של עד 88 סאמפלים משלכם בכל שורת תופים, עם חיתוך וכפתורים שמורים לכל סאמפל. וגם Keep playing בעורכי Loop ו Mic, חזרות פטרן עד 88, אוקטבה לכל גל, והחלפת קיט תופים ב LIVE. סשנים מעבירים את הסאמפלים הטעונים לטלפון אחר.",
         "href": "/guide",
         "cta": "לפתיחת המדריך",
-        "images": [
-          "/assets/guide/drum-loaded-trim-phone.jpg",
-          "/assets/guide/keep-playing-phone.jpg"
-        ],
-        "imageAlts": [
-          "רשימת הסאונדים של Voice בלשונית LOADED: NOW: MY VOICE · LOADED, מקש LOAD עם 1 / 88, הסאמפל MY VOICE באורך 4.73 שניות, PAGE 1 / 1 · 1 SAMPLES, צורת גל חתוכה מ 1.10 עד 4.13 שניות עם פס התחלה וסוף, שישה כפתורים, ו SAVE, RESET, RENAME, DELETE ו CLOSE.",
-          "החלון PATTERN REPEATS 1 שנפתח מתיבת מקצב ב Loop Editor: מקשי 1 עד 10, שדה שכתוב בו 1-88, אינסוף דולק, DEFAULT, KEEP PLAYING עם נורית זהב דולקת, ו CLOSE."
-        ],
         "sections": [
           {
             "title": "תופים",
@@ -618,6 +672,16 @@
           "עכשיו בחנות Google Play: Keep playing בעורכי Loop ו Mic, כך שההקלטה מתנגנת עד הסוף",
           "עכשיו בחנות Google Play: אוקטבה לכל גל, בלחיצה ארוכה על מקש הגל",
           "עכשיו בחנות Google Play: חזרות פטרן עד 88, והחלפת קיט תופים ב LIVE"
+        ],
+        "stills": [
+          {
+            "image": "/assets/guide/drum-loaded-trim-phone.jpg",
+            "alt": "רשימת הסאונדים של Voice בלשונית LOADED: NOW: MY VOICE · LOADED, מקש LOAD עם 1 / 88, הסאמפל MY VOICE באורך 4.73 שניות, PAGE 1 / 1 · 1 SAMPLES, צורת גל חתוכה מ 1.10 עד 4.13 שניות עם פס התחלה וסוף, שישה כפתורים, ו SAVE, RESET, RENAME, DELETE ו CLOSE."
+          },
+          {
+            "image": "/assets/guide/keep-playing-phone.jpg",
+            "alt": "החלון PATTERN REPEATS 1 שנפתח מתיבת מקצב ב Loop Editor: מקשי 1 עד 10, שדה שכתוב בו 1-88, אינסוף דולק, DEFAULT, KEEP PLAYING עם נורית זהב דולקת, ו CLOSE."
+          }
         ]
       },
       {
@@ -749,11 +813,11 @@
         "summary": "מאז גרסה 1.08: מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת. אלה 11 ערכות תופים Exclusive באפליקציה, בנוסף ל Factory 64. אין כפתור הורדה. האתר רק מציג מידע על הערכות.",
         "href": "/exclusive",
         "cta": "לעמוד Exclusive",
-        "images": [
-          "/assets/updates/exclusive-packs-poster.jpg"
-        ],
-        "imageAlts": [
-          "פוסטר Exclusive ל Pro: 11 ערכות תופים, פתיחה מתוך האפליקציה."
+        "stills": [
+          {
+            "image": "/assets/updates/exclusive-packs-poster.jpg",
+            "alt": "פוסטר Exclusive ל Pro: 11 ערכות תופים, פתיחה מתוך האפליקציה."
+          }
         ]
       },
       {
@@ -766,85 +830,78 @@
     ]
   },
   "en": {
-    "navLabel": "Updates",
-    "pageTitle": "What's new in L Studio?",
-    "pageKicker": "L-STUDIO / UPDATES",
-    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.21. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
-    "tickerLabel": "Updates",
-    "statusLabels": {
-      "in_progress": "In progress",
-      "upcoming": "Coming soon",
-      "shipped": "Ready"
-    },
-    "sections": {
-      "in_progress": "In progress",
-      "upcoming": "Coming up",
-      "shipped": "Recently shipped"
-    },
     "items": [
-                        {
-              "id": "app-1-21",
-              "status": "shipped",
-              "title": "Version 1.21 is on Google Play now",
-              "ticker": "Version 1.21 is on Google Play now",
-              "summary": "Version 1.21 is on Google Play now. A second pad page with a vinyl record, Keep Playing on the last rhythm, a drum clock, and a mixer channel for the keys.",
-              "images": [
-                "/assets/updates/121/phone/visualizer.jpg",
-                "/assets/updates/121/phone/pad.jpg",
-                "/assets/updates/121/phone/vinyl.jpg",
-                "/assets/updates/121/phone/mixer.jpg",
-                "/assets/updates/121/phone/keep-playing.jpg"
-              ],
-              "imagesCarousel": true,
-              "imageAlts": [
-                "The particle visualizer: a figure eight at 477 Hz.",
-                "The live performance pad in version 1.21, with arrows on the title row.",
-                "The vinyl record page in version 1.21.",
-                "The analog mixer: DRUMS, LOOPER, MIC and KEY, with MASTER in a horizontal row.",
-                "Pattern repeats on the last rhythm, with KEEP PLAYING."
-              ],
-              "tickerMore": [
-                "A vinyl record on the second pad page",
-                "Keep Playing on the last rhythm",
-                "A drum clock in the top bar",
-                "The keys have their own mixer channel",
-                "The particle panel draws the note you play"
-              ],
-              "sections": [
-                {
-                  "title": "Pad",
-                  "bullets": [
-                    "Two pages. The arrows on the title, or a swipe of the title row, move between the live pad and the vinyl record. The app opens on the live pad.",
-                    "On the record, drag forward or back. SYNC moves the drums to the next rhythm's tempo. The pitch fader changes speed and pitch together, and it does not run together with SYNC."
-                  ]
-                },
-                {
-                  "title": "Drums",
-                  "bullets": [
-                    "On the last rhythm, Pattern repeats adds Keep Playing. When it is on, the drums continue after the last repeat. When it is off, they stop, and the next PLAY starts at rhythm 1.",
-                    "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed."
-                  ]
-                },
-                {
-                  "title": "Mixer",
-                  "bullets": [
-                    "Four vertical channels: DRUMS, LOOPER, MIC, and KEY. MASTER is a horizontal row under them."
-                  ]
-                },
-                {
-                  "title": "The note",
-                  "bullets": [
-                    "The particle panel draws a shape for the note you play. At 477 Hz it draws a figure eight."
-                  ]
-                },
-                {
-                  "title": "Sessions",
-                  "bullets": [
-                    "Loading a session keeps Factory and Exclusive slots you already edited. A new session refreshes only the Factory slots you have not edited."
-                  ]
-                }
-              ]
-            },
+      {
+        "id": "app-1-21",
+        "status": "shipped",
+        "title": "Version 1.21 is on Google Play now",
+        "ticker": "Version 1.21 is on Google Play now",
+        "summary": "Version 1.21 is on Google Play now. A second pad page with a vinyl record, Keep Playing on the last rhythm, a drum clock, and a mixer channel for the keys.",
+        "imagesCarousel": true,
+        "tickerMore": [
+          "A vinyl record on the second pad page",
+          "Keep Playing on the last rhythm",
+          "A drum clock in the top bar",
+          "The keys have their own mixer channel",
+          "The particle panel draws the note you play"
+        ],
+        "sections": [
+          {
+            "title": "Pad",
+            "bullets": [
+              "Two pages. The arrows on the title, or a swipe of the title row, move between the live pad and the vinyl record. The app opens on the live pad.",
+              "On the record, drag forward or back. SYNC moves the drums to the next rhythm's tempo. The pitch fader changes speed and pitch together, and it does not run together with SYNC."
+            ]
+          },
+          {
+            "title": "Drums",
+            "bullets": [
+              "On the last rhythm, Pattern repeats adds Keep Playing. When it is on, the drums continue after the last repeat. When it is off, they stop, and the next PLAY starts at rhythm 1.",
+              "A light clock in the top bar shows how long the programmed drums run, and counts down while they play. It hides when no repeats are programmed."
+            ]
+          },
+          {
+            "title": "Mixer",
+            "bullets": [
+              "Four vertical channels: DRUMS, LOOPER, MIC, and KEY. MASTER is a horizontal row under them."
+            ]
+          },
+          {
+            "title": "The note",
+            "bullets": [
+              "The particle panel draws a shape for the note you play. At 477 Hz it draws a figure eight."
+            ]
+          },
+          {
+            "title": "Sessions",
+            "bullets": [
+              "Loading a session keeps Factory and Exclusive slots you already edited. A new session refreshes only the Factory slots you have not edited."
+            ]
+          }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/121/phone/visualizer.jpg",
+            "alt": "The particle visualizer: a figure eight at 477 Hz."
+          },
+          {
+            "image": "/assets/updates/121/phone/pad.jpg",
+            "alt": "The live performance pad in version 1.21, with arrows on the title row."
+          },
+          {
+            "image": "/assets/updates/121/phone/vinyl.jpg",
+            "alt": "The vinyl record page in version 1.21."
+          },
+          {
+            "image": "/assets/updates/121/phone/mixer.jpg",
+            "alt": "The analog mixer: DRUMS, LOOPER, MIC and KEY, with MASTER in a horizontal row."
+          },
+          {
+            "image": "/assets/updates/121/phone/keep-playing.jpg",
+            "alt": "Pattern repeats on the last rhythm, with KEEP PLAYING."
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -898,17 +955,7 @@
         "title": "Version 1.19 with four new Sound FX worlds and 128 Exclusive presets",
         "ticker": "Version 1.19 is on Google Play now",
         "summary": "Version 1.19 came to Google Play. Twenty Sound FX worlds, drum samples you can shape, and 128 Exclusive presets across 16 styles.",
-        "images": [
-          "/assets/updates/119/sound-fx.jpg",
-          "/assets/updates/119/drums.jpg",
-          "/assets/updates/119/presets.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Version 1.19 Sound FX: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, with Shimmer Reverb open.",
-          "Version 1.19 drum sample: Low, Mid, High, cutoff and gain on a Lo-fi kick, with Copy and Paste.",
-          "Version 1.19 Exclusive presets: the Psytrance page, eight presets, with Mind Lead open."
-        ],
         "sections": [
           {
             "title": "Four new Sound FX worlds",
@@ -947,6 +994,20 @@
           "Every drum sample has Low, Mid, High, a cutoff and gain",
           "Copy and Paste drum samples with their knobs",
           "128 Exclusive presets in 16 styles"
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/119/sound-fx.jpg",
+            "alt": "Version 1.19 Sound FX: Vowel Morph, Worn Tape, Trance Gate and Shimmer Reverb, with Shimmer Reverb open."
+          },
+          {
+            "image": "/assets/updates/119/drums.jpg",
+            "alt": "Version 1.19 drum sample: Low, Mid, High, cutoff and gain on a Lo-fi kick, with Copy and Paste."
+          },
+          {
+            "image": "/assets/updates/119/presets.jpg",
+            "alt": "Version 1.19 Exclusive presets: the Psytrance page, eight presets, with Mind Lead open."
+          }
         ]
       },
       {
@@ -994,19 +1055,7 @@
         "title": "Version 1.16 with four new Sound FX worlds",
         "ticker": "Version 1.16: Analog Delay, Bitcrusher, Ring Mod and Granular, in a chain of up to four effects",
         "summary": "Version 1.16 came to Google Play on Nov 19, 2026. It adds four Sound FX worlds: Analog Delay, Bitcrusher, Ring Mod and Granular, and you can chain up to four at once. Factory 64 presets were redesigned for the new effects, and a Custom bank was added. Drums now have up to 33 rhythms per kit, Pan and Pitch on every channel, and kit switching while playing. Auto in the genre picker sets BPM, Swing, Ratchet and Humanize. The mic input row now shapes the recording, and a loop or mic channel can be saved as you hear it. Panic is in Settings, along with display and stability fixes.",
-        "images": [
-          "/assets/updates/116/analog-delay-w630.jpg",
-          "/assets/updates/116/bitcrusher-w630.jpg",
-          "/assets/updates/116/ring-mod-w630.jpg",
-          "/assets/updates/116/granular-w630.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Analog Delay, Sound FX world 13 in version 1.16: a darkening feedback delay.",
-          "Bitcrusher, Sound FX world 14 in version 1.16: bit reduction and sample-hold.",
-          "Ring Mod, Sound FX world 15 in version 1.16: multiplied by a carrier, with Track available.",
-          "Granular, Sound FX world 16 in version 1.16: up to eight grains, and Freeze holds the buffer."
-        ],
         "sections": [
           {
             "title": "Sound FX",
@@ -1049,6 +1098,24 @@
               "Display and stability fixes: Sound and Pad no longer go empty with the upper keyboard open, small screens scroll instead of clipping, narrow windows no longer crash, key labels stay on one line, and the startup window is dark with no white flash."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/116/analog-delay-w630.jpg",
+            "alt": "Analog Delay, Sound FX world 13 in version 1.16: a darkening feedback delay."
+          },
+          {
+            "image": "/assets/updates/116/bitcrusher-w630.jpg",
+            "alt": "Bitcrusher, Sound FX world 14 in version 1.16: bit reduction and sample-hold."
+          },
+          {
+            "image": "/assets/updates/116/ring-mod-w630.jpg",
+            "alt": "Ring Mod, Sound FX world 15 in version 1.16: multiplied by a carrier, with Track available."
+          },
+          {
+            "image": "/assets/updates/116/granular-w630.jpg",
+            "alt": "Granular, Sound FX world 16 in version 1.16: up to eight grains, and Freeze holds the buffer."
+          }
         ]
       },
       {
@@ -1057,27 +1124,7 @@
         "title": "Version 1.15 with Humanize, Ratchet and Custom drum kits",
         "ticker": "Version 1.15 with Humanize, Ratchet and Custom drum kits",
         "summary": "Version 1.15 brought Humanize and Ratchet knobs in the drum window, Custom styles with a New button, phone and tablet layouts that fit without clipping, cleaned genre samples, a one-time Last Auto save 1.14 session when updating from 1.14, and steadier drum kit switching.",
-        "images": [
-          "/assets/updates/115/en/01-sound.jpg",
-          "/assets/updates/115/en/02-sound-fx.jpg",
-          "/assets/updates/115/en/03-pad.jpg",
-          "/assets/updates/115/en/04-looper-live.jpg",
-          "/assets/updates/115/en/05-drum.jpg",
-          "/assets/updates/115/en/06-mic.jpg",
-          "/assets/updates/115/en/07-mixer.jpg",
-          "/assets/updates/115/en/08-mastering.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Sound window: wave editor, sustain pedal, Drive, and hold PRESETS to save.",
-          "Sound FX: 12 effect worlds on 3 pages, including FM, with SYNC to the drums.",
-          "Live performance pad: move KEY, MIC, LOOP or DRUM, plus SUB, WARM, VIBE and a second keyboard.",
-          "Looper on stage: no accidental loads or deletes, and a Loop Editor with trim and EQ.",
-          "Drums in 1.15: Humanize, Ratchet, 16 Random Genre styles, and Exclusive or Custom kits.",
-          "Mic: six channels, Gain, HPF, Gate and Comp, Lyrics, and 8 Mic FX presets.",
-          "Analog Mixer: four strips for Drums, Looper, Mic and Master, with Spectrum and Mix Map.",
-          "Mastering: LUFS loudness, intensity, stereo width, Mono, Phone check, A/B and Export."
-        ],
         "sections": [
           {
             "title": "In version 1.15",
@@ -1094,7 +1141,41 @@
           }
         ],
         "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "Version 1.15 on Google Play: overview of Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer and Mastering."
+        "bannerAlt": "Version 1.15 on Google Play: overview of Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer and Mastering.",
+        "stills": [
+          {
+            "image": "/assets/updates/115/en/01-sound.jpg",
+            "alt": "Sound window: wave editor, sustain pedal, Drive, and hold PRESETS to save."
+          },
+          {
+            "image": "/assets/updates/115/en/02-sound-fx.jpg",
+            "alt": "Sound FX: 12 effect worlds on 3 pages, including FM, with SYNC to the drums."
+          },
+          {
+            "image": "/assets/updates/115/en/03-pad.jpg",
+            "alt": "Live performance pad: move KEY, MIC, LOOP or DRUM, plus SUB, WARM, VIBE and a second keyboard."
+          },
+          {
+            "image": "/assets/updates/115/en/04-looper-live.jpg",
+            "alt": "Looper on stage: no accidental loads or deletes, and a Loop Editor with trim and EQ."
+          },
+          {
+            "image": "/assets/updates/115/en/05-drum.jpg",
+            "alt": "Drums in 1.15: Humanize, Ratchet, 16 Random Genre styles, and Exclusive or Custom kits."
+          },
+          {
+            "image": "/assets/updates/115/en/06-mic.jpg",
+            "alt": "Mic: six channels, Gain, HPF, Gate and Comp, Lyrics, and 8 Mic FX presets."
+          },
+          {
+            "image": "/assets/updates/115/en/07-mixer.jpg",
+            "alt": "Analog Mixer: four strips for Drums, Looper, Mic and Master, with Spectrum and Mix Map."
+          },
+          {
+            "image": "/assets/updates/115/en/08-mastering.jpg",
+            "alt": "Mastering: LUFS loudness, intensity, stereo width, Mono, Phone check, A/B and Export."
+          }
+        ]
       },
       {
         "id": "app-1-14-in-development",
@@ -1102,36 +1183,6 @@
         "title": "Version 1.14 with genre beats, fades and a piano pedal",
         "ticker": "Version 1.14 with genre beats, FADE IN / FADE OUT, piano pedal",
         "summary": "Version 1.14 is on Google Play (updated Nov 5, 2026). It brings genre-based beats (4 genres, 16 styles, 33 new samples for each drum channel in each style), Random that builds a beat for the style and saves the samples and the BPM, the Load tab in place of Loaded, Start/End trim in Mastering, FADE IN and FADE OUT in the Looper and Mic, a piano sustain pedal on long-press, and clearer Resonance, WARM and Sound FX. Drum Voice samples match each genre style.",
-        "images": [
-          "/assets/updates/genre-random-114.jpg",
-          "/assets/updates/genre-style-114.jpg",
-          "/assets/updates/drum-main-114.jpg",
-          "/assets/updates/genre-hihat-114.jpg",
-          "/assets/updates/genre-snare-114.jpg",
-          "/assets/updates/genre-bass-114.jpg",
-          "/assets/updates/genre-voice-114.jpg",
-          "/assets/updates/sound-piano-114.jpg",
-          "/assets/updates/piano-pedal-114.jpg",
-          "/assets/updates/pad-intensity-114-sub.jpg",
-          "/assets/updates/pad-intensity-114-warm.jpg",
-          "/assets/updates/loop-editor-114.jpg",
-          "/assets/updates/mic-editor-114.jpg"
-        ],
-        "imageAlts": [
-          "Version 1.14: Random Genre with Rock, Trance, Rap and Techno, Drill selected under Rap.",
-          "Version 1.14: Genre Style grid of 16 styles across 4 genres, Drill selected under Rap.",
-          "Version 1.14: the Drum screen with Style 2-1, HOLD FOR GENRE on Drum Kits, and LOAD on every row.",
-          "Version 1.14: Hi-Hat Genre tab with 33 Drill samples, page 2 of 4, and the Load tab.",
-          "Version 1.14: Snare Genre tab with Snare 01 Drill selected and the Load tab.",
-          "Version 1.14: Bass Genre tab with Bass 22 Trap selected and the Load tab.",
-          "Version 1.14: Voice Genre tab with Voice 16 Drill selected and the Load tab.",
-          "Version 1.14: the Sound screen with PIANO on and the Attack and Release knobs.",
-          "Version 1.14: the Sound window with PIANO on (HOLD) and the SUSTAIN pedal fader open.",
-          "Version 1.14: the PAD window with the SUB intensity fader open, with X to close it.",
-          "Version 1.14: the PAD window with the WARM intensity fader open.",
-          "Version 1.14: LOOP EDITOR with COPY and PASTE, the TRIM and LOOP bars, and the FADE IN and FADE OUT knobs.",
-          "Version 1.14: MIC EDITOR with COPY and PASTE, the TRIM and LOOP bars, and the FADE IN and FADE OUT knobs."
-        ],
         "sections": [
           {
             "title": "Genre beats",
@@ -1178,7 +1229,61 @@
             ]
           }
         ],
-        "imagesCarousel": true
+        "imagesCarousel": true,
+        "stills": [
+          {
+            "image": "/assets/updates/genre-random-114.jpg",
+            "alt": "Version 1.14: Random Genre with Rock, Trance, Rap and Techno, Drill selected under Rap."
+          },
+          {
+            "image": "/assets/updates/genre-style-114.jpg",
+            "alt": "Version 1.14: Genre Style grid of 16 styles across 4 genres, Drill selected under Rap."
+          },
+          {
+            "image": "/assets/updates/drum-main-114.jpg",
+            "alt": "Version 1.14: the Drum screen with Style 2-1, HOLD FOR GENRE on Drum Kits, and LOAD on every row."
+          },
+          {
+            "image": "/assets/updates/genre-hihat-114.jpg",
+            "alt": "Version 1.14: Hi-Hat Genre tab with 33 Drill samples, page 2 of 4, and the Load tab."
+          },
+          {
+            "image": "/assets/updates/genre-snare-114.jpg",
+            "alt": "Version 1.14: Snare Genre tab with Snare 01 Drill selected and the Load tab."
+          },
+          {
+            "image": "/assets/updates/genre-bass-114.jpg",
+            "alt": "Version 1.14: Bass Genre tab with Bass 22 Trap selected and the Load tab."
+          },
+          {
+            "image": "/assets/updates/genre-voice-114.jpg",
+            "alt": "Version 1.14: Voice Genre tab with Voice 16 Drill selected and the Load tab."
+          },
+          {
+            "image": "/assets/updates/sound-piano-114.jpg",
+            "alt": "Version 1.14: the Sound screen with PIANO on and the Attack and Release knobs."
+          },
+          {
+            "image": "/assets/updates/piano-pedal-114.jpg",
+            "alt": "Version 1.14: the Sound window with PIANO on (HOLD) and the SUSTAIN pedal fader open."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-sub.jpg",
+            "alt": "Version 1.14: the PAD window with the SUB intensity fader open, with X to close it."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-warm.jpg",
+            "alt": "Version 1.14: the PAD window with the WARM intensity fader open."
+          },
+          {
+            "image": "/assets/updates/loop-editor-114.jpg",
+            "alt": "Version 1.14: LOOP EDITOR with COPY and PASTE, the TRIM and LOOP bars, and the FADE IN and FADE OUT knobs."
+          },
+          {
+            "image": "/assets/updates/mic-editor-114.jpg",
+            "alt": "Version 1.14: MIC EDITOR with COPY and PASTE, the TRIM and LOOP bars, and the FADE IN and FADE OUT knobs."
+          }
+        ]
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -1188,14 +1293,6 @@
         "summary": "Version 1.13 brought these changes on Google Play. It brings a real FM effect with 4 operators and 8 algorithms, a new Sound FX window with pages, knobs in every effect window, and EQ in dB.",
         "href": "/guide",
         "cta": "Open the guide",
-        "images": [
-          "/assets/updates/sound-fx-113-fm.jpg",
-          "/assets/updates/sound-fx-113-algos.jpg"
-        ],
-        "imageAlts": [
-          "The Sound FX window in 1.13 on page 3/3: Step Ladder, Velvet Rotor, Mirror Tape and FM, with FM on. Below are the knobs RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b and MIX 90%, then SYNC and FM | EQ.",
-          "The FM algorithm tiles in 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (selected), A6 1 to 3, A7 Stack+2 and A8 Organ."
-        ],
         "sections": [
           {
             "title": "FM",
@@ -1245,6 +1342,16 @@
               "The app code is optimized with R8."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/sound-fx-113-fm.jpg",
+            "alt": "The Sound FX window in 1.13 on page 3/3: Step Ladder, Velvet Rotor, Mirror Tape and FM, with FM on. Below are the knobs RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b and MIX 90%, then SYNC and FM | EQ."
+          },
+          {
+            "image": "/assets/updates/sound-fx-113-algos.jpg",
+            "alt": "The FM algorithm tiles in 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (selected), A6 1 to 3, A7 Stack+2 and A8 Organ."
+          }
         ]
       },
       {
@@ -1255,60 +1362,79 @@
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Video: version 1.12 analog mixer",
         "carousel": {
-          "id": "update112",
           "label": "Version 1.12 screenshots",
-          "slides": {
-            "upd-mixer": {
+          "slides": [
+            {
+              "id": "upd-mixer",
+              "image": "/assets/carousel/en/upd-mixer-w630.jpg",
               "title": "Analog Mixer",
               "text": "Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets.",
               "alt": "Analog Mixer. Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets."
             },
-            "upd-wave-eq": {
+            {
+              "id": "upd-wave-eq",
+              "image": "/assets/carousel/en/upd-wave-eq-w630.jpg",
               "title": "EQ for Each Wave",
               "text": "Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved.",
               "alt": "EQ for Each Wave. Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved."
             },
-            "upd-wave-pages": {
+            {
+              "id": "upd-wave-pages",
+              "image": "/assets/carousel/en/upd-wave-pages-w630.jpg",
               "title": "4 Pages per Wave",
               "text": "Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen.",
               "alt": "4 Pages per Wave. Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen."
             },
-            "upd-wave-octave": {
+            {
+              "id": "upd-wave-octave",
+              "image": "/assets/carousel/en/upd-wave-octave-w630.jpg",
               "title": "Octave per Page",
               "text": "Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer.",
               "alt": "Octave per Page. Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer."
             },
-            "upd-master-beginner": {
+            {
+              "id": "upd-master-beginner",
+              "image": "/assets/carousel/en/upd-master-beginner-w630.jpg",
               "title": "Mastering for Beginners",
               "text": "Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering.",
               "alt": "Mastering for Beginners. Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering."
             },
-            "upd-master-styles": {
+            {
+              "id": "upd-master-styles",
+              "image": "/assets/carousel/en/upd-master-styles-w630.jpg",
               "title": "8 Styles",
               "text": "From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style.",
               "alt": "8 Styles. From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style."
             },
-            "upd-master-advanced": {
+            {
+              "id": "upd-master-advanced",
+              "image": "/assets/carousel/en/upd-master-advanced-w630.jpg",
               "title": "Advanced Mode",
               "text": "Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud.",
               "alt": "Advanced Mode. Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud."
             },
-            "upd-master-tone": {
+            {
+              "id": "upd-master-tone",
+              "image": "/assets/carousel/en/upd-master-tone-w630.jpg",
               "title": "Tone EQ",
               "text": "Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there.",
               "alt": "Tone EQ. Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there."
             },
-            "upd-master-stereo": {
+            {
+              "id": "upd-master-stereo",
+              "image": "/assets/carousel/en/upd-master-stereo-w630.jpg",
               "title": "Stereo Check",
               "text": "Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker.",
               "alt": "Stereo Check. Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker."
             },
-            "upd-master-saved": {
+            {
+              "id": "upd-master-saved",
+              "image": "/assets/carousel/en/upd-master-saved-w630.jpg",
               "title": "Master Saved",
               "text": "Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device.",
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
-          }
+          ]
         },
         "ticker": "Version 1.12 with an analog mixer and a mastering window"
       },
@@ -1320,14 +1446,6 @@
         "summary": "Since version 1.11, now on Google Play with version 1.15: a LOADED bank of up to 88 of your own samples on every drum row, with trim and saved knobs for every sample. Also Keep playing in the Loop and Mic editors, pattern repeats up to 88, an octave for each wave, and switching drum kits in LIVE. Sessions carry the loaded samples to another phone.",
         "href": "/guide",
         "cta": "Open the guide",
-        "images": [
-          "/assets/guide/drum-loaded-trim-phone.jpg",
-          "/assets/guide/keep-playing-phone.jpg"
-        ],
-        "imageAlts": [
-          "The Voice sound list on the LOADED tab: NOW: MY VOICE · LOADED, a LOAD key showing 1 / 88, the sample MY VOICE at 4.73 s, PAGE 1 / 1 · 1 SAMPLES, a waveform trimmed to 1.10 s to 4.13 s with a start and end bar, six knobs, and SAVE, RESET, RENAME, DELETE and CLOSE.",
-          "The PATTERN REPEATS 1 window opened from a Loop Editor rhythm box: keys 1 to 10, a field marked 1-88, infinity lit, DEFAULT, KEEP PLAYING with its gold light on, and CLOSE."
-        ],
         "sections": [
           {
             "title": "Drums",
@@ -1384,6 +1502,16 @@
           "On Google Play: Keep playing in the Loop and Mic editors, so a take plays to its end",
           "On Google Play: an octave for each wave, from a long-press on the wave key",
           "On Google Play: pattern repeats up to 88, and switching drum kits in LIVE"
+        ],
+        "stills": [
+          {
+            "image": "/assets/guide/drum-loaded-trim-phone.jpg",
+            "alt": "The Voice sound list on the LOADED tab: NOW: MY VOICE · LOADED, a LOAD key showing 1 / 88, the sample MY VOICE at 4.73 s, PAGE 1 / 1 · 1 SAMPLES, a waveform trimmed to 1.10 s to 4.13 s with a start and end bar, six knobs, and SAVE, RESET, RENAME, DELETE and CLOSE."
+          },
+          {
+            "image": "/assets/guide/keep-playing-phone.jpg",
+            "alt": "The PATTERN REPEATS 1 window opened from a Loop Editor rhythm box: keys 1 to 10, a field marked 1-88, infinity lit, DEFAULT, KEEP PLAYING with its gold light on, and CLOSE."
+          }
         ]
       },
       {
@@ -1515,11 +1643,11 @@
         "summary": "Since version 1.08: whoever buys Pro also gets the Exclusive pack at no extra cost. That is 11 Exclusive drum packs in the app, on top of Factory 64. There is no download button. This site only describes the packs.",
         "href": "/exclusive",
         "cta": "View Exclusive",
-        "images": [
-          "/assets/updates/exclusive-packs-poster.jpg"
-        ],
-        "imageAlts": [
-          "Exclusive Pro poster: 11 drum kits, unlocked in the app with Pro."
+        "stills": [
+          {
+            "image": "/assets/updates/exclusive-packs-poster.jpg",
+            "alt": "Exclusive Pro poster: 11 drum kits, unlocked in the app with Pro."
+          }
         ]
       },
       {
@@ -1532,85 +1660,78 @@
     ]
   },
   "ru": {
-    "navLabel": "Обновления",
-    "pageTitle": "Что нового в L Studio?",
-    "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
-    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
-    "tickerLabel": "Обновления",
-    "statusLabels": {
-      "in_progress": "В работе",
-      "upcoming": "Скоро",
-      "shipped": "Готово"
-    },
-    "sections": {
-      "in_progress": "В работе",
-      "upcoming": "На подходе",
-      "shipped": "Недавно вышло"
-    },
     "items": [
-                        {
-              "id": "app-1-21",
-              "status": "shipped",
-              "title": "Версия 1.21 уже в Google Play",
-              "ticker": "Версия 1.21 уже в Google Play",
-              "summary": "Версия 1.21 уже в Google Play. Вторая страница пэда с виниловой пластинкой, Keep Playing на последнем ритме, часы ударных и канал микшера для клавиш.",
-              "images": [
-                "/assets/updates/121/phone/visualizer.jpg",
-                "/assets/updates/121/phone/pad.jpg",
-                "/assets/updates/121/phone/vinyl.jpg",
-                "/assets/updates/121/phone/mixer.jpg",
-                "/assets/updates/121/phone/keep-playing.jpg"
-              ],
-              "imagesCarousel": true,
-              "imageAlts": [
-                "Визуализатор частиц: восьмёрка на частоте 477 Гц.",
-                "Живой пэд в версии 1.21, со стрелками в строке заголовка.",
-                "Страница виниловой пластинки в версии 1.21.",
-                "Аналоговый микшер: DRUMS, LOOPER, MIC и KEY, MASTER горизонтальным рядом.",
-                "Pattern repeats на последнем ритме, с KEEP PLAYING."
-              ],
-              "tickerMore": [
-                "Виниловая пластинка на второй странице пэда",
-                "Keep Playing на последнем ритме",
-                "Часы ударных в верхней строке",
-                "У клавиш свой канал в микшере",
-                "Панель частиц рисует ноту, которую вы играете"
-              ],
-              "sections": [
-                {
-                  "title": "Пэд",
-                  "bullets": [
-                    "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают живой пэд и виниловую пластинку. Приложение открывается на живом пэде.",
-                    "На пластинке тяните вперёд или назад. SYNC переводит ударные на темп следующего ритма. Фейдер pitch меняет скорость и высоту вместе, и он не работает вместе с SYNC."
-                  ]
-                },
-                {
-                  "title": "Ударные",
-                  "bullets": [
-                    "На последнем ритме в Pattern repeats есть Keep Playing. Когда он включён, ударные продолжают после последнего повтора. Когда он выключен, они останавливаются, и следующий PLAY начинает с ритма 1.",
-                    "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы."
-                  ]
-                },
-                {
-                  "title": "Микшер",
-                  "bullets": [
-                    "Четыре вертикальных канала: DRUMS, LOOPER, MIC и KEY. MASTER это горизонтальный ряд под ними."
-                  ]
-                },
-                {
-                  "title": "Нота",
-                  "bullets": [
-                    "Панель частиц рисует форму ноты, которую вы играете. На 477 Гц она рисует восьмёрку."
-                  ]
-                },
-                {
-                  "title": "Сессии",
-                  "bullets": [
-                    "Загрузка сессии сохраняет слоты Factory и Exclusive, которые вы уже правили. Новая сессия обновляет только слоты Factory, которые вы не правили."
-                  ]
-                }
-              ]
-            },
+      {
+        "id": "app-1-21",
+        "status": "shipped",
+        "title": "Версия 1.21 уже в Google Play",
+        "ticker": "Версия 1.21 уже в Google Play",
+        "summary": "Версия 1.21 уже в Google Play. Вторая страница пэда с виниловой пластинкой, Keep Playing на последнем ритме, часы ударных и канал микшера для клавиш.",
+        "imagesCarousel": true,
+        "tickerMore": [
+          "Виниловая пластинка на второй странице пэда",
+          "Keep Playing на последнем ритме",
+          "Часы ударных в верхней строке",
+          "У клавиш свой канал в микшере",
+          "Панель частиц рисует ноту, которую вы играете"
+        ],
+        "sections": [
+          {
+            "title": "Пэд",
+            "bullets": [
+              "Две страницы. Стрелки в заголовке, или свайп строки заголовка, переключают живой пэд и виниловую пластинку. Приложение открывается на живом пэде.",
+              "На пластинке тяните вперёд или назад. SYNC переводит ударные на темп следующего ритма. Фейдер pitch меняет скорость и высоту вместе, и он не работает вместе с SYNC."
+            ]
+          },
+          {
+            "title": "Ударные",
+            "bullets": [
+              "На последнем ритме в Pattern repeats есть Keep Playing. Когда он включён, ударные продолжают после последнего повтора. Когда он выключен, они останавливаются, и следующий PLAY начинает с ритма 1.",
+              "Светлые часы в верхней строке показывают, сколько длятся запрограммированные ударные, и идут назад, пока они играют. Они скрыты, когда повторы не заданы."
+            ]
+          },
+          {
+            "title": "Микшер",
+            "bullets": [
+              "Четыре вертикальных канала: DRUMS, LOOPER, MIC и KEY. MASTER это горизонтальный ряд под ними."
+            ]
+          },
+          {
+            "title": "Нота",
+            "bullets": [
+              "Панель частиц рисует форму ноты, которую вы играете. На 477 Гц она рисует восьмёрку."
+            ]
+          },
+          {
+            "title": "Сессии",
+            "bullets": [
+              "Загрузка сессии сохраняет слоты Factory и Exclusive, которые вы уже правили. Новая сессия обновляет только слоты Factory, которые вы не правили."
+            ]
+          }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/121/phone/visualizer.jpg",
+            "alt": "Визуализатор частиц: восьмёрка на частоте 477 Гц."
+          },
+          {
+            "image": "/assets/updates/121/phone/pad.jpg",
+            "alt": "Живой пэд в версии 1.21, со стрелками в строке заголовка."
+          },
+          {
+            "image": "/assets/updates/121/phone/vinyl.jpg",
+            "alt": "Страница виниловой пластинки в версии 1.21."
+          },
+          {
+            "image": "/assets/updates/121/phone/mixer.jpg",
+            "alt": "Аналоговый микшер: DRUMS, LOOPER, MIC и KEY, MASTER горизонтальным рядом."
+          },
+          {
+            "image": "/assets/updates/121/phone/keep-playing.jpg",
+            "alt": "Pattern repeats на последнем ритме, с KEEP PLAYING."
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -1664,17 +1785,7 @@
         "title": "Версия 1.19 с четырьмя новыми мирами Sound FX и 128 пресетами Exclusive",
         "ticker": "Версия 1.19 в Google Play",
         "summary": "Версия 1.19 в Google Play. Двадцать миров Sound FX, ударные сэмплы, которые можно оформить, и 128 пресетов Exclusive в шестнадцати стилях.",
-        "images": [
-          "/assets/updates/119/sound-fx.jpg",
-          "/assets/updates/119/drums.jpg",
-          "/assets/updates/119/presets.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Sound FX версии 1.19: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, Shimmer Reverb открыт.",
-          "Сэмпл ударных версии 1.19: Low, Mid, High, cutoff и gain на кике Lo-fi, с Copy и Paste.",
-          "Пресеты Exclusive версии 1.19: страница Psytrance, восемь пресетов, Mind Lead открыт."
-        ],
         "sections": [
           {
             "title": "Четыре новых мира Sound FX",
@@ -1713,6 +1824,20 @@
           "У каждого сэмпла ударных есть Low, Mid, High, срез и усиление",
           "Copy и Paste для сэмплов ударных вместе с их ручками",
           "128 пресетов Exclusive в 16 стилях"
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/119/sound-fx.jpg",
+            "alt": "Sound FX версии 1.19: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, Shimmer Reverb открыт."
+          },
+          {
+            "image": "/assets/updates/119/drums.jpg",
+            "alt": "Сэмпл ударных версии 1.19: Low, Mid, High, cutoff и gain на кике Lo-fi, с Copy и Paste."
+          },
+          {
+            "image": "/assets/updates/119/presets.jpg",
+            "alt": "Пресеты Exclusive версии 1.19: страница Psytrance, восемь пресетов, Mind Lead открыт."
+          }
         ]
       },
       {
@@ -1760,19 +1885,7 @@
         "title": "Версия 1.16 с четырьмя новыми мирами Sound FX",
         "ticker": "Версия 1.16: Analog Delay, Bitcrusher, Ring Mod и Granular, цепочка до четырёх эффектов",
         "summary": "Версия 1.16 вышла в Google Play 19 ноября 2026. В ней четыре новых мира Sound FX: Analog Delay, Bitcrusher, Ring Mod и Granular, и их можно собирать в цепочку до четырёх сразу. Пресеты Factory 64 пересобраны под новые эффекты, добавлен банк Custom. В ударных до 33 ритмов в каждом наборе, Pan и Pitch на каждом канале, и смена набора прямо во время игры. Auto в выборе стиля задаёт BPM, Swing, Ratchet и Humanize. Входная строка микрофона теперь формирует запись, а канал лупера или микрофона можно сохранить так, как он звучит. В Настройках есть Panic, а также исправления отображения и стабильности.",
-        "images": [
-          "/assets/updates/116/analog-delay-w630.jpg",
-          "/assets/updates/116/bitcrusher-w630.jpg",
-          "/assets/updates/116/ring-mod-w630.jpg",
-          "/assets/updates/116/granular-w630.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Analog Delay, мир Sound FX 13 в версии 1.16: затемняющаяся задержка с обратной связью.",
-          "Bitcrusher, мир Sound FX 14 в версии 1.16: снижение разрядности и удержание сэмпла.",
-          "Ring Mod, мир Sound FX 15 в версии 1.16: умножение на несущую, с доступным Track.",
-          "Granular, мир Sound FX 16 в версии 1.16: до восьми зёрен, а Freeze удерживает буфер."
-        ],
         "sections": [
           {
             "title": "Sound FX",
@@ -1815,6 +1928,24 @@
               "Исправления отображения и стабильности: окна Sound и Pad больше не пустеют при открытой верхней клавиатуре, на маленьких экранах появляется прокрутка вместо обрезки, узкие окна больше не закрываются с ошибкой, подписи клавиш остаются в одну строку, а стартовое окно тёмное, без белой вспышки."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/116/analog-delay-w630.jpg",
+            "alt": "Analog Delay, мир Sound FX 13 в версии 1.16: затемняющаяся задержка с обратной связью."
+          },
+          {
+            "image": "/assets/updates/116/bitcrusher-w630.jpg",
+            "alt": "Bitcrusher, мир Sound FX 14 в версии 1.16: снижение разрядности и удержание сэмпла."
+          },
+          {
+            "image": "/assets/updates/116/ring-mod-w630.jpg",
+            "alt": "Ring Mod, мир Sound FX 15 в версии 1.16: умножение на несущую, с доступным Track."
+          },
+          {
+            "image": "/assets/updates/116/granular-w630.jpg",
+            "alt": "Granular, мир Sound FX 16 в версии 1.16: до восьми зёрен, а Freeze удерживает буфер."
+          }
         ]
       },
       {
@@ -1823,27 +1954,7 @@
         "title": "Версия 1.15 с Humanize, Ratchet и пользовательскими наборами ударных",
         "ticker": "Версия 1.15 с Humanize, Ratchet и пользовательскими наборами ударных",
         "summary": "Версия 1.15. В ней ручки Humanize и Ratchet в окне ударных, стили Custom с кнопкой New, вёрстка под телефоны и планшеты без обрезки, очищенные жанровые сэмплы, одноразовое сохранение сессии Last Auto save 1.14 при обновлении с 1.14 и более стабильная смена наборов ударных.",
-        "images": [
-          "/assets/updates/115/en/01-sound.jpg",
-          "/assets/updates/115/en/02-sound-fx.jpg",
-          "/assets/updates/115/en/03-pad.jpg",
-          "/assets/updates/115/en/04-looper-live.jpg",
-          "/assets/updates/115/en/05-drum.jpg",
-          "/assets/updates/115/en/06-mic.jpg",
-          "/assets/updates/115/en/07-mixer.jpg",
-          "/assets/updates/115/en/08-mastering.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Окно Sound: редактор волны, педаль сустейна, Drive и удержание PRESETS для сохранения.",
-          "Sound FX: 12 миров эффектов на 3 страницах, включая FM, с SYNC к ударным.",
-          "Концертный пад: двигает KEY, MIC, LOOP или DRUM, плюс SUB, WARM, VIBE и вторая клавиатура.",
-          "Лупер на сцене: без случайной загрузки или удаления, и редактор лупа с обрезкой и EQ.",
-          "Ударные в 1.15: Humanize, Ratchet, 16 стилей Random Genre, наборы Exclusive или Custom.",
-          "Mic: шесть каналов, Gain, HPF, Gate и Comp, тексты и 8 пресетов Mic FX.",
-          "Аналоговый микшер: четыре полосы Drums, Looper, Mic и Master, со Spectrum и Mix Map.",
-          "Мастеринг: громкость LUFS, интенсивность, ширина стерео, Mono, Phone check, A/B и Export."
-        ],
         "sections": [
           {
             "title": "В версии 1.15",
@@ -1860,7 +1971,41 @@
           }
         ],
         "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "Версия 1.15 в Google Play: обзор Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer и Mastering."
+        "bannerAlt": "Версия 1.15 в Google Play: обзор Sound, Sound FX, Pad, Looper, Mic, Drums, Mixer и Mastering.",
+        "stills": [
+          {
+            "image": "/assets/updates/115/en/01-sound.jpg",
+            "alt": "Окно Sound: редактор волны, педаль сустейна, Drive и удержание PRESETS для сохранения."
+          },
+          {
+            "image": "/assets/updates/115/en/02-sound-fx.jpg",
+            "alt": "Sound FX: 12 миров эффектов на 3 страницах, включая FM, с SYNC к ударным."
+          },
+          {
+            "image": "/assets/updates/115/en/03-pad.jpg",
+            "alt": "Концертный пад: двигает KEY, MIC, LOOP или DRUM, плюс SUB, WARM, VIBE и вторая клавиатура."
+          },
+          {
+            "image": "/assets/updates/115/en/04-looper-live.jpg",
+            "alt": "Лупер на сцене: без случайной загрузки или удаления, и редактор лупа с обрезкой и EQ."
+          },
+          {
+            "image": "/assets/updates/115/en/05-drum.jpg",
+            "alt": "Ударные в 1.15: Humanize, Ratchet, 16 стилей Random Genre, наборы Exclusive или Custom."
+          },
+          {
+            "image": "/assets/updates/115/en/06-mic.jpg",
+            "alt": "Mic: шесть каналов, Gain, HPF, Gate и Comp, тексты и 8 пресетов Mic FX."
+          },
+          {
+            "image": "/assets/updates/115/en/07-mixer.jpg",
+            "alt": "Аналоговый микшер: четыре полосы Drums, Looper, Mic и Master, со Spectrum и Mix Map."
+          },
+          {
+            "image": "/assets/updates/115/en/08-mastering.jpg",
+            "alt": "Мастеринг: громкость LUFS, интенсивность, ширина стерео, Mono, Phone check, A/B и Export."
+          }
+        ]
       },
       {
         "id": "app-1-14-in-development",
@@ -1868,36 +2013,6 @@
         "title": "Версия 1.14 с битами по жанрам, фейдами и педалью для пианино",
         "ticker": "Версия 1.14 с битами по жанрам, FADE IN / FADE OUT, педалью для пианино",
         "summary": "Версия 1.14 в Google Play (обновлена 5 ноября 2026). В ней биты по жанрам (4 жанра, 16 стилей, 33 новых сэмпла на каждый барабанный канал в каждом стиле), Random, который собирает бит под стиль и сохраняет сэмплы и BPM, вкладка Load вместо Loaded, обрезка Start/End в Mastering, FADE IN и FADE OUT в Looper и Mic, педаль сустейна для пианино по долгому нажатию, а также более слышимые Resonance, WARM и Sound FX. Сэмплы Voice совпадают с каждым жанровым стилем.",
-        "images": [
-          "/assets/updates/genre-random-114.jpg",
-          "/assets/updates/genre-style-114.jpg",
-          "/assets/updates/drum-main-114.jpg",
-          "/assets/updates/genre-hihat-114.jpg",
-          "/assets/updates/genre-snare-114.jpg",
-          "/assets/updates/genre-bass-114.jpg",
-          "/assets/updates/genre-voice-114.jpg",
-          "/assets/updates/sound-piano-114.jpg",
-          "/assets/updates/piano-pedal-114.jpg",
-          "/assets/updates/pad-intensity-114-sub.jpg",
-          "/assets/updates/pad-intensity-114-warm.jpg",
-          "/assets/updates/loop-editor-114.jpg",
-          "/assets/updates/mic-editor-114.jpg"
-        ],
-        "imageAlts": [
-          "Версия 1.14: Random Genre с Rock, Trance, Rap и Techno, Drill выбран в Rap.",
-          "Версия 1.14: сетка Genre Style из 16 стилей в 4 жанрах, Drill выбран в Rap.",
-          "Версия 1.14: экран Drum со Style 2-1, HOLD FOR GENRE на Drum Kits и LOAD в каждом ряду.",
-          "Версия 1.14: вкладка Genre для Hi-Hat с 33 сэмплами Drill, страница 2 из 4, и вкладка Load.",
-          "Версия 1.14: вкладка Genre для Snare с выбранным Snare 01 Drill и вкладкой Load.",
-          "Версия 1.14: вкладка Genre для Bass с выбранным Bass 22 Trap и вкладкой Load.",
-          "Версия 1.14: вкладка Genre для Voice с выбранным Voice 16 Drill и вкладкой Load.",
-          "Версия 1.14: экран Sound с включённым PIANO и ручками Attack и Release.",
-          "Версия 1.14: окно Sound с включённым PIANO (HOLD) и открытой педалью SUSTAIN.",
-          "Версия 1.14: окно PAD с открытым фейдером интенсивности SUB и кнопкой X для закрытия.",
-          "Версия 1.14: окно PAD с открытым фейдером интенсивности WARM.",
-          "Версия 1.14: LOOP EDITOR с COPY и PASTE, полосами TRIM и LOOP и ручками FADE IN и FADE OUT.",
-          "Версия 1.14: MIC EDITOR с COPY и PASTE, полосами TRIM и LOOP и ручками FADE IN и FADE OUT."
-        ],
         "sections": [
           {
             "title": "Биты по жанрам",
@@ -1944,7 +2059,61 @@
             ]
           }
         ],
-        "imagesCarousel": true
+        "imagesCarousel": true,
+        "stills": [
+          {
+            "image": "/assets/updates/genre-random-114.jpg",
+            "alt": "Версия 1.14: Random Genre с Rock, Trance, Rap и Techno, Drill выбран в Rap."
+          },
+          {
+            "image": "/assets/updates/genre-style-114.jpg",
+            "alt": "Версия 1.14: сетка Genre Style из 16 стилей в 4 жанрах, Drill выбран в Rap."
+          },
+          {
+            "image": "/assets/updates/drum-main-114.jpg",
+            "alt": "Версия 1.14: экран Drum со Style 2-1, HOLD FOR GENRE на Drum Kits и LOAD в каждом ряду."
+          },
+          {
+            "image": "/assets/updates/genre-hihat-114.jpg",
+            "alt": "Версия 1.14: вкладка Genre для Hi-Hat с 33 сэмплами Drill, страница 2 из 4, и вкладка Load."
+          },
+          {
+            "image": "/assets/updates/genre-snare-114.jpg",
+            "alt": "Версия 1.14: вкладка Genre для Snare с выбранным Snare 01 Drill и вкладкой Load."
+          },
+          {
+            "image": "/assets/updates/genre-bass-114.jpg",
+            "alt": "Версия 1.14: вкладка Genre для Bass с выбранным Bass 22 Trap и вкладкой Load."
+          },
+          {
+            "image": "/assets/updates/genre-voice-114.jpg",
+            "alt": "Версия 1.14: вкладка Genre для Voice с выбранным Voice 16 Drill и вкладкой Load."
+          },
+          {
+            "image": "/assets/updates/sound-piano-114.jpg",
+            "alt": "Версия 1.14: экран Sound с включённым PIANO и ручками Attack и Release."
+          },
+          {
+            "image": "/assets/updates/piano-pedal-114.jpg",
+            "alt": "Версия 1.14: окно Sound с включённым PIANO (HOLD) и открытой педалью SUSTAIN."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-sub.jpg",
+            "alt": "Версия 1.14: окно PAD с открытым фейдером интенсивности SUB и кнопкой X для закрытия."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-warm.jpg",
+            "alt": "Версия 1.14: окно PAD с открытым фейдером интенсивности WARM."
+          },
+          {
+            "image": "/assets/updates/loop-editor-114.jpg",
+            "alt": "Версия 1.14: LOOP EDITOR с COPY и PASTE, полосами TRIM и LOOP и ручками FADE IN и FADE OUT."
+          },
+          {
+            "image": "/assets/updates/mic-editor-114.jpg",
+            "alt": "Версия 1.14: MIC EDITOR с COPY и PASTE, полосами TRIM и LOOP и ручками FADE IN и FADE OUT."
+          }
+        ]
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -1954,14 +2123,6 @@
         "summary": "Версия 1.13 принесла эти изменения в Google Play. В ней настоящий эффект FM с 4 операторами и 8 алгоритмами, новое окно Sound FX со страницами, ручки во всех окнах эффектов и EQ в dB.",
         "href": "/guide",
         "cta": "Открыть руководство",
-        "images": [
-          "/assets/updates/sound-fx-113-fm.jpg",
-          "/assets/updates/sound-fx-113-algos.jpg"
-        ],
-        "imageAlts": [
-          "Окно Sound FX в версии 1.13 на странице 3/3: Лестница шагов, Бархатный ротор, Зеркальная лента и FM, FM включён. Ниже ручки RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b и MIX 90%, затем SYNC и FM | EQ.",
-          "Плитки алгоритмов FM в версии 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (выбран), A6 1 to 3, A7 Stack+2 и A8 Organ."
-        ],
         "sections": [
           {
             "title": "FM",
@@ -2011,6 +2172,16 @@
               "Код приложения оптимизирован с помощью R8."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/sound-fx-113-fm.jpg",
+            "alt": "Окно Sound FX в версии 1.13 на странице 3/3: Лестница шагов, Бархатный ротор, Зеркальная лента и FM, FM включён. Ниже ручки RATE 120, ALGO A5, RATIO ×2, INDEX 85%, FEEDBK 20%, DECAY 1/2b и MIX 90%, затем SYNC и FM | EQ."
+          },
+          {
+            "image": "/assets/updates/sound-fx-113-algos.jpg",
+            "alt": "Плитки алгоритмов FM в версии 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (выбран), A6 1 to 3, A7 Stack+2 и A8 Organ."
+          }
         ]
       },
       {
@@ -2021,60 +2192,79 @@
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Видео: аналоговый микшер в версии 1.12",
         "carousel": {
-          "id": "update112",
           "label": "Скриншоты версии 1.12",
-          "slides": {
-            "upd-mixer": {
+          "slides": [
+            {
+              "id": "upd-mixer",
+              "image": "/assets/carousel/ru/upd-mixer-w630.jpg",
               "title": "Analog Mixer",
               "text": "Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets.",
               "alt": "Analog Mixer. Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets."
             },
-            "upd-wave-eq": {
+            {
+              "id": "upd-wave-eq",
+              "image": "/assets/carousel/ru/upd-wave-eq-w630.jpg",
               "title": "EQ for Each Wave",
               "text": "Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved.",
               "alt": "EQ for Each Wave. Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved."
             },
-            "upd-wave-pages": {
+            {
+              "id": "upd-wave-pages",
+              "image": "/assets/carousel/ru/upd-wave-pages-w630.jpg",
               "title": "4 Pages per Wave",
               "text": "Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen.",
               "alt": "4 Pages per Wave. Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen."
             },
-            "upd-wave-octave": {
+            {
+              "id": "upd-wave-octave",
+              "image": "/assets/carousel/ru/upd-wave-octave-w630.jpg",
               "title": "Octave per Page",
               "text": "Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer.",
               "alt": "Octave per Page. Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer."
             },
-            "upd-master-beginner": {
+            {
+              "id": "upd-master-beginner",
+              "image": "/assets/carousel/ru/upd-master-beginner-w630.jpg",
               "title": "Mastering for Beginners",
               "text": "Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering.",
               "alt": "Mastering for Beginners. Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering."
             },
-            "upd-master-styles": {
+            {
+              "id": "upd-master-styles",
+              "image": "/assets/carousel/ru/upd-master-styles-w630.jpg",
               "title": "8 Styles",
               "text": "From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style.",
               "alt": "8 Styles. From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style."
             },
-            "upd-master-advanced": {
+            {
+              "id": "upd-master-advanced",
+              "image": "/assets/carousel/ru/upd-master-advanced-w630.jpg",
               "title": "Advanced Mode",
               "text": "Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud.",
               "alt": "Advanced Mode. Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud."
             },
-            "upd-master-tone": {
+            {
+              "id": "upd-master-tone",
+              "image": "/assets/carousel/ru/upd-master-tone-w630.jpg",
               "title": "Tone EQ",
               "text": "Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there.",
               "alt": "Tone EQ. Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there."
             },
-            "upd-master-stereo": {
+            {
+              "id": "upd-master-stereo",
+              "image": "/assets/carousel/ru/upd-master-stereo-w630.jpg",
               "title": "Stereo Check",
               "text": "Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker.",
               "alt": "Stereo Check. Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker."
             },
-            "upd-master-saved": {
+            {
+              "id": "upd-master-saved",
+              "image": "/assets/carousel/ru/upd-master-saved-w630.jpg",
               "title": "Master Saved",
               "text": "Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device.",
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
-          }
+          ]
         },
         "ticker": "Версия 1.12 с аналоговым микшером и окном мастеринга"
       },
@@ -2086,14 +2276,6 @@
         "summary": "С версии 1.11, теперь в Google Play с версией 1.15: банк LOADED до 88 своих сэмплов в каждом ряду ударных, с обрезкой и сохранёнными регуляторами для каждого сэмпла. А также Keep playing в редакторах Loop и Mic, повторы паттерна до 88, своя октава для каждой волны и смена наборов ударных в LIVE. Сессии переносят загруженные сэмплы на другой телефон.",
         "href": "/guide",
         "cta": "Открыть руководство",
-        "images": [
-          "/assets/guide/drum-loaded-trim-phone.jpg",
-          "/assets/guide/keep-playing-phone.jpg"
-        ],
-        "imageAlts": [
-          "Список звуков Voice на вкладке LOADED: NOW: MY VOICE · LOADED, клавиша LOAD с 1 / 88, сэмпл MY VOICE длиной 4.73 с, PAGE 1 / 1 · 1 SAMPLES, форма волны, обрезанная с 1.10 до 4.13 с, с полосой начала и конца, шесть регуляторов и SAVE, RESET, RENAME, DELETE и CLOSE.",
-          "Окно PATTERN REPEATS 1, открытое из ячейки ритма в Loop Editor: клавиши от 1 до 10, поле с надписью 1-88, горящая бесконечность, DEFAULT, KEEP PLAYING с горящим золотым огоньком и CLOSE."
-        ],
         "sections": [
           {
             "title": "Ударные",
@@ -2150,6 +2332,16 @@
           "Теперь в Google Play: Keep playing в редакторах Loop и Mic, чтобы запись доигрывала до конца",
           "Теперь в Google Play: своя октава для каждой волны, долгим нажатием на клавишу волны",
           "Теперь в Google Play: повторы паттерна до 88 и смена наборов ударных в LIVE"
+        ],
+        "stills": [
+          {
+            "image": "/assets/guide/drum-loaded-trim-phone.jpg",
+            "alt": "Список звуков Voice на вкладке LOADED: NOW: MY VOICE · LOADED, клавиша LOAD с 1 / 88, сэмпл MY VOICE длиной 4.73 с, PAGE 1 / 1 · 1 SAMPLES, форма волны, обрезанная с 1.10 до 4.13 с, с полосой начала и конца, шесть регуляторов и SAVE, RESET, RENAME, DELETE и CLOSE."
+          },
+          {
+            "image": "/assets/guide/keep-playing-phone.jpg",
+            "alt": "Окно PATTERN REPEATS 1, открытое из ячейки ритма в Loop Editor: клавиши от 1 до 10, поле с надписью 1-88, горящая бесконечность, DEFAULT, KEEP PLAYING с горящим золотым огоньком и CLOSE."
+          }
         ]
       },
       {
@@ -2281,11 +2473,11 @@
         "summary": "С версии 1.08: кто покупает Pro, получает пак Exclusive без доплаты. Это 11 эксклюзивных наборов ударных в приложении, в дополнение к Factory 64. Кнопки скачивания нет. Сайт только описывает паки.",
         "href": "/exclusive",
         "cta": "Открыть Exclusive",
-        "images": [
-          "/assets/updates/exclusive-packs-poster.jpg"
-        ],
-        "imageAlts": [
-          "Постер Exclusive для Pro: 11 наборов ударных, открытие внутри приложения."
+        "stills": [
+          {
+            "image": "/assets/updates/exclusive-packs-poster.jpg",
+            "alt": "Постер Exclusive для Pro: 11 наборов ударных, открытие внутри приложения."
+          }
         ]
       },
       {
@@ -2298,85 +2490,78 @@
     ]
   },
   "ar": {
-    "navLabel": "التحديثات",
-    "pageTitle": "ما الجديد في L Studio؟",
-    "pageKicker": "L-STUDIO / التحديثات",
-    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
-    "tickerLabel": "التحديثات",
-    "statusLabels": {
-      "in_progress": "قيد العمل",
-      "upcoming": "قريباً",
-      "shipped": "جاهز"
-    },
-    "sections": {
-      "in_progress": "قيد العمل",
-      "upcoming": "قادم",
-      "shipped": "صدر مؤخراً"
-    },
     "items": [
-                        {
-              "id": "app-1-21",
-              "status": "shipped",
-              "title": "الإصدار 1.21 متاح الآن على Google Play",
-              "ticker": "الإصدار 1.21 متاح الآن على Google Play",
-              "summary": "الإصدار 1.21 متاح الآن على Google Play. صفحة ثانية في اللوح مع أسطوانة فينيل، وKEEP PLAYING في الإيقاع الأخير، وساعة للطبول، وقناة ميكسر للمفاتيح.",
-              "images": [
-                "/assets/updates/121/phone/visualizer.jpg",
-                "/assets/updates/121/phone/pad.jpg",
-                "/assets/updates/121/phone/vinyl.jpg",
-                "/assets/updates/121/phone/mixer.jpg",
-                "/assets/updates/121/phone/keep-playing.jpg"
-              ],
-              "imagesCarousel": true,
-              "imageAlts": [
-                "عارض الجزيئات: شكل الرقم ثمانية على تردد 477 هرتز.",
-                "لوح العزف في الإصدار 1.21، مع أسهم في صف العنوان.",
-                "صفحة أسطوانة الفينيل في الإصدار 1.21.",
-                "الميكسر التناظري: DRUMS وLOOPER وMIC وKEY، وMASTER في صف أفقي.",
-                "Pattern repeats في الإيقاع الأخير، مع KEEP PLAYING."
-              ],
-              "tickerMore": [
-                "أسطوانة فينيل في الصفحة الثانية من اللوح",
-                "KEEP PLAYING في الإيقاع الأخير",
-                "ساعة طبول في الشريط العلوي",
-                "للمفاتيح قناتها في الميكسر",
-                "لوحة الجزيئات ترسم النوتة التي تعزفها"
-              ],
-              "sections": [
-                {
-                  "title": "اللوح",
-                  "bullets": [
-                    "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين لوح العزف وأسطوانة الفينيل. يفتح التطبيق على لوح العزف.",
-                    "على الأسطوانة اسحب إلى الأمام أو إلى الخلف. SYNC ينقل الطبول إلى سرعة الإيقاع التالي. فييدر الحدة يغيّر السرعة والطبقة معاً، ولا يعمل مع SYNC."
-                  ]
-                },
-                {
-                  "title": "الطبول",
-                  "bullets": [
-                    "في الإيقاع الأخير يضيف Pattern repeats زر Keep Playing. حين يكون مشغّلاً، تواصل الطبول بعد التكرار الأخير. حين يكون متوقفاً، تتوقف، وPLAY التالي يبدأ من الإيقاع 1.",
-                    "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة."
-                  ]
-                },
-                {
-                  "title": "الميكسر",
-                  "bullets": [
-                    "أربع قنوات عمودية: DRUMS وLOOPER وMIC وKEY. MASTER صف أفقي تحتها."
-                  ]
-                },
-                {
-                  "title": "النوتة",
-                  "bullets": [
-                    "لوحة الجزيئات ترسم شكلاً للنوتة التي تعزفها. على 477 هرتز ترسم الرقم ثمانية."
-                  ]
-                },
-                {
-                  "title": "الجلسات",
-                  "bullets": [
-                    "تحميل جلسة يُبقي إعدادات Factory وExclusive التي عدّلتها. جلسة جديدة تجدّد فقط إعدادات Factory التي لم تُعدَّل."
-                  ]
-                }
-              ]
-            },
+      {
+        "id": "app-1-21",
+        "status": "shipped",
+        "title": "الإصدار 1.21 متاح الآن على Google Play",
+        "ticker": "الإصدار 1.21 متاح الآن على Google Play",
+        "summary": "الإصدار 1.21 متاح الآن على Google Play. صفحة ثانية في اللوح مع أسطوانة فينيل، وKEEP PLAYING في الإيقاع الأخير، وساعة للطبول، وقناة ميكسر للمفاتيح.",
+        "imagesCarousel": true,
+        "tickerMore": [
+          "أسطوانة فينيل في الصفحة الثانية من اللوح",
+          "KEEP PLAYING في الإيقاع الأخير",
+          "ساعة طبول في الشريط العلوي",
+          "للمفاتيح قناتها في الميكسر",
+          "لوحة الجزيئات ترسم النوتة التي تعزفها"
+        ],
+        "sections": [
+          {
+            "title": "اللوح",
+            "bullets": [
+              "صفحتان. الأسهم في العنوان، أو سحب صف العنوان، ينقلان بين لوح العزف وأسطوانة الفينيل. يفتح التطبيق على لوح العزف.",
+              "على الأسطوانة اسحب إلى الأمام أو إلى الخلف. SYNC ينقل الطبول إلى سرعة الإيقاع التالي. فييدر الحدة يغيّر السرعة والطبقة معاً، ولا يعمل مع SYNC."
+            ]
+          },
+          {
+            "title": "الطبول",
+            "bullets": [
+              "في الإيقاع الأخير يضيف Pattern repeats زر Keep Playing. حين يكون مشغّلاً، تواصل الطبول بعد التكرار الأخير. حين يكون متوقفاً، تتوقف، وPLAY التالي يبدأ من الإيقاع 1.",
+              "ساعة فاتحة في الشريط العلوي تُظهر مدة الطبول المبرمجة، وتعدّ تنازلياً أثناء العزف. تختفي حين لا توجد تكرارات مبرمجة."
+            ]
+          },
+          {
+            "title": "الميكسر",
+            "bullets": [
+              "أربع قنوات عمودية: DRUMS وLOOPER وMIC وKEY. MASTER صف أفقي تحتها."
+            ]
+          },
+          {
+            "title": "النوتة",
+            "bullets": [
+              "لوحة الجزيئات ترسم شكلاً للنوتة التي تعزفها. على 477 هرتز ترسم الرقم ثمانية."
+            ]
+          },
+          {
+            "title": "الجلسات",
+            "bullets": [
+              "تحميل جلسة يُبقي إعدادات Factory وExclusive التي عدّلتها. جلسة جديدة تجدّد فقط إعدادات Factory التي لم تُعدَّل."
+            ]
+          }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/121/phone/visualizer.jpg",
+            "alt": "عارض الجزيئات: شكل الرقم ثمانية على تردد 477 هرتز."
+          },
+          {
+            "image": "/assets/updates/121/phone/pad.jpg",
+            "alt": "لوح العزف في الإصدار 1.21، مع أسهم في صف العنوان."
+          },
+          {
+            "image": "/assets/updates/121/phone/vinyl.jpg",
+            "alt": "صفحة أسطوانة الفينيل في الإصدار 1.21."
+          },
+          {
+            "image": "/assets/updates/121/phone/mixer.jpg",
+            "alt": "الميكسر التناظري: DRUMS وLOOPER وMIC وKEY، وMASTER في صف أفقي."
+          },
+          {
+            "image": "/assets/updates/121/phone/keep-playing.jpg",
+            "alt": "Pattern repeats في الإيقاع الأخير، مع KEEP PLAYING."
+          }
+        ]
+      },
       {
         "id": "app-1-20",
         "status": "shipped",
@@ -2430,17 +2615,7 @@
         "title": "الإصدار 1.19 مع أربعة عوالم Sound FX جديدة و128 إعداد Exclusive",
         "ticker": "الإصدار 1.19 على Google Play",
         "summary": "الإصدار 1.19 على Google Play. عشرون عالماً في Sound FX، وعيّنات طبول يمكن تشكيلها، و128 إعداد Exclusive في ستة عشر أسلوباً.",
-        "images": [
-          "/assets/updates/119/sound-fx.jpg",
-          "/assets/updates/119/drums.jpg",
-          "/assets/updates/119/presets.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Sound FX في الإصدار 1.19: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، وShimmer Reverb مفتوح.",
-          "عيّنة طبل في الإصدار 1.19: Low وMid وHigh وcutoff وgain على كيك Lo-fi، مع Copy وPaste.",
-          "إعدادات Exclusive في الإصدار 1.19: صفحة Psytrance، ثمانية إعدادات، وMind Lead مفتوح."
-        ],
         "sections": [
           {
             "title": "أربعة عوالم Sound FX جديدة",
@@ -2479,6 +2654,20 @@
           "لكل عيّنة طبول Low وMid وHigh، مع قطع للترددات ومستوى كسب",
           "Copy وPaste لعيّنات الطبول مع مقابضها",
           "128 إعداداً من Exclusive في 16 أسلوباً"
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/119/sound-fx.jpg",
+            "alt": "Sound FX في الإصدار 1.19: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، وShimmer Reverb مفتوح."
+          },
+          {
+            "image": "/assets/updates/119/drums.jpg",
+            "alt": "عيّنة طبل في الإصدار 1.19: Low وMid وHigh وcutoff وgain على كيك Lo-fi، مع Copy وPaste."
+          },
+          {
+            "image": "/assets/updates/119/presets.jpg",
+            "alt": "إعدادات Exclusive في الإصدار 1.19: صفحة Psytrance، ثمانية إعدادات، وMind Lead مفتوح."
+          }
         ]
       },
       {
@@ -2526,19 +2715,7 @@
         "title": "الإصدار 1.16 مع أربعة عوالم Sound FX جديدة",
         "ticker": "الإصدار 1.16: Analog Delay وBitcrusher وRing Mod وGranular، وسلسلة حتى أربعة تأثيرات",
         "summary": "صدر الإصدار 1.16 على Google Play في 19 نوفمبر 2026. يضيف أربعة عوالم Sound FX: Analog Delay وBitcrusher وRing Mod وGranular، ويمكن جمع حتى أربعة معاً في سلسلة واحدة. أُعيد تصميم إعدادات Factory 64 المسبقة حول التأثيرات الجديدة، وأُضيف بنك Custom. في الطبول حتى 33 إيقاعاً في كل طقم، وPan وPitch في كل قناة، وتبديل الطقم أثناء العزف. Auto في اختيار النمط يضبط BPM وSwing وRatchet وHumanize. صف إدخال الميكروفون يشكّل التسجيل الآن، ويمكن حفظ قناة لوبر أو ميكروفون كما تُسمع. في الإعدادات توجد Panic، مع إصلاحات للعرض والاستقرار.",
-        "images": [
-          "/assets/updates/116/analog-delay-w630.jpg",
-          "/assets/updates/116/bitcrusher-w630.jpg",
-          "/assets/updates/116/ring-mod-w630.jpg",
-          "/assets/updates/116/granular-w630.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "Analog Delay، عالم Sound FX 13 في الإصدار 1.16: تأخير بالتغذية الراجعة يزداد قتامة.",
-          "Bitcrusher، عالم Sound FX 14 في الإصدار 1.16: تقليل البتات وتثبيت العيّنة.",
-          "Ring Mod، عالم Sound FX 15 في الإصدار 1.16: ضرب الصوت بحامل، مع Track يمكن تفعيله.",
-          "Granular، عالم Sound FX 16 في الإصدار 1.16: حتى ثماني حبّات، وFreeze يثبّت المخزن."
-        ],
         "sections": [
           {
             "title": "Sound FX",
@@ -2581,6 +2758,24 @@
               "إصلاحات للعرض والاستقرار: نافذتا Sound وPad لم تعودا تفرغان عند فتح لوحة المفاتيح العليا، والشاشات الصغيرة تمرّر بدلاً من القص، والنوافذ الضيقة لم تعد تتوقف، وتسميات المفاتيح تبقى في سطر واحد، ونافذة البدء داكنة بلا ومضة بيضاء."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/116/analog-delay-w630.jpg",
+            "alt": "Analog Delay، عالم Sound FX 13 في الإصدار 1.16: تأخير بالتغذية الراجعة يزداد قتامة."
+          },
+          {
+            "image": "/assets/updates/116/bitcrusher-w630.jpg",
+            "alt": "Bitcrusher، عالم Sound FX 14 في الإصدار 1.16: تقليل البتات وتثبيت العيّنة."
+          },
+          {
+            "image": "/assets/updates/116/ring-mod-w630.jpg",
+            "alt": "Ring Mod، عالم Sound FX 15 في الإصدار 1.16: ضرب الصوت بحامل، مع Track يمكن تفعيله."
+          },
+          {
+            "image": "/assets/updates/116/granular-w630.jpg",
+            "alt": "Granular، عالم Sound FX 16 في الإصدار 1.16: حتى ثماني حبّات، وFreeze يثبّت المخزن."
+          }
         ]
       },
       {
@@ -2589,27 +2784,7 @@
         "title": "الإصدار 1.15 مع Humanize وRatchet وأطقم طبول مخصصة",
         "ticker": "الإصدار 1.15 مع Humanize وRatchet وأطقم طبول مخصصة",
         "summary": "الإصدار 1.15 يضم مقبضي Humanize وRatchet في نافذة الطبول، وأنماط Custom مع زر New، وتخطيطات تناسب الهواتف والأجهزة اللوحية بلا قص، وعينات أنواع منظّفة، وحفظاً لمرة واحدة باسم Last Auto save 1.14 عند التحديث من 1.14، وتبديلاً أكثر ثباتاً لأطقم الطبول.",
-        "images": [
-          "/assets/updates/115/en/01-sound.jpg",
-          "/assets/updates/115/en/02-sound-fx.jpg",
-          "/assets/updates/115/en/03-pad.jpg",
-          "/assets/updates/115/en/04-looper-live.jpg",
-          "/assets/updates/115/en/05-drum.jpg",
-          "/assets/updates/115/en/06-mic.jpg",
-          "/assets/updates/115/en/07-mixer.jpg",
-          "/assets/updates/115/en/08-mastering.jpg"
-        ],
         "imagesCarousel": true,
-        "imageAlts": [
-          "نافذة Sound: محرر الموجة، بدّال الاستدامة، Drive، والضغط مطولاً على PRESETS للحفظ.",
-          "Sound FX: 12 عالماً للتأثيرات في 3 صفحات، بما فيها FM، مع SYNC للطبول.",
-          "لوحة الأداء الحي: تحرك KEY أو MIC أو LOOP أو DRUM، بالإضافة إلى SUB وWARM وVIBE ولوحة مفاتيح ثانية.",
-          "اللوبر على المسرح: بلا تحميل أو حذف بالخطأ، ومحرر لوب مع قص وEQ.",
-          "الطبول في 1.15: Humanize وRatchet و16 أسلوباً من Random Genre، وطقم Exclusive أو Custom.",
-          "Mic: ستة قنوات، Gain وHPF وGate وComp، كلمات، و8 إعدادات مسبقة لـ Mic FX.",
-          "الميكسر التناظري: أربعة شرائط لـ Drums وLooper وMic وMaster، مع Spectrum وMix Map.",
-          "الماسترنغ: ارتفاع LUFS، والشدة، وعرض الستيريو، وMono، وPhone check، وA/B، والتصدير."
-        ],
         "sections": [
           {
             "title": "في الإصدار 1.15",
@@ -2626,7 +2801,41 @@
           }
         ],
         "banner": "/assets/updates/115/en/00-feature.jpg",
-        "bannerAlt": "الإصدار 1.15 على Google Play: نظرة على Sound وSound FX وPad وLooper وMic وDrums وMixer وMastering."
+        "bannerAlt": "الإصدار 1.15 على Google Play: نظرة على Sound وSound FX وPad وLooper وMic وDrums وMixer وMastering.",
+        "stills": [
+          {
+            "image": "/assets/updates/115/en/01-sound.jpg",
+            "alt": "نافذة Sound: محرر الموجة، بدّال الاستدامة، Drive، والضغط مطولاً على PRESETS للحفظ."
+          },
+          {
+            "image": "/assets/updates/115/en/02-sound-fx.jpg",
+            "alt": "Sound FX: 12 عالماً للتأثيرات في 3 صفحات، بما فيها FM، مع SYNC للطبول."
+          },
+          {
+            "image": "/assets/updates/115/en/03-pad.jpg",
+            "alt": "لوحة الأداء الحي: تحرك KEY أو MIC أو LOOP أو DRUM، بالإضافة إلى SUB وWARM وVIBE ولوحة مفاتيح ثانية."
+          },
+          {
+            "image": "/assets/updates/115/en/04-looper-live.jpg",
+            "alt": "اللوبر على المسرح: بلا تحميل أو حذف بالخطأ، ومحرر لوب مع قص وEQ."
+          },
+          {
+            "image": "/assets/updates/115/en/05-drum.jpg",
+            "alt": "الطبول في 1.15: Humanize وRatchet و16 أسلوباً من Random Genre، وطقم Exclusive أو Custom."
+          },
+          {
+            "image": "/assets/updates/115/en/06-mic.jpg",
+            "alt": "Mic: ستة قنوات، Gain وHPF وGate وComp، كلمات، و8 إعدادات مسبقة لـ Mic FX."
+          },
+          {
+            "image": "/assets/updates/115/en/07-mixer.jpg",
+            "alt": "الميكسر التناظري: أربعة شرائط لـ Drums وLooper وMic وMaster، مع Spectrum وMix Map."
+          },
+          {
+            "image": "/assets/updates/115/en/08-mastering.jpg",
+            "alt": "الماسترنغ: ارتفاع LUFS، والشدة، وعرض الستيريو، وMono، وPhone check، وA/B، والتصدير."
+          }
+        ]
       },
       {
         "id": "app-1-14-in-development",
@@ -2634,36 +2843,6 @@
         "title": "الإصدار 1.14 مع إيقاعات حسب النوع وتلاشٍ ودواسة للبيانو",
         "ticker": "الإصدار 1.14 مع إيقاعات حسب النوع وFADE IN / FADE OUT ودواسة للبيانو",
         "summary": "الإصدار 1.14 على Google Play (حُدّث في 5 تشرين الثاني/نوفمبر 2026). يضم إيقاعات حسب النوع (4 أنواع، 16 أسلوباً، و33 عينة جديدة لكل قناة طبول في كل أسلوب)، وRandom الذي يبني إيقاعاً حسب الأسلوب ويحفظ العينات وBPM، وعلامة التبويب Load بدل Loaded، وقص Start/End في الماسترنغ، وFADE IN وFADE OUT في اللوبر والميكروفون، ودواسة استدامة للبيانو بالضغط الطويل، مع Resonance وWARM وSound FX أوضح. عينات Voice تطابق كل أسلوب نوع.",
-        "images": [
-          "/assets/updates/genre-random-114.jpg",
-          "/assets/updates/genre-style-114.jpg",
-          "/assets/updates/drum-main-114.jpg",
-          "/assets/updates/genre-hihat-114.jpg",
-          "/assets/updates/genre-snare-114.jpg",
-          "/assets/updates/genre-bass-114.jpg",
-          "/assets/updates/genre-voice-114.jpg",
-          "/assets/updates/sound-piano-114.jpg",
-          "/assets/updates/piano-pedal-114.jpg",
-          "/assets/updates/pad-intensity-114-sub.jpg",
-          "/assets/updates/pad-intensity-114-warm.jpg",
-          "/assets/updates/loop-editor-114.jpg",
-          "/assets/updates/mic-editor-114.jpg"
-        ],
-        "imageAlts": [
-          "الإصدار 1.14: Random Genre مع Rock وTrance وRap وTechno، وDrill محدد تحت Rap.",
-          "الإصدار 1.14: شبكة Genre Style من 16 أسلوباً عبر 4 أنواع، وDrill محدد تحت Rap.",
-          "الإصدار 1.14: شاشة Drum مع Style 2-1 وHOLD FOR GENRE على Drum Kits وLOAD في كل صف.",
-          "الإصدار 1.14: تبويب Genre لـ Hi-Hat مع 33 عيّنة Drill، الصفحة 2 من 4، وتبويب Load.",
-          "الإصدار 1.14: تبويب Genre لـ Snare مع تحديد Snare 01 Drill وتبويب Load.",
-          "الإصدار 1.14: تبويب Genre لـ Bass مع تحديد Bass 22 Trap وتبويب Load.",
-          "الإصدار 1.14: تبويب Genre لـ Voice مع تحديد Voice 16 Drill وتبويب Load.",
-          "الإصدار 1.14: شاشة Sound مع تشغيل PIANO ومقبضي Attack وRelease.",
-          "الإصدار 1.14: نافذة Sound مع تشغيل PIANO (HOLD) ودواسة SUSTAIN مفتوحة.",
-          "الإصدار 1.14: نافذة PAD مع منزلق شدة SUB مفتوح وزر X للإغلاق.",
-          "الإصدار 1.14: نافذة PAD مع منزلق شدة WARM مفتوح.",
-          "الإصدار 1.14: LOOP EDITOR مع COPY وPASTE وشريطي TRIM وLOOP ومقبضي FADE IN وFADE OUT.",
-          "الإصدار 1.14: MIC EDITOR مع COPY وPASTE وشريطي TRIM وLOOP ومقبضي FADE IN وFADE OUT."
-        ],
         "sections": [
           {
             "title": "إيقاعات حسب النوع",
@@ -2710,7 +2889,61 @@
             ]
           }
         ],
-        "imagesCarousel": true
+        "imagesCarousel": true,
+        "stills": [
+          {
+            "image": "/assets/updates/genre-random-114.jpg",
+            "alt": "الإصدار 1.14: Random Genre مع Rock وTrance وRap وTechno، وDrill محدد تحت Rap."
+          },
+          {
+            "image": "/assets/updates/genre-style-114.jpg",
+            "alt": "الإصدار 1.14: شبكة Genre Style من 16 أسلوباً عبر 4 أنواع، وDrill محدد تحت Rap."
+          },
+          {
+            "image": "/assets/updates/drum-main-114.jpg",
+            "alt": "الإصدار 1.14: شاشة Drum مع Style 2-1 وHOLD FOR GENRE على Drum Kits وLOAD في كل صف."
+          },
+          {
+            "image": "/assets/updates/genre-hihat-114.jpg",
+            "alt": "الإصدار 1.14: تبويب Genre لـ Hi-Hat مع 33 عيّنة Drill، الصفحة 2 من 4، وتبويب Load."
+          },
+          {
+            "image": "/assets/updates/genre-snare-114.jpg",
+            "alt": "الإصدار 1.14: تبويب Genre لـ Snare مع تحديد Snare 01 Drill وتبويب Load."
+          },
+          {
+            "image": "/assets/updates/genre-bass-114.jpg",
+            "alt": "الإصدار 1.14: تبويب Genre لـ Bass مع تحديد Bass 22 Trap وتبويب Load."
+          },
+          {
+            "image": "/assets/updates/genre-voice-114.jpg",
+            "alt": "الإصدار 1.14: تبويب Genre لـ Voice مع تحديد Voice 16 Drill وتبويب Load."
+          },
+          {
+            "image": "/assets/updates/sound-piano-114.jpg",
+            "alt": "الإصدار 1.14: شاشة Sound مع تشغيل PIANO ومقبضي Attack وRelease."
+          },
+          {
+            "image": "/assets/updates/piano-pedal-114.jpg",
+            "alt": "الإصدار 1.14: نافذة Sound مع تشغيل PIANO (HOLD) ودواسة SUSTAIN مفتوحة."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-sub.jpg",
+            "alt": "الإصدار 1.14: نافذة PAD مع منزلق شدة SUB مفتوح وزر X للإغلاق."
+          },
+          {
+            "image": "/assets/updates/pad-intensity-114-warm.jpg",
+            "alt": "الإصدار 1.14: نافذة PAD مع منزلق شدة WARM مفتوح."
+          },
+          {
+            "image": "/assets/updates/loop-editor-114.jpg",
+            "alt": "الإصدار 1.14: LOOP EDITOR مع COPY وPASTE وشريطي TRIM وLOOP ومقبضي FADE IN وFADE OUT."
+          },
+          {
+            "image": "/assets/updates/mic-editor-114.jpg",
+            "alt": "الإصدار 1.14: MIC EDITOR مع COPY وPASTE وشريطي TRIM وLOOP ومقبضي FADE IN وFADE OUT."
+          }
+        ]
       },
       {
         "id": "app-1-13-fm-sound-fx",
@@ -2720,14 +2953,6 @@
         "summary": "الإصدار 1.13 أضاف هذه التغييرات على Google Play. يضم مؤثر FM حقيقياً بأربعة مشغلات و8 خوارزميات، ونافذة Sound FX جديدة بصفحات، ومقابض في كل نوافذ المؤثرات، وEQ بوحدة dB.",
         "href": "/guide",
         "cta": "افتح الدليل",
-        "images": [
-          "/assets/updates/sound-fx-113-fm.jpg",
-          "/assets/updates/sound-fx-113-algos.jpg"
-        ],
-        "imageAlts": [
-          "نافذة Sound FX في الإصدار 1.13 في الصفحة 3/3: سلّم الخطوات ودوّار مخملي وشريط المرآة وFM، وFM مفعّل. تحتها المقابض RATE 120 وALGO A5 وRATIO ×2 وINDEX 85% وFEEDBK 20% وDECAY 1/2b وMIX 90%، ثم SYNC وFM | EQ.",
-          "مربعات خوارزميات FM في الإصدار 1.13: A1 Stack وA2 Y وA3 Branch وA4 Twin mod وA5 2 Stacks (محدد) وA6 1 to 3 وA7 Stack+2 وA8 Organ."
-        ],
         "sections": [
           {
             "title": "FM",
@@ -2777,6 +3002,16 @@
               "تم تحسين كود التطبيق باستخدام R8."
             ]
           }
+        ],
+        "stills": [
+          {
+            "image": "/assets/updates/sound-fx-113-fm.jpg",
+            "alt": "نافذة Sound FX في الإصدار 1.13 في الصفحة 3/3: سلّم الخطوات ودوّار مخملي وشريط المرآة وFM، وFM مفعّل. تحتها المقابض RATE 120 وALGO A5 وRATIO ×2 وINDEX 85% وFEEDBK 20% وDECAY 1/2b وMIX 90%، ثم SYNC وFM | EQ."
+          },
+          {
+            "image": "/assets/updates/sound-fx-113-algos.jpg",
+            "alt": "مربعات خوارزميات FM في الإصدار 1.13: A1 Stack وA2 Y وA3 Branch وA4 Twin mod وA5 2 Stacks (محدد) وA6 1 to 3 وA7 Stack+2 وA8 Organ."
+          }
         ]
       },
       {
@@ -2787,60 +3022,79 @@
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "فيديو: مازج تناظري في الإصدار 1.12",
         "carousel": {
-          "id": "update112",
           "label": "لقطات شاشة الإصدار 1.12",
-          "slides": {
-            "upd-mixer": {
+          "slides": [
+            {
+              "id": "upd-mixer",
+              "image": "/assets/carousel/ar/upd-mixer-w630.jpg",
               "title": "Analog Mixer",
               "text": "Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets.",
               "alt": "Analog Mixer. Drums, Looper and Mic each get Drive, HPF, EQ, Comp, Pan and a fader, plus a Master strip. MIX MAP shows where they clash. 8 presets."
             },
-            "upd-wave-eq": {
+            {
+              "id": "upd-wave-eq",
+              "image": "/assets/carousel/ar/upd-wave-eq-w630.jpg",
               "title": "EQ for Each Wave",
               "text": "Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved.",
               "alt": "EQ for Each Wave. Hold a wave key to open its EQ: LOW, MID, HIGH, HPF, LPF and GAIN. You hear every change at once, and it is saved."
             },
-            "upd-wave-pages": {
+            {
+              "id": "upd-wave-pages",
+              "image": "/assets/carousel/ar/upd-wave-pages-w630.jpg",
               "title": "4 Pages per Wave",
               "text": "Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen.",
               "alt": "4 Pages per Wave. Each page adds one more voice of the same wave. Page 1 is always on, pages 2 to 4 turn ON or OFF. DEFAULT resets the page on screen."
             },
-            "upd-wave-octave": {
+            {
+              "id": "upd-wave-octave",
+              "image": "/assets/carousel/ar/upd-wave-octave-w630.jpg",
               "title": "Octave per Page",
               "text": "Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer.",
               "alt": "Octave per Page. Keys -2 to +2 shift each page by up to two octaves. Swipe or tap the arrows to move between pages. Tap LIVE SCOPE on top to open the mixer."
             },
-            "upd-master-beginner": {
+            {
+              "id": "upd-master-beginner",
+              "image": "/assets/carousel/ar/upd-master-beginner-w630.jpg",
               "title": "Mastering for Beginners",
               "text": "Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering.",
               "alt": "Mastering for Beginners. Pick a style and press Play to hear it at once. A is before, B is the style, Match evens out the volume. Then Start mastering."
             },
-            "upd-master-styles": {
+            {
+              "id": "upd-master-styles",
+              "image": "/assets/carousel/ar/upd-master-styles-w630.jpg",
               "title": "8 Styles",
               "text": "From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style.",
               "alt": "8 Styles. From Sub Vault to Stream Peak, each with its own sound and loudness target. The app marks the best match for your take. Save your own as My style."
             },
-            "upd-master-advanced": {
+            {
+              "id": "upd-master-advanced",
+              "image": "/assets/carousel/ar/upd-master-advanced-w630.jpg",
               "title": "Advanced Mode",
               "text": "Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud.",
               "alt": "Advanced Mode. Tabs for Tone, Dynamics, Stereo and Loudness, with Light, Normal or Heavy. You get a warning when a take was recorded too loud."
             },
-            "upd-master-tone": {
+            {
+              "id": "upd-master-tone",
+              "image": "/assets/carousel/ar/upd-master-tone-w630.jpg",
               "title": "Tone EQ",
               "text": "Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there.",
               "alt": "Tone EQ. Low, Mid and High for the whole song. The curve shows before and after, and Undo and Redo are always there."
             },
-            "upd-master-stereo": {
+            {
+              "id": "upd-master-stereo",
+              "image": "/assets/carousel/ar/upd-master-stereo-w630.jpg",
               "title": "Stereo Check",
               "text": "Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker.",
               "alt": "Stereo Check. Width and correlation for the whole song. Mono and Phone check let you hear how it will sound on a phone speaker."
             },
-            "upd-master-saved": {
+            {
+              "id": "upd-master-saved",
+              "image": "/assets/carousel/ar/upd-master-saved-w630.jpg",
               "title": "Master Saved",
               "text": "Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device.",
               "alt": "Master Saved. Before and after numbers, next to the -14 LUFS streaming target. Share WAV + MP3. The files stay on your device."
             }
-          }
+          ]
         },
         "ticker": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ"
       },
@@ -2852,14 +3106,6 @@
         "summary": "منذ الإصدار 1.11، الآن على Google Play مع الإصدار 1.15: بنك LOADED يصل إلى 88 من عيناتك في كل صف طبول، مع القص ومقابض محفوظة لكل عينة. وأيضاً Keep playing في محرري Loop وMic، وتكرار النمط حتى 88، وأوكتاف لكل موجة، وتبديل أطقم الطبول في LIVE. والجلسات تنقل العينات المحمّلة إلى هاتف آخر.",
         "href": "/guide",
         "cta": "افتح الدليل",
-        "images": [
-          "/assets/guide/drum-loaded-trim-phone.jpg",
-          "/assets/guide/keep-playing-phone.jpg"
-        ],
-        "imageAlts": [
-          "قائمة أصوات Voice في تبويب LOADED: NOW: MY VOICE · LOADED، ومفتاح LOAD مع 1 / 88، والعينة MY VOICE بطول 4.73 ثانية، وPAGE 1 / 1 · 1 SAMPLES، وشكل موجة مقصوص من 1.10 إلى 4.13 ثانية مع شريط للبداية والنهاية، وستة مقابض، وSAVE وRESET وRENAME وDELETE وCLOSE.",
-          "نافذة PATTERN REPEATS 1 مفتوحة من مربع إيقاع في Loop Editor: المفاتيح من 1 إلى 10، وخانة مكتوب فيها 1-88، واللانهاية مضاءة، وDEFAULT، وKEEP PLAYING بضوئه الذهبي مضاءً، وCLOSE."
-        ],
         "sections": [
           {
             "title": "الطبول",
@@ -2916,6 +3162,16 @@
           "الآن على Google Play: Keep playing في محرري Loop وMic، ليُعزف التسجيل حتى نهايته",
           "الآن على Google Play: أوكتاف لكل موجة، بضغط مطوّل على مفتاح الموجة",
           "الآن على Google Play: تكرار النمط حتى 88، وتبديل أطقم الطبول في LIVE"
+        ],
+        "stills": [
+          {
+            "image": "/assets/guide/drum-loaded-trim-phone.jpg",
+            "alt": "قائمة أصوات Voice في تبويب LOADED: NOW: MY VOICE · LOADED، ومفتاح LOAD مع 1 / 88، والعينة MY VOICE بطول 4.73 ثانية، وPAGE 1 / 1 · 1 SAMPLES، وشكل موجة مقصوص من 1.10 إلى 4.13 ثانية مع شريط للبداية والنهاية، وستة مقابض، وSAVE وRESET وRENAME وDELETE وCLOSE."
+          },
+          {
+            "image": "/assets/guide/keep-playing-phone.jpg",
+            "alt": "نافذة PATTERN REPEATS 1 مفتوحة من مربع إيقاع في Loop Editor: المفاتيح من 1 إلى 10، وخانة مكتوب فيها 1-88، واللانهاية مضاءة، وDEFAULT، وKEEP PLAYING بضوئه الذهبي مضاءً، وCLOSE."
+          }
         ]
       },
       {
@@ -3047,11 +3303,11 @@
         "summary": "منذ الإصدار 1.08: من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية. ذلك 11 حزمة طبول Exclusive داخل التطبيق، إضافة إلى Factory 64. لا يوجد زر تنزيل. الموقع يصف الحزم فقط.",
         "href": "/exclusive",
         "cta": "عرض Exclusive",
-        "images": [
-          "/assets/updates/exclusive-packs-poster.jpg"
-        ],
-        "imageAlts": [
-          "ملصق Exclusive لـ Pro: 11 حزمة طبول، والفتح داخل التطبيق."
+        "stills": [
+          {
+            "image": "/assets/updates/exclusive-packs-poster.jpg",
+            "alt": "ملصق Exclusive لـ Pro: 11 حزمة طبول، والفتح داخل التطبيق."
+          }
         ]
       },
       {

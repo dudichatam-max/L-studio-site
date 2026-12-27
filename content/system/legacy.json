@@ -1,0 +1,51 @@
+{
+  "earlyAccess": {
+    "spotsAvailable": 0,
+    "spotsTotal": 44
+  },
+  "commerce": {
+    "apiBaseUrl": "https://l-studio-site-production.up.railway.app"
+  },
+  "tester": {
+    "he": {
+      "kicker": "EARLY ACCESS",
+      "title": "ההרשמה לבודקים נסגרה.",
+      "body": "כל 44 המקומות נתפסו. תודה לכל מי שהצטרף לבדיקה ב Google Play. L Studio Pro זמין עכשיו בחנות Google Play.",
+      "status": "ההרשמה לבודקים נסגרה. כל 44 המקומות נתפסו.",
+      "spotsLabel": "נתפסו",
+      "spotsStatus": "ההרשמה נסגרה",
+      "imageAlt": "קופסת L Studio Factory Pack שחורה עם הכיתוב GET THE PACK והמילים Small instrument. A lot of sound.",
+      "freeAccess": "ההרשמה נסגרה"
+    },
+    "en": {
+      "kicker": "EARLY ACCESS",
+      "title": "Tester signup is closed.",
+      "body": "All 44 spots are taken. Thank you to everyone who joined the Google Play test. L Studio Pro is available now on Google Play.",
+      "status": "Tester signup is closed. All 44 spots are taken.",
+      "spotsLabel": "taken",
+      "spotsStatus": "Signup closed",
+      "imageAlt": "Black L Studio Factory Pack box with the words GET THE PACK and Small instrument. A lot of sound.",
+      "freeAccess": "SIGNUP CLOSED"
+    },
+    "ru": {
+      "kicker": "РАННИЙ ДОСТУП",
+      "title": "Запись в тестеры закрыта.",
+      "body": "Все 44 места заняты. Спасибо всем, кто присоединился к тесту в Google Play. L Studio Pro уже доступен в Google Play.",
+      "status": "Запись в тестеры закрыта. Все 44 места заняты.",
+      "spotsLabel": "занято",
+      "spotsStatus": "Запись закрыта",
+      "imageAlt": "Чёрная коробка L Studio Factory Pack с надписью GET THE PACK и словами Small instrument. A lot of sound.",
+      "freeAccess": "ЗАПИСЬ ЗАКРЫТА"
+    },
+    "ar": {
+      "kicker": "وصول مبكر",
+      "title": "التسجيل للمختبرين مغلق.",
+      "body": "جميع الأماكن الـ44 محجوزة. شكراً لكل من انضم إلى الاختبار على Google Play. L Studio Pro متاح الآن على Google Play.",
+      "status": "التسجيل للمختبرين مغلق. جميع الأماكن الـ44 محجوزة.",
+      "spotsLabel": "محجوزة",
+      "spotsStatus": "التسجيل مغلق",
+      "imageAlt": "صندوق L Studio Factory Pack أسود مع عبارة GET THE PACK والكلمات Small instrument. A lot of sound.",
+      "freeAccess": "التسجيل مغلق"
+    }
+  }
+}

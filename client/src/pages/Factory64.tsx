@@ -8,6 +8,9 @@ import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { updatesNavLabel, updatesNavLabelFrom } from "@/lib/updatesCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
+import { picture } from "@/lib/images";
+import packContent from "@content/packs/factory64.json";
+import footerContent from "@content/general/footer.json";
 
 type FactoryPreset = { name: string; blurb: string };
 type FactoryPage = {
@@ -15,6 +18,7 @@ type FactoryPage = {
   name: string;
   tagline: string;
   body: string;
+  image?: string;
   presets: FactoryPreset[];
 };
 
@@ -90,31 +94,6 @@ const emptyCopy = (language: Language): Factory64Copy => ({
   pages: [],
 });
 
-const coverPng = `${import.meta.env.BASE_URL}assets/factory-64-cover.png`;
-const coverWebp = `${import.meta.env.BASE_URL}assets/factory-64-cover.webp`;
-
-const PACK_STEM: Record<string, string> = {
-  "black-well": "01-black-well",
-  "gold-hammer": "02-gold-hammer",
-  "light-knife": "03-light-knife",
-  "gray-engine": "04-gray-engine",
-  "low-snake": "05-low-snake",
-  "saw-teeth": "06-saw-teeth",
-  "gold-fog": "07-gold-fog",
-  "spikes": "08-spikes",
-};
-
-const PACK_HEIGHT: Record<string, number> = {
-  "black-well": 720,
-  "gold-hammer": 720,
-  "light-knife": 732,
-  "gray-engine": 732,
-  "low-snake": 714,
-  "saw-teeth": 714,
-  "gold-fog": 708,
-  "spikes": 708,
-};
-
 const drumsNavFallback: Record<Language, string> = {
   he: "ערכות תופים",
   en: "Drum kits",
@@ -124,18 +103,6 @@ const drumsNavFallback: Record<Language, string> = {
 
 function sectionNumber(index: number) {
   return String(index + 1).padStart(2, "0");
-}
-
-function packMedia(id: string) {
-  const stem = PACK_STEM[id];
-  if (!stem) return null;
-  const base = `${import.meta.env.BASE_URL}assets/factory/${stem}`;
-  return {
-    jpg: `${base}.jpg`,
-    webp: `${base}.webp`,
-    width: 1386,
-    height: PACK_HEIGHT[id] ?? 720,
-  };
 }
 
 export default function Factory64() {
@@ -183,6 +150,7 @@ export default function Factory64() {
   }, [language]);
 
   const dir = isRtl ? "rtl" : "ltr";
+  const cover = picture(packContent[language].coverImage);
 
   return (
     <div className="site-shell factory64-page">
@@ -241,7 +209,7 @@ export default function Factory64() {
                   {drumsLabel}
                 </Link>
                 <Link className="button button--light" href="/exclusive-presets">
-                  {language === "he" ? "128 פריסטים" : language === "ru" ? "128 пресетов" : language === "ar" ? "128 إعداداً" : "128 presets"}
+                  {packContent[language].presetsButton}
                 </Link>
                 <a className="button button--light" href="#factory64-pages">
                   {text.synthsHeading || text.pagesMeta}
@@ -250,8 +218,8 @@ export default function Factory64() {
             </div>
             <figure className="factory64-cover">
               <picture>
-                <source srcSet={coverWebp} type="image/webp" />
-                <img src={coverPng} alt={text.coverAlt} />
+                <source srcSet={cover.webp} type="image/webp" />
+                <img src={cover.src} alt={text.coverAlt} />
               </picture>
             </figure>
           </div>
@@ -288,7 +256,7 @@ export default function Factory64() {
             ) : null}
 
             {text.pages.map((page, index) => {
-              const media = packMedia(page.id);
+              const media = page.image ? picture(page.image) : null;
               return (
                 <section className="factory64-card" id={`factory64-${page.id}`} key={page.id}>
                   {media ? (
@@ -296,7 +264,7 @@ export default function Factory64() {
                       <picture>
                         <source srcSet={media.webp} type="image/webp" />
                         <img
-                          src={media.jpg}
+                          src={media.src}
                           alt={page.tagline ? `${page.name}. ${page.tagline}` : page.name}
                           width={media.width}
                           height={media.height}
@@ -353,7 +321,7 @@ export default function Factory64() {
             <Link href="/updates">{updatesLabel}</Link>
             <Link className="nav-exclusive" href="/exclusive">{exclusiveLabel}</Link>
           </div>
-          <span className="footer-copy">© 2026 L Studio / BUILT FOR SOUND</span>
+          <span className="footer-copy">{footerContent[language].copyrightLong}</span>
         </div>
       </footer>
     </div>

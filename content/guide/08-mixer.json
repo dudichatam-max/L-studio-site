@@ -1,0 +1,330 @@
+{
+  "he": {
+    "id": "mixer",
+    "title": "מיקסר אנלוגי",
+    "sections": [
+      {
+        "id": "mixer-view",
+        "title": "SPECTRUM וגם MIX MAP",
+        "steps": [
+          {
+            "text": "SPECTRUM מראה כל ערוץ לפי תדר: אדום לתופים, זהב ללופר, כחול למיקרופון, וורוד לקלידים.",
+            "img": "/assets/guide/c/mx-view.jpg"
+          },
+          {
+            "text": "MIX MAP מראה איפה הערוצים יושבים ומסמן איפה שניים מהם מתנגשים, למשל 100 HZ D+L. התצוגה אף פעם לא משנה את הצליל.",
+            "img": "/assets/guide/c/mx-map.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mixer-presets",
+        "title": "פריסטים של המיקסר",
+        "steps": [
+          {
+            "text": "פריסטים 1 עד 8 נמצאים למטה. הקשה על מספר בוחרת אותו, ופריסט שמור נטען. SAVE שומר את המיקסר במספר שנבחר.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "לחיצה ארוכה על מספר משנה את השם שלו, והשם מופיע ליד הכותרת. LIVE נועל את שינוי השם.",
+            "img": "/assets/guide/c/mx-title.jpg"
+          },
+          {
+            "text": "DEFAULT מחזיר את כל המיקסר לערכי ההתחלה, עם BUS כבוי, וגם UNDO מחזיר אותו למשך כמה שניות.",
+            "img": "/assets/guide/c/mx-default.jpg"
+          },
+          {
+            "text": "הקלטת WAV שומעת את המיקסר, וסשן שומר אותו עם 8 הפריסטים שלו.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "מתחילים מהפיידרים. מורידים את הערוץ הכי חזק לפני שמסובבים משהו אחר.",
+      "MIX MAP מראה איפה שני ערוצים נלחמים על אותם תדרים. מורידים קצת עם MID או LOW באחד מהם, והשני נפתח.",
+      "M משתיק ערוץ וגם S משמיע אותו לבד, כך ששומעים ערוץ אחד בזמן שמכוונים אותו."
+    ],
+    "tipAdvanced": "אם BUS היה דולק כשהקלטתם, חלון המאסטרינג מזהיר שההקלטה תידחס פעמיים, ומציע Master comp off או Keep both.",
+    "steps": [
+      {
+        "text": "הקשה על הסקופים למעלה (LIVE SCOPE וגם DRUM SCOPE) פותחת את ANALOG MIXER. ‏CLOSE סוגר אותו ושומר את ההגדרות.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "יש ארבעה ערוצים: DRUMS, LOOPER, MIC וגם KEY. הם נשארים בסדר הזה בכל שפה. MASTER הוא שורה אופקית מתחתיהם.",
+        "img": "/assets/guide/c/mx-heads.jpg"
+      },
+      {
+        "text": "כל ערוץ מתחיל ב DRIVE, מ 0 עד 100%, וב HPF: ‏OFF, ‏50, ‏80, ‏160 או 300 Hz.",
+        "img": "/assets/guide/c/mx-drive.jpg"
+      },
+      {
+        "text": "HIGH, ‏MID וגם LOW נעים מ ‎-15 עד ‎+15 dB, וגם HIGH עובד ב 12 kHz. השבב מתחת ל MID בוחר 360 Hz עד 7.2 kHz, והשבב מתחת ל LOW בוחר 35 עד 220 Hz.",
+        "img": "/assets/guide/c/mx-eq.jpg"
+      },
+      {
+        "text": "COMP נע מ OFF עד 10, והשבב מתחתיו בוחר 2:1, ‏4:1 או 10:1. ‏PAN מזיז את הערוץ שמאלה או ימינה, וגם WIDTH נע מ 0 עד 150%.",
+        "img": "/assets/guide/c/mx-comp.jpg"
+      },
+      {
+        "text": "מתחת לכפתורים יש מד GR, ‏M וגם S, ופיידר עד ‎+10 dB. הקשה כפולה על פיידר מחזירה אותו ל 0 dB.",
+        "img": "/assets/guide/c/mx-faders.jpg"
+      },
+      {
+        "text": "MASTER הוא שורה אופקית מתחת לארבעת הערוצים. הוא עובד על כל המיקס, כולל הקלידים, לפני הלימיטר הסופי. יש בו BUS, WIDTH, מקש BUS ON או OFF עם 2:1, 4:1 או 10:1, BAL, TRIM, ופיידר משלו.",
+        "img": "/assets/guide/c/mx-master.jpg"
+      },
+      {
+        "text": "BUS מתחיל כבוי, וסיבוב כפתור BUS כשהוא כבוי מדליק אותו. LIMIT נדלק כשהלימיטר הסופי עובד. CLIP נדלק כשהמיקס היה נחתך בלי הלימיטר, והקשה על CLIP מנקה אותו.",
+        "img": "/assets/guide/c/mx-bus.jpg"
+      }
+    ]
+  },
+  "en": {
+    "id": "mixer",
+    "title": "Analog Mixer",
+    "sections": [
+      {
+        "id": "mixer-view",
+        "title": "SPECTRUM and MIX MAP",
+        "steps": [
+          {
+            "text": "SPECTRUM shows each channel by frequency: red for the drums, gold for the looper, blue for the mic, and pink for the keys.",
+            "img": "/assets/guide/c/mx-view.jpg"
+          },
+          {
+            "text": "MIX MAP shows where the channels sit and marks where two of them clash, such as 100 HZ D+L. The view never changes the sound.",
+            "img": "/assets/guide/c/mx-map.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mixer-presets",
+        "title": "Mixer presets",
+        "steps": [
+          {
+            "text": "Presets 1 to 8 sit at the bottom. A tap on a number selects it, and a saved one loads. SAVE stores the mixer in the selected number.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "A long-press on a number renames it, and the name shows next to the title. LIVE locks renaming.",
+            "img": "/assets/guide/c/mx-title.jpg"
+          },
+          {
+            "text": "DEFAULT sets the whole mixer back to its start values, with BUS off, and UNDO brings it back for a few seconds.",
+            "img": "/assets/guide/c/mx-default.jpg"
+          },
+          {
+            "text": "A WAV recording hears the mixer, and a session saves it with its 8 presets.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "Start with the faders. Bring the loudest channel down before you turn anything else.",
+      "MIX MAP shows where two channels fight for the same frequencies. Cut a little with MID or LOW on one of them, and the other one opens up.",
+      "M mutes a strip and S solos it, so you can hear one channel alone while you set it."
+    ],
+    "tipAdvanced": "If BUS was on when you recorded a take, the Mastering window warns that the take would be compressed twice, and offers Master comp off or Keep both.",
+    "steps": [
+      {
+        "text": "A tap on the scopes at the top (LIVE SCOPE and DRUM SCOPE) opens ANALOG MIXER. CLOSE closes it and keeps its settings.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "There are four channels: DRUMS, LOOPER, MIC, and KEY. They stay in this order in every language. MASTER is a horizontal row under them.",
+        "img": "/assets/guide/c/mx-heads.jpg"
+      },
+      {
+        "text": "Each channel strip starts with DRIVE, from 0 to 100%, and HPF: OFF, 50, 80, 160, or 300 Hz.",
+        "img": "/assets/guide/c/mx-drive.jpg"
+      },
+      {
+        "text": "HIGH, MID, and LOW run from -15 to +15 dB, and HIGH works at 12 kHz. The chip under MID picks 360 Hz to 7.2 kHz, and the chip under LOW picks 35 to 220 Hz.",
+        "img": "/assets/guide/c/mx-eq.jpg"
+      },
+      {
+        "text": "COMP runs from OFF to 10, and the chip under it picks 2:1, 4:1, or 10:1. PAN moves the channel left or right, and WIDTH runs from 0 to 150%.",
+        "img": "/assets/guide/c/mx-comp.jpg"
+      },
+      {
+        "text": "Under the knobs are a GR meter, M and S, and a fader up to +10 dB. A double-tap on a fader sets it to 0 dB.",
+        "img": "/assets/guide/c/mx-faders.jpg"
+      },
+      {
+        "text": "MASTER is a horizontal row under the four channels. It works on the whole mix, keys included, before the final limiter. It has BUS, WIDTH, a BUS ON or OFF key with 2:1, 4:1, or 10:1, BAL, TRIM, and its own fader.",
+        "img": "/assets/guide/c/mx-master.jpg"
+      },
+      {
+        "text": "BUS starts OFF, and turning the BUS knob while it is off turns it on. LIMIT lights when the final limiter works. CLIP lights when the mix would clip without the limiter, and a tap on CLIP clears it.",
+        "img": "/assets/guide/c/mx-bus.jpg"
+      }
+    ]
+  },
+  "ru": {
+    "id": "mixer",
+    "title": "Аналоговый микшер",
+    "sections": [
+      {
+        "id": "mixer-view",
+        "title": "SPECTRUM и MIX MAP",
+        "steps": [
+          {
+            "text": "SPECTRUM показывает каждый канал по частоте: красный для ударных, золотой для лупера, синий для микрофона и розовый для клавиш.",
+            "img": "/assets/guide/c/mx-view.jpg"
+          },
+          {
+            "text": "MIX MAP показывает, где звучат каналы, и отмечает, где два из них мешают друг другу, например 100 HZ D+L. Вид никогда не меняет звук.",
+            "img": "/assets/guide/c/mx-map.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mixer-presets",
+        "title": "Пресеты микшера",
+        "steps": [
+          {
+            "text": "Пресеты 1–8 внизу. Нажатие на номер выбирает его, а сохранённый пресет загружается. SAVE сохраняет микшер в выбранный номер.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "Долгое нажатие на номер переименовывает его, и имя видно рядом с заголовком. LIVE блокирует переименование.",
+            "img": "/assets/guide/c/mx-title.jpg"
+          },
+          {
+            "text": "DEFAULT возвращает весь микшер к начальным значениям с выключенным BUS, а UNDO несколько секунд позволяет вернуть всё назад.",
+            "img": "/assets/guide/c/mx-default.jpg"
+          },
+          {
+            "text": "Запись WAV слышит микшер, а сессия сохраняет его с 8 пресетами.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "Начните с фейдеров. Убавьте самый громкий канал, прежде чем крутить что-то ещё.",
+      "MIX MAP показывает, где два канала спорят за одни частоты. Немного уберите MID или LOW на одном из них, и другой раскроется.",
+      "M глушит канал, а S включает соло, чтобы слышать один канал, пока вы его настраиваете."
+    ],
+    "tipAdvanced": "Если при записи был включён BUS, окно мастеринга предупредит, что запись сожмётся дважды, и предложит Master comp off или Keep both.",
+    "steps": [
+      {
+        "text": "Нажатие на осциллографы вверху (LIVE SCOPE и DRUM SCOPE) открывает ANALOG MIXER. CLOSE закрывает его и сохраняет настройки.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "Четыре канала: DRUMS, LOOPER, MIC и KEY. Они стоят в этом порядке на любом языке. MASTER это горизонтальный ряд под ними.",
+        "img": "/assets/guide/c/mx-heads.jpg"
+      },
+      {
+        "text": "Каждый канал начинается с DRIVE, от 0 до 100%, и HPF: OFF, 50, 80, 160 или 300 Hz.",
+        "img": "/assets/guide/c/mx-drive.jpg"
+      },
+      {
+        "text": "HIGH, MID и LOW работают от -15 до +15 dB, а HIGH на 12 kHz. Чип под MID выбирает от 360 Hz до 7.2 kHz, а чип под LOW от 35 до 220 Hz.",
+        "img": "/assets/guide/c/mx-eq.jpg"
+      },
+      {
+        "text": "COMP работает от OFF до 10, а чип под ним выбирает 2:1, 4:1 или 10:1. PAN сдвигает канал влево или вправо, а WIDTH работает от 0 до 150%.",
+        "img": "/assets/guide/c/mx-comp.jpg"
+      },
+      {
+        "text": "Под ручками есть индикатор GR, M и S и фейдер до +10 dB. Двойное нажатие на фейдер ставит его на 0 dB.",
+        "img": "/assets/guide/c/mx-faders.jpg"
+      },
+      {
+        "text": "MASTER это горизонтальный ряд под четырьмя каналами. Он работает на весь микс, включая клавиши, до финального лимитера. В нём BUS, WIDTH, клавиша BUS ON или OFF с 2:1, 4:1 или 10:1, BAL, TRIM и свой фейдер.",
+        "img": "/assets/guide/c/mx-master.jpg"
+      },
+      {
+        "text": "BUS сначала выключен, и поворот ручки BUS включает его. LIMIT загорается, когда работает финальный лимитер. CLIP загорается, когда микс клиповал бы без лимитера, а нажатие на CLIP сбрасывает его.",
+        "img": "/assets/guide/c/mx-bus.jpg"
+      }
+    ]
+  },
+  "ar": {
+    "id": "mixer",
+    "title": "الميكسر التناظري",
+    "sections": [
+      {
+        "id": "mixer-view",
+        "title": "SPECTRUM وMIX MAP",
+        "steps": [
+          {
+            "text": "يعرض SPECTRUM كل قناة حسب التردد: أحمر للطبول، وذهبي للوبر، وأزرق للميكروفون، ووردي للمفاتيح.",
+            "img": "/assets/guide/c/mx-view.jpg"
+          },
+          {
+            "text": "يُظهر MIX MAP أين تقع القنوات ويحدد أين تتصادم قناتان، مثل 100 HZ D+L. العرض لا يغيّر الصوت أبداً.",
+            "img": "/assets/guide/c/mx-map.jpg"
+          }
+        ]
+      },
+      {
+        "id": "mixer-presets",
+        "title": "إعدادات الميكسر",
+        "steps": [
+          {
+            "text": "الإعدادات من 1 إلى 8 في الأسفل. النقر على رقم يختاره، والإعداد المحفوظ يُحمَّل. SAVE يحفظ الميكسر في الرقم المختار.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "الضغط المطول على رقم يعيد تسميته، ويظهر الاسم بجانب العنوان. LIVE يقفل إعادة التسمية.",
+            "img": "/assets/guide/c/mx-title.jpg"
+          },
+          {
+            "text": "DEFAULT يعيد الميكسر كله إلى قيمه الأولى مع BUS مطفأ، وUNDO يعيده خلال بضع ثوانٍ.",
+            "img": "/assets/guide/c/mx-default.jpg"
+          },
+          {
+            "text": "تسجيل WAV يسمع الميكسر، والجلسة تحفظه مع إعداداته الثمانية.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "ابدأ بالمنزلقات. اخفض أعلى قناة قبل أن تدير أي شيء آخر.",
+      "يُظهر MIX MAP أين تتنافس قناتان على الترددات نفسها. اخفض قليلاً بـ MID أو LOW في إحداهما، فتنفتح الأخرى.",
+      "M يكتم القناة وS يُفردها، فتسمع قناة واحدة وحدها أثناء ضبطها."
+    ],
+    "tipAdvanced": "إذا كان BUS مفعّلاً عند التسجيل، تحذّر نافذة الماسترنغ من أن التسجيل سيُضغط مرتين، وتعرض Master comp off أو Keep both.",
+    "steps": [
+      {
+        "text": "النقر على شاشات الموجة في الأعلى (LIVE SCOPE وDRUM SCOPE) يفتح ANALOG MIXER. ‏CLOSE يغلقه ويحفظ إعداداته.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "هناك أربع قنوات: DRUMS وLOOPER وMIC وKEY. تبقى بهذا الترتيب في كل لغة. MASTER صف أفقي تحتها.",
+        "img": "/assets/guide/c/mx-heads.jpg"
+      },
+      {
+        "text": "تبدأ كل قناة بـ DRIVE من 0 إلى 100%، وHPF: ‏OFF أو 50 أو 80 أو 160 أو 300 Hz.",
+        "img": "/assets/guide/c/mx-drive.jpg"
+      },
+      {
+        "text": "HIGH وMID وLOW من ‎-15 إلى ‎+15 dB، وHIGH يعمل على 12 kHz. الشريحة تحت MID تختار من 360 Hz إلى 7.2 kHz، والشريحة تحت LOW من 35 إلى 220 Hz.",
+        "img": "/assets/guide/c/mx-eq.jpg"
+      },
+      {
+        "text": "COMP من OFF إلى 10، والشريحة تحته تختار 2:1 أو 4:1 أو 10:1. ‏PAN يحرّك القناة يساراً أو يميناً، وWIDTH من 0 إلى 150%.",
+        "img": "/assets/guide/c/mx-comp.jpg"
+      },
+      {
+        "text": "تحت المقابض مقياس GR وM وS ومنزلق حتى ‎+10 dB. النقر المزدوج على المنزلق يعيده إلى 0 dB.",
+        "img": "/assets/guide/c/mx-faders.jpg"
+      },
+      {
+        "text": "MASTER صف أفقي تحت القنوات الأربع. يعمل على المزيج كله، بما فيه المفاتيح، قبل المحدد النهائي. فيه BUS وWIDTH ومفتاح BUS ON أو OFF مع 2:1 أو 4:1 أو 10:1، وBAL وTRIM وفييدر خاص به.",
+        "img": "/assets/guide/c/mx-master.jpg"
+      },
+      {
+        "text": "يبدأ BUS مطفأً، وتدوير مقبض BUS وهو مطفأ يشغّله. يضيء LIMIT عندما يعمل المحدد النهائي. يضيء CLIP عندما كان المزيج سيتشوّه بدون المحدد، والنقر على CLIP يمحوه.",
+        "img": "/assets/guide/c/mx-bus.jpg"
+      }
+    ]
+  }
+}

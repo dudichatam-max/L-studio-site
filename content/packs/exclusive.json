@@ -1,0 +1,910 @@
+{
+  "he": {
+    "navLabel": "בלעדי",
+    "eyebrow": "L-STUDIO / EXCLUSIVE",
+    "title": "אחת עשרה חבילות.",
+    "titleEm": "כלול ב Pro.",
+    "intro": "קו נפרד משמונה ערכות התופים של Factory. אחת עשרה חבילות תופים, ובכל אחת 8 ערוצים וגם 8 סגנונות. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה.",
+    "imageAlt": "כרזת חבילת תופים בלעדית",
+    "comingSoon": "כלול ב Pro",
+    "stylesHeading": "סגנונות",
+    "demoLabel": "סרטון",
+    "packs": [
+      {
+        "id": "afro-techno",
+        "name": "Afro Techno",
+        "tagline": "DESERT. GROOVE. DROP.",
+        "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sahara Pulse",
+          "Gnawa Step",
+          "Djembe Wire",
+          "Maghreb Roll",
+          "Kasbah Build",
+          "Atlas Drop",
+          "Desert Peak",
+          "Night Medina"
+        ],
+        "image": "/assets/exclusive/09-afro-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "victory-peak",
+        "name": "Victory Peak",
+        "tagline": "UNITY. FIRE. PEAK.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "War Horn",
+          "Bone March",
+          "Om Charge",
+          "Shield Wall",
+          "Avalanche",
+          "Ragnar Fire",
+          "Summit Choir",
+          "Eternal Peak"
+        ],
+        "image": "/assets/exclusive/10-victory-peak.jpg",
+        "demos": [
+          {
+            "style": "Bone March",
+            "videoId": "XvFuS4FA6ho"
+          }
+        ]
+      },
+      {
+        "id": "healing-journey",
+        "name": "Healing Journey",
+        "tagline": "BREATH. LIGHT. RETURN.",
+        "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Safe Room",
+          "Soft Breath",
+          "Warm Light",
+          "Still Water",
+          "Deep Roots",
+          "Open Heart",
+          "Clear Sky",
+          "Soft Return"
+        ],
+        "image": "/assets/exclusive/11-healing-journey.jpg",
+        "demos": [
+          {
+            "style": "Deep Roots",
+            "videoId": "CS5ortNiA3o"
+          }
+        ]
+      },
+      {
+        "id": "deep-ocean",
+        "name": "Deep Ocean",
+        "tagline": "PRESSURE. HUNT. SURFACE.",
+        "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Pressure Drop",
+          "Blue Abyss",
+          "Coral Pulse",
+          "Drift Current",
+          "Shark Shadow",
+          "Tidal March",
+          "Predator Circle",
+          "Surface Break"
+        ],
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
+        "demos": []
+      },
+      {
+        "id": "kreepy-bastard",
+        "name": "Kreepy Bastard",
+        "tagline": "MOLD. DROP. FULL KREEP.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Mold Room",
+          "Twisted Spores",
+          "Bad Trip Wire",
+          "Crooked Pulse",
+          "Bastard Drop",
+          "Acid Grin",
+          "Night Crawl",
+          "Full Kreep"
+        ],
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
+        "demos": [
+          {
+            "style": "Twisted Spores",
+            "videoId": "3ABW3u_IR0A"
+          }
+        ]
+      },
+      {
+        "id": "brazilian-trap",
+        "name": "Brazilian Trap",
+        "tagline": "ORISHA. BATIDA. DROP.",
+        "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Iemanjá Drift",
+          "Exu Crossroads",
+          "Oxóssi Hunt",
+          "Xangô Spark",
+          "Ogum Drop",
+          "Oxum Gold",
+          "Yansã Storm",
+          "Zumbi Ember"
+        ],
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
+        "demos": []
+      },
+      {
+        "id": "lofi-desert",
+        "name": "Lofi Desert",
+        "tagline": "DUST. VEIL. HORIZON.",
+        "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sphinx Dust",
+          "Isis Veil",
+          "Anubis Trail",
+          "Oasis of Ra",
+          "Tent Glow",
+          "Scarab Vinyl",
+          "Nut of Stars",
+          "Horizon of Horus"
+        ],
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
+        "demos": []
+      },
+      {
+        "id": "middle-tech",
+        "name": "Middle Tech",
+        "tagline": "JINN. LASER. SEAL.",
+        "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Jinn Signal",
+          "Ifrit Drive",
+          "Marid Circuit",
+          "Lamp Laser",
+          "Thunder Peri",
+          "Daf of Djinn",
+          "Chrome Simurgh",
+          "Seal of Solomon"
+        ],
+        "image": "/assets/exclusive/16-middle-tech.jpg",
+        "demos": []
+      },
+      {
+        "id": "organic-steps",
+        "name": "Organic Steps",
+        "tagline": "ROOT. GROWL. STEP.",
+        "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Arena Wobble",
+          "Garage Riddim",
+          "Club Laser",
+          "Warehouse Smash",
+          "Organic Tear",
+          "Hollow Barrel",
+          "Riddim Wood",
+          "Scrap Metal"
+        ],
+        "image": "/assets/exclusive/17-organic-steps.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-road",
+        "name": "Ithaca Road",
+        "tagline": "HARBOR. BRONZE. RETURN.",
+        "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Longing 82",
+          "Fleet Rising 96",
+          "Bronze Siege 112",
+          "Cave Thunder 74",
+          "Giant Shore 80",
+          "Under River 68",
+          "Lure Thread 88",
+          "Threshold Return 92"
+        ],
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-remains",
+        "name": "Ithaca Remains",
+        "tagline": "ROOT. GLASS. REMAIN.",
+        "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Deep 140",
+          "Cedar Oar 141",
+          "Bronze Coil 142",
+          "Cave Hollow 140",
+          "Giant Smash 143",
+          "River Acid 141",
+          "Glass Siren 142",
+          "Threshold Peak 143"
+        ],
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
+        "demos": []
+      }
+    ],
+    "presetsButton": "128 פריסטים"
+  },
+  "en": {
+    "navLabel": "Exclusive",
+    "eyebrow": "L-STUDIO / EXCLUSIVE",
+    "title": "Eleven packs.",
+    "titleEm": "Included with Pro.",
+    "intro": "A separate line from the eight Factory Drums kits. Eleven drum packs, each with 8 channels and 8 styles. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button.",
+    "imageAlt": "Exclusive drum pack poster",
+    "comingSoon": "Included with Pro",
+    "stylesHeading": "Styles",
+    "demoLabel": "Video",
+    "packs": [
+      {
+        "id": "afro-techno",
+        "name": "Afro Techno",
+        "tagline": "DESERT. GROOVE. DROP.",
+        "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sahara Pulse",
+          "Gnawa Step",
+          "Djembe Wire",
+          "Maghreb Roll",
+          "Kasbah Build",
+          "Atlas Drop",
+          "Desert Peak",
+          "Night Medina"
+        ],
+        "image": "/assets/exclusive/09-afro-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "victory-peak",
+        "name": "Victory Peak",
+        "tagline": "UNITY. FIRE. PEAK.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "War Horn",
+          "Bone March",
+          "Om Charge",
+          "Shield Wall",
+          "Avalanche",
+          "Ragnar Fire",
+          "Summit Choir",
+          "Eternal Peak"
+        ],
+        "image": "/assets/exclusive/10-victory-peak.jpg",
+        "demos": [
+          {
+            "style": "Bone March",
+            "videoId": "XvFuS4FA6ho"
+          }
+        ]
+      },
+      {
+        "id": "healing-journey",
+        "name": "Healing Journey",
+        "tagline": "BREATH. LIGHT. RETURN.",
+        "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Safe Room",
+          "Soft Breath",
+          "Warm Light",
+          "Still Water",
+          "Deep Roots",
+          "Open Heart",
+          "Clear Sky",
+          "Soft Return"
+        ],
+        "image": "/assets/exclusive/11-healing-journey.jpg",
+        "demos": [
+          {
+            "style": "Deep Roots",
+            "videoId": "CS5ortNiA3o"
+          }
+        ]
+      },
+      {
+        "id": "deep-ocean",
+        "name": "Deep Ocean",
+        "tagline": "PRESSURE. HUNT. SURFACE.",
+        "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Pressure Drop",
+          "Blue Abyss",
+          "Coral Pulse",
+          "Drift Current",
+          "Shark Shadow",
+          "Tidal March",
+          "Predator Circle",
+          "Surface Break"
+        ],
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
+        "demos": []
+      },
+      {
+        "id": "kreepy-bastard",
+        "name": "Kreepy Bastard",
+        "tagline": "MOLD. DROP. FULL KREEP.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Mold Room",
+          "Twisted Spores",
+          "Bad Trip Wire",
+          "Crooked Pulse",
+          "Bastard Drop",
+          "Acid Grin",
+          "Night Crawl",
+          "Full Kreep"
+        ],
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
+        "demos": [
+          {
+            "style": "Twisted Spores",
+            "videoId": "3ABW3u_IR0A"
+          }
+        ]
+      },
+      {
+        "id": "brazilian-trap",
+        "name": "Brazilian Trap",
+        "tagline": "ORISHA. BATIDA. DROP.",
+        "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Iemanjá Drift",
+          "Exu Crossroads",
+          "Oxóssi Hunt",
+          "Xangô Spark",
+          "Ogum Drop",
+          "Oxum Gold",
+          "Yansã Storm",
+          "Zumbi Ember"
+        ],
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
+        "demos": []
+      },
+      {
+        "id": "lofi-desert",
+        "name": "Lofi Desert",
+        "tagline": "DUST. VEIL. HORIZON.",
+        "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sphinx Dust",
+          "Isis Veil",
+          "Anubis Trail",
+          "Oasis of Ra",
+          "Tent Glow",
+          "Scarab Vinyl",
+          "Nut of Stars",
+          "Horizon of Horus"
+        ],
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
+        "demos": []
+      },
+      {
+        "id": "middle-tech",
+        "name": "Middle Tech",
+        "tagline": "JINN. LASER. SEAL.",
+        "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Jinn Signal",
+          "Ifrit Drive",
+          "Marid Circuit",
+          "Lamp Laser",
+          "Thunder Peri",
+          "Daf of Djinn",
+          "Chrome Simurgh",
+          "Seal of Solomon"
+        ],
+        "image": "/assets/exclusive/16-middle-tech.jpg",
+        "demos": []
+      },
+      {
+        "id": "organic-steps",
+        "name": "Organic Steps",
+        "tagline": "ROOT. GROWL. STEP.",
+        "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Arena Wobble",
+          "Garage Riddim",
+          "Club Laser",
+          "Warehouse Smash",
+          "Organic Tear",
+          "Hollow Barrel",
+          "Riddim Wood",
+          "Scrap Metal"
+        ],
+        "image": "/assets/exclusive/17-organic-steps.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-road",
+        "name": "Ithaca Road",
+        "tagline": "HARBOR. BRONZE. RETURN.",
+        "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Longing 82",
+          "Fleet Rising 96",
+          "Bronze Siege 112",
+          "Cave Thunder 74",
+          "Giant Shore 80",
+          "Under River 68",
+          "Lure Thread 88",
+          "Threshold Return 92"
+        ],
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-remains",
+        "name": "Ithaca Remains",
+        "tagline": "ROOT. GLASS. REMAIN.",
+        "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Deep 140",
+          "Cedar Oar 141",
+          "Bronze Coil 142",
+          "Cave Hollow 140",
+          "Giant Smash 143",
+          "River Acid 141",
+          "Glass Siren 142",
+          "Threshold Peak 143"
+        ],
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
+        "demos": []
+      }
+    ],
+    "presetsButton": "128 presets"
+  },
+  "ru": {
+    "navLabel": "Эксклюзив",
+    "eyebrow": "L-STUDIO / EXCLUSIVE",
+    "title": "Одиннадцать паков.",
+    "titleEm": "Входит в Pro.",
+    "intro": "Отдельная линейка, не восемь наборов Factory Drums. Одиннадцать ударных паков, в каждом 8 каналов и 8 стилей. Кто покупает Pro, получает пак Exclusive без доплаты, и кнопки скачивания нет.",
+    "imageAlt": "Постер эксклюзивного ударного пака",
+    "comingSoon": "Входит в Pro",
+    "stylesHeading": "Стили",
+    "demoLabel": "Видео",
+    "packs": [
+      {
+        "id": "afro-techno",
+        "name": "Afro Techno",
+        "tagline": "DESERT. GROOVE. DROP.",
+        "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sahara Pulse",
+          "Gnawa Step",
+          "Djembe Wire",
+          "Maghreb Roll",
+          "Kasbah Build",
+          "Atlas Drop",
+          "Desert Peak",
+          "Night Medina"
+        ],
+        "image": "/assets/exclusive/09-afro-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "victory-peak",
+        "name": "Victory Peak",
+        "tagline": "UNITY. FIRE. PEAK.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "War Horn",
+          "Bone March",
+          "Om Charge",
+          "Shield Wall",
+          "Avalanche",
+          "Ragnar Fire",
+          "Summit Choir",
+          "Eternal Peak"
+        ],
+        "image": "/assets/exclusive/10-victory-peak.jpg",
+        "demos": [
+          {
+            "style": "Bone March",
+            "videoId": "XvFuS4FA6ho"
+          }
+        ]
+      },
+      {
+        "id": "healing-journey",
+        "name": "Healing Journey",
+        "tagline": "BREATH. LIGHT. RETURN.",
+        "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Safe Room",
+          "Soft Breath",
+          "Warm Light",
+          "Still Water",
+          "Deep Roots",
+          "Open Heart",
+          "Clear Sky",
+          "Soft Return"
+        ],
+        "image": "/assets/exclusive/11-healing-journey.jpg",
+        "demos": [
+          {
+            "style": "Deep Roots",
+            "videoId": "CS5ortNiA3o"
+          }
+        ]
+      },
+      {
+        "id": "deep-ocean",
+        "name": "Deep Ocean",
+        "tagline": "PRESSURE. HUNT. SURFACE.",
+        "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Pressure Drop",
+          "Blue Abyss",
+          "Coral Pulse",
+          "Drift Current",
+          "Shark Shadow",
+          "Tidal March",
+          "Predator Circle",
+          "Surface Break"
+        ],
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
+        "demos": []
+      },
+      {
+        "id": "kreepy-bastard",
+        "name": "Kreepy Bastard",
+        "tagline": "MOLD. DROP. FULL KREEP.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Mold Room",
+          "Twisted Spores",
+          "Bad Trip Wire",
+          "Crooked Pulse",
+          "Bastard Drop",
+          "Acid Grin",
+          "Night Crawl",
+          "Full Kreep"
+        ],
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
+        "demos": [
+          {
+            "style": "Twisted Spores",
+            "videoId": "3ABW3u_IR0A"
+          }
+        ]
+      },
+      {
+        "id": "brazilian-trap",
+        "name": "Brazilian Trap",
+        "tagline": "ORISHA. BATIDA. DROP.",
+        "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Iemanjá Drift",
+          "Exu Crossroads",
+          "Oxóssi Hunt",
+          "Xangô Spark",
+          "Ogum Drop",
+          "Oxum Gold",
+          "Yansã Storm",
+          "Zumbi Ember"
+        ],
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
+        "demos": []
+      },
+      {
+        "id": "lofi-desert",
+        "name": "Lofi Desert",
+        "tagline": "DUST. VEIL. HORIZON.",
+        "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sphinx Dust",
+          "Isis Veil",
+          "Anubis Trail",
+          "Oasis of Ra",
+          "Tent Glow",
+          "Scarab Vinyl",
+          "Nut of Stars",
+          "Horizon of Horus"
+        ],
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
+        "demos": []
+      },
+      {
+        "id": "middle-tech",
+        "name": "Middle Tech",
+        "tagline": "JINN. LASER. SEAL.",
+        "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Jinn Signal",
+          "Ifrit Drive",
+          "Marid Circuit",
+          "Lamp Laser",
+          "Thunder Peri",
+          "Daf of Djinn",
+          "Chrome Simurgh",
+          "Seal of Solomon"
+        ],
+        "image": "/assets/exclusive/16-middle-tech.jpg",
+        "demos": []
+      },
+      {
+        "id": "organic-steps",
+        "name": "Organic Steps",
+        "tagline": "ROOT. GROWL. STEP.",
+        "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Arena Wobble",
+          "Garage Riddim",
+          "Club Laser",
+          "Warehouse Smash",
+          "Organic Tear",
+          "Hollow Barrel",
+          "Riddim Wood",
+          "Scrap Metal"
+        ],
+        "image": "/assets/exclusive/17-organic-steps.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-road",
+        "name": "Ithaca Road",
+        "tagline": "HARBOR. BRONZE. RETURN.",
+        "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Longing 82",
+          "Fleet Rising 96",
+          "Bronze Siege 112",
+          "Cave Thunder 74",
+          "Giant Shore 80",
+          "Under River 68",
+          "Lure Thread 88",
+          "Threshold Return 92"
+        ],
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-remains",
+        "name": "Ithaca Remains",
+        "tagline": "ROOT. GLASS. REMAIN.",
+        "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Deep 140",
+          "Cedar Oar 141",
+          "Bronze Coil 142",
+          "Cave Hollow 140",
+          "Giant Smash 143",
+          "River Acid 141",
+          "Glass Siren 142",
+          "Threshold Peak 143"
+        ],
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
+        "demos": []
+      }
+    ],
+    "presetsButton": "128 пресетов"
+  },
+  "ar": {
+    "navLabel": "حصري",
+    "eyebrow": "L-STUDIO / EXCLUSIVE",
+    "title": "إحدى عشرة حزمة.",
+    "titleEm": "مع Pro.",
+    "intro": "خط منفصل عن حزم الطبول الثماني في Factory. إحدى عشرة حزمة طبول، وفي كل واحدة 8 قنوات و8 أساليب. من يشتري Pro يحصل أيضاً على حزمة Exclusive بلا تكلفة إضافية، ولا يوجد زر تنزيل.",
+    "imageAlt": "ملصق حزمة طبول حصرية",
+    "comingSoon": "مع Pro",
+    "stylesHeading": "الأساليب",
+    "demoLabel": "فيديو",
+    "packs": [
+      {
+        "id": "afro-techno",
+        "name": "Afro Techno",
+        "tagline": "DESERT. GROOVE. DROP.",
+        "meta": "118–134 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sahara Pulse",
+          "Gnawa Step",
+          "Djembe Wire",
+          "Maghreb Roll",
+          "Kasbah Build",
+          "Atlas Drop",
+          "Desert Peak",
+          "Night Medina"
+        ],
+        "image": "/assets/exclusive/09-afro-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "victory-peak",
+        "name": "Victory Peak",
+        "tagline": "UNITY. FIRE. PEAK.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "War Horn",
+          "Bone March",
+          "Om Charge",
+          "Shield Wall",
+          "Avalanche",
+          "Ragnar Fire",
+          "Summit Choir",
+          "Eternal Peak"
+        ],
+        "image": "/assets/exclusive/10-victory-peak.jpg",
+        "demos": [
+          {
+            "style": "Bone March",
+            "videoId": "XvFuS4FA6ho"
+          }
+        ]
+      },
+      {
+        "id": "healing-journey",
+        "name": "Healing Journey",
+        "tagline": "BREATH. LIGHT. RETURN.",
+        "meta": "58–74 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Safe Room",
+          "Soft Breath",
+          "Warm Light",
+          "Still Water",
+          "Deep Roots",
+          "Open Heart",
+          "Clear Sky",
+          "Soft Return"
+        ],
+        "image": "/assets/exclusive/11-healing-journey.jpg",
+        "demos": [
+          {
+            "style": "Deep Roots",
+            "videoId": "CS5ortNiA3o"
+          }
+        ]
+      },
+      {
+        "id": "deep-ocean",
+        "name": "Deep Ocean",
+        "tagline": "PRESSURE. HUNT. SURFACE.",
+        "meta": "118–132 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Pressure Drop",
+          "Blue Abyss",
+          "Coral Pulse",
+          "Drift Current",
+          "Shark Shadow",
+          "Tidal March",
+          "Predator Circle",
+          "Surface Break"
+        ],
+        "image": "/assets/exclusive/12-deep-ocean.jpg",
+        "demos": []
+      },
+      {
+        "id": "kreepy-bastard",
+        "name": "Kreepy Bastard",
+        "tagline": "MOLD. DROP. FULL KREEP.",
+        "meta": "138–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Mold Room",
+          "Twisted Spores",
+          "Bad Trip Wire",
+          "Crooked Pulse",
+          "Bastard Drop",
+          "Acid Grin",
+          "Night Crawl",
+          "Full Kreep"
+        ],
+        "image": "/assets/exclusive/13-kreepy-bastard.jpg",
+        "demos": [
+          {
+            "style": "Twisted Spores",
+            "videoId": "3ABW3u_IR0A"
+          }
+        ]
+      },
+      {
+        "id": "brazilian-trap",
+        "name": "Brazilian Trap",
+        "tagline": "ORISHA. BATIDA. DROP.",
+        "meta": "120–144 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Iemanjá Drift",
+          "Exu Crossroads",
+          "Oxóssi Hunt",
+          "Xangô Spark",
+          "Ogum Drop",
+          "Oxum Gold",
+          "Yansã Storm",
+          "Zumbi Ember"
+        ],
+        "image": "/assets/exclusive/14-brazilian-trap.jpg",
+        "demos": []
+      },
+      {
+        "id": "lofi-desert",
+        "name": "Lofi Desert",
+        "tagline": "DUST. VEIL. HORIZON.",
+        "meta": "66–99 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Sphinx Dust",
+          "Isis Veil",
+          "Anubis Trail",
+          "Oasis of Ra",
+          "Tent Glow",
+          "Scarab Vinyl",
+          "Nut of Stars",
+          "Horizon of Horus"
+        ],
+        "image": "/assets/exclusive/15-lofi-desert.jpg",
+        "demos": []
+      },
+      {
+        "id": "middle-tech",
+        "name": "Middle Tech",
+        "tagline": "JINN. LASER. SEAL.",
+        "meta": "77–188 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Jinn Signal",
+          "Ifrit Drive",
+          "Marid Circuit",
+          "Lamp Laser",
+          "Thunder Peri",
+          "Daf of Djinn",
+          "Chrome Simurgh",
+          "Seal of Solomon"
+        ],
+        "image": "/assets/exclusive/16-middle-tech.jpg",
+        "demos": []
+      },
+      {
+        "id": "organic-steps",
+        "name": "Organic Steps",
+        "tagline": "ROOT. GROWL. STEP.",
+        "meta": "140–148 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Arena Wobble",
+          "Garage Riddim",
+          "Club Laser",
+          "Warehouse Smash",
+          "Organic Tear",
+          "Hollow Barrel",
+          "Riddim Wood",
+          "Scrap Metal"
+        ],
+        "image": "/assets/exclusive/17-organic-steps.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-road",
+        "name": "Ithaca Road",
+        "tagline": "HARBOR. BRONZE. RETURN.",
+        "meta": "68–112 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Longing 82",
+          "Fleet Rising 96",
+          "Bronze Siege 112",
+          "Cave Thunder 74",
+          "Giant Shore 80",
+          "Under River 68",
+          "Lure Thread 88",
+          "Threshold Return 92"
+        ],
+        "image": "/assets/exclusive/18-ithaca-road.jpg",
+        "demos": []
+      },
+      {
+        "id": "ithaca-remains",
+        "name": "Ithaca Remains",
+        "tagline": "ROOT. GLASS. REMAIN.",
+        "meta": "140–143 BPM · 8 CHANNELS · 8 STYLES",
+        "styles": [
+          "Harbor Deep 140",
+          "Cedar Oar 141",
+          "Bronze Coil 142",
+          "Cave Hollow 140",
+          "Giant Smash 143",
+          "River Acid 141",
+          "Glass Siren 142",
+          "Threshold Peak 143"
+        ],
+        "image": "/assets/exclusive/19-ithaca-remains.jpg",
+        "demos": []
+      }
+    ],
+    "presetsButton": "128 إعداداً"
+  }
+}

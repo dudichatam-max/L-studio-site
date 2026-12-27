@@ -1,0 +1,414 @@
+{
+  "he": {
+    "id": "settings-topic",
+    "title": "הגדרות וסשנים",
+    "sections": [
+      {
+        "id": "sessions",
+        "title": "סשנים",
+        "steps": [
+          {
+            "text": "השורה New session היא הראשונה. היא מזהירה קודם שעבודה שלא נשמרה, כולל ערכות Custom, תאבד, ומציעה Keep Presets או Reset. אחר כך היא מבקשת שם לסשן.",
+            "img": "/assets/guide/c/set16-new.jpg"
+          },
+          {
+            "text": "בשני המקרים ערוצי Looper וגם Mic מתרוקנים והתופים חוזרים להגדרות ההתחלה. הכפתור Keep Presets שומר את פריסטי הסאונד, והכפתור Reset מחזיר את Factory 64. אם השם כבר תפוס, היא שואלת לפני שהיא דורסת.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "הקשה על Save as פותחת את Save Console. סשן שמור שומר את Sound FX, פריסטי התדרים והמילים.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "הוא שומר את בחירות הסמפלים בתופים, בנקי התופים Factory וגם Exclusive, סאמפלי Custom שהקצבים משתמשים בהם עם החיתוך והכפתורים שלהם, וההגדרות השמורות של שאר הסמפלים.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "הוא שומר את האוקטבה, הגוון והדפים של כל גל, אילו גלים דולקים, תצוגת שתי המקלדות ויעדי הפד.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "הוא שומר גם את המיקסר האנלוגי עם 8 הפריסטים שלו. סשן ישן נטען עם המיקסר בערכי ההתחלה.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "שמירה, טעינה, ייצוא וייבוא של סשן פותחים כל אחד חלון עם פס התקדמות ואחוז אמיתי. הוא נשאר על 99% עד שהעבודה באמת נגמרת, ואי אפשר לסגור אותו בזמן שהפעולה רצה. פעולה שנייה נדחית בהודעה Another session action is still running."
+          },
+          {
+            "text": "הקשה על Load פותחת את Load Console. כל סשן שמור הוא שורה עם המספר שלו ושמו המלא בשורה אחת. מתחת לשם יש ארבעה מקשים: LOAD, SAVE, EDIT וגם X.",
+            "img": "/assets/guide/c/lc-rows.jpg"
+          },
+          {
+            "text": "LOAD טוען את הסשן. לפני שסשן נטען, האפליקציה שואלת קודם ושומרת גיבוי אוטומטי של הפריסטים וקיטי התופים הנוכחיים. Monitor של המיק כבוי אחרי טעינה.",
+            "img": "/assets/guide/c/lc-load.jpg"
+          },
+          {
+            "text": "SAVE מחליף את הסשן בהגדרה הנוכחית, אחרי שמאשרים ב Overwrite. Cancel סוגר את השאלה.",
+            "img": "/assets/guide/c/lc-save.jpg"
+          },
+          {
+            "text": "EDIT משנה את שם הסשן, ולחיצה ארוכה על השורה עושה אותו דבר. אם השם החדש כבר תפוס, הוא שואל לפני שהוא דורס.",
+            "img": "/assets/guide/c/lc-edit.jpg"
+          },
+          {
+            "text": "X מוחק את הסשן, אחרי שהוא שואל Delete session?",
+            "img": "/assets/guide/c/lc-x.jpg"
+          },
+          {
+            "text": "Export all שומר את כל הסשנים בקובץ אחד. Export selected שומר רק את הסשן המסומן בקובץ אחד. עם Export all וגם Import all כל ההגדרות עוברות למכשיר אחר.",
+            "img": "/assets/guide/c/lc-export.jpg"
+          },
+          {
+            "text": "Import all וגם Import session שניהם קוראים קובץ שייצאתם. סשן מיובא עם שם שכבר קיים בפלאפון מקבל שם חדש במקום להחליף.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          },
+          {
+            "text": "הקשה על שורה מסמנת אותה. מקש Load בתחתית טוען את הסשן המסומן, וגם Cancel סוגר את החלון.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "Preset שומר סאונד אחד. סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים וגם Presets.",
+      "לא בטוחים מאיפה להתחיל? פותחים את Settings ומקישים על Show tutorial לסיור מודרך קצר.",
+      "Export all יוצר קובץ אחד עם כל הסשנים. שומרים אותו כגיבוי, או משתמשים בו כדי לעבור לטלפון אחר עם Import all."
+    ],
+    "tipAdvanced": "שחזור Factory 64 דורס כל שינוי שעשיתם בפריסטים של Factory ובחבילות התופים של Style וגם Exclusive. קבלו את ההצעה להעתיק את הפריסטים ל Custom, או שמרו קודם סשן: הוא שומר את הפריסטים ואת בנקי התופים, כך שאפשר לטעון את הגרסה שלכם בחזרה.",
+    "steps": [
+      {
+        "text": "הקשה על Language סוגרת את Settings ופותחת את Choose language. Continue מחיל את השפה.",
+        "img": "/assets/guide/c/set-lang.jpg"
+      },
+      {
+        "text": "הקשה על Show tutorial מתחילה את הסיור מחדש.",
+        "img": "/assets/guide/c/set-tour.jpg"
+      },
+      {
+        "text": "הקשה על Factory 64 משחזרת את הפריסטים המקוריים של Factory 64, את כל 8 חבילות Style ואת כל 11 חבילות Exclusive. בפעם הראשונה היא מציעה להעתיק קודם את 64 הפריסטים הנוכחיים שלכם ל Custom: Copy and restore, או Restore only. מהפעם הבאה היא שואלת Restore Factory 64? הכפתור Cancel סוגר את השאלה. התיקייה Custom אף פעם לא נדרסת.",
+        "img": "/assets/guide/c/set-f64.jpg"
+      },
+      {
+        "text": "הקשה על Benchmark, מתחת ל Factory 64, פותחת את כלי בדיקת האודיו.",
+        "img": "/assets/guide/c/set-bench.jpg"
+      },
+      {
+        "text": "הקשה על MASTERING, אחרי Benchmark, פותחת את חלון המאסטרינג עם הקלטת ה WAV האחרונה, אם יש כזאת. השורה מוסתרת בזמן הקלטת WAV.",
+        "img": "/assets/guide/c/set-master.jpg"
+      },
+      {
+        "text": "השורה Panic היא האחרונה. הקשה עליה עוצרת כל צליל בבת אחת: התווים, התופים, הלופים והמיקרופון. שום דבר לא נמחק.",
+        "img": "/assets/guide/c/set16-panic.jpg"
+      }
+    ]
+  },
+  "en": {
+    "id": "settings-topic",
+    "title": "Settings and sessions",
+    "sections": [
+      {
+        "id": "sessions",
+        "title": "Sessions",
+        "steps": [
+          {
+            "text": "New session is the first row. It first warns that unsaved work, including Custom kits, will be lost, and offers Keep Presets or Reset. Then it asks for a session name.",
+            "img": "/assets/guide/c/set16-new.jpg"
+          },
+          {
+            "text": "Both empty the Looper and Mic channels and set the drums back to their defaults. Keep Presets keeps your sound presets, and Reset brings back Factory 64. If the name is already taken, it asks before it overwrites.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "A tap on Save as opens Save Console. A saved session keeps the Sound FX, the frequency presets, and the lyrics.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "It keeps the drum sample picks, the Factory and Exclusive drum banks, the Custom samples your rhythms use with their trims and knobs, and the saved settings of the other samples.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "It keeps the octave, the EQ, and the pages of each wave, which waves are on, the two-keyboard view, and the pad targets.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "It also keeps the Analog Mixer with its 8 presets. An older session loads with the mixer at its start values.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "Saving, loading, exporting, and importing a session each open a window with a progress bar and the real percent. It stays at 99% until the work is truly finished, and it cannot be closed while the job runs. A second job is refused with the message Another session action is still running."
+          },
+          {
+            "text": "A tap on Load opens Load Console. Each saved session is a row with its number and its full name on one line. Under the name are four keys: LOAD, SAVE, EDIT, and X.",
+            "img": "/assets/guide/c/lc-rows.jpg"
+          },
+          {
+            "text": "LOAD loads that session. Before a session loads, the app asks first and keeps an automatic backup of the current presets and drum kits. Mic monitor is off after a load.",
+            "img": "/assets/guide/c/lc-load.jpg"
+          },
+          {
+            "text": "SAVE replaces that session with the current setup, after you confirm with Overwrite. Cancel closes the question.",
+            "img": "/assets/guide/c/lc-save.jpg"
+          },
+          {
+            "text": "EDIT renames the session, and a long-press on the row does the same. If the new name is already taken, it asks before it overwrites.",
+            "img": "/assets/guide/c/lc-edit.jpg"
+          },
+          {
+            "text": "X deletes the session, after it asks Delete session?",
+            "img": "/assets/guide/c/lc-x.jpg"
+          },
+          {
+            "text": "Export all saves every session as one file. Export selected saves only the highlighted session as one file. With Export all and Import all, the whole setup moves to another device.",
+            "img": "/assets/guide/c/lc-export.jpg"
+          },
+          {
+            "text": "Import all and Import session both read a file you exported. An imported session with the same name as one on the phone gets a new name instead of replacing it.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          },
+          {
+            "text": "A tap on a row highlights it. The Load key at the bottom loads the highlighted session, and Cancel closes the window.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "A Preset keeps one sound. A session keeps the whole project: the loops, the Mic channels, the drums, and the presets.",
+      "Not sure where to start? Open Settings and tap Show tutorial for a short guided tour.",
+      "Export all makes one file with every session. Keep it as a backup, or use it to move to another phone with Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 overwrites any changes you made in the Factory presets and in the Style and Exclusive drum packs. Take the offer to copy your presets into Custom, or save a session first: it keeps your presets and drum banks, so you can load your version back.",
+    "steps": [
+      {
+        "text": "A tap on Language closes Settings and opens Choose language. Continue applies the language.",
+        "img": "/assets/guide/c/set-lang.jpg"
+      },
+      {
+        "text": "A tap on Show tutorial starts the tour again.",
+        "img": "/assets/guide/c/set-tour.jpg"
+      },
+      {
+        "text": "A tap on Factory 64 restores the stock Factory 64 presets, all 8 Style drum packs, and all 11 Exclusive packs. The first time, it offers to copy your current 64 presets into Custom first: Copy and restore, or Restore only. After that it asks Restore Factory 64? Cancel closes the question. Custom is never overwritten.",
+        "img": "/assets/guide/c/set-f64.jpg"
+      },
+      {
+        "text": "A tap on Benchmark, under Factory 64, opens the audio test tool.",
+        "img": "/assets/guide/c/set-bench.jpg"
+      },
+      {
+        "text": "A tap on MASTERING, after Benchmark, opens the Mastering window with your last WAV recording, if there is one. The row is hidden while WAV records.",
+        "img": "/assets/guide/c/set-master.jpg"
+      },
+      {
+        "text": "Panic is the last row. A tap stops every sound at once: the notes, the drums, the loops, and the mic. Nothing is deleted.",
+        "img": "/assets/guide/c/set16-panic.jpg"
+      }
+    ]
+  },
+  "ru": {
+    "id": "settings-topic",
+    "title": "Настройки и сессии",
+    "sections": [
+      {
+        "id": "sessions",
+        "title": "Сессии",
+        "steps": [
+          {
+            "text": "New session это первая строка. Сначала она предупреждает, что несохранённая работа, включая наборы Custom, пропадёт, и предлагает Keep Presets или Reset. Затем просит имя сессии.",
+            "img": "/assets/guide/c/set16-new.jpg"
+          },
+          {
+            "text": "Оба варианта очищают каналы Looper и Mic и возвращают ударные к исходным настройкам. Keep Presets оставляет ваши пресеты звука, а Reset возвращает Factory 64. Если имя занято, она спрашивает, прежде чем перезаписать.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "Нажатие на Save as открывает Save Console. Сохранённая сессия хранит Sound FX, пресеты частот и текст песни.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "Она хранит выбор сэмплов в ударных, банки Factory и Exclusive, сэмплы Custom, которые используют ритмы, с их обрезкой и ручками, и сохранённые настройки других сэмплов.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "Она хранит октаву, EQ и страницы каждой волны, какие волны включены, вид с двумя клавиатурами и цели Pad.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "Она также хранит аналоговый микшер с его 8 пресетами. Старая сессия загружается с микшером в начальных значениях.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "Сохранение, загрузка, экспорт и импорт сессии открывают окно с полосой прогресса и реальным процентом. Он держится на 99%, пока работа действительно не закончится, и окно нельзя закрыть, пока задача идёт. Вторая задача отклоняется сообщением Another session action is still running."
+          },
+          {
+            "text": "Нажатие на Load открывает Load Console. Каждая сохранённая сессия это строка с номером и полным именем в одну строку. Под именем четыре клавиши: LOAD, SAVE, EDIT и X.",
+            "img": "/assets/guide/c/lc-rows.jpg"
+          },
+          {
+            "text": "LOAD загружает сессию. Перед загрузкой приложение сначала спрашивает и автоматически сохраняет копию текущих пресетов и наборов ударных. После загрузки Monitor микрофона выключен.",
+            "img": "/assets/guide/c/lc-load.jpg"
+          },
+          {
+            "text": "SAVE заменяет сессию текущей настройкой после подтверждения Overwrite. Cancel закрывает вопрос.",
+            "img": "/assets/guide/c/lc-save.jpg"
+          },
+          {
+            "text": "EDIT переименовывает сессию, и долгое нажатие на строку делает то же самое. Если новое имя уже занято, приложение спрашивает перед заменой.",
+            "img": "/assets/guide/c/lc-edit.jpg"
+          },
+          {
+            "text": "X удаляет сессию после вопроса Delete session?",
+            "img": "/assets/guide/c/lc-x.jpg"
+          },
+          {
+            "text": "Export all сохраняет все сессии одним файлом. Export selected сохраняет одним файлом только выделенную сессию. С Export all и Import all вся настройка переносится на другое устройство.",
+            "img": "/assets/guide/c/lc-export.jpg"
+          },
+          {
+            "text": "Import all и Import session оба читают файл, который вы экспортировали. Импортированная сессия с тем же именем, что уже есть на телефоне, получает новое имя и ничего не заменяет.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          },
+          {
+            "text": "Нажатие на строку выделяет её. Клавиша Load внизу загружает выделенную сессию, а Cancel закрывает окно.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "Preset хранит один звук. Сессия хранит весь проект: лупы, каналы Mic, ударные и пресеты.",
+      "Не знаете, с чего начать? Откройте Settings и нажмите Show tutorial, чтобы пройти короткий тур.",
+      "Export all создаёт один файл со всеми сессиями. Храните его как резервную копию или перенесите всё на другой телефон через Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 перезаписывает все изменения в пресетах Factory и в наборах ударных Style и Exclusive. Примите предложение скопировать пресеты в Custom или сначала сохраните сессию: она хранит ваши пресеты и банки ударных, и вашу версию можно загрузить обратно.",
+    "steps": [
+      {
+        "text": "Нажатие на Language закрывает Settings и открывает Choose language. Continue применяет язык.",
+        "img": "/assets/guide/c/set-lang.jpg"
+      },
+      {
+        "text": "Нажатие на Show tutorial начинает тур заново.",
+        "img": "/assets/guide/c/set-tour.jpg"
+      },
+      {
+        "text": "Нажатие на Factory 64 восстанавливает исходные пресеты Factory 64, все 8 наборов Style и все 11 наборов Exclusive. В первый раз оно предлагает сначала скопировать ваши текущие 64 пресета в Custom: Copy and restore или Restore only. Потом оно спрашивает Restore Factory 64? Cancel закрывает вопрос. Custom никогда не перезаписывается.",
+        "img": "/assets/guide/c/set-f64.jpg"
+      },
+      {
+        "text": "Нажатие на Benchmark, под Factory 64, открывает инструмент проверки звука.",
+        "img": "/assets/guide/c/set-bench.jpg"
+      },
+      {
+        "text": "Нажатие на MASTERING, после Benchmark, открывает окно мастеринга с вашей последней записью WAV, если она есть. Строка скрыта, пока идёт запись WAV.",
+        "img": "/assets/guide/c/set-master.jpg"
+      },
+      {
+        "text": "Panic это последняя строка. Нажатие сразу останавливает весь звук: ноты, ударные, лупы и микрофон. Ничего не удаляется.",
+        "img": "/assets/guide/c/set16-panic.jpg"
+      }
+    ]
+  },
+  "ar": {
+    "id": "settings-topic",
+    "title": "الإعدادات والجلسات",
+    "sections": [
+      {
+        "id": "sessions",
+        "title": "الجلسات",
+        "steps": [
+          {
+            "text": "New session هو الصف الأول. ينبّه أولاً إلى أن العمل غير المحفوظ، بما فيه مجموعات Custom، سيضيع، ويعرض Keep Presets أو Reset. ثم يطلب اسماً للجلسة.",
+            "img": "/assets/guide/c/set16-new.jpg"
+          },
+          {
+            "text": "كلا الخيارين يفرّغ قنوات Looper وMic ويعيد الطبول إلى إعداداتها الأولى. Keep Presets يُبقي إعدادات الصوت، وReset يعيد Factory 64. إذا كان الاسم مستخدماً، يسأل قبل الكتابة فوقه.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "النقر على Save as يفتح Save Console. تحفظ الجلسة Sound FX وإعدادات الترددات وكلمات الأغنية.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "وتحفظ اختيارات عينات الطبول وبنوك Factory وExclusive وعينات Custom التي تستخدمها الإيقاعات مع القص والمقابض، والإعدادات المحفوظة لباقي العينات.",
+            "img": "/assets/guide/c/drum-rows.jpg"
+          },
+          {
+            "text": "وتحفظ الأوكتاف وEQ والصفحات لكل موجة، والموجات المفعّلة، وعرض لوحتي المفاتيح، وأهداف Pad.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "وتحفظ أيضاً الميكسر التناظري مع إعداداته الثمانية. الجلسة القديمة تُحمَّل والميكسر على قيمه الأولى.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "حفظ الجلسة وتحميلها وتصديرها واستيرادها يفتح كل منها نافذة بشريط تقدّم ونسبة حقيقية. تبقى النسبة عند 99% حتى ينتهي العمل فعلاً، ولا يمكن إغلاق النافذة أثناء تشغيل المهمة. المهمة الثانية تُرفض برسالة Another session action is still running."
+          },
+          {
+            "text": "الضغط على Load يفتح Load Console. كل جلسة محفوظة صف برقمها واسمها الكامل في سطر واحد. تحت الاسم أربعة مفاتيح: LOAD وSAVE وEDIT وX.",
+            "img": "/assets/guide/c/lc-rows.jpg"
+          },
+          {
+            "text": "LOAD يحمّل الجلسة. قبل تحميل جلسة، يسأل التطبيق أولاً ويحفظ نسخة احتياطية تلقائية من الإعدادات وأطقم الطبول الحالية. Monitor الميكروفون متوقف بعد التحميل.",
+            "img": "/assets/guide/c/lc-load.jpg"
+          },
+          {
+            "text": "SAVE يستبدل الجلسة بالإعداد الحالي بعد أن تؤكد بـ Overwrite. Cancel يغلق السؤال.",
+            "img": "/assets/guide/c/lc-save.jpg"
+          },
+          {
+            "text": "EDIT يغيّر اسم الجلسة، والضغط المطول على الصف يفعل الشيء نفسه. إذا كان الاسم الجديد مأخوذاً، يسأل قبل أن يستبدل.",
+            "img": "/assets/guide/c/lc-edit.jpg"
+          },
+          {
+            "text": "X يحذف الجلسة، بعد أن يسأل Delete session?",
+            "img": "/assets/guide/c/lc-x.jpg"
+          },
+          {
+            "text": "Export all يحفظ كل الجلسات في ملف واحد. Export selected يحفظ الجلسة المحددة فقط في ملف واحد. مع Export all وImport all ينتقل الإعداد كله إلى جهاز آخر.",
+            "img": "/assets/guide/c/lc-export.jpg"
+          },
+          {
+            "text": "Import all وImport session كلاهما يقرأ ملفاً صدّرته. الجلسة المستوردة التي لها اسم موجود على الهاتف تحصل على اسم جديد بدل أن تحل محله.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          },
+          {
+            "text": "الضغط على صف يحدده. مفتاح Load في الأسفل يحمّل الجلسة المحددة، وCancel يغلق النافذة.",
+            "img": "/assets/guide/c/lc-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "الـ Preset يحفظ صوتاً واحداً. الجلسة تحفظ المشروع كله: اللوبات وقنوات Mic والطبول والـ Presets.",
+      "لا تعرف من أين تبدأ؟ افتح Settings واضغط Show tutorial لجولة قصيرة في التطبيق.",
+      "Export all ينشئ ملفاً واحداً بكل الجلسات. احتفظ به كنسخة احتياطية، أو استخدمه للانتقال إلى هاتف آخر عبر Import all."
+    ],
+    "tipAdvanced": "Restore Factory 64 يكتب فوق أي تغييرات أجريتها في إعدادات Factory وفي حزم طبول Style وExclusive. اقبل عرض نسخ إعداداتك إلى Custom، أو احفظ جلسة أولاً: فهي تحفظ إعداداتك وبنوك الطبول، فيمكنك تحميل نسختك من جديد.",
+    "steps": [
+      {
+        "text": "الضغط على Language يغلق Settings ويفتح Choose language. Continue يطبّق اللغة.",
+        "img": "/assets/guide/c/set-lang.jpg"
+      },
+      {
+        "text": "الضغط على Show tutorial يبدأ الجولة من جديد.",
+        "img": "/assets/guide/c/set-tour.jpg"
+      },
+      {
+        "text": "الضغط على Factory 64 يستعيد إعدادات Factory 64 الأصلية، وكل حزم Style الثماني، وكل حزم Exclusive الإحدى عشرة. في المرة الأولى يعرض نسخ إعداداتك الـ 64 الحالية إلى Custom أولاً: Copy and restore أو Restore only. بعد ذلك يسأل Restore Factory 64؟ Cancel يغلق السؤال. لا يُكتب فوق Custom أبداً.",
+        "img": "/assets/guide/c/set-f64.jpg"
+      },
+      {
+        "text": "الضغط على Benchmark، تحت Factory 64، يفتح أداة فحص الصوت.",
+        "img": "/assets/guide/c/set-bench.jpg"
+      },
+      {
+        "text": "الضغط على MASTERING، بعد Benchmark، يفتح نافذة الماسترنغ مع آخر تسجيل WAV لديك، إن وُجد. يختفي الصف أثناء تسجيل WAV.",
+        "img": "/assets/guide/c/set-master.jpg"
+      },
+      {
+        "text": "Panic هو الصف الأخير. الضغط عليه يوقف كل صوت دفعة واحدة: النغمات والطبول واللوبات والميكروفون. لا يُحذف شيء.",
+        "img": "/assets/guide/c/set16-panic.jpg"
+      }
+    ]
+  }
+}

@@ -8,6 +8,9 @@ import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { updatesNavLabel, updatesNavLabelFrom } from "@/lib/updatesCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
+import { picture } from "@/lib/images";
+import packContent from "@content/packs/exclusive.json";
+import footerContent from "@content/general/footer.json";
 
 type ExclusivePack = {
   id: string;
@@ -15,7 +18,11 @@ type ExclusivePack = {
   tagline: string;
   meta: string;
   styles: string[];
+  image?: string;
+  demos?: StyleDemo[];
 };
+
+type StyleDemo = { style: string; videoId: string };
 
 type ExclusiveCopy = {
   eyebrow: string;
@@ -43,114 +50,9 @@ type ChromeCopy = {
   onThisPage: string;
 };
 
-const PACK_STEM: Record<string, string> = {
-  "afro-techno": "09-afro-techno",
-  "victory-peak": "10-victory-peak",
-  "healing-journey": "11-healing-journey",
-  "deep-ocean": "12-deep-ocean",
-  "kreepy-bastard": "13-kreepy-bastard",
-  "brazilian-trap": "14-brazilian-trap",
-  "lofi-desert": "15-lofi-desert",
-  "middle-tech": "16-middle-tech",
-  "organic-steps": "17-organic-steps",
-  "ithaca-road": "18-ithaca-road",
-  "ithaca-remains": "19-ithaca-remains",
-};
-
-/** YouTube Shorts for a single style. Style names stay English in every language. */
-const STYLE_DEMOS: Record<string, string> = {
-  "victory-peak::Bone March": "XvFuS4FA6ho",
-  "healing-journey::Deep Roots": "CS5ortNiA3o",
-  "kreepy-bastard::Twisted Spores": "3ABW3u_IR0A",
-};
-
-function styleDemoVideoId(packId: string, style: string) {
-  return STYLE_DEMOS[`${packId}::${style}`];
-}
-
 function youtubeEmbedUrl(videoId: string) {
   return `https://www.youtube.com/embed/${videoId}`;
 }
-
-const FALLBACK_PACKS: ExclusivePack[] = [
-  {
-    id: "afro-techno",
-    name: "Afro Techno",
-    tagline: "DESERT. GROOVE. DROP.",
-    meta: "118–134 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Sahara Pulse", "Gnawa Step", "Djembe Wire", "Maghreb Roll", "Kasbah Build", "Atlas Drop", "Desert Peak", "Night Medina"],
-  },
-  {
-    id: "victory-peak",
-    name: "Victory Peak",
-    tagline: "UNITY. FIRE. PEAK.",
-    meta: "138–148 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["War Horn", "Bone March", "Om Charge", "Shield Wall", "Avalanche", "Ragnar Fire", "Summit Choir", "Eternal Peak"],
-  },
-  {
-    id: "healing-journey",
-    name: "Healing Journey",
-    tagline: "BREATH. LIGHT. RETURN.",
-    meta: "58–74 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Safe Room", "Soft Breath", "Warm Light", "Still Water", "Deep Roots", "Open Heart", "Clear Sky", "Soft Return"],
-  },
-  {
-    id: "deep-ocean",
-    name: "Deep Ocean",
-    tagline: "PRESSURE. HUNT. SURFACE.",
-    meta: "118–132 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Pressure Drop", "Blue Abyss", "Coral Pulse", "Drift Current", "Shark Shadow", "Tidal March", "Predator Circle", "Surface Break"],
-  },
-  {
-    id: "kreepy-bastard",
-    name: "Kreepy Bastard",
-    tagline: "MOLD. DROP. FULL KREEP.",
-    meta: "138–148 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Mold Room", "Twisted Spores", "Bad Trip Wire", "Crooked Pulse", "Bastard Drop", "Acid Grin", "Night Crawl", "Full Kreep"],
-  },
-  {
-    id: "brazilian-trap",
-    name: "Brazilian Trap",
-    tagline: "ORISHA. BATIDA. DROP.",
-    meta: "120–144 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Iemanjá Drift", "Exu Crossroads", "Oxóssi Hunt", "Xangô Spark", "Ogum Drop", "Oxum Gold", "Yansã Storm", "Zumbi Ember"],
-  },
-  {
-    id: "lofi-desert",
-    name: "Lofi Desert",
-    tagline: "DUST. VEIL. HORIZON.",
-    meta: "66–99 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Sphinx Dust", "Isis Veil", "Anubis Trail", "Oasis of Ra", "Tent Glow", "Scarab Vinyl", "Nut of Stars", "Horizon of Horus"],
-  },
-  {
-    id: "middle-tech",
-    name: "Middle Tech",
-    tagline: "JINN. LASER. SEAL.",
-    meta: "77–188 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Jinn Signal", "Ifrit Drive", "Marid Circuit", "Lamp Laser", "Thunder Peri", "Daf of Djinn", "Chrome Simurgh", "Seal of Solomon"],
-  },
-  {
-    id: "organic-steps",
-    name: "Organic Steps",
-    tagline: "ROOT. GROWL. STEP.",
-    meta: "140–148 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Arena Wobble", "Garage Riddim", "Club Laser", "Warehouse Smash", "Organic Tear", "Hollow Barrel", "Riddim Wood", "Scrap Metal"],
-  },
-  {
-    id: "ithaca-road",
-    name: "Ithaca Road",
-    tagline: "HARBOR. BRONZE. RETURN.",
-    meta: "68–112 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Harbor Longing 82", "Fleet Rising 96", "Bronze Siege 112", "Cave Thunder 74", "Giant Shore 80", "Under River 68", "Lure Thread 88", "Threshold Return 92"],
-  },
-  {
-    id: "ithaca-remains",
-    name: "Ithaca Remains",
-    tagline: "ROOT. GLASS. REMAIN.",
-    meta: "140–143 BPM · 8 CHANNELS · 8 STYLES",
-    styles: ["Harbor Deep 140", "Cedar Oar 141", "Bronze Coil 142", "Cave Hollow 140", "Giant Smash 143", "River Acid 141", "Glass Siren 142", "Threshold Peak 143"],
-  },
-];
 
 const emptyExclusive = (language: Language): ExclusiveCopy => ({
   eyebrow: "L-STUDIO / EXCLUSIVE",
@@ -176,7 +78,7 @@ const emptyExclusive = (language: Language): ExclusiveCopy => ({
   comingSoon: language === "he" ? "כלול ב Pro" : language === "ru" ? "Входит в Pro" : language === "ar" ? "مع Pro" : "Included with Pro",
   stylesHeading: language === "he" ? "סגנונות" : language === "ru" ? "Стили" : language === "ar" ? "الأساليب" : "Styles",
   demoLabel: language === "he" ? "סרטון" : language === "ru" ? "Видео" : language === "ar" ? "فيديو" : "Video",
-  packs: FALLBACK_PACKS,
+  packs: packContent[language].packs,
 });
 
 const emptyChrome = (language: Language): ChromeCopy => ({
@@ -192,16 +94,17 @@ const emptyChrome = (language: Language): ChromeCopy => ({
   onThisPage: language === "he" ? "בעמוד הזה" : language === "ru" ? "На этой странице" : language === "ar" ? "في هذه الصفحة" : "On this page",
 });
 
-function PackStyles({ packId, styles, demoLabel }: { packId: string; styles: string[]; demoLabel: string }) {
+function PackStyles({ packId, styles, demos, demoLabel }: { packId: string; styles: string[]; demos: StyleDemo[]; demoLabel: string }) {
   const [openStyle, setOpenStyle] = useState<string | null>(null);
-  const openVideoId = openStyle ? styleDemoVideoId(packId, openStyle) : undefined;
+  const styleDemoVideoId = (style: string) => demos.find((demo) => demo.style === style)?.videoId;
+  const openVideoId = openStyle ? styleDemoVideoId(openStyle) : undefined;
   const panelId = `exclusive-demo-${packId}`;
 
   return (
     <>
       <ul className="exclusive-styles">
         {styles.map((style) => {
-          const videoId = styleDemoVideoId(packId, style);
+          const videoId = styleDemoVideoId(style);
           if (!videoId) {
             return (
               <li key={style} dir="ltr">
@@ -253,13 +156,6 @@ function PackStyles({ packId, styles, demoLabel }: { packId: string; styles: str
   );
 }
 
-function packMedia(id: string) {
-  const stem = PACK_STEM[id];
-  if (!stem) return null;
-  const base = `${import.meta.env.BASE_URL}assets/exclusive/${stem}`;
-  return { jpg: `${base}.jpg`, webp: `${base}.webp` };
-}
-
 export default function Exclusive() {
   const { language, isRtl } = useLanguage();
   const [text, setText] = useState<ExclusiveCopy>(() => emptyExclusive(language));
@@ -290,7 +186,7 @@ export default function Exclusive() {
           setText({
             ...emptyExclusive(language),
             ...block,
-            packs: block.packs?.length ? block.packs : FALLBACK_PACKS,
+            packs: block.packs?.length ? block.packs : packContent[language].packs,
           });
         }
         setChrome({
@@ -359,14 +255,14 @@ export default function Exclusive() {
               {chrome.drumsLabel}
             </Link>
             <Link className="button button--light" href="/exclusive-presets">
-              {language === "he" ? "128 פריסטים" : language === "ru" ? "128 пресетов" : language === "ar" ? "128 إعداداً" : "128 presets"}
+              {packContent[language].presetsButton}
             </Link>
           </div>
         </section>
 
         <section className="container exclusive-grid" dir={dir} aria-label={text.navLabel}>
           {text.packs.map((pack, index) => {
-            const media = packMedia(pack.id);
+            const media = pack.image ? picture(pack.image) : null;
             return (
               <article className="exclusive-card" id={pack.id} key={pack.id}>
                 {media ? (
@@ -374,10 +270,10 @@ export default function Exclusive() {
                     <picture>
                       <source srcSet={media.webp} type="image/webp" />
                       <img
-                        src={media.jpg}
+                        src={media.src}
                         alt={`${pack.name}. ${text.imageAlt}`}
-                        width={1600}
-                        height={900}
+                        width={media.width}
+                        height={media.height}
                         loading={index === 0 ? "eager" : "lazy"}
                         decoding="async"
                       />
@@ -396,7 +292,7 @@ export default function Exclusive() {
                     {pack.meta}
                   </p>
                   <h3>{text.stylesHeading}</h3>
-                  <PackStyles packId={pack.id} styles={pack.styles} demoLabel={text.demoLabel} />
+                  <PackStyles packId={pack.id} styles={pack.styles} demos={pack.demos ?? []} demoLabel={text.demoLabel} />
                   <span className="exclusive-status" role="status">
                     {text.comingSoon}
                   </span>
@@ -422,7 +318,7 @@ export default function Exclusive() {
             <Link href="/updates">{updatesLabel}</Link>
             <span>{text.navLabel}</span>
           </div>
-          <span className="footer-copy">© 2026 L Studio / BUILT FOR SOUND</span>
+          <span className="footer-copy">{footerContent[language].copyrightLong}</span>
         </div>
       </footer>
     </div>

@@ -6,7 +6,23 @@ import WaveScope from "@/components/WaveScope";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useLanguage, type Language } from "@/contexts/LanguageContext";
 import PlayCarousel from "@/components/PlayCarousel";
-import type { PlayId } from "@/lib/carousel";
+import { assetUrl, picture } from "@/lib/images";
+import banner from "@content/home/banner.json";
+import heroContent from "@content/home/hero.json";
+import visionContent from "@content/home/vision.json";
+import meetContent from "@content/home/meet.json";
+import storyContent from "@content/home/story.json";
+import tabSound from "@content/home/tab-sound.json";
+import tabMic from "@content/home/tab-mic.json";
+import tabLoop from "@content/home/tab-loop.json";
+import tabPad from "@content/home/tab-pad.json";
+import tabDrum from "@content/home/tab-drum.json";
+import justStartContent from "@content/home/just-start.json";
+import factoryContent from "@content/home/factory.json";
+import exclusiveHome from "@content/home/exclusive.json";
+import finalCtaContent from "@content/home/final-cta.json";
+import footerContent from "@content/general/footer.json";
+import settings from "@content/general/settings.json";
 import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import UpdatesTicker from "@/components/UpdatesTicker";
@@ -19,67 +35,6 @@ import { isStructuredDrums, type FeatureBlock } from "@shared/prerender";
 import { BidiText } from "@/components/BidiText";
 import { DrumsCopy } from "@/components/DrumsCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
-const factoryHero = {
-  webp800: `${import.meta.env.BASE_URL}assets/factory-pack-hero-v4-800.webp`,
-  webp1254: `${import.meta.env.BASE_URL}assets/factory-pack-hero-v4-1254.webp`,
-  jpg800: `${import.meta.env.BASE_URL}assets/factory-pack-hero-v4-800.jpg`,
-};
-const factoryBoxJpg = `${import.meta.env.BASE_URL}assets/factory-pack-box.jpg?v=108-packs`;
-const factoryBoxWebp = `${import.meta.env.BASE_URL}assets/factory-pack-box.webp?v=108-packs`;
-const factoryBoxWebp800 = `${import.meta.env.BASE_URL}assets/factory-pack-box-800.webp?v=108-packs`;
-// Feature graphic (1024x500). The Play header: L logo and "For analog people in a digital world".
-// Same artwork for every language. HE and EN files are identical.
-const FEATURE_GRAPHIC_VER = "fg-118";
-function featureGraphicUrl(language: Language, width: 640 | 800 | 1024, ext: "jpg" | "webp") {
-  return `${import.meta.env.BASE_URL}assets/feature-graphic-${language === "he" ? "he" : "en"}-${width}.${ext}?v=${FEATURE_GRAPHIC_VER}`;
-}
-// YouTube Short "L STUDIO// Microtonal Studio" (David, 2026-12-20). Poster = the Short's YouTube cover (oardefault).
-const DEMO_SHORT_ID = "d6O47DD9LoQ";
-const demoPoster = {
-  webp: `${import.meta.env.BASE_URL}assets/demo-short-poster.webp?v=d6O47DD9LoQ`,
-  jpg: `${import.meta.env.BASE_URL}assets/demo-short-poster.jpg?v=d6O47DD9LoQ`,
-};
-const demoCopy = {
-  he: { label: "סרטון", title: "L Studio לאנדרואיד" },
-  en: { label: "Video", title: "L Studio for Android" },
-  ru: { label: "Видео", title: "L Studio для Android" },
-  ar: { label: "فيديو", title: "L Studio لأندرويد" },
-} satisfies Record<Language, { label: string; title: string }>;
-const featureGraphicAlt = {
-  he: "הלוגו של L Studio והסלוגן For analog people in a digital world. המילה ANALOG במג'נטה.",
-  en: "The L Studio logo and the slogan For analog people in a digital world. The word ANALOG is magenta.",
-  ru: "Логотип L Studio и слоган For analog people in a digital world. Слово ANALOG выделено пурпурным.",
-  ar: "شعار L Studio والعبارة For analog people in a digital world. كلمة ANALOG باللون الأرجواني.",
-} satisfies Record<Language, string>;
-const developerImage = {
-  webp: `${import.meta.env.BASE_URL}assets/Developer-720.webp`,
-  jpg: `${import.meta.env.BASE_URL}assets/Developer-720.jpg`,
-};
-// Hidden for now (David, 2026-10-09) until a new video with the new interface exists.
-// To restore: set the flag back to true. Files, copy and styles are kept.
-// SHOW_HERO_SHOT: hero app screenshot (assets/hero/app-looper-*).
-// SHOW_MEET_VIDEO: the "Meet L-studio" section with the intro Short, the hero
-// "Watch the short" button (hero.ctaPrimary) and the header button (nav.cta), all linking to #meet.
-const SHOW_HERO_SHOT: boolean = false;
-const SHOW_MEET_VIDEO: boolean = false;
-const heroShot = {
-  webp420: `${import.meta.env.BASE_URL}assets/hero/app-looper-420.webp`,
-  webp720: `${import.meta.env.BASE_URL}assets/hero/app-looper-720.webp`,
-  jpg720: `${import.meta.env.BASE_URL}assets/hero/app-looper-720.jpg`,
-};
-// Real 1.08 screenshot (LOOP tab), status bar and nav bar cropped off.
-const heroShotAlt = {
-  he: "מסך הלופר ב L Studio: עמודים 1 עד 8 עם צבעים, 4 ערוצים בעמוד, ומתחת הקלידים עם התדר של כל קליד.",
-  en: "The L Studio looper: pages 1 to 8 with colors, 4 channels per page, and the keys below with each key's frequency.",
-  ru: "Лупер в L Studio: страницы с 1 по 8 с цветами, 4 канала на странице, а внизу клавиши с частотой каждой клавиши.",
-  ar: "اللوبر في L Studio: الصفحات من 1 إلى 8 بألوان، 4 قنوات في كل صفحة، وتحتها المفاتيح مع تردد كل مفتاح.",
-} satisfies Record<Language, string>;
-const meetPoster = {
-  webp: `${import.meta.env.BASE_URL}assets/meet-short-poster.webp`,
-  jpg: `${import.meta.env.BASE_URL}assets/meet-short-poster.jpg`,
-};
-
-
 // Small chrome-only labels that are not part of the editable site copy in content.json
 // (menu open/close).
 const chromeUi = {
@@ -89,64 +44,13 @@ const chromeUi = {
   ar: { close: "إغلاق القائمة", open: "فتح القائمة" },
 } satisfies Record<Language, { close: string; open: string }>;
 
-const developerAlt = {
-  he: "דוד חתם, המפתח של L Studio",
-  en: "David Chatam, the developer of L Studio",
-  ru: "Давид Хатам, разработчик L Studio",
-  ar: "دافيد حاتام، مطوّر L Studio",
-} satisfies Record<Language, string>;
-
-const instagramLabel = {
-  he: "הצטרפו לקהילה באינסטגרם",
-  en: "Join the community on Instagram",
-  ru: "Присоединиться к сообществу в Instagram",
-  ar: "انضم إلى المجتمع على Instagram",
-} satisfies Record<Language, string>;
-
-const facebookLabel = {
-  he: "הצטרפו לקהילה בפייסבוק",
-  en: "Join the community on Facebook",
-  ru: "Присоединиться к сообществу в Facebook",
-  ar: "انضم إلى المجتمع على Facebook",
-} satisfies Record<Language, string>;
-
-const flowLabels = {
-  he: ["פותחים", "נוגעים", "מקשיבים", "יוצרים"],
-  en: ["OPEN", "TOUCH", "LISTEN", "CREATE"],
-  ru: ["ОТКРЫТЬ", "КОСНУТЬСЯ", "СЛУШАТЬ", "СОЗДАВАТЬ"],
-  ar: ["افتح", "المس", "استمع", "أنشئ"],
-} satisfies Record<Language, string[]>;
-
-const featureData = {
-  he: [
-    { id: "sound", label: "SOUND", title: "תכנת את הקלידים בדרך שלך.", description: "8 קלידים, לכל אחד תדר בהרץ עד שתי ספרות אחרי הנקודה, שמונה סולמות מוכנים ו 8 משבצות לכוונונים משלכם. הגלים Sine, Square, Triangle, Saw וגם Noise מנגנים יחד, לכל גל עד ארבעה מתנדים, ויש 20 עולמות Sound FX בשרשרת של עד ארבעה, 64 פריסטים של Factory, 128 פריסטי Exclusive, ועוד משבצות Custom. לא צריך להבין הכול לפני שמתחילים.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
-    { id: "mic", label: "MIC", title: "תכניס את הקול שלך פנימה.", description: "שישה ערוצי מיקרופון, עם Gain, HPF, Gate, Low, Pres וגם Comp שמעצבים את הטייק כבר בהקלטה, עד 30 דקות לטייק, וחלון מילים שנגלל בזמן שאתם שרים. המיקרופון נמצא בתוך האפליקציה, כך שלא צריך לעבור לאפליקציה אחרת כדי להמשיך ליצור.", icon: Mic2, meta: "MIC / RECORD" },
-    { id: "loop", label: "LOOP", title: "יש רעיון? אל תיתן לו לברוח.", description: "לופר של אודיו אמיתי עם 32 ערוצים, בשמונה עמודים של ארבעה. מתחילים ממשהו קטן, מוסיפים עוד שכבה, ורואים לאן זה הולך. כל ערוץ נשמר כמו שהוא נשמע או כטייק הגולמי.", icon: Disc3, meta: "LOOP / LAYERS / WAV" },
-    { id: "pad", label: "PAD", title: "לשחק עם הסאונד בזמן אמת.", description: "פד ההופעה שולט בסאונד בזמן הנגינה. על הסינתיסייזר הוא נותן Wah, אוקטבה, Chorus, Vibrato, Stutter, אקורד, חיתוך והקפאה, וגם SUB, WARM וגם VIBE. בתופים, בלופר ובמיקרופון שמסומנים בפד, התזוזה שולטת בימין ושמאל, בעוצמת LFO, בבס ובאפקט Stutter.", icon: SlidersHorizontal, meta: "PAD / PLAY LIVE" },
-    { id: "drum", label: "DRUM", title: "התופים שלך. החוקים שלך.", description: "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה, ולכל ערוץ Pan וגם Pitch משלו. כפתור Random כותב מקצב חדש בכל הקשה, לפי אחד משישה עשר הסגנונות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. לכל סגנון יש 33 סאמפלים בכל ערוץ, ועם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון.", icon: Drum, meta: "DRUM / BEATS / BPM" },
-  ],
-  en: [
-    { id: "sound", label: "SOUND", title: "Program the keys your way.", description: "8 keys, each with its own frequency in Hz, editable to two decimals, eight ready scales and 8 slots for your own tunings. Sine, Square, Triangle, Saw and Noise play together, each with up to 4 oscillators, plus 20 Sound FX worlds in chains of up to four, 64 Factory presets, 128 Exclusive presets, and Custom slots. You don't need to understand it all before you start.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
-    { id: "mic", label: "MIC", title: "Bring your voice in.", description: "Six mic channels. Gain, HPF, Gate, Low, Pres and Comp shape the take as it is recorded, up to 30 minutes, with a lyrics teleprompter that scrolls while you sing. The microphone lives inside the app, so you never have to switch apps to keep creating.", icon: Mic2, meta: "MIC / RECORD" },
-    { id: "loop", label: "LOOP", title: "Got an idea? Don't let it get away.", description: "A 32-channel real-audio looper, in 8 pages of 4. Start with something small, add another layer, and see where it goes. Save any channel as you hear it, or as the raw take.", icon: Disc3, meta: "LOOP / LAYERS / WAV" },
-    { id: "pad", label: "PAD", title: "Play with the sound in real time.", description: "The Performance Pad shapes the sound while you play. On the synth it gives Wah, octave, Chorus, Vibrato, Stutter, chord, chop and freeze, plus SUB, WARM and VIBE. On the drums, looper and mic you select, movement steers pan, LFO, bass and Stutter.", icon: SlidersHorizontal, meta: "PAD / PLAY LIVE" },
-    { id: "drum", label: "DRUM", title: "Your drums. Your rules.", description: "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit, and each channel has its own Pan and Pitch. The Random button writes a fresh rhythm on every tap, in one of 16 styles: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. Every style has 33 samples per channel, and Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone.", icon: Drum, meta: "DRUM / BEATS / BPM" },
-  ],
-  ru: [
-    { id: "sound", label: "SOUND", title: "Настрой клавиши по-своему.", description: "8 клавиш, у каждой своя частота в Гц до двух знаков после запятой, восемь готовых гамм и 8 ячеек для своих настроек. Sine, Square, Triangle, Saw и Noise звучат вместе, у каждой волны до 4 осцилляторов, плюс 20 миров Sound FX в цепочках до четырёх, 64 пресета Factory, 128 пресетов Exclusive и ячейки Custom. Не нужно понимать всё сразу.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
-    { id: "mic", label: "MIC", title: "Впусти свой голос.", description: "Шесть каналов микрофона. Gain, HPF, Gate, Low, Pres и Comp формируют тейк уже при записи, до 30 минут, а телесуфлёр текста прокручивается, пока ты поёшь. Микрофон живёт внутри приложения, так что не нужно переключаться в другое приложение, чтобы продолжать творить.", icon: Mic2, meta: "MIC / RECORD" },
-    { id: "loop", label: "LOOP", title: "Есть идея? Не дай ей уйти.", description: "32-канальный лупер реального аудио, 8 страниц по 4 канала. Начинаешь с малого, добавляешь ещё слой и смотришь, куда это приведёт. Любой канал можно сохранить так, как он звучит, или как исходный тейк.", icon: Disc3, meta: "LOOP / LAYERS / WAV" },
-    { id: "pad", label: "PAD", title: "Играй со звуком в реальном времени.", description: "Performance Pad формирует звук во время игры. На синтезаторе он даёт Wah, октаву, Chorus, Vibrato, Stutter, аккорд, нарезку и заморозку, а также SUB, WARM и VIBE. На выбранных ударных, лупере и микрофоне движение управляет панорамой, LFO, басом и Stutter.", icon: SlidersHorizontal, meta: "PAD / PLAY LIVE" },
-    { id: "drum", label: "DRUM", title: "Твои барабаны. Твои правила.", description: "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе, и у каждого канала свои Pan и Pitch. Кнопка Random пишет новый ритм при каждом нажатии, в одном из 16 стилей: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле по 33 семпла на канал, а в Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне.", icon: Drum, meta: "DRUM / BEATS / BPM" },
-  ],
-  ar: [
-    { id: "sound", label: "SOUND", title: "برمج المفاتيح بطريقتك.", description: "8 مفاتيح، لكل منها تردده بالهرتز حتى منزلتين عشريتين، وثمانية سلالم جاهزة و8 خانات لضبطك الخاص. Sine وSquare وTriangle وSaw وNoise تعزف معاً، ولكل موجة حتى 4 مذبذبات، إضافة إلى 20 عالماً في Sound FX بسلاسل حتى أربعة، و64 إعداداً من Factory و128 إعداداً من Exclusive وخانات Custom. لا تحتاج لفهم كل شيء قبل أن تبدأ.", icon: SlidersHorizontal, meta: "SOUND / KEYS" },
-    { id: "mic", label: "MIC", title: "أدخل صوتك إلى الداخل.", description: "ست قنوات ميكروفون. Gain وHPF وGate وLow وPres وComp تشكّل المقطع أثناء التسجيل، حتى 30 دقيقة، مع نافذة كلمات تمرّ وأنت تغني. الميكروفون موجود داخل التطبيق، لذا لا تحتاج للانتقال إلى تطبيق آخر لمواصلة الإبداع.", icon: Mic2, meta: "MIC / RECORD" },
-    { id: "loop", label: "LOOP", title: "لديك فكرة؟ لا تدعها تفلت.", description: "لوبر صوت حقيقي بـ32 قناة، في 8 صفحات من 4. تبدأ بشيء صغير، تضيف طبقة أخرى، وترى إلى أين يأخذك ذلك. احفظ أي قناة كما تُسمع، أو كالمقطع الخام.", icon: Disc3, meta: "LOOP / LAYERS / WAV" },
-    { id: "pad", label: "PAD", title: "العب بالصوت في الوقت الفعلي.", description: "تشكّل Performance Pad الصوت أثناء العزف. على السنث تمنح Wah والأوكتاف وChorus وVibrato وStutter والكورد والتقطيع والتجميد، إضافة إلى SUB وWARM وVIBE. على الطبول واللوبر والميكروفون المحددة، تتحكم الحركة بالبان وLFO والباس وStutter.", icon: SlidersHorizontal, meta: "PAD / PLAY LIVE" },
-    { id: "drum", label: "DRUM", title: "إيقاعاتك. قواعدك.", description: "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة، ولكل قناة Pan وPitch خاصان. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، في أحد 16 أسلوباً: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. لكل أسلوب 33 عيّنة لكل قناة، ويشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف.", icon: Drum, meta: "DRUM / BEATS / BPM" },
-  ],
-} satisfies Record<Language, Array<{ id: PlayId; label: string; title: string; description: string; icon: typeof SlidersHorizontal; meta: string }>>;
+const featureTabs = [
+  { id: "sound", icon: SlidersHorizontal, content: tabSound },
+  { id: "mic", icon: Mic2, content: tabMic },
+  { id: "loop", icon: Disc3, content: tabLoop },
+  { id: "pad", icon: SlidersHorizontal, content: tabPad },
+  { id: "drum", icon: Drum, content: tabDrum },
+];
 
 // Fallback copy, used only if content.json fails to load.
 const navDefault = { features: "What's inside", architecture: "How it works", vision: "Vision", faq: "FAQ", guide: "User guide", privacy: "Privacy", terms: "Terms", pro: "Pro", cta: "Meet L-Studio", exclusive: "Exclusive", updates: "Updates" };
@@ -159,13 +63,6 @@ const launchDefaults: Record<Language, { headline: string; price: string; note: 
   ar: {headline: "متاح الآن على Google Play.", price: "L Studio Pro.", note: "متاح الآن على Google Play. L Studio Pro."},
 };
 const signalDefault = { text: "From key to sound to loop to recording", note: "All inside L-Studio" };
-const eighthNoteAlt: Record<Language, string> = {
-  he: "ויזואלייזר החלקיקים ב L Studio: צורת הספרה שמונה בתדר 477 הרץ",
-  en: "L Studio particle visualizer: a figure eight at 477 Hz",
-  ru: "Визуализатор частиц L Studio: восьмёрка на частоте 477 Гц",
-  ar: "عارض الجزيئات في L Studio: شكل الرقم ثمانية على تردد 477 هرتز",
-};
-const INTRO_SHORT_ID = "a2CGFDQkZ80";
 const meetDefaults = {
   he: {
     kicker: "L-STUDIO / היכרות",
@@ -197,17 +94,6 @@ const featuresIntroDefault = { kicker: "03 / PLAY WITH SOUND", title: "Just open
 const hoodDefault = { kicker: "04 / UNDER THE HOOD", title: "There's a lot going on behind the scenes.", body: "A local signal path for sound, performance and capture.", identity: "", features: [] as Array<{ id: string; title: string; body: string }>, closing: "The complexity lives in the engine. Not in the way you have to use it.", details: [] as Array<{ label: string; value: string }>, pipeline: ["KEYS", "SOUND", "FX", "WAV"], specsTitle: "Technical signal map", specsBody: "A practical view of what happens between touch and sound." };
 const justStartDefault = { kicker: "05 / JUST START", title: "There's a lot to do. You don't need to know it all.", body: ["L-Studio was built differently. There's a lot here, but you can start without taking a course."], closing: "Start playing. The rest will come." };
 const factoryDefault = { kicker: "L-STUDIO / FACTORY PACK", lede: "The sound is already waiting for you.", shortText: "8 preset pages. 8 drum kits. Ready to play.", description: "L Studio Pro comes with the full Factory Pack: 8 synth preset pages (64 voices), then 8 drum kits with 8 styles in each kit (64 styles in all, not 64 kits).", detailCta: "Explore Factory 64", drumsCta: "Drum kits", coverAlt: "L Studio Pro pack covers side by side: Factory 64 with 64 presets on 8 pages, Drum Kits with 8 kits and 8 styles, and Exclusive with 11 drum packs" };
-const exclusivePresetsCta: Record<Language, string> = {
-  he: "128 פריסטי Exclusive",
-  en: "128 Exclusive presets",
-  ru: "128 пресетов Exclusive",
-  ar: "128 إعداد Exclusive",
-};
-const exclusiveFan = {
-  jpg: `${import.meta.env.BASE_URL}assets/exclusive/exclusive-hero-homepage-fan.jpg`,
-  webp: `${import.meta.env.BASE_URL}assets/exclusive/exclusive-hero-homepage-fan.webp`,
-  webp960: `${import.meta.env.BASE_URL}assets/exclusive/exclusive-hero-homepage-fan-960.webp`,
-};
 const exclusiveDefaults: Record<Language, { navLabel: string; comingSoon: string; homeKicker: string; homeTitle: string; homeBody: string; homeCta: string; homeImageAlt: string }> = {
   he: { navLabel: "בלעדי", comingSoon: "כלול ב Pro", homeKicker: "L-STUDIO / EXCLUSIVE", homeTitle: "אחת עשרה חבילות מיוחדות. כלול ב Pro.", homeBody: "אחת עשרה חבילות תופים בלעדיות יושבות מחוץ לערכות Factory Drums. שמונה ערוצים ושמונה סגנונות בכל חבילה. מי שקונה Pro מקבל גם את חבילת Exclusive בלי עלות נוספת, ואין כפתור הורדה.", homeCta: "לעמוד הבלעדי", homeImageAlt: "מניפה של תשע כרזות לחבילות תופים בלעדיות של L Studio" },
   en: { navLabel: "Exclusive", comingSoon: "Included with Pro", homeKicker: "L-STUDIO / EXCLUSIVE", homeTitle: "Eleven special packs. Included with Pro.", homeBody: "Eleven Exclusive drum packs sit outside the Factory Drums set. Eight channels and eight styles in each pack. Whoever buys Pro also gets the Exclusive pack at no extra cost, and there is no download button.", homeCta: "See Exclusive", homeImageAlt: "Fan of nine L Studio Exclusive drum pack posters" },
@@ -217,64 +103,6 @@ const exclusiveDefaults: Record<Language, { navLabel: string; comingSoon: string
 const visionDefault = { kicker: "01 / THE VISION", title: "I built the app I needed.", author: "David Chatam, L-Studio developer", body: ["I just love music and wanted to control sound in a way that felt natural to me."], mainLine: "It's for analog people in a digital world.", cards: [{ no: "01", title: "Just start", body: "Open the app and start creating." }, { no: "02", title: "Play with sound", body: "Touch the sound, change it, and discover things you didn't plan." }, { no: "03", title: "Take your music with you", body: "Creating shouldn't have to wait for a computer." }] };
 const faqDefault = { kicker: "06 / FAQ", title: "Questions and answers", items: [] as Array<{ question: string; answer: string[] }> };
 const finalCtaDefault = { kicker: "07 / YOUR SOUND", title: "Maybe it's time to find your sound.", body: "You can start from one sound, a beat, a loop, or a small idea." };
-type TesterCopy = {
-  kicker: string;
-  title: string;
-  body: string;
-  status: string;
-  spotsLabel: string;
-  spotsStatus: string;
-  imageAlt: string;
-  freeAccess: string;
-  localAudio: string;
-};
-
-const testerDefaults = {
-  he: {
-    kicker: "EARLY ACCESS",
-    title: "ההרשמה לבודקים נסגרה.",
-    body: "כל 44 המקומות נתפסו. תודה לכל מי שהצטרף לבדיקה ב Google Play. L Studio Pro זמין עכשיו בחנות Google Play.",
-    status: "ההרשמה לבודקים נסגרה. כל 44 המקומות נתפסו.",
-    spotsLabel: "נתפסו",
-    spotsStatus: "ההרשמה נסגרה",
-    imageAlt: "קופסת L Studio Factory Pack שחורה עם הכיתוב GET THE PACK והמילים Small instrument. A lot of sound.",
-    freeAccess: "ההרשמה נסגרה",
-    localAudio: "אודיו מקומי",
-  },
-  en: {
-    kicker: "EARLY ACCESS",
-    title: "Tester signup is closed.",
-    body: "All 44 spots are taken. Thank you to everyone who joined the Google Play test. L Studio Pro is available now on Google Play.",
-    status: "Tester signup is closed. All 44 spots are taken.",
-    spotsLabel: "taken",
-    spotsStatus: "Signup closed",
-    imageAlt: "Black L Studio Factory Pack box with the words GET THE PACK and Small instrument. A lot of sound.",
-    freeAccess: "SIGNUP CLOSED",
-    localAudio: "LOCAL AUDIO",
-  },
-  ru: {
-    kicker: "РАННИЙ ДОСТУП",
-    title: "Запись в тестеры закрыта.",
-    body: "Все 44 места заняты. Спасибо всем, кто присоединился к тесту в Google Play. L Studio Pro уже доступен в Google Play.",
-    status: "Запись в тестеры закрыта. Все 44 места заняты.",
-    spotsLabel: "занято",
-    spotsStatus: "Запись закрыта",
-    imageAlt: "Чёрная коробка L Studio Factory Pack с надписью GET THE PACK и словами Small instrument. A lot of sound.",
-    freeAccess: "ЗАПИСЬ ЗАКРЫТА",
-    localAudio: "ЛОКАЛЬНЫЙ ЗВУК",
-  },
-  ar: {
-    kicker: "وصول مبكر",
-    title: "التسجيل للمختبرين مغلق.",
-    body: "جميع الأماكن الـ44 محجوزة. شكراً لكل من انضم إلى الاختبار على Google Play. L Studio Pro متاح الآن على Google Play.",
-    status: "التسجيل للمختبرين مغلق. جميع الأماكن الـ44 محجوزة.",
-    spotsLabel: "محجوزة",
-    spotsStatus: "التسجيل مغلق",
-    imageAlt: "صندوق L Studio Factory Pack أسود مع عبارة GET THE PACK والكلمات Small instrument. A lot of sound.",
-    freeAccess: "التسجيل مغلق",
-    localAudio: "صوت محلي",
-  },
-} satisfies Record<Language, TesterCopy>;
 const footerDefault = { tagline: "It's for analog people in a digital world." };
 
 const visionIcons = [Sparkles, Music2, ArrowDownLeft];
@@ -372,11 +200,27 @@ export default function Home() {
   const vision = copy.vision ?? visionDefault;
   const faq = copy.faq ?? faqDefault;
   const finalCta = copy.finalCta ?? finalCtaDefault;
-  const tester: TesterCopy = { ...testerDefaults[language], ...(copy.tester ?? {}) };
   const footer = copy.footer ?? footerDefault;
   const chrome = chromeUi[language];
 
-  const features = featureData[language];
+  const features = featureTabs.map(({ id, icon, content }) => ({ id, icon, ...content[language] }));
+  const graphic = banner[language];
+  const graphicImage = picture(graphic.image);
+  const demoPoster = picture(graphic.videoPoster);
+  const shot = heroContent[language];
+  const shotImage = picture(shot.shotImage);
+  const founder = visionContent[language];
+  const portrait = picture(founder.portrait);
+  const intro = meetContent[language];
+  const introPoster = picture(intro.videoPoster);
+  const storyVisual = storyContent[language];
+  const storyImage = picture(storyVisual.image);
+  const flow = justStartContent[language].flow;
+  const factoryArt = factoryContent[language];
+  const factoryImage = picture(factoryArt.image);
+  const exclusiveArt = exclusiveHome[language];
+  const fanImage = picture(exclusiveArt.homeImage);
+  const teaser = finalCtaContent[language];
   const drumsFeature = (hood.features as FeatureBlock[] | undefined)?.find(item => item.id === "drums");
   const [mobileOpen, setMobileOpen] = useState(false);
   // First feature open so a real screenshot shows without a click.
@@ -403,14 +247,14 @@ export default function Home() {
           </nav>
           <div className="header-actions">
             <LanguageSwitcher />
-            {SHOW_MEET_VIDEO && <a className="button button--small button--light" href="#meet"><span>{nav.cta}</span><ArrowUpRight size={15} /></a>}
+            {intro.show && <a className="button button--small button--light" href="#meet"><span>{nav.cta}</span><ArrowUpRight size={15} /></a>}
             <button className="menu-toggle" type="button" aria-label={mobileOpen ? chrome.close : chrome.open} onClick={() => setMobileOpen((value) => !value)}>{mobileOpen ? <X size={20} /> : <Menu size={20} />}</button>
           </div>
         </div>
         {mobileOpen && (
           <nav className="mobile-nav" aria-label={nav.features}>
             <LanguageSwitcher />
-            {SHOW_MEET_VIDEO && <a href="#meet" onClick={() => setMobileOpen(false)}>{nav.cta}</a>}
+            {intro.show && <a href="#meet" onClick={() => setMobileOpen(false)}>{nav.cta}</a>}
             <a href="#features" onClick={() => setMobileOpen(false)}>{nav.features}</a>
             <a href="#architecture" onClick={() => setMobileOpen(false)}>{nav.architecture}</a>
             <a href="#vision" onClick={() => setMobileOpen(false)}>{nav.vision}</a>
@@ -431,8 +275,8 @@ export default function Home() {
       <div className="container feature-graphic-wrap">
       <figure className="feature-graphic">
         <picture>
-          <source srcSet={`${featureGraphicUrl(language, 640, "webp")} 640w, ${featureGraphicUrl(language, 800, "webp")} 800w, ${featureGraphicUrl(language, 1024, "webp")} 1024w`} sizes="(max-width: 1024px) 100vw, 1024px" type="image/webp" />
-          <img src={featureGraphicUrl(language, 1024, "jpg")} srcSet={`${featureGraphicUrl(language, 640, "jpg")} 640w, ${featureGraphicUrl(language, 1024, "jpg")} 1024w`} sizes="(max-width: 1024px) 100vw, 1024px" alt={featureGraphicAlt[language]} width={1024} height={500} loading="eager" decoding="async" />
+          <source srcSet={graphicImage.webpSet} sizes="(max-width: 1024px) 100vw, 1024px" type="image/webp" />
+          <img src={graphicImage.src} srcSet={graphicImage.srcSet} sizes="(max-width: 1024px) 100vw, 1024px" alt={graphic.imageAlt} width={graphicImage.width} height={graphicImage.height} loading="eager" decoding="async" />
         </picture>
       </figure>
       </div>
@@ -449,13 +293,13 @@ export default function Home() {
             >
               <span className="feature-index">▶</span>
               <span className="feature-icon"><PlayCircle size={20} /></span>
-              <span className="feature-label">{demoCopy[language].label}</span>
+              <span className="feature-label">{graphic.videoLabel}</span>
               <ChevronRight size={16} />
             </button>
             {demoOpen && (
               <div className="demo-video-panel" id="demo-video-panel">
                 <div className="demo-video-frame">
-                  <YouTubeFacade videoId={DEMO_SHORT_ID} title={demoCopy[language].title} poster={demoPoster} />
+                  <YouTubeFacade videoId={graphic.videoId} title={graphic.videoTitle} poster={{ webp: demoPoster.webp ?? demoPoster.src, jpg: demoPoster.src }} />
                 </div>
               </div>
             )}
@@ -471,13 +315,13 @@ export default function Home() {
             </div>
           </div>
           <UpdatesFilmstrip />
-          <div className={`hero container${SHOW_HERO_SHOT ? "" : " hero--solo"} home-lead__body`}>
+          <div className={`hero container${shot.showShot ? "" : " hero--solo"} home-lead__body`}>
             <div className="hero-copy">
               <PlayStoreBadge language={language} className="home-lead__badge" />
               <div className="eyebrow"><span className="eyebrow-dot" /> {hero.kicker}</div>
               <p className="hero-lede">{hero.body}</p>
               <div className="hero-actions">
-                {SHOW_MEET_VIDEO && <a className="button button--primary" href="#meet">{hero.ctaPrimary} <ArrowUpRight size={17} /></a>}
+                {intro.show && <a className="button button--primary" href="#meet">{hero.ctaPrimary} <ArrowUpRight size={17} /></a>}
                 <a className="text-link" href="#story">{hero.ctaSecondary} <ChevronRight size={16} /></a>
               </div>
               <div className="hero-proof">
@@ -486,10 +330,10 @@ export default function Home() {
                 <span><b>{hero.stat3}</b></span>
               </div>
             </div>
-            {SHOW_HERO_SHOT && <figure className="hero-shot">
+            {shot.showShot && <figure className="hero-shot">
               <picture>
-                <source srcSet={`${heroShot.webp420} 420w, ${heroShot.webp720} 720w`} sizes="(max-width: 1000px) min(78vw, 340px), 360px" type="image/webp" />
-                <img src={heroShot.jpg720} alt={heroShotAlt[language]} width={720} height={1478} fetchPriority="high" decoding="async" />
+                <source srcSet={shotImage.webpSet} sizes="(max-width: 1000px) min(78vw, 340px), 360px" type="image/webp" />
+                <img src={shotImage.src} alt={shot.shotAlt} width={shotImage.width} height={shotImage.height} fetchPriority="high" decoding="async" />
               </picture>
             </figure>}
           </div>
@@ -498,15 +342,15 @@ export default function Home() {
         <section className="vision-section" id="vision" dir={dir}>
           <div className="container vision-grid">
             <div className="vision-copy">
-              <div className="vision-portrait"><picture><source srcSet={developerImage.webp} type="image/webp" /><img src={developerImage.jpg} alt={developerAlt[language]} loading="eager" decoding="async" /></picture></div>
+              <div className="vision-portrait"><picture><source srcSet={portrait.webp} type="image/webp" /><img src={portrait.src} alt={founder.portraitAlt} loading="eager" decoding="async" /></picture></div>
               <span className="kicker">{vision.kicker}</span>
               <h2><Headline text={vision.title} /></h2>
               <span className="vision-author">{vision.author}</span>
               {vision.body.map((paragraph: string, index: number) => <p key={index}>{paragraph}</p>)}
               <p className="lead-line">{vision.mainLine}</p>
               <div className="social-links">
-                <a className="instagram-link" href="https://www.instagram.com/lstudio.app?stkn=MTJ2Ym1vdHBpMTA5Nw==" target="_blank" rel="noreferrer"><Instagram size={17} /> {instagramLabel[language]} <ArrowUpRight size={15} /></a>
-                <a className="instagram-link" href="https://www.facebook.com/share/1C6rrsvgem/" target="_blank" rel="noreferrer"><Facebook size={17} /> {facebookLabel[language]} <ArrowUpRight size={15} /></a>
+                <a className="instagram-link" href={settings.instagramUrl} target="_blank" rel="noreferrer"><Instagram size={17} /> {founder.instagramLabel} <ArrowUpRight size={15} /></a>
+                <a className="instagram-link" href={settings.facebookUrl} target="_blank" rel="noreferrer"><Facebook size={17} /> {founder.facebookLabel} <ArrowUpRight size={15} /></a>
               </div>
             </div>
             <div className="vision-cards">
@@ -526,14 +370,14 @@ export default function Home() {
         </section>
 
 
-        {SHOW_MEET_VIDEO && <section className="meet-section container" id="meet" dir={dir} aria-labelledby="meet-title">
+        {intro.show && <section className="meet-section container" id="meet" dir={dir} aria-labelledby="meet-title">
           <div className="meet-copy">
             <span className="kicker">{meet.kicker}</span>
             <h2 id="meet-title"><Headline text={meet.title} /></h2>
             <p>{meet.body}</p>
           </div>
           <div className="meet-short">
-            <YouTubeFacade videoId={INTRO_SHORT_ID} title={meet.videoTitle} poster={meetPoster} />
+            <YouTubeFacade videoId={intro.videoId} title={meet.videoTitle} poster={{ webp: introPoster.webp ?? introPoster.src, jpg: introPoster.src }} />
           </div>
         </section>}
 
@@ -546,8 +390,8 @@ export default function Home() {
             <span className="kicker">{story.kicker}</span>
             <figure className="story-visual">
               <picture>
-                <source srcSet="/assets/story/eighth-note-477.webp" type="image/webp" />
-                <img src="/assets/story/eighth-note-477.jpg" alt={eighthNoteAlt[language]} width={676} height={414} loading="lazy" decoding="async" />
+                <source srcSet={storyImage.webp} type="image/webp" />
+                <img src={storyImage.src} alt={storyVisual.imageAlt} width={storyImage.width} height={storyImage.height} loading="lazy" decoding="async" />
               </picture>
             </figure>
             <h2><Headline text={story.title} /></h2>
@@ -585,7 +429,7 @@ export default function Home() {
                     </button>
                     {isActive && (
                       <div className="interface-preview" id={`feature-panel-${feature.id}`}>
-                        <PlayCarousel tab={feature.id as PlayId} language={language} isRtl={isRtl} copy={copy.carousel}>
+                        <PlayCarousel slides={feature.slides} language={language} isRtl={isRtl} copy={copy.carousel}>
                           {(caption) => (
                             <div className="preview-copy">
                               <span className="kicker">{feature.meta}</span>
@@ -631,7 +475,7 @@ export default function Home() {
             </div>
             <div className="architecture-art">
               <div className="orbit orbit-one" /><div className="orbit orbit-two" />
-              <div className="architecture-core"><AudioWaveform size={42} /><span>REAL-TIME</span><b>{tester.localAudio}</b><small>ANDROID 7.0+</small></div>
+              <div className="architecture-core"><AudioWaveform size={42} /><span>{hood.coreTop ?? "REAL-TIME"}</span><b>{hood.coreLabel ?? "LOCAL AUDIO"}</b><small>{hood.coreBottom ?? "ANDROID 7.0+"}</small></div>
             </div>
           </div>
           {Array.isArray(hood.features) && hood.features.length > 0 ? (
@@ -658,9 +502,9 @@ export default function Home() {
             <div className="story-body">{justStart.body.map((paragraph: string, index: number) => <p key={index}>{paragraph}</p>)}</div>
             <p className="lead-line">{justStart.closing}</p>
           </div>
-          <div className="start-flow" aria-label={flowLabels[language].join(" → ")}>
+          <div className="start-flow" aria-label={flow.join(" → ")}>
             <div className="start-flow-line"><span className="start-flow-pulse" /></div>
-            <div className="start-flow-steps">{flowLabels[language].map((label, index) => <span key={label}><i>0{index + 1}</i><b>{label}</b></span>)}</div>
+            <div className="start-flow-steps">{flow.map((label, index) => <span key={label}><i>0{index + 1}</i><b>{label}</b></span>)}</div>
           </div>
         </section>
 
@@ -670,18 +514,18 @@ export default function Home() {
             <span className="kicker">{factory.kicker}</span>
             <div className="factory-pack-cover">
               <picture>
-                <source srcSet={`${factoryBoxWebp800} 800w, ${factoryBoxWebp} 1120w`} sizes="(max-width: 600px) calc(100vw - 40px), 560px" type="image/webp" />
-                <img src={factoryBoxJpg} alt={factory.coverAlt ?? "L Studio Pro pack covers side by side: Factory 64 with 64 presets on 8 pages, Drum Kits with 8 kits and 8 styles, and Exclusive with 11 drum packs"} width={1120} height={740} loading="lazy" decoding="async" />
+                <source srcSet={factoryImage.webpSet} sizes="(max-width: 600px) calc(100vw - 40px), 560px" type="image/webp" />
+                <img src={factoryImage.src} alt={factory.coverAlt ?? "L Studio Pro pack covers side by side: Factory 64 with 64 presets on 8 pages, Drum Kits with 8 kits and 8 styles, and Exclusive with 11 drum packs"} width={factoryImage.width} height={factoryImage.height} loading="lazy" decoding="async" />
               </picture>
             </div>
             <p className="factory-pack-lede">{factory.lede}</p>
             <p>{factory.shortText}</p>
             <p>{factory.description}</p>
-            <div className="factory-scales"><span>222</span><span>299</span><span>333</span><span>355</span><span>396</span><span>444</span><span>463</span><span>477 Hz</span></div>
+            <div className="factory-scales">{factoryArt.scales.map((scale, index) => <span key={index}>{scale}</span>)}</div>
             <div className="factory-pack-actions">
               <Link className="button button--primary" href="/factory-64">{factory.detailCta ?? "Explore Factory 64"} <ArrowUpRight size={17} /></Link>
               <Link className="button button--light" href="/factory-64/drums">{factory.drumsCta ?? "Drum kits"} <ArrowUpRight size={17} /></Link>
-              <Link className="button button--light" href="/exclusive-presets">{exclusivePresetsCta[language]} <ArrowUpRight size={17} /></Link>
+              <Link className="button button--light" href="/exclusive-presets">{factoryArt.presetsCta} <ArrowUpRight size={17} /></Link>
             </div>
           </div>
         </section>
@@ -696,13 +540,13 @@ export default function Home() {
             <div className="exclusive-home-actions">
               <span className="exclusive-status" role="status">{exclusive.comingSoon}</span>
               <Link className="button button--primary" href="/exclusive">{exclusive.homeCta} <ArrowUpRight size={17} /></Link>
-              <Link className="button button--light" href="/exclusive-presets">{exclusivePresetsCta[language]} <ArrowUpRight size={17} /></Link>
+              <Link className="button button--light" href="/exclusive-presets">{exclusiveArt.presetsCta} <ArrowUpRight size={17} /></Link>
             </div>
           </div>
           <Link className="exclusive-home-fan" href="/exclusive">
             <picture>
-              <source srcSet={`${exclusiveFan.webp960} 960w, ${exclusiveFan.webp} 1920w`} sizes="(max-width: 1240px) calc(100vw - 40px), 1200px" type="image/webp" />
-              <img src={exclusiveFan.jpg} alt={exclusive.homeImageAlt ?? exclusiveDefaults[language].homeImageAlt} width={1920} height={1080} loading="lazy" decoding="async" />
+              <source srcSet={fanImage.webpSet} sizes="(max-width: 1240px) calc(100vw - 40px), 1200px" type="image/webp" />
+              <img src={fanImage.src} alt={exclusive.homeImageAlt ?? exclusiveDefaults[language].homeImageAlt} width={fanImage.width} height={fanImage.height} loading="lazy" decoding="async" />
             </picture>
           </Link>
         </section>
@@ -732,7 +576,7 @@ export default function Home() {
           <span className="kicker">{finalCta.kicker}</span>
           <h2><Headline text={finalCta.title} /></h2>
           <p>{finalCta.body}</p>
-          <div className="teaser-video"><video controls playsInline preload="metadata" src={`${import.meta.env.BASE_URL}assets/teaser.mp4`} aria-label="L Studio Factory Pack teaser" /></div>
+          <div className="teaser-video"><video controls playsInline preload="metadata" src={assetUrl(teaser.video)} aria-label={teaser.videoAlt} /></div>
           <p className="launch-note"><strong>{launch.headline}</strong> <span>{launch.price}</span></p>
         </section>
       </main>
@@ -744,7 +588,7 @@ export default function Home() {
           <PlayStoreBadge language={language} className="footer-play-badge" />
           <div className="footer-links"><a href="#features">{nav.features}</a><a href="#vision">{nav.vision}</a><a href="#faq">{nav.faq}</a><Link href="/guide">{nav.guide ?? "User guide"}</Link><Link href="/updates">{nav.updates ?? updates.navLabel ?? updatesNavLabel[language]}</Link><Link className="nav-exclusive" href="/exclusive">{nav.exclusive ?? exclusiveNavLabel[language]}</Link><Link href="/privacy">{nav.privacy}</Link><Link href="/terms">{nav.terms ?? "Terms"}</Link></div>
           <span className="footer-tagline">{footer.tagline}</span>
-          <span className="footer-copy">© 2026 L Studio</span>
+          <span className="footer-copy">{footerContent[language].copyright}</span>
         </div>
       </footer>
     </div>

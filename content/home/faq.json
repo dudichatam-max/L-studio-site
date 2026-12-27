@@ -1,0 +1,782 @@
+{
+  "he": {
+    "kicker": "06 / שאלות",
+    "title": "שאלות ותשובות",
+    "items": [
+      {
+        "question": "האפליקציה כבר בגוגל פליי?",
+        "answer": [
+          "L Studio Pro לאנדרואיד זמין עכשיו בחנות Google Play, בתשלום אחד, בלי מנוי ובלי רכישות בתוך האפליקציה. הגרסה הנוכחית היא 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה בשרשרת ולכל אחד EQ משלו, שמונה ערוצי תופים (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice) עם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עד 88 מקצבים לערכה, 64 פריסטי Factory וגם 128 פריסטי Exclusive, המיקסר האנלוגי והמאסטרינג. אין בה פרסומות, היא לא דורשת חשבון והיא לא מבקשת הרשאת אינטרנט, ולכן הכול רץ בטלפון, אופליין. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+          "קונים אותה דרך Google Play. האתר הזה לא מוכר את האפליקציה ואין בו כפתור הורדה."
+        ]
+      },
+      {
+        "question": "מה כלול ב Pro?",
+        "answer": [
+          "יש גרסה אחת של האפליקציה: Pro. זו האפליקציה המלאה: חבילת Factory עם 64 פריסטים, 128 פריסטי סאונד של Exclusive, ושמונה ערכות תופים, וגם אחת עשרה חבילות התופים של Exclusive, בלי עלות נוספת. ל Exclusive אין כפתור הורדה.",
+          "ב Pro אין פרסומות, אין מנוי, אין רכישות בתוך האפליקציה ואין צורך בהתחברות. הכול פתוח מההפעלה הראשונה, והסאמפלים והפריסטים כבר נמצאים בטלפון.",
+          "את חבילות Exclusive אפשר לראות בעמוד Exclusive באתר."
+        ]
+      },
+      {
+        "question": "על אילו מכשירים זה רץ, ובאילו שפות?",
+        "answer": [
+          "L Studio היא אפליקציה לאנדרואיד. היא דורשת Android 7.0 ומעלה. הגרסה הנוכחית היא 1.21. אין כרגע גרסה לאייפון.",
+          "האפליקציה נבדקה על טלפוני אנדרואיד שונים. היא לא נבדקה על טאבלטים, ולכן אין הבטחה לתמיכה בטאבלט.",
+          "בפלאפון האפליקציה נשארת זקופה, לאורך.",
+          "האפליקציה בארבע שפות: עברית, אנגלית, רוסית וערבית. מחליפים ב Settings, בשורה Language."
+        ]
+      },
+      {
+        "question": "האפליקציה עובדת בלי אינטרנט? מישהו רואה את המוזיקה שלי?",
+        "answer": [
+          "כן, היא עובדת בלי חיבור לאינטרנט. האפליקציה לא מבקשת הרשאת אינטרנט בכלל.",
+          "ההרשאות שהיא מצהירה עליהן הן מיקרופון, התראות ושירות הפעלת שמע ברקע. היא מבקשת את המיקרופון בפעם הראשונה שמקישים Rec, ואפשר לבטל אותו בכל רגע בהגדרות הטלפון.",
+          "ההקלטות, הפריסטים והסשנים נשארים בפלאפון או במקום שבחרתם לשמור אליו. באפליקציה אין פרסומות ואין איסוף נתוני שימוש."
+        ]
+      },
+      {
+        "question": "אני חדש בזה. מאיפה מתחילים?",
+        "answer": [
+          "פותחים ונוגעים. אין צורך בקורס.",
+          "ב Settings יש Show tutorial, סיור מודרך קצר באפליקציה.",
+          "במדריך למשתמש באתר יש תשעה נושאים, כולל המיקסר האנלוגי והמאסטרינג. בסוף כל נושא יש שלושה טיפים למתחילים וטיפ אחד למתקדמים."
+        ]
+      },
+      {
+        "question": "איך מקליטים ומשתפים את מה שיצרתי?",
+        "answer": [
+          "בשורה העליונה יש שני מקשים. WAV מקליט את מה ששומעים, כך שאפשר לשתף אותו בדיוק כמו שהוא נשמע. MIDI שומר את הנוטות שניגנתם על המקלדות, כך שאפשר לערוך אותן אחר כך.",
+          "מקישים פעם אחת כדי להתחיל ופעם נוספת כדי לעצור. אחרי עצירת MIDI הפלאפון שואל איפה לשמור את הקובץ. אחרי עצירת WAV נפתח חלון Recording finished עם Master this take, שפותח את חלון המאסטרינג, או Save as-is, ששואל איפה לשמור את קובץ WAV כמו שהוא. בזמן ההקלטה מופיע שעון זהב בדקות ושניות.",
+          "MIDI לא כולל את התופים, הלופים והמיקרופון. הוא כולל רק את מה שניגנתם על המקשים.",
+          "כדי לשמור ערוץ אחד של Looper או Mic כקובץ WAV, מקישים Save על אותו ערוץ. האפשרות What you hear שומרת את החלק הערוך עם ה EQ, האפקטים והפיידים כקובץ WAV של 24 ביט, והאפשרות Raw take שומרת את הטייק המקורי. Export שומר את כל הפרויקט.",
+          "חלון המאסטרינג מייצא את השיר המוגמר כ WAV ‏(24 ביט), MP3 ‏(320 kbps), FLAC ‏(24 ביט) או WAV ‏16 ביט 44.1 kHz, וגם Share WAV + MP3 שולח את שניהם. הקבצים נשארים בפלאפון."
+        ]
+      },
+      {
+        "question": "מה זה המיקסר האנלוגי וחלון המאסטרינג?",
+        "answer": [
+          "המיקסר האנלוגי נפתח בהקשה על LIVE SCOPE בראש המסך. לתופים, ללופר ולמיק יש ערוץ עם Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S ופיידר. ערוץ Master עובד על כל המיקס. SPECTRUM וגם MIX MAP מראים איפה הערוצים יושבים ואיפה הם מתנגשים. יש 8 פריסטים.",
+          "חלון המאסטרינג מסיים הקלטת WAV או שיר מיובא לקראת שירותי הסטרימינג. במצב Beginner בוחרים אחד משמונה סגנונות, מאזינים לגרסה A (לפני) ולגרסה B (הסגנון), ואז מקישים Start mastering ומייצאים. מצב Advanced פותח את Tone, Dynamics, Stereo וגם Loudness, עם יעד LUFS משלכם. החלון נפתח אחרי הקלטת WAV, עם Master this take, או מהשורה MASTERING בהגדרות.",
+          "שניהם חלק מגרסה 1.21 שנמצאת בחנות Google Play."
+        ]
+      },
+      {
+        "question": "אפשר להשתמש בצלילים ובקבצי אודיו משלי?",
+        "answer": [
+          "כן, בשורות התופים ובערוצי הלופר. לערוצי המיק אין Load: הם מקליטים מהמיקרופון, וגם Save כותב קובץ WAV.",
+          "תופים: במסך Drum, הקשה על שם שורה (Kick, Snare ועוד) פותחת רשימת צלילים. הלשוניות הן Factory, Exclusive, Genre וגם Custom, וב Voice יש גם Authentic. Load בשורה בוחר קובץ אודיו אחד אל Custom. LOAD בלשונית Custom בוחר קובץ אחד או כמה בבת אחת. לכל אחת מ 8 השורות יש בנק Custom משלה של עד 88 סאמפלים, וגם Genre מחזיק עד 120. הסאמפלים יושבים 4 בעמוד. אפשר לחתוך כל סאמפל ולעצב אותו עם GAIN מ ‎-18 dB עד ‎+18 dB, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH וגם CUTOFF. COPY מעתיק את הסאמפל, את החיתוך ואת הכפתורים האלה. PASTE מוסיף אותו בסוף Custom או Genre.",
+          "לופר: Load בערוץ בוחר קובץ אודיו לערוץ הזה ומחליף את ההקלטה שבו. Redo לא יחזיר את ההקלטה הקודמת. יש 32 ערוצים, קובץ אחד בכל ערוץ.",
+          "אילו קבצים: כל קובץ אודיו שהאנדרואיד בפלאפון שלכם יודע לנגן ולפענח. ל L Studio אין רשימת פורמטים משלה, ולכן פורמט שהטלפון לא מפענח נכשל עם הודעה (Could not load audio או Could not load the audio file).",
+          "איך הקובץ נקרא: קובץ סטריאו מעורבב למונו. כל קצב דגימה מומר לקצב של האפליקציה, שהוא קצב יציאת האודיו של הטלפון (44.1 kHz אם הטלפון לא מדווח).",
+          "אורך: בשורת תופים, מקובץ ארוך מ 30 שניות נשמרות 30 השניות הראשונות, והאפליקציה מודיעה על כך. בערוץ לופר, קובץ ארוך מ 30:00 נחתך ב 30:00 בלי הודעה.",
+          "במצב LIVE הכפתור Load נעול. כדי לטעון, חוזרים ל PRO.",
+          "בזמן שקובץ נטען לערוץ לופר, חלון LOADING AUDIO מראה את ההתקדמות האמיתית, וגם CANCEL עוצר.",
+          "מאסטרינג: Import audio file בחלון המאסטרינג פותח שיר מהפלאפון (WAV, MP3, AAC, FLAC או M4A). הוא מפוענח בפלאפון ולא עולה לשום מקום."
+        ]
+      },
+      {
+        "question": "מה ההבדל בין Preset לבין סשן?",
+        "answer": [
+          "Preset שומר סאונד אחד, כולל אילו גלים דולקים, ולכל גל את האוקטבה, הגוון (EQ) והדפים 2 עד 4 שלו. הוא שומר גם את הגדרות Sound FX. לחיצה ארוכה על Presets שומרת מהר את הסאונד הנוכחי בפריסט שנטען.",
+          "סשן שומר את כל הפרויקט: הלופים, ערוצי המיק, התופים, הפריסטים, Sound FX, פריסטי התדרים, בחירות הסמפלים בתופים, סאמפלי Custom שהקצבים משתמשים בהם, יעדי הפד, המילים, והמיקסר האנלוגי עם 8 הפריסטים שלו. המאסטרינג שייך להקלטה אחת ולא נשמר בסשן.",
+          "האפשרות New session מזהירה קודם שעבודה שלא נשמרה, כולל ערכות Custom, תאבד. הכפתור Keep Presets שומר את פריסטי הסאונד, והכפתור Reset מחזיר את Factory 64. בשני המקרים ערוצי Looper וגם Mic מתרוקנים, והתופים חוזרים להגדרות ההתחלה."
+        ]
+      },
+      {
+        "question": "איך מגבים את העבודה או עוברים לטלפון חדש?",
+        "answer": [
+          "פותחים את Load Console מתוך Settings. Export all שומר את כל הסשנים בקובץ אחד, וגם Export selected שומר רק את הסשן המסומן. כדאי לשמור את הקובץ גם מחוץ לאפליקציה.",
+          "בפלאפון החדש משתמשים ב Import all או ב Import session ובוחרים את הקובץ. סשן מיובא עם שם שכבר קיים מקבל שם חדש, ולא מחליף את הקיים.",
+          "לפרויקט לופר או מיק בלבד יש Export וגם Import במסך שלו. לפריסטים ולסגנונות תופים יש Save, Export וגם Import בחלון שלהם."
+        ]
+      },
+      {
+        "question": "מה זה Load Console?",
+        "answer": [
+          "ב Settings, הקשה על Load פותחת את Load Console. כל סשן שמור הוא שורה עם מספר ושם, ומתחת לשם יש ארבעה מקשים: LOAD, SAVE, EDIT וגם X.",
+          "LOAD טוען את הסשן. לפני הטעינה האפליקציה שואלת, ושומרת גיבוי אוטומטי של הפריסטים וקיטי התופים הנוכחיים. SAVE מחליף את הסשן בהגדרה הנוכחית, אחרי שמאשרים ב Overwrite. EDIT משנה שם, וגם לחיצה ארוכה על השורה עושה את זה. X מוחק, אחרי שאלה.",
+          "בשמירה, בטעינה, בייצוא ובייבוא מופיע פס התקדמות עם אחוז אמיתי והודעת הצלחה או שגיאה ברורה. אי אפשר לסגור אותו בזמן שהפעולה רצה."
+        ]
+      },
+      {
+        "question": "יש פעולות נסתרות שכדאי להכיר?",
+        "answer": [
+          "כן. לכמה פעולות אין כפתור משלהן, רק לחיצה ארוכה או החזקה.",
+          "Presets (מסך Sound): לחיצה ארוכה שומרת מהר את הסאונד הנוכחי בפריסט שנטען.",
+          "מקש גל במסך Sound: לחיצה ארוכה פותחת את לוח הגל, עם האוקטבה, הגוון (EQ) ודפים 1 עד 4.",
+          "מספר מקצב במסך Drum: לחיצה ארוכה פותחת את Pattern repeats, עם COPY וגם PASTE. בכל ערכה יש עד 88 מקצבים, והשורה נגללת.",
+          "Drum Kits (מסך Drum): החזקה פותחת Random genre, ובו בוחרים את הז'אנר ש RANDOM משתמש בו.",
+          "פריסט ב Sound FX, ב Drum FX, ב Looper FX או ב Mic FX: לחיצה ארוכה פותחת Amount, EQ, Transpose וגם Reverb לפריסט הזה.",
+          "שורת סשן ב Load Console: לחיצה ארוכה משנה שם.",
+          "תיבת מקצב ב Loop Editor או ב Mic Editor: לחיצה ארוכה בוחרת כמה פעמים המקצב הזה חוזר, עד 88, וגם KEEP PLAYING.",
+          "1/4, 1/8, 1/16 וגם 1/32 בפד ובמסך Drum: מחזיקים כדי לחזור בקצב BPM של התופים, ומשחררים כדי להפסיק. החזקת STOP מנמיכה ומשתיקה.",
+          "מספר פריסט במיקסר האנלוגי: לחיצה ארוכה משנה את השם שלו. הקשה כפולה על פיידר מחזירה אותו ל 0 dB.",
+          "B בחלון המאסטרינג: מחזיקים כדי להשוות עם A. סגנון שמור (My style): לחיצה ארוכה מוחקת אותו.",
+          "המספר מתחת לנוב: הקשה עליו פותחת תיבה להקלדת ערך מדויק."
+        ]
+      },
+      {
+        "question": "איך הופכים כמה מקצבי תופים לשיר שלם?",
+        "answer": [
+          "לוחצים לחיצה ארוכה על מספר מקצב, פותחים Pattern repeats ובוחרים 1 עד 10 חזרות, מקלידים עד 88, או בוחרים אינסוף או Default. נותנים למקצבים 1, 2 וגם 3 את הערך 4, והתופים מנגנים את מקצב 1 ארבע פעמים, אחר כך 2, אחר כך 3, וחוזרים ל 1.",
+          "מקצבים שנשארו על Default מדולגים. אינסוף נשאר על המקצב עד שמשנים.",
+          "כדי להעתיק מקצב: לוחצים לחיצה ארוכה על המקצב שרוצים להעתיק ומקישים COPY. אחר כך לוחצים לחיצה ארוכה על המקצב שרוצים לשנות ומקישים PASTE. ההדבקה מחליפה צעדים, סאמפלים, עוצמות וכפתורי סאונד, והמקצב שומר את מספר החזרות, BPM והסווינג שלו. REDO מבטל הדבקה.",
+          "גם ערוצי לופר יכולים ללכת אחרי המקצבים: ב Loop Editor מדליקים תיבות מקצב, והערוץ מנגן רק כשהתופים על אחד המקצבים האלה. עם KEEP PLAYING דולק, ההקלטה תמיד מתנגנת עד הסוף, גם כשהתופים ממשיכים הלאה."
+        ]
+      },
+      {
+        "question": "מה זה PRO וגם LIVE בשורה העליונה?",
+        "answer": [
+          "PRO הוא המצב הרגיל, עם הכול פתוח. LIVE נועל כמה כפתורים כדי שתוכלו להתרכז בנגינה, וכדי שהקשה בטעות לא תמחק הקלטה ולא תטען קובץ.",
+          "LIVE נועל Clear בערוצי הלופר והמיק, Load בשורות התופים ובערוצי הלופר, טעינה, שינוי שם, מחיקה וגם הדבקה של סאמפלי Custom בתופים, שמות של ערוצים, Import והקלדת מספר על נוב. במיקסר האנלוגי הוא נועל שינוי שם של פריסט.",
+          "הוא משאיר פתוחים Rec, Play, Stop, השתקה וסולו, Save, Export, מעבר בין עמודים, פריסטים, החלפת קיט תופים וכל מה שמנגנים. הקשה נוספת על הכפתור מחזירה ל PRO."
+        ]
+      },
+      {
+        "question": "מחקתי הקלטה או הקלטתי מעליה בטעות. אפשר להחזיר?",
+        "answer": [
+          "כן. במסכי Loop וגם Mic יש מקש Redo ליד מקשי העמודים. הוא מחזיר את ההקלטה האחרונה שאיבדתם במסך הזה: כזו שנמחקה, שהוקלט עליה או שנחתכה בעורך. הוא לא עובד בזמן שהערוץ עסוק.",
+          "לכל אחד מהם, הלופר והמיק, יש שחזור נפרד.",
+          "במסך Drum, REDO בכותרת חוזר צעד אחד אחורה בכל הקשה: צעדים, סאמפלים, עוצמות, שמאל וימין, נובי הסאונד והמקצב, כולל CLEAR והדבקה."
+        ]
+      },
+      {
+        "question": "איך עובד Custom Frequency? אפשר לכוון סקאלה משלי?",
+        "answer": [
+          "כן. ב Settings, השורה הראשונה Custom Frequency פותחת Tune frequencies (Hz). לכל קליד יש תדר ב Hz, ואפשר לכוון אותו לתדר שרוצים. הקלידים מתחילים על 222, 299, 333, 355, 396, 444, 463 וגם 477 Hz.",
+          "אם אתם רוצים נקודת התחלה, יש תבניות: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd וגם Pentatonic, עם D על 261 Hz. הקשה על שם מפעילה את התבנית.",
+          "ב My Presets יש 8 כפתורים עם שמות שאתם בוחרים. Save שומר בהם את התדרים הנוכחיים, ופריסטי התדרים נשמרים גם בסשן.",
+          "המקש Key במסך Sound הוא משהו אחר: הוא רק מסמן אילו מקשים שייכים לסקאלה, ולא משנה אף תדר."
+        ]
+      },
+      {
+        "question": "אפשר לשמור נגינה מיקרוטונאלית ב MIDI? אפשר לחבר מקלדת MIDI?",
+        "answer": [
+          "כן, אבל זו הקלטה שנשמרת לקובץ. מקש MIDI שומר קובץ MIDI של הנוטות שניגנתם על המקלדות. כל תו נשמר כנוטה הקרובה אליו ועוד Pitch Bend שמחזיר את ההפרש מהתדר המדויק. הקובץ מניח טווח Pitch Bend של שני חצאי טונים.",
+          "כדי לשמוע את הכוונון המיקרוטונאלי, התוכנה שפותחת את הקובץ צריכה לתמוך ב Pitch Bend ולהיות מוגדרת לשני חצאי טונים. תווים שמוחזקים יחד מקבלים כל אחד ערוץ MIDI משלו, כדי שכל אחד ישמור על הכיפוף שלו.",
+          "בינתיים ל L Studio אין תמיכה במקלדת MIDI חיצונית, ואין MIDI חי, לא כניסה ולא יציאה. זה מתוכנן לעתיד, בלי תאריך."
+        ]
+      },
+      {
+        "question": "ההקלטה מהמיקרופון שקטה או מחזירה סאונד. מה עושים?",
+        "answer": [
+          "אם היא שקטה: מגבירים את Gain, שנע מ 1x עד 4x ומתחיל ב 2x. אחר כך בודקים את Vol של הערוץ, מ 0% עד 100%. אחרי שיש הקלטה, מקישים על הוויזואלייזר של הערוץ ופותחים את Mic Editor: ב GAIN הערך 50 הוא הווליום המקורי, וגם 100 מוסיף 12 dB.",
+          "אם יש החזר סאונד: כש Monitor דולק, משתמשים באוזניות. בלי אוזניות הטלפון מזהיר מהחזר מהרמקול.",
+          "הכפתורים Gain, HPF, Gate, Low, Pres וגם Comp בשורת הכניסה מעצבים את הטייק כבר בהקלטה. הכפתור HPF חותך רעם נמוך, בטווח של 40 Hz עד 240 Hz. בפעם הראשונה שמקישים Rec הטלפון מבקש גישה למיקרופון. אם סירבתם, מאשרים אותה בהגדרות הטלפון."
+        ]
+      },
+      {
+        "question": "כמה ערוצים יש, ומה המגבלות?",
+        "answer": [
+          "לופר: 32 ערוצים, כלומר 8 עמודים וגם 4 ערוצים בכל עמוד. הקלטה יכולה להימשך עד 30 דקות, וב 30:00 היא נעצרת לבד.",
+          "מיקרופון: שישה ערוצים בשני עמודים. הקלטה יכולה להימשך עד 30 דקות בכל ערוץ. בסוף הזמן היא נעצרת לבד, והטייק נשמר.",
+          "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 88 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק Custom של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
+          "פריסטים: 64 משבצות Factory, 128 משבצות Exclusive, ועמודי Custom שמוסיפים, עד 33. מיקסר אנלוגי: שלושה ערוצים (תופים, לופר, מיקרופון) וערוץ מאסטר, עם 8 פריסטים. מאסטרינג: 8 סגנונות ועד 12 סגנונות שמורים משלכם (My style)."
+        ]
+      },
+      {
+        "question": "יש השהיה באודיו או חריקות. מה אפשר לעשות?",
+        "answer": [
+          "L Studio מבקשת מאנדרואיד אודיו בהשהיה נמוכה באנדרואיד 8.0 ומעלה. באנדרואיד 7.0 וגם 7.1 היא רצה בלי הבקשה הזאת, ולכן ההשהיה יכולה להיות גדולה יותר.",
+          "ההשהיה תלויה גם בפלאפון עצמו. ב Settings, מתחת ל Factory 64, Benchmark פותח כלי בדיקת אודיו.",
+          "אם החריקות או ההשהיה לא עוברות, כתבו לתמיכה עם דגם הטלפון, גרסת האנדרואיד וגרסת האפליקציה.",
+          "אם צליל נתקע, השורה Panic, האחרונה בהגדרות, משתיקה הכול בבת אחת ולא מוחקת כלום."
+        ]
+      },
+      {
+        "question": "איך מקבלים עזרה, ומה לגבי החזר כספי?",
+        "answer": [
+          "כותבים ל dudichatam@gmail.com. כדאי לצרף דגם טלפון, גרסת אנדרואיד, גרסת אפליקציה ומה עשיתם.",
+          "האתר הזה לא מוכר כלום ואין בו מדיניות החזר משלו. הרכישה היא דרך Google Play, ולשאלות על רכישה אפשר לכתוב לאותה כתובת.",
+          "מה השתנה בכל גרסה אפשר לראות בעמוד Updates באתר."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "kicker": "06 / FAQ",
+    "title": "Questions and answers",
+    "items": [
+      {
+        "question": "Is L Studio on Google Play yet?",
+        "answer": [
+          "L Studio Pro for Android is available now on Google Play as a one time purchase, with no subscription and no in-app purchases. The current version is 1.21. It has twenty Sound FX worlds, up to four in a chain, each with its own EQ, eight drum channels (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 and Voice) with 4,754 drum samples on the device in 16 styles, up to 88 rhythms per kit, 64 Factory and 128 Exclusive presets, the Analog Mixer, and Mastering. It has no ads, needs no account, and asks for no internet permission, so everything runs offline on your phone. New versions arrive as automatic updates through Google Play once they are approved.",
+          "You buy it through Google Play. This website does not sell the app and has no download button."
+        ]
+      },
+      {
+        "question": "What does Pro include?",
+        "answer": [
+          "There is a single version of the app: Pro. It is the whole app: the Factory Pack with 64 presets, 128 Exclusive sound presets, and eight drum kits, and also the eleven Exclusive drum packs, at no extra cost. There is no download button for Exclusive.",
+          "Pro has no ads, no subscription, no in-app purchases, and no sign-in. Everything in it is open from the first launch, and the samples and presets are already on your phone.",
+          "You can see the Exclusive packs on the Exclusive page of this site."
+        ]
+      },
+      {
+        "question": "Which devices does it run on, and in which languages?",
+        "answer": [
+          "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.21. There is no iPhone version for now.",
+          "It was tested on various Android phones. It was not tested on tablets, so tablet support is not promised.",
+          "On a phone the app stays upright, in portrait.",
+          "The app comes in four languages: English, Hebrew, Russian, and Arabic. You switch in Settings, on the Language row."
+        ]
+      },
+      {
+        "question": "Does it work offline? Does anyone see my music?",
+        "answer": [
+          "Yes, it works without an internet connection. The app does not ask for internet access at all.",
+          "The permissions it declares are the microphone, notifications, and a foreground audio playback service. It asks for the microphone the first time you tap Rec, and you can take that back at any time in your phone's settings.",
+          "Your recordings, presets, and sessions stay on your phone, or wherever you choose to save them. The app has no ads and no analytics."
+        ]
+      },
+      {
+        "question": "I'm new to this. Where do I start?",
+        "answer": [
+          "Open the app and touch things. You don't need a course.",
+          "In Settings, Show tutorial starts a short guided tour.",
+          "The user guide on this site has nine topics, including the Analog Mixer and Mastering. Each one ends with three tips for beginners and one tip for advanced users."
+        ]
+      },
+      {
+        "question": "How do I record and share what I made?",
+        "answer": [
+          "The top bar has two keys. WAV records what you hear, so you can share it exactly as it sounds. MIDI saves the notes you played on the keyboards, so you can edit them later.",
+          "Tap once to start and once more to stop. After MIDI stops, the phone asks where to save the file. After WAV stops, a Recording finished window offers Master this take, which opens the Mastering window, or Save as-is, which asks where to save the plain WAV. While recording, a gold clock shows minutes and seconds.",
+          "MIDI does not include the drums, the loops, or the microphone. It holds only what you played on the keys.",
+          "To save one Looper or Mic channel as a WAV file, use Save on that channel. What you hear saves the edited part with its EQ, FX and fades as a 24-bit WAV, and Raw take saves the original take. Export saves the whole project.",
+          "The Mastering window exports the finished song as WAV (24-bit), MP3 (320 kbps), FLAC (24-bit), or WAV 16-bit 44.1 kHz, and Share WAV + MP3 sends both. The files stay on your phone."
+        ]
+      },
+      {
+        "question": "What are the Analog Mixer and the Mastering window?",
+        "answer": [
+          "The Analog Mixer opens with a tap on LIVE SCOPE at the top of the screen. Drums, Looper, and Mic each have a strip with Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S, and a fader. The Master strip works on the whole mix. SPECTRUM and MIX MAP show where the channels sit and where they clash. There are 8 presets.",
+          "The Mastering window finishes a WAV recording or an imported song for streaming. In Beginner, pick one of 8 styles, listen to A (before) and B (the style), then tap Start mastering and export. Advanced opens Tone, Dynamics, Stereo and Loudness, with your own LUFS target. It opens after a WAV recording (Master this take) or from MASTERING in Settings.",
+          "Both are part of version 1.21 on Google Play."
+        ]
+      },
+      {
+        "question": "Can I use my own sounds and audio files?",
+        "answer": [
+          "Yes, on the Drum rows and on the Looper channels. Mic channels have no Load: they record from the microphone, and Save writes a WAV file.",
+          "Drums: on the Drum screen, a tap on a row name (Kick, Snare, and so on) opens a sound list. The tabs are Factory, Exclusive, Genre, and Custom, and Voice also has Authentic. Load on the row picks one audio file into Custom. LOAD on the Custom tab picks one or several at once. Each of the 8 rows has its own Custom bank of up to 88 samples, and Genre holds up to 120. Samples sit 4 to a page. You can trim any sample and shape it with GAIN from -18 dB to +18 dB, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH, and CUTOFF. COPY copies the sample, its trim, and those knobs. PASTE adds it to the end of Custom or Genre.",
+          "Looper: Load on a channel picks an audio file for that channel and replaces the take on it. Redo can't bring the old take back. There are 32 channels, one file each.",
+          "Which files: any audio file that your phone's Android can play and decode. L Studio has no format list of its own, so a format your phone can't decode fails with a message (Could not load audio, or Could not load the audio file).",
+          "How it is read: a stereo file is mixed down to mono. Any sample rate is converted to the app's rate, which is your phone's audio output rate (44.1 kHz if the phone doesn't report one).",
+          "Length: for a drum row, a file longer than 30 seconds keeps its first 30 seconds, and the app tells you. For a Looper channel, a file longer than 30:00 is cut at 30:00 with no message.",
+          "In LIVE mode Load is locked. Go back to PRO to load.",
+          "While a file loads into a Looper channel, a LOADING AUDIO window shows the real progress, and CANCEL stops it.",
+          "Mastering: Import audio file in the Mastering window opens a song from the phone (WAV, MP3, AAC, FLAC, or M4A). It is decoded on the phone and never uploaded."
+        ]
+      },
+      {
+        "question": "What's the difference between a Preset and a Session?",
+        "answer": [
+          "A Preset saves one sound, including which waves are on and, for each wave, its octave, its EQ, and its pages 2 to 4. It also keeps the Sound FX settings. A long-press on Presets quick-saves the current sound into the preset that is loaded.",
+          "A Session saves the whole project: the loops, the Mic channels, the drums, the presets, the Sound FX, the frequency presets, the drum sample picks, the Custom drum samples your rhythms use, the Pad targets, the lyrics, and the Analog Mixer with its 8 presets. Mastering is per take and is not saved in the session.",
+          "New session first warns that unsaved work, including Custom kits, will be lost. Keep Presets keeps your sound presets, and Reset brings back Factory 64. Both empty the Looper and Mic channels and set the drums back to their defaults."
+        ]
+      },
+      {
+        "question": "How do I back up my work or move to a new phone?",
+        "answer": [
+          "Open the Load Console from Settings. Export all saves every session as one file, and Export selected saves only the highlighted session. Keep the file somewhere outside the app too.",
+          "On the new phone, use Import all or Import session and pick the file. An imported session whose name already exists gets a new name and does not replace the old one.",
+          "A Looper or Mic project alone has Export and Import on its own screen. Presets and drum styles have their own Save, Export, and Import in their windows."
+        ]
+      },
+      {
+        "question": "What is the Load Console?",
+        "answer": [
+          "In Settings, a tap on Load opens the Load Console. Each saved session is a row with a number and a name, and under the name are four keys: LOAD, SAVE, EDIT, and X.",
+          "LOAD loads the session. Before it loads, the app asks first and keeps an automatic backup of your current presets and drum kits. SAVE replaces the session with your current setup, after you confirm with Overwrite. EDIT renames it, and so does a long-press on the row. X deletes it, after a question.",
+          "Saving, loading, exporting, and importing show a progress bar with the real percent and a clear success or error message. You can't close it while the job runs."
+        ]
+      },
+      {
+        "question": "Are there hidden actions worth knowing?",
+        "answer": [
+          "Yes. Some actions have no button of their own, only a long-press or a hold.",
+          "Presets (Sound screen): a long-press quick-saves the current sound into the loaded preset.",
+          "A wave key on the Sound screen: a long-press opens its wave panel, with the octave, the EQ, and pages 1 to 4.",
+          "A rhythm number on the Drum screen: a long-press opens Pattern repeats, with COPY and PASTE. A kit holds up to 88 rhythms, and the row scrolls.",
+          "Drum Kits (Drum screen): hold it to open Random genre, where you pick the genre that RANDOM uses.",
+          "A preset in Sound FX, Drum FX, Looper FX, or Mic FX: a long-press opens Amount, EQ, Transpose, and Reverb for that preset.",
+          "A session row in the Load Console: a long-press renames it.",
+          "A rhythm box in Loop Editor or Mic Editor: a long-press picks how many times that rhythm repeats, up to 88, and KEEP PLAYING.",
+          "1/4, 1/8, 1/16, and 1/32 on the Pad and on the Drum screen: hold to repeat at the drum BPM, release to stop. Hold STOP to fade out.",
+          "A preset number in the Analog Mixer: a long-press renames it. A double-tap on a fader sets it to 0 dB.",
+          "B in the Mastering window: hold it to compare with A. A saved My style: a long-press deletes it.",
+          "The number under a knob: a tap opens a box where you type an exact value."
+        ]
+      },
+      {
+        "question": "How do I turn a few drum rhythms into a whole song?",
+        "answer": [
+          "Long-press a rhythm number to open Pattern repeats and pick 1 to 10 repeats, type up to 88, or pick infinity or Default. Give rhythms 1, 2, and 3 the value 4, and the drums play rhythm 1 four times, then 2, then 3, and back to 1.",
+          "Rhythms left on Default are skipped. Infinity stays on that rhythm until you change it.",
+          "To copy a rhythm: long-press the rhythm you want to copy and tap COPY. Then long-press the rhythm you want to change and tap PASTE. The paste replaces its steps, samples, volumes, and sound knobs, and that rhythm keeps its own repeat count, BPM, and swing. REDO undoes a paste.",
+          "Looper channels can follow the rhythms too: turn on rhythm boxes in Loop Editor, and the channel plays only while the drums are on one of those rhythms. With KEEP PLAYING on, the take always plays to its end, even when the drums move on."
+        ]
+      },
+      {
+        "question": "What are PRO and LIVE in the top bar?",
+        "answer": [
+          "PRO is the normal mode, with everything open. LIVE locks some buttons so you can focus on playing, and a stray tap can't clear a take or load a file.",
+          "LIVE locks Clear on Looper and Mic channels, Load on the drum rows and on Looper channels, loading, renaming, deleting, and pasting Custom drum samples, channel names, Import, and typing a number on a knob. In the Analog Mixer it locks renaming a preset.",
+          "It leaves open Rec, Play, Stop, mute and solo, Save, Export, switching pages, presets, switching drum kits, and everything you play. Another tap on the chip goes back to PRO."
+        ]
+      },
+      {
+        "question": "I cleared or recorded over a take by mistake. Can I get it back?",
+        "answer": [
+          "Yes. The Loop and Mic screens have a Redo key beside the page keys. It brings back the take you lost most recently on that screen: one you cleared, recorded over, or trimmed in the editor. It does not work while that channel is busy.",
+          "The Looper and the Mic each keep their own restore.",
+          "On the Drum screen, REDO in the header steps back one change per tap: steps, samples, volumes, left and right, sound knobs, and the rhythm, including CLEAR and paste."
+        ]
+      },
+      {
+        "question": "How does Custom Frequency work? Can I tune my own scale?",
+        "answer": [
+          "Yes. In Settings, the first row, Custom Frequency, opens Tune frequencies (Hz). Every key shows its frequency in Hz, and you can set it to the frequency you want. The keys start at 222, 299, 333, 355, 396, 444, 463, and 477 Hz.",
+          "If you want a starting point, there are templates: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd, and Pentatonic, with D at 261 Hz. A tap on a name applies it.",
+          "My Presets has 8 buttons with names you choose. Save stores the current frequencies in them, and the frequency presets are also saved in a session.",
+          "The Key key on the Sound screen is something else: it only marks which keys belong to a scale. It does not change any frequency."
+        ]
+      },
+      {
+        "question": "Can I save microtonal playing in MIDI? Can I connect a MIDI keyboard?",
+        "answer": [
+          "Yes, but it is a recording saved to a file. The MIDI key saves a .mid file of the notes you played on the keyboards. Each note is saved as the nearest note plus a Pitch Bend that restores the offset from the exact frequency. The file assumes a Pitch Bend range of two semitones.",
+          "To hear the microtonal tuning, the program that opens the file must support Pitch Bend and be set to two semitones. Notes held together each get their own MIDI channel, so each keeps its own bend.",
+          "For now, L Studio does not support an external MIDI keyboard, and it has no live MIDI, neither input nor output. This is planned for later, with no date yet."
+        ]
+      },
+      {
+        "question": "My mic recording is quiet, or it feeds back. What do I do?",
+        "answer": [
+          "Quiet: raise Gain, which runs from 1x to 4x and starts at 2x. Then check the channel's Vol, from 0% to 100%. After a take exists, tap the channel's visualizer to open Mic Editor: in GAIN, 50 is the original level and 100 adds 12 dB.",
+          "Feedback: when Monitor is on, use headphones. Without headphones the phone warns about speaker feedback.",
+          "Gain, HPF, Gate, Low, Pres and Comp in the input row shape the take as it is recorded. HPF cuts low rumble, from 40 Hz to 240 Hz. The first time you tap Rec, the phone asks for the microphone. If you said no, allow it in your phone's settings."
+        ]
+      },
+      {
+        "question": "How many channels are there, and what are the limits?",
+        "answer": [
+          "Looper: 32 channels, which is 8 pages with 4 channels on each. A recording can run up to 30 minutes, and at 30:00 it stops by itself.",
+          "Mic: six channels on two pages. A recording can run up to 30 minutes on every channel. At the limit it stops by itself and keeps the take.",
+          "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 88 rhythms in each kit, and 16 steps in each row. Each row also has a Custom bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
+          "Presets: 64 Factory slots, 128 Exclusive slots, and Custom pages you add, up to 33. Analog Mixer: three channel strips (Drums, Looper, Mic) and a Master strip, with 8 presets. Mastering: 8 styles and up to 12 saved My styles."
+        ]
+      },
+      {
+        "question": "There is audio delay or crackling. What can I do?",
+        "answer": [
+          "L Studio asks Android for low-latency audio on Android 8.0 and newer. On Android 7.0 and 7.1 it runs without that request, so the delay can be larger.",
+          "The delay also depends on the phone itself. In Settings, under Factory 64, Benchmark opens an audio test tool.",
+          "If the crackling or delay does not go away, write to support with your phone model, Android version, and app version.",
+          "If a sound gets stuck, Panic, the last row in Settings, silences everything at once and deletes nothing."
+        ]
+      },
+      {
+        "question": "How do I get help, and what about refunds?",
+        "answer": [
+          "Write to dudichatam@gmail.com. It helps to include your phone model, Android version, app version, and what you did.",
+          "This website sells nothing and has no refund policy of its own. The purchase goes through Google Play, and for questions about a purchase you can write to the same address.",
+          "The Updates page on this site shows what changed in each version."
+        ]
+      }
+    ]
+  },
+  "ru": {
+    "kicker": "06 / ВОПРОСЫ",
+    "title": "Вопросы и ответы",
+    "items": [
+      {
+        "question": "L Studio уже в Google Play?",
+        "answer": [
+          "L Studio Pro для Android уже доступен в Google Play, одной покупкой, без подписки и без встроенных покупок. Текущая версия 1.21. В ней двадцать миров Sound FX, до четырёх в цепочке, у каждого свой EQ, восемь каналов ударных (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice) и 4754 сэмпла ударных на устройстве в шестнадцати стилях, до 88 ритмов в каждом наборе, 64 пресета Factory и 128 пресетов Exclusive, Analog Mixer и мастеринг. В ней нет рекламы, не нужен аккаунт, и она не запрашивает разрешение на интернет, поэтому всё работает офлайн на телефоне. Новые версии приходят автоматическими обновлениями через Google Play после одобрения.",
+          "Купить приложение можно через Google Play. Этот сайт не продаёт приложение, и кнопки скачивания здесь нет."
+        ]
+      },
+      {
+        "question": "Что входит в Pro?",
+        "answer": [
+          "Версия приложения одна: Pro. Это всё приложение: Factory Pack с 64 пресетами, 128 звуковыми пресетами Exclusive и восемью наборами ударных, а также одиннадцать паков ударных Exclusive, без доплаты. Кнопки скачивания для Exclusive нет.",
+          "В Pro нет рекламы, подписки, встроенных покупок и входа в аккаунт. Всё открыто с первого запуска, а семплы и пресеты уже лежат в телефоне.",
+          "Паки Exclusive можно посмотреть на странице Exclusive этого сайта."
+        ]
+      },
+      {
+        "question": "На каких устройствах работает и на каких языках?",
+        "answer": [
+          "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.21. Версии для iPhone пока нет.",
+          "Приложение проверялось на разных телефонах с Android. На планшетах оно не проверялось, поэтому поддержка планшетов не обещается.",
+          "На телефоне приложение остаётся вертикальным, в портретной ориентации.",
+          "Приложение на четырёх языках: английском, иврите, русском и арабском. Язык меняется в Settings, в строке Language."
+        ]
+      },
+      {
+        "question": "Работает без интернета? Кто-нибудь видит мою музыку?",
+        "answer": [
+          "Да, оно работает без подключения к интернету. Приложение вообще не запрашивает доступ в интернет.",
+          "Оно объявляет разрешения на микрофон, уведомления и фоновую службу воспроизведения звука. Микрофон оно просит при первом нажатии на Rec, и его можно отозвать в любой момент в настройках телефона.",
+          "Ваши записи, пресеты и сессии остаются на телефоне или там, куда вы сами их сохранили. В приложении нет рекламы и нет сбора данных об использовании."
+        ]
+      },
+      {
+        "question": "Я новичок. С чего начать?",
+        "answer": [
+          "Откройте приложение и трогайте всё подряд. Курс не нужен.",
+          "В Settings пункт Show tutorial запускает короткий тур по приложению.",
+          "В руководстве на этом сайте девять тем, в том числе аналоговый микшер и мастеринг. В конце каждой темы три совета новичкам и один совет для продвинутых."
+        ]
+      },
+      {
+        "question": "Как записать и поделиться тем, что я сделал?",
+        "answer": [
+          "В верхней строке две клавиши. WAV записывает то, что вы слышите, так что можно поделиться звуком в точности как он звучит. MIDI сохраняет ноты, которые вы сыграли на клавиатурах, чтобы потом их можно было править.",
+          "Нажмите один раз, чтобы начать, и ещё раз, чтобы остановить. После остановки MIDI телефон спросит, куда сохранить файл. После остановки WAV открывается окно Recording finished: Master this take открывает окно мастеринга, а Save as-is спрашивает, куда сохранить WAV как есть. Во время записи золотые часы показывают минуты и секунды.",
+          "В MIDI не входят ударные, лупы и микрофон. Там только то, что вы играли на клавишах.",
+          "Чтобы сохранить один канал Looper или Mic как файл WAV, нажмите Save на этом канале. What you hear сохраняет отредактированную часть с EQ, FX и фейдами как 24-битный WAV, а Raw take сохраняет исходный тейк. Export сохраняет весь проект.",
+          "Окно мастеринга экспортирует готовую песню в WAV (24 бит), MP3 (320 kbps), FLAC (24 бит) или WAV 16 бит 44.1 kHz, а Share WAV + MP3 отправляет оба файла. Файлы остаются в телефоне."
+        ]
+      },
+      {
+        "question": "Что такое аналоговый микшер и окно мастеринга?",
+        "answer": [
+          "Аналоговый микшер открывается нажатием на LIVE SCOPE вверху экрана. У Drums, Looper и Mic есть канал с Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S и фейдером. Канал Master работает со всем миксом. SPECTRUM и MIX MAP показывают, где звучат каналы и где они мешают друг другу. Есть 8 пресетов.",
+          "Окно мастеринга доводит запись WAV или импортированную песню до стриминга. В Beginner выберите один из 8 стилей, послушайте A (до) и B (стиль), затем нажмите Start mastering и экспортируйте. Advanced открывает Tone, Dynamics, Stereo и Loudness со своей целью LUFS. Окно открывается после записи WAV (Master this take) или из MASTERING в Settings.",
+          "Оба входят в версию 1.21 в Google Play."
+        ]
+      },
+      {
+        "question": "Можно использовать свои звуки и аудиофайлы?",
+        "answer": [
+          "Да, в рядах ударных и в каналах Looper. У каналов Mic кнопки Load нет: они записывают с микрофона, а Save сохраняет файл WAV.",
+          "Ударные: на экране Drum нажатие на название ряда (Kick, Snare и другие) открывает список звуков. Вкладки: Factory, Exclusive, Genre и Custom, а у Voice есть ещё Authentic. Load в ряду выбирает один аудиофайл в Custom. LOAD на вкладке Custom выбирает один или сразу несколько. У каждого из 8 рядов свой банк Custom до 88 сэмплов, а Genre вмещает до 120. Сэмплы стоят по 4 на странице. Любой сэмпл можно обрезать и настроить ручками GAIN от -18 дБ до +18 дБ, SQUEEZE, ATTACK, RELEASE, REVERB, SUSTAIN, PAN, PITCH, LOW, MID, HIGH и CUTOFF. COPY копирует сэмпл, его обрезку и эти ручки. PASTE добавляет его в конец Custom или Genre.",
+          "Looper: Load на канале выбирает аудиофайл для этого канала и заменяет запись на нём. Redo прежнюю запись не вернёт. Каналов 32, по одному файлу на канал.",
+          "Какие файлы: любой аудиофайл, который Android на вашем телефоне умеет воспроизводить и декодировать. Собственного списка форматов у L Studio нет, поэтому формат, который телефон не декодирует, не загрузится, и появится сообщение (Could not load audio или Could not load the audio file).",
+          "Как читается файл: стереофайл сводится в моно. Любая частота дискретизации преобразуется в частоту приложения, то есть частоту аудиовыхода телефона (44.1 kHz, если телефон её не сообщает).",
+          "Длина: для ряда ударных у файла длиннее 30 секунд остаются первые 30 секунд, и приложение об этом сообщает. Для канала Looper файл длиннее 30:00 обрезается на 30:00 без сообщения.",
+          "В режиме LIVE Load заблокирован. Чтобы загрузить, вернитесь в PRO.",
+          "Пока файл загружается в канал Looper, окно LOADING AUDIO показывает реальный прогресс, а CANCEL останавливает загрузку.",
+          "Мастеринг: Import audio file в окне мастеринга открывает песню с телефона (WAV, MP3, AAC, FLAC или M4A). Она декодируется на телефоне и никуда не загружается."
+        ]
+      },
+      {
+        "question": "В чём разница между Preset и сессией?",
+        "answer": [
+          "Preset сохраняет один звук: какие волны включены, а для каждой волны её октаву, EQ и страницы 2–4. Он также хранит настройки Sound FX. Долгое нажатие на Presets быстро сохраняет текущий звук в загруженный пресет.",
+          "Сессия сохраняет весь проект: лупы, каналы Mic, ударные, пресеты, Sound FX, пресеты частот, выбор сэмплов в ударных, сэмплы Custom, которые используют ритмы, цели Pad, текст песни и аналоговый микшер с его 8 пресетами. Мастеринг относится к одной записи и в сессии не сохраняется.",
+          "New session сначала предупреждает, что несохранённая работа, включая наборы Custom, пропадёт. Keep Presets оставляет ваши пресеты звука, а Reset возвращает Factory 64. В обоих случаях каналы Looper и Mic очищаются, а ударные возвращаются к исходным настройкам."
+        ]
+      },
+      {
+        "question": "Как сделать резервную копию или перейти на новый телефон?",
+        "answer": [
+          "Откройте Load Console из Settings. Export all сохраняет все сессии одним файлом, а Export selected только выделенную сессию. Храните файл ещё и вне приложения.",
+          "На новом телефоне используйте Import all или Import session и выберите файл. Импортированная сессия с уже существующим именем получает новое имя и не заменяет старую.",
+          "У проекта Looper или Mic отдельно есть Export и Import на его экране. У пресетов и стилей ударных есть свои Save, Export и Import в их окнах."
+        ]
+      },
+      {
+        "question": "Что такое Load Console?",
+        "answer": [
+          "В Settings нажатие на Load открывает Load Console. Каждая сохранённая сессия это строка с номером и именем, а под именем четыре клавиши: LOAD, SAVE, EDIT и X.",
+          "LOAD загружает сессию. Перед загрузкой приложение спрашивает и делает автоматическую копию ваших текущих пресетов и наборов ударных. SAVE заменяет сессию текущей настройкой после подтверждения в Overwrite. EDIT переименовывает, и долгое нажатие на строку делает то же самое. X удаляет после вопроса.",
+          "Сохранение, загрузка, экспорт и импорт показывают полосу прогресса с настоящим процентом и понятное сообщение об успехе или ошибке. Пока идёт работа, окно закрыть нельзя."
+        ]
+      },
+      {
+        "question": "Есть скрытые действия, которые стоит знать?",
+        "answer": [
+          "Да. У некоторых действий нет своей кнопки, только долгое нажатие или удержание.",
+          "Presets (экран Sound): долгое нажатие быстро сохраняет текущий звук в загруженный пресет.",
+          "Клавиша волны на экране Sound: долгое нажатие открывает панель волны с октавой, EQ и страницами 1–4.",
+          "Номер ритма на экране Drum: долгое нажатие открывает Pattern repeats с COPY и PASTE. В наборе до 88 ритмов, и ряд прокручивается.",
+          "Drum Kits (экран Drum): удержание открывает Random genre, где выбирается жанр для RANDOM.",
+          "Пресет в Sound FX, Drum FX, Looper FX или Mic FX: долгое нажатие открывает Amount, EQ, Transpose и Reverb для этого пресета.",
+          "Строка сессии в Load Console: долгое нажатие переименовывает.",
+          "Ячейка ритма в Loop Editor или Mic Editor: долгое нажатие выбирает, сколько раз этот ритм повторяется, до 88, и KEEP PLAYING.",
+          "1/4, 1/8, 1/16 и 1/32 на Pad и на экране Drum: удерживайте, чтобы повторять в темпе BPM ударных, отпустите, чтобы остановить. Удержание STOP приглушает звук.",
+          "Номер пресета в аналоговом микшере: долгое нажатие переименовывает его. Двойное нажатие на фейдер ставит его на 0 dB.",
+          "B в окне мастеринга: удерживайте, чтобы сравнить с A. Сохранённый My style: долгое нажатие удаляет его.",
+          "Число под ручкой: нажатие открывает окно, где можно ввести точное значение."
+        ]
+      },
+      {
+        "question": "Как превратить несколько ритмов ударных в целую песню?",
+        "answer": [
+          "Долгое нажатие на номер ритма открывает Pattern repeats: выберите от 1 до 10 повторов, введите до 88 или выберите бесконечность или Default. Задайте ритмам 1, 2 и 3 значение 4, и ударные сыграют ритм 1 четыре раза, потом 2, потом 3 и вернутся к 1.",
+          "Ритмы с Default пропускаются. Бесконечность остаётся на ритме, пока вы его не смените.",
+          "Чтобы скопировать ритм: долгое нажатие на ритм, который нужно скопировать, и COPY. Потом долгое нажатие на ритм, который нужно изменить, и PASTE. Вставка заменяет шаги, сэмплы, громкости и ручки звука, а у ритма остаются свои число повторов, BPM и свинг. REDO отменяет вставку.",
+          "Каналы Looper тоже могут идти за ритмами: включите ячейки ритма в Loop Editor, и канал играет только пока ударные на одном из этих ритмов. С включённым KEEP PLAYING запись всегда доигрывает до конца, даже когда ударные идут дальше."
+        ]
+      },
+      {
+        "question": "Что такое PRO и LIVE в верхней строке?",
+        "answer": [
+          "PRO обычный режим, где всё открыто. LIVE блокирует некоторые кнопки, чтобы вы могли сосредоточиться на игре, а случайное нажатие не стёрло запись и не загрузило файл.",
+          "LIVE блокирует Clear в каналах Looper и Mic, Load в рядах ударных и в каналах Looper, загрузку, переименование, удаление и вставку сэмплов Custom, имена каналов, Import и ввод числа на ручке. В аналоговом микшере он блокирует переименование пресета.",
+          "Открытыми остаются Rec, Play, Stop, mute и solo, Save, Export, переключение страниц, пресеты, смена наборов ударных и всё, что вы играете. Ещё одно нажатие на значок возвращает PRO."
+        ]
+      },
+      {
+        "question": "Я случайно стёр запись или записал поверх. Можно вернуть?",
+        "answer": [
+          "Да. На экранах Loop и Mic рядом с клавишами страниц есть клавиша Redo. Она возвращает запись, которую вы потеряли последней на этом экране: стёртую, записанную поверх или обрезанную в редакторе. Пока канал занят, она не работает.",
+          "У Looper и у Mic своё восстановление.",
+          "На экране Drum REDO в заголовке отступает на одно изменение за нажатие: шаги, сэмплы, громкости, левое и правое, ручки звука и ритм, включая CLEAR и вставку."
+        ]
+      },
+      {
+        "question": "Как работает Custom Frequency? Можно настроить свой строй?",
+        "answer": [
+          "Да. В Settings первая строка Custom Frequency открывает Tune frequencies (Hz). У каждой клавиши показана частота в Hz, и её можно задать любой. Клавиши начинают с 222, 299, 333, 355, 396, 444, 463 и 477 Hz.",
+          "Если нужна отправная точка, есть шаблоны: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd и Pentatonic, с D на 261 Hz. Нажатие на название применяет шаблон.",
+          "В My Presets 8 кнопок с именами на ваш выбор. Save сохраняет в них текущие частоты, а пресеты частот сохраняются и в сессии.",
+          "Клавиша Key на экране Sound это другое: она только отмечает, какие клавиши входят в гамму, и не меняет ни одной частоты."
+        ]
+      },
+      {
+        "question": "Можно сохранить микротональную игру в MIDI? Можно подключить MIDI-клавиатуру?",
+        "answer": [
+          "Да, но это запись в файл. Клавиша MIDI сохраняет файл MIDI с нотами, которые вы сыграли на клавиатурах. Каждый звук сохраняется как ближайшая нота плюс Pitch Bend, который возвращает отклонение от точной частоты. Файл рассчитан на диапазон Pitch Bend в два полутона.",
+          "Чтобы услышать микротональный строй, программа, открывающая файл, должна поддерживать Pitch Bend и быть настроена на два полутона. Ноты, которые звучат вместе, получают каждая свой канал MIDI, чтобы у каждой сохранился свой изгиб.",
+          "Пока L Studio не поддерживает внешнюю MIDI-клавиатуру, и в ней нет живого MIDI, ни входа, ни выхода. Это запланировано на потом, без даты."
+        ]
+      },
+      {
+        "question": "Запись с микрофона тихая или звук возвращается. Что делать?",
+        "answer": [
+          "Если тихо: увеличьте Gain, он идёт от 1x до 4x и начинается с 2x. Потом проверьте Vol канала, от 0% до 100%. Когда запись есть, нажмите на визуализатор канала и откройте Mic Editor: в GAIN значение 50 это исходный уровень, а 100 добавляет 12 dB.",
+          "Если звук возвращается: при включённом Monitor пользуйтесь наушниками. Без наушников телефон предупреждает об обратной связи через динамик.",
+          "Gain, HPF, Gate, Low, Pres и Comp во входной строке формируют тейк уже при записи. HPF срезает низкий гул, от 40 Hz до 240 Hz. При первом нажатии на Rec телефон просит доступ к микрофону. Если вы отказали, разрешите его в настройках телефона."
+        ]
+      },
+      {
+        "question": "Сколько есть каналов и какие ограничения?",
+        "answer": [
+          "Looper: 32 канала, то есть 8 страниц по 4 канала. Запись может идти до 30 минут, а на 30:00 она останавливается сама.",
+          "Mic: шесть каналов на двух страницах. Запись может длиться до 30 минут на каждом канале. На пределе она останавливается сама и сохраняет тейк.",
+          "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 88 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк Custom до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
+          "Пресеты: 64 ячейки Factory, 128 ячеек Exclusive и страницы Custom, которые вы добавляете, до 33. Analog Mixer: три канальные линейки (Drums, Looper, Mic) и линейка Master, с 8 пресетами. Мастеринг: 8 стилей и до 12 сохранённых My style."
+        ]
+      },
+      {
+        "question": "Есть задержка звука или треск. Что можно сделать?",
+        "answer": [
+          "L Studio просит у Android аудио с малой задержкой на Android 8.0 и новее. На Android 7.0 и 7.1 приложение работает без этого запроса, поэтому задержка может быть больше.",
+          "Задержка зависит и от самого телефона. В Settings, под Factory 64, Benchmark открывает инструмент проверки звука.",
+          "Если треск или задержка не проходят, напишите в поддержку: модель телефона, версия Android и версия приложения.",
+          "Если звук завис, Panic, последняя строка в Settings, сразу глушит всё и ничего не удаляет."
+        ]
+      },
+      {
+        "question": "Как получить помощь и что с возвратом денег?",
+        "answer": [
+          "Пишите на dudichatam@gmail.com. Полезно указать модель телефона, версию Android, версию приложения и что вы делали.",
+          "Этот сайт ничего не продаёт, и у него нет собственных правил возврата. Покупка идёт через Google Play, а с вопросами о покупке можно писать на тот же адрес.",
+          "Что изменилось в каждой версии, видно на странице Updates этого сайта."
+        ]
+      }
+    ]
+  },
+  "ar": {
+    "kicker": "06 / أسئلة",
+    "title": "أسئلة وأجوبة",
+    "items": [
+      {
+        "question": "هل L Studio على Google Play الآن؟",
+        "answer": [
+          "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة في سلسلة ولكل واحد EQ خاص به، وثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وحتى 88 إيقاعاً في كل طقم، و64 إعداد Factory و128 إعداد Exclusive، والميكسر التناظري والماسترنغ. بلا إعلانات وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+          "تشتريه عبر Google Play. هذا الموقع لا يبيع التطبيق وليس فيه زر تنزيل."
+        ]
+      },
+      {
+        "question": "ماذا يشمل Pro؟",
+        "answer": [
+          "للتطبيق نسخة واحدة: Pro. وهي التطبيق كله: Factory Pack بـ 64 Preset و128 إعداد صوت Exclusive وثماني مجموعات طبول، وكذلك إحدى عشرة حزمة طبول Exclusive، بلا تكلفة إضافية. لا يوجد زر تنزيل لـ Exclusive.",
+          "لا توجد في Pro إعلانات ولا اشتراك ولا مشتريات داخل التطبيق ولا تسجيل دخول. كل شيء مفتوح من أول تشغيل، والعيّنات والإعدادات موجودة على هاتفك مسبقاً.",
+          "يمكنك رؤية حزم Exclusive في صفحة Exclusive على هذا الموقع."
+        ]
+      },
+      {
+        "question": "على أي أجهزة يعمل وبأي لغات؟",
+        "answer": [
+          "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.21. لا توجد حالياً نسخة لآيفون.",
+          "جُرّب التطبيق على هواتف أندرويد مختلفة. ولم يُجرَّب على التابلت، لذلك لا نَعِد بدعم التابلت.",
+          "على الهاتف يبقى التطبيق قائماً، بوضع طولي.",
+          "التطبيق بأربع لغات: الإنجليزية والعبرية والروسية والعربية. تبدّل اللغة من Settings، في صف Language."
+        ]
+      },
+      {
+        "question": "هل يعمل دون إنترنت؟ هل يرى أحد موسيقاي؟",
+        "answer": [
+          "نعم، يعمل دون اتصال بالإنترنت. التطبيق لا يطلب إذن الإنترنت أصلاً.",
+          "الأذونات التي يعلنها هي الميكروفون والإشعارات وخدمة تشغيل صوت في الخلفية. يطلب الميكروفون عند أول ضغطة على Rec، ويمكنك سحبه في أي وقت من إعدادات الهاتف.",
+          "تسجيلاتك وPresets وجلساتك تبقى على هاتفك، أو في المكان الذي تختاره للحفظ. لا توجد إعلانات ولا جمع لبيانات الاستخدام في التطبيق."
+        ]
+      },
+      {
+        "question": "أنا مبتدئ. من أين أبدأ؟",
+        "answer": [
+          "افتح التطبيق والمس الأزرار. لا حاجة إلى دورة.",
+          "في Settings يبدأ Show tutorial جولة قصيرة في التطبيق.",
+          "في دليل المستخدم على هذا الموقع تسعة مواضيع، منها الميكسر التناظري والماسترنغ. ينتهي كل موضوع بثلاث نصائح للمبتدئين ونصيحة واحدة للمتقدمين."
+        ]
+      },
+      {
+        "question": "كيف أسجّل وأشارك ما صنعته؟",
+        "answer": [
+          "في الشريط العلوي مفتاحان. WAV يسجّل ما تسمعه، فتشاركه تماماً كما يبدو. MIDI يحفظ النوتات التي عزفتها على لوحتي المفاتيح، لتعدّلها لاحقاً.",
+          "اضغط مرة للبدء ومرة أخرى للإيقاف. بعد إيقاف MIDI يسأل الهاتف أين يحفظ الملف. بعد إيقاف WAV تُفتح نافذة Recording finished فيها Master this take الذي يفتح نافذة الماسترنغ، أو Save as-is الذي يسأل أين يحفظ ملف WAV كما هو. أثناء التسجيل تظهر ساعة ذهبية بالدقائق والثواني.",
+          "لا يتضمن MIDI الطبول ولا اللوبات ولا الميكروفون. فيه فقط ما عزفته على المفاتيح.",
+          "لحفظ قناة Looper أو Mic واحدة كملف WAV، استخدم Save على تلك القناة. What you hear يحفظ الجزء المحرَّر مع EQ والمؤثرات والتلاشي كملف WAV بدقة 24 بت، وRaw take يحفظ المقطع الأصلي. Export يحفظ المشروع كله.",
+          "تصدّر نافذة الماسترنغ الأغنية الجاهزة بصيغة WAV ‏(24 بت) أو MP3 ‏(320 kbps) أو FLAC ‏(24 بت) أو WAV ‏16 بت 44.1 kHz، وShare WAV + MP3 يرسل الاثنين. تبقى الملفات على هاتفك."
+        ]
+      },
+      {
+        "question": "ما الميكسر التناظري ونافذة الماسترنغ؟",
+        "answer": [
+          "يُفتح الميكسر التناظري بالنقر على LIVE SCOPE في أعلى الشاشة. لكل من Drums وLooper وMic قناة فيها Drive وHPF وHigh وMid وLow وComp وPan وWidth وM وS ومنزلق. قناة Master تعمل على المزيج كله. يُظهر SPECTRUM وMIX MAP أين تقع القنوات وأين تتصادم. وفيه 8 إعدادات.",
+          "تُنهي نافذة الماسترنغ تسجيل WAV أو أغنية مستوردة لخدمات البث. في Beginner اختر أحد 8 أساليب، واستمع إلى A (قبل) وB (الأسلوب)، ثم المس Start mastering وصدّر. يفتح Advanced كلاً من Tone وDynamics وStereo وLoudness مع هدف LUFS خاص بك. تُفتح النافذة بعد تسجيل WAV ‏(Master this take) أو من MASTERING في Settings.",
+          "كلاهما جزء من الإصدار 1.21 على Google Play."
+        ]
+      },
+      {
+        "question": "هل أستطيع استخدام أصواتي وملفاتي الصوتية؟",
+        "answer": [
+          "نعم، في صفوف الطبول وفي قنوات Looper. قنوات Mic ليس فيها Load: فهي تسجّل من الميكروفون، وSave يكتب ملف WAV.",
+          "الطبول: في شاشة Drum، الضغط على اسم صف (Kick وSnare وغيرهما) يفتح قائمة أصوات. التبويبات هي Factory وExclusive وGenre وCustom، وفي Voice يوجد أيضاً Authentic. يختار Load في الصف ملفاً صوتياً واحداً إلى Custom. يختار LOAD في تبويب Custom ملفاً واحداً أو عدة ملفات دفعة واحدة. لكل صف من الصفوف الثمانية بنك Custom خاص يصل إلى 88 عينة، ويسع Genre حتى 120. تقف العينات 4 في الصفحة. يمكنك قص أي عينة وتشكيلها بـ GAIN من ‎-18 dB إلى ‎+18 dB وSQUEEZE وATTACK وRELEASE وREVERB وSUSTAIN وPAN وPITCH وLOW وMID وHIGH وCUTOFF. ينسخ COPY العينة وقصّها وهذه المقابض. يضيف PASTE العينة في نهاية Custom أو Genre.",
+          "Looper: Load على قناة يختار ملفاً صوتياً لتلك القناة ويستبدل التسجيل الذي عليها. لن يعيد Redo التسجيل السابق. هناك 32 قناة، وملف واحد لكل قناة.",
+          "أي الملفات: أي ملف صوتي يستطيع أندرويد في هاتفك تشغيله وفك ترميزه. ليست لدى L Studio قائمة صيغ خاصة بها، لذلك تفشل الصيغة التي لا يفك الهاتف ترميزها مع رسالة (Could not load audio أو Could not load the audio file).",
+          "كيف يُقرأ الملف: الملف الستيريو يُدمج إلى أحادي. وأي معدل عيّنات يُحوَّل إلى معدل التطبيق، وهو معدل خرج الصوت في هاتفك (44.1 kHz إذا لم يُبلغ الهاتف عنه).",
+          "الطول: لصف الطبول، من الملف الأطول من 30 ثانية تبقى أول 30 ثانية، ويخبرك التطبيق بذلك. لقناة Looper، الملف الأطول من 30:00 يُقطع عند 30:00 دون رسالة.",
+          "في وضع LIVE يكون Load مقفلاً. ارجع إلى PRO لتحمّل.",
+          "أثناء تحميل ملف إلى قناة Looper، تُظهر نافذة LOADING AUDIO التقدم الحقيقي، وCANCEL يوقفه.",
+          "الماسترنغ: Import audio file في نافذة الماسترنغ يفتح أغنية من الهاتف (WAV أو MP3 أو AAC أو FLAC أو M4A). تُفك على الهاتف ولا تُرفع إلى أي مكان."
+        ]
+      },
+      {
+        "question": "ما الفرق بين Preset وجلسة؟",
+        "answer": [
+          "يحفظ Preset صوتاً واحداً، بما في ذلك الموجات المشغّلة، ولكل موجة الأوكتاف وEQ والصفحات من 2 إلى 4. ويحفظ أيضاً إعدادات Sound FX. الضغط المطول على Presets يحفظ الصوت الحالي بسرعة في الإعداد المسبق المحمّل.",
+          "تحفظ الجلسة المشروع كله: اللوبات وقنوات Mic والطبول والإعدادات المسبقة وSound FX وإعدادات الترددات واختيارات عينات الطبول وعينات Custom التي تستخدمها الإيقاعات وأهداف Pad وكلمات الأغنية، والميكسر التناظري مع إعداداته الثمانية. الماسترنغ خاص بتسجيل واحد ولا يُحفظ في الجلسة.",
+          "ينبّه New session أولاً إلى أن العمل غير المحفوظ، بما فيه مجموعات Custom، سيضيع. Keep Presets يُبقي إعدادات الصوت، وReset يعيد Factory 64. في الحالتين تُفرَّغ قنوات Looper وMic وتعود الطبول إلى إعداداتها الأولى."
+        ]
+      },
+      {
+        "question": "كيف أنسخ عملي احتياطياً أو أنتقل إلى هاتف جديد؟",
+        "answer": [
+          "افتح Load Console من Settings. Export all يحفظ كل الجلسات في ملف واحد، وExport selected يحفظ الجلسة المحددة فقط. احتفظ بالملف خارج التطبيق أيضاً.",
+          "على الهاتف الجديد استخدم Import all أو Import session واختر الملف. الجلسة المستوردة التي يوجد اسمها مسبقاً تحصل على اسم جديد ولا تستبدل القديمة.",
+          "لمشروع Looper أو Mic وحده يوجد Export وImport في شاشته. وللـ Presets وأساليب الطبول Save وExport وImport في نوافذها."
+        ]
+      },
+      {
+        "question": "ما هو Load Console؟",
+        "answer": [
+          "في Settings، الضغط على Load يفتح Load Console. كل جلسة محفوظة صف برقم واسم، وتحت الاسم أربعة مفاتيح: LOAD وSAVE وEDIT وX.",
+          "LOAD يحمّل الجلسة. قبل التحميل يسأل التطبيق ويحتفظ بنسخة احتياطية تلقائية من Presets ومجموعات الطبول الحالية. SAVE يستبدل الجلسة بإعدادك الحالي بعد التأكيد في Overwrite. EDIT يغيّر الاسم، والضغط المطوّل على الصف يفعل ذلك أيضاً. X يحذف بعد سؤال.",
+          "الحفظ والتحميل والتصدير والاستيراد تعرض شريط تقدم بنسبة حقيقية ورسالة نجاح أو خطأ واضحة. لا يمكن إغلاقها أثناء عمل المهمة."
+        ]
+      },
+      {
+        "question": "هل توجد إجراءات مخفية تستحق المعرفة؟",
+        "answer": [
+          "نعم. بعض الإجراءات ليس لها زر خاص، بل ضغط مطوّل أو إمساك فقط.",
+          "Presets (شاشة Sound): الضغط المطوّل يحفظ الصوت الحالي بسرعة في الـ Preset المحمّل.",
+          "مفتاح موجة في شاشة Sound: الضغط المطول يفتح لوحة الموجة، مع الأوكتاف وEQ والصفحات من 1 إلى 4.",
+          "رقم إيقاع في شاشة Drum: الضغط المطول يفتح Pattern repeats مع COPY وPASTE. تضم المجموعة حتى 88 إيقاعاً، والصف قابل للتمرير.",
+          "Drum Kits (شاشة Drum): الإمساك يفتح Random genre، حيث تختار النوع الذي يستخدمه RANDOM.",
+          "Preset في Sound FX أو Drum FX أو Looper FX أو Mic FX: الضغط المطوّل يفتح Amount وEQ وTranspose وReverb لذلك الـ Preset.",
+          "صف جلسة في Load Console: الضغط المطوّل يغيّر الاسم.",
+          "مربع إيقاع في Loop Editor أو Mic Editor: الضغط المطوّل يختار عدد مرات تكرار ذلك الإيقاع، حتى 88، وKEEP PLAYING.",
+          "1/4 و1/8 و1/16 و1/32 في Pad وفي شاشة Drum: أمسك للتكرار بحسب BPM الطبول، وأفلت للإيقاف. إمساك STOP يخفت الصوت.",
+          "رقم إعداد في الميكسر التناظري: الضغط المطول يعيد تسميته. النقر المزدوج على منزلق يعيده إلى 0 dB.",
+          "B في نافذة الماسترنغ: اضغط مطولاً للمقارنة مع A. أسلوب محفوظ (My style): الضغط المطول يحذفه.",
+          "الرقم تحت المقبض: الضغط عليه يفتح مربعاً لكتابة قيمة دقيقة."
+        ]
+      },
+      {
+        "question": "كيف أحوّل عدة إيقاعات طبول إلى أغنية كاملة؟",
+        "answer": [
+          "اضغط مطوّلاً على رقم إيقاع لفتح Pattern repeats واختر من 1 إلى 10 تكرارات، أو اكتب حتى 88، أو اختر اللانهاية أو Default. أعطِ الإيقاعات 1 و2 و3 القيمة 4، فتعزف الطبول الإيقاع 1 أربع مرات، ثم 2، ثم 3، ثم تعود إلى 1.",
+          "الإيقاعات على Default تُتجاوز. اللانهاية تبقى على ذلك الإيقاع حتى تغيّره.",
+          "لنسخ إيقاع: اضغط مطوّلاً على الإيقاع الذي تريد نسخه ثم COPY. بعد ذلك اضغط مطوّلاً على الإيقاع الذي تريد تغييره ثم PASTE. اللصق يستبدل الخطوات والعينات والأحجام ومقابض الصوت، ويحتفظ ذلك الإيقاع بعدد تكراره وBPM والسوينغ الخاصة به. REDO يتراجع عن اللصق.",
+          "قنوات Looper تستطيع أيضاً أن تتبع الإيقاعات: شغّل مربعات الإيقاع في Loop Editor، فتعزف القناة فقط أثناء وجود الطبول على أحد تلك الإيقاعات. ومع تشغيل KEEP PLAYING، يُعزف التسجيل دائماً حتى نهايته، حتى عندما تنتقل الطبول."
+        ]
+      },
+      {
+        "question": "ما هما PRO وLIVE في الشريط العلوي؟",
+        "answer": [
+          "PRO هو الوضع العادي، وكل شيء فيه مفتوح. LIVE يقفل بعض الأزرار لتركّز على العزف، فلا تمسح نقرة بالخطأ تسجيلاً ولا تحمّل ملفاً.",
+          "LIVE يقفل Clear في قنوات Looper وMic، وLoad في صفوف الطبول وفي قنوات Looper، وتحميل عينات Custom وتغيير أسمائها وحذفها ولصقها، وأسماء القنوات، وImport، وكتابة رقم على مقبض. وفي الميكسر التناظري يقفل إعادة تسمية الإعداد.",
+          "ويترك مفتوحاً Rec وPlay وStop وكتم الصوت والعزل وSave وExport والتبديل بين الصفحات والـ Presets وتبديل أطقم الطبول وكل ما تعزفه. نقرة أخرى على الشارة تعيدك إلى PRO."
+        ]
+      },
+      {
+        "question": "مسحت تسجيلاً أو سجّلت فوقه بالخطأ. هل يمكن استرجاعه؟",
+        "answer": [
+          "نعم. في شاشتي Loop وMic مفتاح Redo بجانب مفاتيح الصفحات. يعيد آخر تسجيل فقدته في تلك الشاشة: تسجيل مُسح أو سُجّل فوقه أو قُصّ في المحرر. لا يعمل أثناء انشغال القناة.",
+          "لكل من Looper وMic استرجاع مستقل.",
+          "في شاشة Drum، يتراجع REDO في الترويسة خطوة واحدة مع كل ضغطة: الخطوات والعينات والأحجام واليسار واليمين ومقابض الصوت والإيقاع، بما في ذلك CLEAR واللصق."
+        ]
+      },
+      {
+        "question": "كيف يعمل Custom Frequency؟ هل أستطيع ضبط سلّمي الخاص؟",
+        "answer": [
+          "نعم. في Settings، الصف الأول Custom Frequency يفتح Tune frequencies (Hz). لكل مفتاح تردد بالهرتز، ويمكنك ضبطه على التردد الذي تريد. تبدأ المفاتيح عند 222 و299 و333 و355 و396 و444 و463 و477 Hz.",
+          "إن أردت نقطة بداية فهناك قوالب: Major وMinor وHarmonic وDorian وMixolydian وHijaz وKurd وPentatonic، مع D عند 261 Hz. الضغط على اسم يطبّق القالب.",
+          "في My Presets ثمانية أزرار بأسماء تختارها. Save يحفظ فيها الترددات الحالية، كما تُحفظ إعدادات الترددات في الجلسة.",
+          "مفتاح Key في شاشة Sound شيء آخر: هو فقط يحدد أي المفاتيح تنتمي إلى سلّم، ولا يغيّر أي تردد."
+        ]
+      },
+      {
+        "question": "هل أستطيع حفظ عزف ميكروتونالي في MIDI؟ وهل أوصل لوحة مفاتيح MIDI؟",
+        "answer": [
+          "نعم، لكنه تسجيل يُحفظ في ملف. مفتاح MIDI يحفظ ملف MIDI بالنوتات التي عزفتها على لوحتي المفاتيح. تُحفظ كل نغمة كأقرب نوتة مع Pitch Bend يعيد الفرق عن التردد الدقيق. يفترض الملف مدى Pitch Bend قدره نصفا نغمة.",
+          "لتسمع الضبط الميكروتونالي، يجب أن يدعم البرنامج الذي يفتح الملف Pitch Bend وأن يكون مضبوطاً على نصفي نغمة. النغمات المضغوطة معاً تحصل كل واحدة على قناة MIDI خاصة بها، فتحتفظ كل واحدة بانحنائها.",
+          "حالياً لا تدعم L Studio لوحة مفاتيح MIDI خارجية، وليس فيها MIDI مباشر، لا إدخال ولا إخراج. هذا مخطط لوقت لاحق، دون موعد."
+        ]
+      },
+      {
+        "question": "تسجيل الميكروفون هادئ أو يحدث صدى. ماذا أفعل؟",
+        "answer": [
+          "إن كان هادئاً: ارفع Gain، وهو يتراوح من 1x إلى 4x ويبدأ عند 2x. ثم افحص Vol للقناة، من 0% إلى 100%. بعد وجود تسجيل، المس مرئي القناة لتفتح Mic Editor: في GAIN القيمة 50 هي المستوى الأصلي، و100 تضيف 12 dB.",
+          "إن حدث صدى: عندما يكون Monitor مشغّلاً استخدم سماعات. بدون سماعات يحذّر الهاتف من ارتداد الصوت من السماعة.",
+          "Gain وHPF وGate وLow وPres وComp في صف الإدخال تشكّل المقطع أثناء التسجيل. HPF يقطع الدمدمة المنخفضة، من 40 Hz إلى 240 Hz. عند أول ضغطة على Rec يطلب الهاتف الوصول إلى الميكروفون. إن رفضت، اسمح به في إعدادات الهاتف."
+        ]
+      },
+      {
+        "question": "كم عدد القنوات وما الحدود؟",
+        "answer": [
+          "Looper: 32 قناة، أي 8 صفحات في كل منها 4 قنوات. يمكن للتسجيل أن يستمر حتى 30 دقيقة، وعند 30:00 يتوقف من تلقاء نفسه.",
+          "Mic: ست قنوات على صفحتين. يمكن أن يستمر التسجيل حتى 30 دقيقة على كل قناة. عند الحد يتوقف من تلقاء نفسه ويحتفظ بالمقطع.",
+          "الطبول: 8 صفوف (Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice)، وحتى 88 إيقاعاً في كل مجموعة، و16 خطوة في كل صف. ولكل صف أيضاً بنك Custom يصل إلى 88 من عيناتك، كل منها حتى 30 ثانية، وعدد تكرار الإيقاع يصل إلى 88.",
+          "الإعدادات: 64 خانة Factory و128 خانة Exclusive وصفحات Custom تضيفها، حتى 33. الميكسر التناظري: ثلاث قنوات (Drums وLooper وMic) وقناة Master، مع 8 إعدادات. الماسترنغ: 8 أساليب وحتى 12 أسلوباً محفوظاً خاصاً بك (My style)."
+        ]
+      },
+      {
+        "question": "يوجد تأخر في الصوت أو تقطّع. ماذا يمكنني أن أفعل؟",
+        "answer": [
+          "L Studio تطلب من أندرويد صوتاً بزمن تأخر منخفض على Android 8.0 وأحدث. على Android 7.0 و7.1 يعمل التطبيق دون هذا الطلب، لذلك قد يكون التأخر أكبر.",
+          "ويعتمد التأخر على الهاتف نفسه أيضاً. في Settings، تحت Factory 64، يفتح Benchmark أداة اختبار الصوت.",
+          "إن لم يزل التقطّع أو التأخر، اكتب إلى الدعم مع طراز الهاتف وإصدار أندرويد وإصدار التطبيق.",
+          "إذا علق صوت ما، فإن Panic، آخر صف في Settings، يُسكت كل شيء دفعة واحدة ولا يحذف شيئاً."
+        ]
+      },
+      {
+        "question": "كيف أحصل على مساعدة؟ وماذا عن استرداد المبلغ؟",
+        "answer": [
+          "اكتب إلى dudichatam@gmail.com. من المفيد ذكر طراز الهاتف وإصدار أندرويد وإصدار التطبيق وما فعلته.",
+          "هذا الموقع لا يبيع شيئاً وليست له سياسة استرداد خاصة به. الشراء عبر Google Play، ولأسئلة الشراء يمكنك الكتابة إلى العنوان نفسه.",
+          "ما تغيّر في كل إصدار تراه في صفحة Updates على هذا الموقع."
+        ]
+      }
+    ]
+  }
+}

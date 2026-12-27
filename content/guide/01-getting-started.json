@@ -1,0 +1,354 @@
+{
+  "he": {
+    "id": "getting-started",
+    "title": "להתחיל",
+    "sections": [
+      {
+        "id": "rec-export",
+        "title": "הקלטת MIDI וגם WAV",
+        "steps": [
+          {
+            "text": "הקשה על MIDI מתחילה הקלטת MIDI. הקשה נוספת עוצרת ומבקשת מהטלפון איפה לשמור את הקובץ.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          },
+          {
+            "text": "הקשה על WAV מקליטה את מה ששומעים, אחרי המיקסר האנלוגי. הקשה נוספת עוצרת, ונפתח החלון Recording finished."
+          },
+          {
+            "text": "Master this take פותח את חלון המאסטרינג עם ההקלטה הזו. Save as-is שואל את הפלאפון איפה לשמור את קובץ WAV כמו שהוא.",
+            "img": "/assets/guide/c/ms-head.jpg"
+          },
+          {
+            "text": "בזמן שמקליטים MIDI או WAV, שעון זהב בדקות ושניות (MM:SS) מופיע בין הכותרת למקש MIDI. הדקות ממשיכות לספור אחרי 60. אם שניהם מקליטים, הוא סופר מזה שהתחיל ראשון.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      },
+      {
+        "id": "live-mode",
+        "title": "מצב LIVE",
+        "steps": [
+          {
+            "text": "PRO הוא המצב הרגיל, עם הכול פתוח. LIVE הוא מצב שנועל כמה כפתורים כדי שתוכלו להתרכז בנגינה. הוא טוב להקלטה ולהופעה, כי הקשה בטעות לא תמחק הקלטה, לא תטען קובץ ולא תשנה שם של ערוץ.",
+            "img": "/assets/guide/c/top-chip.jpg"
+          },
+          {
+            "text": "מה LIVE נועל: Clear בערוצי Looper וגם Mic. Load בשורות התופים ובערוצי Looper. לערוצי Mic אין מקש Load.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "ברשימת הסאונדים של התופים, LOAD, RENAME, DELETE וגם PASTE. Import במסכי Loop וגם Mic, וגם Import ב Drum styles.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "הקלדת מספר על נוב, וגרירה עדיין עובדת. שמות ערוצי Looper וגם Mic."
+          },
+          {
+            "text": "במיקסר האנלוגי, LIVE נועל את הלחיצה הארוכה שמשנה שם של פריסט.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "מה LIVE משאיר פתוח: Rec, Play, Stop, M, S, Redo, Save וגם Export. רשימת סמפלי התופים וחיצי הסמפלים, CLEAR בתופים, מעבר בין עמודים, פריסטים, וכל מה שאתם מנגנים.",
+            "img": "/assets/guide/c/mic-ch.jpg"
+          },
+          {
+            "text": "גם החלפת קיט תופים נשארת פתוחה: חיצי DRUM KIT, וגם Load ב Drum styles, שטוען את הקיט וסוגר את החלון.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "הקשה נוספת על הכפתור מחזירה ל PRO.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "MIDI שומר את הנוטות שניגנתם, כך שאפשר לערוך אותן אחר כך. WAV שומר את הסאונד בדיוק כמו שהוא נשמע, כך שאפשר לשתף אותו.",
+      "הקשת הזהובה של נוב מתחילה למטה משמאל, וגם 12 בשעון הוא אמצע הטווח שלו. בנובים של L/R הקשת מתחילה ב 12, במרכז.",
+      "בפלאפון האפליקציה נשארת זקופה, לאורך. בטאבלט היא יכולה להסתובב."
+    ],
+    "tipAdvanced": "לחלק מהפעולות אין כפתור משלהן, רק לחיצה ארוכה: מקש גל (לוח הגל), מספר מקצב (חזרות), משבצת Sound FX (גוון), Presets (שמירה מהירה), Drum Kits ‏(Random genre), סשן שמור (שינוי שם) ומספר פריסט במיקסר (שינוי שם).",
+    "steps": [
+      {
+        "text": "ב L Studio יש חמישה מסכים: Sound, Pad, Drum, Loop וגם Mic. הלשוניות מתחת לסקופים מחליפות ביניהם.",
+        "img": "/assets/guide/c/tabs.jpg"
+      },
+      {
+        "text": "הסרגל העליון נשאר בכל מסך: הכפתור PRO או LIVE, MIDI, WAV וגם Settings.",
+        "img": "/assets/guide/c/top-bar.jpg"
+      },
+      {
+        "text": "הקשה על הסקופים למעלה (LIVE SCOPE) פותחת את המיקסר האנלוגי. במסכי Sound, ‏Pad וגם Drum תגית קטנה Tap to open mixer מראה איפה להקיש.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "מקש שמסומן (HOLD) עושה עוד משהו בלחיצה ארוכה, כמו מקשי הגלים וגם PRESETS במסך Sound, וגם DRUM KITS במסך Drum.",
+        "img": "/assets/guide/c/sound-head-waves.jpg"
+      }
+    ]
+  },
+  "en": {
+    "id": "getting-started",
+    "title": "Getting started",
+    "sections": [
+      {
+        "id": "rec-export",
+        "title": "Recording MIDI and WAV",
+        "steps": [
+          {
+            "text": "A tap on MIDI starts a MIDI recording. Another tap stops and asks the phone where to save the file.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          },
+          {
+            "text": "A tap on WAV records what you hear, after the Analog Mixer. Another tap stops, and the Recording finished window opens."
+          },
+          {
+            "text": "Master this take opens the Mastering window with that take. Save as-is asks the phone where to save the plain WAV file.",
+            "img": "/assets/guide/c/ms-head.jpg"
+          },
+          {
+            "text": "While MIDI or WAV records, a gold clock in minutes and seconds (MM:SS) shows between the title and the MIDI key. The minutes keep counting past 60. If both record, it counts from the one that started first.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      },
+      {
+        "id": "live-mode",
+        "title": "LIVE mode",
+        "steps": [
+          {
+            "text": "PRO is the normal mode, with everything open. LIVE is a mode that locks some buttons, so you can focus on playing. It is good for recording and for performing, because a stray tap cannot clear a take, load a file, or rename a channel.",
+            "img": "/assets/guide/c/top-chip.jpg"
+          },
+          {
+            "text": "What LIVE locks: Clear on Looper and Mic channels. Load on the drum rows and on Looper channels. Mic channels have no Load key.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "In the drum sound list, LOAD, RENAME, DELETE, and PASTE. Import on the Loop and Mic screens, and Import in Drum styles.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Typing a number on a knob, while a drag still works. The names of Looper and Mic channels."
+          },
+          {
+            "text": "In the Analog Mixer, LIVE locks the long-press that renames a preset.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "What LIVE leaves open: Rec, Play, Stop, M, S, Redo, Save, and Export. The drum sample list and the sample arrows, CLEAR on the drums, switching pages, presets, and everything you play.",
+            "img": "/assets/guide/c/mic-ch.jpg"
+          },
+          {
+            "text": "Switching drum kits stays open too: the DRUM KIT arrows, and Load in Drum styles, which loads the kit and closes the window.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "Another tap on the chip goes back to PRO.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "MIDI saves the notes you play, so you can edit them later. WAV saves the sound exactly as you hear it, so you can share it.",
+      "A knob's gold arc starts at the lower left, and 12 o'clock is the middle of its range. On L/R knobs the arc starts at 12 o'clock, the center.",
+      "On a phone the app stays upright, in portrait. On a tablet it can rotate."
+    ],
+    "tipAdvanced": "Some actions have no button of their own, only a long-press: a wave key (wave panel), a rhythm number (repeats), a Sound FX slot (tone), Presets (quick save), Drum Kits (Random genre), a saved session (rename), and a mixer preset number (rename).",
+    "steps": [
+      {
+        "text": "L Studio has five screens: Sound, Pad, Drum, Loop, and Mic. The tabs under the scopes switch between them.",
+        "img": "/assets/guide/c/tabs.jpg"
+      },
+      {
+        "text": "The top bar stays on every screen: the PRO or LIVE chip, MIDI, WAV, and Settings.",
+        "img": "/assets/guide/c/top-bar.jpg"
+      },
+      {
+        "text": "A tap on the scopes at the top (LIVE SCOPE) opens the Analog Mixer. On the Sound, Pad, and Drum screens a small Tap to open mixer tag shows where to tap.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "A key marked (HOLD) does one more thing on a long-press, such as the wave keys and PRESETS on the Sound screen, and DRUM KITS on the Drum screen.",
+        "img": "/assets/guide/c/sound-head-waves.jpg"
+      }
+    ]
+  },
+  "ru": {
+    "id": "getting-started",
+    "title": "Начало работы",
+    "sections": [
+      {
+        "id": "rec-export",
+        "title": "Запись MIDI и WAV",
+        "steps": [
+          {
+            "text": "Нажатие на MIDI начинает запись MIDI. Ещё одно нажатие останавливает и спрашивает телефон, куда сохранить файл.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          },
+          {
+            "text": "Нажатие на WAV записывает то, что слышно, после аналогового микшера. Ещё одно нажатие останавливает запись, и открывается окно Recording finished."
+          },
+          {
+            "text": "Master this take открывает окно мастеринга с этой записью. Save as-is спрашивает телефон, куда сохранить WAV как есть.",
+            "img": "/assets/guide/c/ms-head.jpg"
+          },
+          {
+            "text": "Пока записывается MIDI или WAV, золотые часы в минутах и секундах (MM:SS) показаны между заголовком и клавишей MIDI. Минуты продолжают считаться после 60. Если пишутся оба, часы считают от того, что начался первым.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      },
+      {
+        "id": "live-mode",
+        "title": "Режим LIVE",
+        "steps": [
+          {
+            "text": "PRO обычный режим, где всё открыто. LIVE режим, который блокирует некоторые кнопки, чтобы вы могли сосредоточиться на игре. Он удобен для записи и выступления, потому что случайное нажатие не сотрёт запись, не загрузит файл и не переименует канал.",
+            "img": "/assets/guide/c/top-chip.jpg"
+          },
+          {
+            "text": "Что блокирует LIVE: Clear в каналах Looper и Mic. Load в рядах ударных и в каналах Looper. У каналов Mic нет клавиши Load.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "В списке звуков ударных LOAD, RENAME, DELETE и PASTE. Import на экранах Loop и Mic, а также Import в Drum styles.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "Ввод числа на регуляторе, при этом перетаскивание работает. Имена каналов Looper и Mic."
+          },
+          {
+            "text": "В аналоговом микшере LIVE блокирует долгое нажатие, которое переименовывает пресет.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "Что LIVE оставляет открытым: Rec, Play, Stop, M, S, Redo, Save и Export. Список сэмплов ударных и стрелки сэмплов, CLEAR на ударных, переключение страниц, пресеты и всё, что вы играете.",
+            "img": "/assets/guide/c/mic-ch.jpg"
+          },
+          {
+            "text": "Смена наборов ударных тоже остаётся открытой: стрелки DRUM KIT и Load в Drum styles, который загружает набор и закрывает окно.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "Ещё одно нажатие на значок возвращает PRO.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "MIDI сохраняет сыгранные ноты, чтобы потом их править. WAV сохраняет звук ровно таким, каким вы его слышите, чтобы им делиться.",
+      "Золотая дуга регулятора начинается внизу слева, а 12 часов это середина его диапазона. У регуляторов L/R дуга начинается с 12 часов, то есть из центра.",
+      "На телефоне приложение остаётся в портретной ориентации. На планшете оно может поворачиваться."
+    ],
+    "tipAdvanced": "У некоторых действий нет своей кнопки, только долгое нажатие: клавиша волны (панель волны), номер ритма (повторы), ячейка Sound FX (тон), Presets (быстрое сохранение), Drum Kits (Random genre), сохранённая сессия (переименование) и номер пресета микшера (переименование).",
+    "steps": [
+      {
+        "text": "В L Studio пять экранов: Sound, Pad, Drum, Loop и Mic. Вкладки под осциллографами переключают их.",
+        "img": "/assets/guide/c/tabs.jpg"
+      },
+      {
+        "text": "Верхняя панель есть на каждом экране: значок PRO или LIVE, MIDI, WAV и Settings.",
+        "img": "/assets/guide/c/top-bar.jpg"
+      },
+      {
+        "text": "Нажатие на осциллографы вверху (LIVE SCOPE) открывает аналоговый микшер. На экранах Sound, Pad и Drum маленькая метка Tap to open mixer показывает, куда нажать.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "Клавиша с подписью (HOLD) делает ещё одно действие при долгом нажатии: например, клавиши волн и PRESETS на экране Sound и DRUM KITS на экране Drum.",
+        "img": "/assets/guide/c/sound-head-waves.jpg"
+      }
+    ]
+  },
+  "ar": {
+    "id": "getting-started",
+    "title": "البدء",
+    "sections": [
+      {
+        "id": "rec-export",
+        "title": "تسجيل MIDI وWAV",
+        "steps": [
+          {
+            "text": "الضغط على MIDI يبدأ تسجيل MIDI. ضغط آخر يوقف ويسأل الهاتف أين يحفظ الملف.",
+            "img": "/assets/guide/c/top-keys.jpg"
+          },
+          {
+            "text": "الضغط على WAV يسجّل ما تسمعه، بعد الميكسر التناظري. ضغطة أخرى توقف التسجيل وتُفتح نافذة Recording finished."
+          },
+          {
+            "text": "Master this take يفتح نافذة الماسترنغ مع هذا التسجيل. Save as-is يسأل الهاتف أين يحفظ ملف WAV كما هو.",
+            "img": "/assets/guide/c/ms-head.jpg"
+          },
+          {
+            "text": "أثناء تسجيل MIDI أو WAV، تظهر ساعة ذهبية بالدقائق والثواني (MM:SS) بين العنوان ومفتاح MIDI. تستمر الدقائق بالعد بعد 60. إذا سُجّل الاثنان معاً، تعدّ من الذي بدأ أولاً.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      },
+      {
+        "id": "live-mode",
+        "title": "وضع LIVE",
+        "steps": [
+          {
+            "text": "PRO هو الوضع العادي، وكل شيء فيه مفتوح. LIVE وضع يقفل بعض الأزرار لتركّز على العزف. وهو مناسب للتسجيل وللعروض، لأن نقرة بالخطأ لن تمسح تسجيلاً ولن تحمّل ملفاً ولن تغيّر اسم قناة.",
+            "img": "/assets/guide/c/top-chip.jpg"
+          },
+          {
+            "text": "ما يقفله LIVE: Clear في قنوات Looper وMic. Load في صفوف الطبول وفي قنوات Looper. قنوات Mic ليس فيها مفتاح Load.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "وفي قائمة أصوات الطبول: LOAD وRENAME وDELETE وPASTE. Import في شاشتي Loop وMic، وImport في Drum styles.",
+            "img": "/assets/guide/c/pick-btns.jpg"
+          },
+          {
+            "text": "كتابة رقم على مقبض، بينما يبقى السحب يعمل. أسماء قنوات Looper وMic."
+          },
+          {
+            "text": "في الميكسر التناظري، يقفل LIVE الضغط المطول الذي يعيد تسمية الإعداد.",
+            "img": "/assets/guide/c/mx-presets.jpg"
+          },
+          {
+            "text": "ما يتركه LIVE مفتوحاً: Rec وPlay وStop وM وS وRedo وSave وExport. قائمة عينات الطبول وأسهم العينات، وCLEAR في الطبول، والتبديل بين الصفحات، والإعدادات المسبقة، وكل ما تعزفه.",
+            "img": "/assets/guide/c/mic-ch.jpg"
+          },
+          {
+            "text": "ويبقى تبديل أطقم الطبول مفتوحاً أيضاً: أسهم DRUM KIT، وLoad في Drum styles الذي يحمّل الطقم ويغلق النافذة.",
+            "img": "/assets/guide/c/drum-kit-row.jpg"
+          },
+          {
+            "text": "نقرة أخرى على الشارة تعيدك إلى PRO.",
+            "img": "/assets/guide/c/live-clock.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "MIDI يحفظ النوتات التي عزفتها لتعدّلها لاحقاً. WAV يحفظ الصوت تماماً كما تسمعه لتشاركه.",
+      "القوس الذهبي للمقبض يبدأ من أسفل اليسار، والساعة 12 هي منتصف مداه. في مقابض L/R يبدأ القوس من الساعة 12، أي من المنتصف.",
+      "على الهاتف يبقى التطبيق عمودياً. على الجهاز اللوحي يمكنه أن يدور."
+    ],
+    "tipAdvanced": "بعض الإجراءات ليس لها زر خاص، بل ضغط مطول فقط: مفتاح موجة (لوحة الموجة)، ورقم إيقاع (التكرار)، وخانة Sound FX (النغمة)، وPresets (حفظ سريع)، وDrum Kits ‏(Random genre)، وجلسة محفوظة (إعادة التسمية)، ورقم إعداد في الميكسر (إعادة التسمية).",
+    "steps": [
+      {
+        "text": "في L Studio خمس شاشات: Sound وPad وDrum وLoop وMic. تبدّل علامات التبويب تحت شاشات الموجة بينها.",
+        "img": "/assets/guide/c/tabs.jpg"
+      },
+      {
+        "text": "يبقى الشريط العلوي في كل شاشة: شارة PRO أو LIVE وMIDI وWAV وSettings.",
+        "img": "/assets/guide/c/top-bar.jpg"
+      },
+      {
+        "text": "النقر على شاشات الموجة في الأعلى (LIVE SCOPE) يفتح الميكسر التناظري. في شاشات Sound وPad وDrum تُظهر علامة صغيرة Tap to open mixer مكان النقر.",
+        "img": "/assets/guide/c/scopes.jpg"
+      },
+      {
+        "text": "المفتاح الذي يحمل (HOLD) يفعل شيئاً إضافياً بالضغط المطول، مثل مفاتيح الموجات وPRESETS في شاشة Sound، وDRUM KITS في شاشة Drum.",
+        "img": "/assets/guide/c/sound-head-waves.jpg"
+      }
+    ]
+  }
+}

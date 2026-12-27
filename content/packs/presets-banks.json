@@ -1,0 +1,268 @@
+{
+  "groups": [
+    {
+      "id": "rock",
+      "name": "Rock",
+      "styles": [
+        {
+          "id": "classic",
+          "name": "Classic",
+          "presets": [
+            "ROAD ORGAN",
+            "GRAND HALL",
+            "TINE KEYS",
+            "TAPE CHOIR",
+            "FUNK PLUCK",
+            "BRASS STAB",
+            "FUZZ LEAD",
+            "STRING DECK"
+          ],
+          "image": "/assets/exclusive-presets/01-classic.jpg"
+        },
+        {
+          "id": "hard",
+          "name": "Hard",
+          "presets": [
+            "RIFF BASS",
+            "POWER ORGAN",
+            "STACK LEAD",
+            "WAR HORN",
+            "IRON CHORD",
+            "ARENA STRINGS",
+            "SCREAM SIREN",
+            "THUNDER SUB"
+          ],
+          "image": "/assets/exclusive-presets/02-hard.jpg"
+        },
+        {
+          "id": "punk",
+          "name": "Punk",
+          "presets": [
+            "GARAGE BASS",
+            "BUZZ GUITAR",
+            "CHEAP ORGAN",
+            "SHOUT LEAD",
+            "ALARM STAB",
+            "RIOT NOISE",
+            "DIRTY SIREN",
+            "KICK SUB"
+          ],
+          "image": "/assets/exclusive-presets/03-punk.jpg"
+        },
+        {
+          "id": "indie",
+          "name": "Indie",
+          "presets": [
+            "JANGLE KEYS",
+            "WARM TINES",
+            "DREAM PAD",
+            "FUZZ BASS",
+            "CHIME ARP",
+            "SOFT LEAD",
+            "TREMOLO GLOW",
+            "INDIE BELLS"
+          ],
+          "image": "/assets/exclusive-presets/04-indie.jpg"
+        }
+      ]
+    },
+    {
+      "id": "trance",
+      "name": "Trance",
+      "styles": [
+        {
+          "id": "psytrance",
+          "name": "Psytrance",
+          "presets": [
+            "ROLLING BASS",
+            "ZAP BASS",
+            "ACID LEAD",
+            "MIND LEAD",
+            "PSY PLUCK",
+            "NIGHT PAD",
+            "PSY STAB",
+            "DEEP SWEEP"
+          ],
+          "image": "/assets/exclusive-presets/05-psytrance.jpg"
+        },
+        {
+          "id": "goa",
+          "name": "Goa",
+          "presets": [
+            "GOA BASS",
+            "SPIRAL ACID",
+            "SITAR LEAD",
+            "OM PAD",
+            "BIRD FX",
+            "GOA PLUCK",
+            "MANTRA CHOIR",
+            "TEMPLE BELL"
+          ],
+          "image": "/assets/exclusive-presets/06-goa.jpg"
+        },
+        {
+          "id": "hi-tech",
+          "name": "Hi-Tech",
+          "presets": [
+            "TECH BASS",
+            "RAVE DIVE",
+            "CYBER LEAD",
+            "LASER ZAP",
+            "GLASS ARP",
+            "TECH STAB",
+            "SPEED PAD",
+            "WARP RISER"
+          ],
+          "image": "/assets/exclusive-presets/07-hi-tech.jpg"
+        },
+        {
+          "id": "progressive",
+          "name": "Progressive",
+          "presets": [
+            "DEEP BASS",
+            "WIDE SAW",
+            "PROG PLUCK",
+            "EVOLVE PAD",
+            "SIDE PUMP PAD",
+            "ARP GLOW",
+            "BELL TOP",
+            "LIFT NOISE"
+          ],
+          "image": "/assets/exclusive-presets/08-progressive.jpg"
+        }
+      ]
+    },
+    {
+      "id": "rap",
+      "name": "Rap",
+      "styles": [
+        {
+          "id": "boom-bap",
+          "name": "Boom Bap",
+          "presets": [
+            "DUSTY KEYS",
+            "TINE SOUL",
+            "UPRIGHT SUB",
+            "LONG SUB",
+            "STRING SAMPLE",
+            "HORN HIT",
+            "VINYL FLUTE",
+            "CRATE BELL"
+          ],
+          "image": "/assets/exclusive-presets/09-boom-bap.jpg"
+        },
+        {
+          "id": "trap",
+          "name": "Trap",
+          "presets": [
+            "SLIDE SUB",
+            "DARK BELL",
+            "CHOIR PAD",
+            "PLUCK LEAD",
+            "DIRTY SAW",
+            "HAT TEXTURE",
+            "SCARY STAB",
+            "RISE SWEEP"
+          ],
+          "image": "/assets/exclusive-presets/10-trap.jpg"
+        },
+        {
+          "id": "drill",
+          "name": "Drill",
+          "presets": [
+            "DRILL SUB",
+            "ICE PIANO",
+            "STRING STAB",
+            "COLD BELL",
+            "GRIM PAD",
+            "SIREN CALL",
+            "RAZOR PLUCK",
+            "TENSION BED"
+          ],
+          "image": "/assets/exclusive-presets/11-drill.jpg"
+        },
+        {
+          "id": "lo-fi",
+          "name": "Lo-fi",
+          "presets": [
+            "TAPE KEYS",
+            "DUSTY UPRIGHT",
+            "WARM SUB",
+            "MELLOW PAD",
+            "MUSIC BOX",
+            "MELLOW LEAD",
+            "VINYL TEXTURE",
+            "DREAM CHORD"
+          ],
+          "image": "/assets/exclusive-presets/12-lo-fi.jpg"
+        }
+      ]
+    },
+    {
+      "id": "techno",
+      "name": "Techno",
+      "styles": [
+        {
+          "id": "detroit",
+          "name": "Detroit",
+          "presets": [
+            "DETROIT BASS",
+            "STRING CHORD",
+            "ACID LINE",
+            "SPACE STAB",
+            "FUTURE LEAD",
+            "ROBOT VOICE",
+            "ANALOG PERC",
+            "NIGHT SWELL"
+          ],
+          "image": "/assets/exclusive-presets/13-detroit.jpg"
+        },
+        {
+          "id": "minimal",
+          "name": "Minimal",
+          "presets": [
+            "CLICK BASS",
+            "RUBBER BASS",
+            "WOOD CLICK",
+            "GLASS STAB",
+            "DRY CHORD",
+            "MICRO ARP",
+            "HISS AIR",
+            "DEEP DRONE"
+          ],
+          "image": "/assets/exclusive-presets/14-minimal.jpg"
+        },
+        {
+          "id": "melodic",
+          "name": "Melodic",
+          "presets": [
+            "MELODIC BASS",
+            "PLUCK ARP",
+            "EPIC LEAD",
+            "DEEP PAD",
+            "ORGAN BREATH",
+            "BELL LEAD",
+            "STRING TOP",
+            "AIR RISER"
+          ],
+          "image": "/assets/exclusive-presets/15-melodic.jpg"
+        },
+        {
+          "id": "hard-techno",
+          "name": "Hard Techno",
+          "presets": [
+            "RUMBLE BASS",
+            "MILL STAB",
+            "ACID SCREAM",
+            "RAVE ALARM",
+            "METAL HIT",
+            "DARK PAD",
+            "DISTORT DRONE",
+            "WAR RISER"
+          ],
+          "image": "/assets/exclusive-presets/16-hard-techno.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "he": {
+    "id": "loop",
+    "title": "Loop",
+    "sections": [
+      {
+        "id": "loop-pages",
+        "title": "עמודים וערוצים",
+        "steps": [
+          {
+            "text": "הקשה על מספר עמוד, 1 עד 8, מראה את העמוד."
+          },
+          {
+            "text": "שם כל ערוץ מתחיל כ Ch ומספר. הקשה בשם משנה אותו.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-record",
+        "title": "הקלטה וניגון",
+        "steps": [
+          {
+            "text": "הקשה על Rec מתחילה הקלטה. הקשה נוספת עוצרת את ההקלטה. אם כבר הייתה הקלטה בערוץ, Redo יכול להחזיר אותה.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "הקלטה של הקלידים נשמעת בדיוק כמו ששמעתם אותה בזמן אמת, עם Echo והאוקטבה והגוון של כל גל.",
+            "img": "/assets/guide/c/keyboard.jpg"
+          },
+          {
+            "text": "הקשה על Play מנגנת את הערוץ. Play נשאר כבוי כשהערוץ ריק, אלא אם הוא כבר מנגן או מקליט.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "כשהתופים מנגנים, Play מחכה לתחילת התיבה הבאה של התופים. ההתחלה, העצירה ושינויי הווליום חלקים.",
+            "img": "/assets/guide/c/drum-stop.jpg"
+          },
+          {
+            "text": "הקשה על Stop עוצרת את הערוץ סופית. כשהתופים מנגנים, תיבות הקצב ב Loop Editor לא מפעילות אותו שוב. הוא מנגן שוב רק כשמקישים Play על הערוץ הזה.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "M משתיק את הערוץ וגם S עושה לו סולו. M נמצא מעל עיגול FX, וגם S נמצא מעל L/R. S נצבע בזהב כשהוא בסולו, וכל ערוץ שאינו בסולו נהיה שקט, בכל 8 העמודים.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "אפשר לשים כמה ערוצים בסולו. הקשה שנייה על S מוציאה את הערוץ מהסולו, וכשאף ערוץ לא בסולו הכול מנגן שוב. ערוץ שמושתק וגם בסולו נשאר שקט.",
+            "img": "/assets/guide/c/loop-ms-all.jpg"
+          },
+          {
+            "text": "M נשמר עם הסשן. S לא נשמר, ולכן טעינה מתחילה בלי סולו.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "צורת הגל של הערוץ ממשיכה לזוז כשהערוץ מושתק או לא בסולו, כך שעדיין רואים את ההקלטה. היא מראה את ההקלטה לפני Vol, M וגם S.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "הקשה על Redo מחזירה את ההקלטה האחרונה שאבדה במסך הזה: הקלטה שנמחקה, שהוקלט עליה מחדש, או שנחתכה ב Loop Editor. זה לא עובד בזמן שהערוץ עסוק.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "גרירה על Vol קובעת ווליום מ 0% עד 100%. הקשה על המספר נותנת להקליד ערך. גרירה על L/R מזיזה את הסאונד בין L ל R.",
+            "img": "/assets/guide/c/loop-vol.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-files",
+        "title": "קבצים ופרויקטים",
+        "steps": [
+          {
+            "text": "הקשה על Load בוחרת קובץ שמע לערוץ. בזמן הטעינה החלון LOADING AUDIO מראה את ההתקדמות האמיתית, וגם CANCEL עוצר את הטעינה.",
+            "img": "/assets/guide/c/loop-btns.jpg"
+          },
+          {
+            "text": "הקשה על Save שואלת איך לשמור את הערוץ. האפשרות What you hear שומרת את החלק הערוך עם ה EQ, האפקטים והפיידים כקובץ WAV של 24 ביט, בלי עוצמת הערוץ. האפשרות Raw take שומרת את הטייק המקורי. אחר כך הטלפון שואל איפה לשמור את הקובץ. הכפתור Save נשאר כבוי כשהערוץ ריק. הקשה על Clear מנקה את הערוץ ואת הגדרות Loop Editor שלו, והכפתור Redo מחזיר את שניהם.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "הקשה על Import בוחרת קובץ פרויקט וטוענת את כל פרויקט הלופ. הקשה על Export מבקשת מהטלפון איפה לשמור את כל פרויקט הלופ.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-editor",
+        "title": "Loop Editor",
+        "steps": [
+          {
+            "text": "הקשה על הגל של ערוץ פותחת את Loop Editor. זה עובד כשיש בערוץ הקלטה והוא לא מקליט.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "ערוץ עם עריכה שמורה מקבל מסגרת זהב. שומעים את השינויים תוך כדי עריכה.",
+            "img": "/assets/guide/c/le-title-wave.jpg"
+          },
+          {
+            "text": "Trim קובע איזה חלק מההקלטה נשאר. Loop קובע איפה הלופ מתחיל ונגמר.",
+            "img": "/assets/guide/c/le-trim.jpg"
+          },
+          {
+            "text": "מקצבי תופים: תיבה אחת לכל מקצב בערכת התופים. התיבות קובעות איזה מקצב מתנגן עם הלופ וכמה פעמים הוא חוזר. לחיצה קצרה מדליקה תיבה, כך שהלופ מתנגן עם אותו מקצב, או מכבה אותה שוב.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "שורת המקצבים בעורך הלולאות: עד 88 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
+          },
+          {
+            "text": "לחיצה ארוכה פותחת את Pattern repeats לתיבה: 1 עד 10, שדה שמקלידים בו 1 עד 88, אינסוף, או Default שמכבה את התיבה. כשהתופים מנגנים, הערוץ הולך אחרי התיבות הדולקות. בלי תיבות דולקות, הערוץ ממשיך בלופ לבד.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "KEEP PLAYING, בתחתית החלון הזה, גורם לתיבה לנגן את ההקלטה כולה. בכל פעם שהתופים נכנסים לקצב הזה, ההקלטה מתנגנת פעם אחת מההתחלה עד הסוף, גם אם התופים ממשיכים הלאה או נעצרים.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "המספר 3 נותן נגינה אחת לכל אחת מ 3 הכניסות הראשונות, והספירה מתחילה מחדש כשהתופים מנגנים מההתחלה או כשמחליפים קיט. עם אינסוף, ההקלטה מתנגנת שוב ושוב כל עוד התופים נשארים בקצב הזה, ואז מתנגנת עד הסוף.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "שורת המקצבים בעורך הלולאות: עד 88 תיבות, עם הצצה לתיבה הבאה ורמז לגלילה."
+          },
+          {
+            "text": "הדלקת KEEP PLAYING בתיבה כבויה מדליקה את התיבה עם המספר 1. בלי KEEP PLAYING, עצירת התופים ב STOP מנמיכה את הערוץ בעדינות במקום לקטוע אותו.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "LOW, MID וגם HIGH נעים מ 30- dB עד 30+ dB. MID HZ מזיז את הפס האמצעי מ 100 Hz עד 8 kHz. GAIN וגם SQUEEZE נעים מ 0 עד 100.",
+            "img": "/assets/guide/c/le-knobs.jpg"
+          },
+          {
+            "text": "Reset מחזיר הכל לערכי ההתחלה. Close יוצא בלי לשמור.",
+            "img": "/assets/guide/c/le-btns.jpg"
+          },
+          {
+            "text": "Save שומר את השינויים, וחיתוך עם Trim חותך את ההקלטה. Redo יכול להחזיר את ההקלטה מלפני החיתוך.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "הגדרות העורך נשמרות עם סשן הלופ ובפרויקט שמייצאים.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "looper-fx",
+        "title": "Looper FX",
+        "steps": [
+          {
+            "text": "Looper FX נפתח מ FX שעל ערוץ לופ.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "הקשה על פריסט בוחרת אותו. הקשה על הפריסט שכבר נבחר מכבה אותו. הפריסטים הם Hook Glue, Spoken Soft, Indie Wash, Trance Stack, Phrase Throw, Double Lane, Pulse Gate, וגם Dust Weave.",
+            "img": "/assets/guide/c/lfx13-grid.jpg",
+            "alt": "Looper FX עם 8 הפריסטים שלו, וגם Indie Wash נבחר"
+          },
+          {
+            "text": "לחיצה ארוכה פותחת את הכפתורים של הפריסט: AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB, ומתחתם סרגל Transpose. ‏LOW, ‏MID וגם HIGH מוצגים ב dB. ‏Transpose נע מ 12 חצאי טונים למטה עד 12 למעלה. ההגדרות נשארות רק כל עוד הפריסט נשאר נבחר.",
+            "img": "/assets/guide/c/lfx16-knobs.jpg",
+            "alt": "הכפתורים של Hook Glue: ‏AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB, וסרגל Transpose על אפס חצאי טונים"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "לופ מקליט את הסאונד של המקלדת כפי שהוא באותו רגע, כולל Sound FX. שינוי גלים, Drive או Detune אחר כך לא משנה הקלטה שכבר הקלטתם.",
+      "בזמן שערוץ מקליט, התנועות שלכם על הפד נשמרות איתו. הן חוזרות עם הלופ. כדי לשנות אותן בזמן אמת, מדליקים LOOP בפד ונוגעים בו.",
+      "בעורך, GAIN 50 הוא הווליום המקורי. 0 הוא שקט, וגם 100 מוסיף 12 dB."
+    ],
+    "tipAdvanced": "כשלפחות תיבת מקצב אחת דולקת, הערוץ מנגן רק כשהתופים על אחד המקצבים האלה, ושותק בשאר. תיבה שמוגדרת ל 3 מנגנת את הלופ 3 פעמים כשהתופים נכנסים למקצב הזה. אינסוף ממשיך כל עוד התופים נשארים שם. עם KEEP PLAYING דולק, ההקלטה תמיד מתנגנת עד הסוף, גם כשהתופים ממשיכים הלאה.",
+    "steps": [
+      {
+        "text": "יש 32 ערוצי לופר: 8 עמודים, 1 עד 8, ובכל עמוד 4 ערוצים. הקלטה יכולה להימשך עד 30 דקות. ב 30:00 ההקלטה נעצרת לבד."
+      }
+    ]
+  },
+  "en": {
+    "id": "loop",
+    "title": "Loop",
+    "sections": [
+      {
+        "id": "loop-pages",
+        "title": "Pages and channels",
+        "steps": [
+          {
+            "text": "A tap on a page number, 1 through 8, shows that page."
+          },
+          {
+            "text": "Each channel name starts as Ch and a number. A tap in the name changes it.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-record",
+        "title": "Recording and playing",
+        "steps": [
+          {
+            "text": "A tap on Rec starts recording. Another tap stops the take. If the channel already had a take, Redo can bring it back.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "A take of the keys sounds exactly as you heard it live, with the echo and the octave and EQ of each wave.",
+            "img": "/assets/guide/c/keyboard.jpg"
+          },
+          {
+            "text": "A tap on Play plays the channel. Play stays off when the channel is empty, unless it is already playing or recording.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "While the drums play, Play waits for the start of the next drum bar. Starting, stopping, and volume changes are smoothed.",
+            "img": "/assets/guide/c/drum-stop.jpg"
+          },
+          {
+            "text": "A tap on Stop stops that channel for good. While the drums play, the rhythm boxes in Loop Editor do not start it again. It plays again only when you tap Play on that channel.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "M mutes the channel and S solos it. M sits above the FX circle, and S sits above L/R. S turns gold while it is soloed, and every channel that is not soloed goes quiet, on all 8 pages.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "You can solo several channels. A second tap on S takes the channel out of solo, and when none is soloed everything plays again. A channel that is both muted and soloed stays silent.",
+            "img": "/assets/guide/c/loop-ms-all.jpg"
+          },
+          {
+            "text": "M is saved with the session. S is not saved, so a load starts with no solo.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "The channel waveform keeps moving while the channel is muted or not soloed, so you still see the take. It shows the take before Vol, M, and S.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "A tap on Redo brings back the take you lost most recently on this screen: one you cleared, recorded over, or trimmed in Loop Editor. It does not work while that channel is busy.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "A drag on Vol sets the volume from 0% to 100%. A tap on the number lets you type a value. A drag on L/R moves the sound between L and R.",
+            "img": "/assets/guide/c/loop-vol.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-files",
+        "title": "Files and projects",
+        "steps": [
+          {
+            "text": "A tap on Load picks an audio file for the channel. While it loads, the LOADING AUDIO window shows the real progress, and CANCEL stops the load.",
+            "img": "/assets/guide/c/loop-btns.jpg"
+          },
+          {
+            "text": "A tap on Save asks how to save the channel. What you hear saves the edited part with its EQ, FX, and fades as a 24-bit WAV, without the channel volume. Raw take saves the original take. Then the phone asks where to store the file. Save stays off when the channel is empty. A tap on Clear clears the channel and its Loop Editor settings, and Redo brings back both.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "A tap on Import picks a project file and loads the whole loop project. A tap on Export asks the phone where to store the whole loop project.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-editor",
+        "title": "Loop Editor",
+        "steps": [
+          {
+            "text": "A tap on a channel's waveform opens Loop Editor. It works when the channel has a take and is not recording.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "A channel with saved edits gets a gold frame. You hear the changes while you edit.",
+            "img": "/assets/guide/c/le-title-wave.jpg"
+          },
+          {
+            "text": "Trim sets the part of the take to keep. Loop sets where the loop starts and ends.",
+            "img": "/assets/guide/c/le-trim.jpg"
+          },
+          {
+            "text": "Drum rhythms: one box for each rhythm of the drum kit. They choose which rhythm plays with the loop and how many times it repeats. A short press turns a box on, so the loop plays with that drum rhythm, or off again.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "Loop editor rhythm row: up to 88 boxes, with a peek of the next box and a scroll hint."
+          },
+          {
+            "text": "A long press opens Pattern repeats for that box: 1 to 10, a field where you type 1 to 88, infinity, or Default, which turns the box off. When the drums play, the channel follows the boxes that are on. With no boxes on, the channel keeps looping on its own.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "KEEP PLAYING, at the bottom of that window, makes the box play the whole take. Each time the drums enter that rhythm, the take plays once from start to end, even if the drums move on or stop.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "A count of 3 gives the first 3 entries one play each, and the count starts over when the drums play from the start or you switch kits. With infinity, the take plays again and again while the drums stay on that rhythm, then plays to its end.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "Loop editor rhythm row: up to 88 boxes, with a peek of the next box and a scroll hint."
+          },
+          {
+            "text": "Turning KEEP PLAYING on for a box that is off lights the box with a count of 1. Without it, a drum STOP fades the channel out gently instead of cutting it.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "LOW, MID, and HIGH run from -30 dB to +30 dB. MID HZ moves the middle band from 100 Hz to 8 kHz. GAIN and SQUEEZE run from 0 to 100.",
+            "img": "/assets/guide/c/le-knobs.jpg"
+          },
+          {
+            "text": "Reset sets everything back to the start values. Close leaves without saving.",
+            "img": "/assets/guide/c/le-btns.jpg"
+          },
+          {
+            "text": "Save keeps the changes, and a trim cuts the take. Redo can bring back the take from before the trim.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "The editor settings are saved with the loop session and in the exported project.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "looper-fx",
+        "title": "Looper FX",
+        "steps": [
+          {
+            "text": "Looper FX opens from FX on a loop channel.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "A tap on a preset selects it. A tap on the selected preset turns it off. The presets are Hook Glue, Spoken Soft, Indie Wash, Trance Stack, Phrase Throw, Double Lane, Pulse Gate, and Dust Weave.",
+            "img": "/assets/guide/c/lfx13-grid.jpg",
+            "alt": "Looper FX with its 8 presets, Indie Wash selected"
+          },
+          {
+            "text": "A long-press opens the knobs of that preset: AMOUNT, LOW, MID, HIGH, TILT, and REVERB, with the Transpose ruler below. LOW, MID, and HIGH are in dB. Transpose runs from 12 semitones down to 12 up. The settings stay only while that preset stays selected.",
+            "img": "/assets/guide/c/lfx16-knobs.jpg",
+            "alt": "Hook Glue knobs: AMOUNT, LOW, MID, HIGH, TILT and REVERB, with the Transpose ruler at 0 semitones"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "A loop records your keyboard sound as it is at that moment, with your Sound FX. Changing waves, Drive, or Detune later does not change a take you already recorded.",
+      "While a channel records, your moves on the Pad are recorded with it. They replay with the loop. To change them live, turn on LOOP on the Pad and touch it.",
+      "In the editor, GAIN 50 is the original level. 0 is silent, and 100 adds 12 dB."
+    ],
+    "tipAdvanced": "With at least one rhythm box on, the channel plays only while the drums are on one of those rhythms, and stays silent on the others. A box set to 3 plays the loop 3 times when the drums enter that rhythm. Infinity keeps it going as long as the drums stay there. With KEEP PLAYING on, the take always plays to its end, even when the drums move on.",
+    "steps": [
+      {
+        "text": "There are 32 looper channels: 8 pages, 1 to 8, with 4 channels on each page. A recording can run up to 30 minutes. At 30:00 it stops by itself."
+      }
+    ]
+  },
+  "ru": {
+    "id": "loop",
+    "title": "Loop",
+    "sections": [
+      {
+        "id": "loop-pages",
+        "title": "Страницы и каналы",
+        "steps": [
+          {
+            "text": "Нажатие на номер страницы, от 1 до 8, показывает страницу."
+          },
+          {
+            "text": "Имя каждого канала начинает как Ch и число. Нажатие в имени меняет его.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-record",
+        "title": "Запись и воспроизведение",
+        "steps": [
+          {
+            "text": "Нажатие на Rec начинает запись. Ещё одно нажатие останавливает запись. Если в канале уже была запись, Redo может её вернуть.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "Запись клавиш звучит ровно так, как вы слышали её вживую, с Echo, октавой и EQ каждой волны.",
+            "img": "/assets/guide/c/keyboard.jpg"
+          },
+          {
+            "text": "Нажатие на Play играет канал. Play остаётся выключенным, когда канал пуст, если он уже не играет и не пишет.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "Пока играют ударные, Play ждёт начала следующего такта ударных. Старт, стоп и изменения громкости сглажены.",
+            "img": "/assets/guide/c/drum-stop.jpg"
+          },
+          {
+            "text": "Нажатие на Stop останавливает канал насовсем. Пока играют ударные, ритмические боксы в Loop Editor не запускают его снова. Он играет снова, только когда вы нажмёте Play на этом канале.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "M выключает звук канала, а S включает соло. M находится над кружком FX, а S над L/R. S становится золотым, пока канал в соло, и каждый канал без соло затихает, на всех 8 страницах.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "Можно включить соло у нескольких каналов. Второе нажатие на S выводит канал из соло, а когда соло нет ни у кого, играет всё. Канал, который заглушён и в соло, остаётся тихим.",
+            "img": "/assets/guide/c/loop-ms-all.jpg"
+          },
+          {
+            "text": "M сохраняется с сессией. S не сохраняется, поэтому загрузка начинается без соло.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "Волна канала продолжает двигаться, пока канал заглушён или не в соло, так что запись по-прежнему видна. Она показывает запись до Vol, M и S.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "Нажатие на Redo возвращает запись, потерянную последней на этом экране: очищенную, записанную поверх или обрезанную в Loop Editor. Оно не работает, пока канал занят.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "Перетаскивание Vol задаёт громкость от 0% до 100%. Нажатие на число даёт ввести значение. Перетаскивание L/R двигает звук между L и R.",
+            "img": "/assets/guide/c/loop-vol.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-files",
+        "title": "Файлы и проекты",
+        "steps": [
+          {
+            "text": "Нажатие на Load выбирает аудиофайл для канала. Пока он загружается, окно LOADING AUDIO показывает реальный прогресс, а CANCEL останавливает загрузку.",
+            "img": "/assets/guide/c/loop-btns.jpg"
+          },
+          {
+            "text": "Нажатие на Save спрашивает, как сохранить канал. What you hear сохраняет отредактированную часть с EQ, FX и фейдами как 24-битный WAV, без громкости канала. Raw take сохраняет исходный тейк. Затем телефон спрашивает, куда сохранить файл. Save остаётся выключенным, когда канал пуст. Нажатие на Clear очищает канал и его настройки Loop Editor, а Redo возвращает и то, и другое.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "Нажатие на Import выбирает файл проекта и загружает весь проект лупа. Нажатие на Export спрашивает телефон, куда сохранить весь проект лупа.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-editor",
+        "title": "Loop Editor",
+        "steps": [
+          {
+            "text": "Нажатие на волну канала открывает Loop Editor. Это работает, когда в канале есть запись и он не пишет.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "Канал с сохранёнными правками получает золотую рамку. Изменения слышны во время правки.",
+            "img": "/assets/guide/c/le-title-wave.jpg"
+          },
+          {
+            "text": "Trim задаёт часть записи, которая остаётся. Loop задаёт, где луп начинается и заканчивается.",
+            "img": "/assets/guide/c/le-trim.jpg"
+          },
+          {
+            "text": "Ритмы ударных: по одной ячейке на каждый ритм набора. Они выбирают, какой ритм играет с лупом и сколько раз он повторяется. Короткое нажатие включает ячейку, и луп играет с этим ритмом, или снова выключает её.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "Ряд ритмов в редакторе лупа: до 88 ячеек, виден край следующей и подсказка прокрутки."
+          },
+          {
+            "text": "Долгое нажатие открывает Pattern repeats для этой ячейки: от 1 до 10, поле, куда вводится число от 1 до 88, бесконечность или Default, который выключает ячейку. Пока играют ударные, канал следует включённым ячейкам. Без включённых ячеек канал сам продолжает луп.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "KEEP PLAYING внизу этого окна заставляет ячейку играть запись целиком. Каждый раз, когда ударные входят в этот ритм, запись играет один раз от начала до конца, даже если ударные идут дальше или останавливаются.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "Число 3 даёт по одному проигрыванию первым 3 входам, а счёт начинается заново, когда ударные играют с начала или вы меняете набор. С бесконечностью запись играет снова и снова, пока ударные остаются на этом ритме, а потом доигрывает до конца.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "Ряд ритмов в редакторе лупа: до 88 ячеек, виден край следующей и подсказка прокрутки."
+          },
+          {
+            "text": "Если включить KEEP PLAYING у выключенной ячейки, она загорается с числом 1. Без него STOP ударных плавно гасит канал, а не обрывает его.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "LOW, MID и HIGH идут от -30 dB до +30 dB. MID HZ сдвигает среднюю полосу от 100 Hz до 8 kHz. GAIN и SQUEEZE идут от 0 до 100.",
+            "img": "/assets/guide/c/le-knobs.jpg"
+          },
+          {
+            "text": "Reset возвращает начальные значения. Close выходит без сохранения.",
+            "img": "/assets/guide/c/le-btns.jpg"
+          },
+          {
+            "text": "Save сохраняет изменения, а Trim обрезает запись. Redo может вернуть запись до обрезки.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "Настройки редактора сохраняются в сессии лупера и в экспортированном проекте.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "looper-fx",
+        "title": "Looper FX",
+        "steps": [
+          {
+            "text": "Looper FX открывается с FX на канале лупа.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "Нажатие на пресет выбирает его. Нажатие на уже выбранный пресет выключает его. Пресеты: Hook Glue, Spoken Soft, Indie Wash, Trance Stack, Phrase Throw, Double Lane, Pulse Gate и Dust Weave.",
+            "img": "/assets/guide/c/lfx13-grid.jpg",
+            "alt": "Looper FX с 8 пресетами, выбран Indie Wash"
+          },
+          {
+            "text": "Долгое нажатие открывает ручки пресета: AMOUNT, LOW, MID, HIGH, TILT и REVERB, а под ними линейку Transpose. LOW, MID и HIGH в dB. Transpose идёт от 12 полутонов вниз до 12 вверх. Настройки остаются, только пока пресет остаётся выбранным.",
+            "img": "/assets/guide/c/lfx16-knobs.jpg",
+            "alt": "Ручки Hook Glue: AMOUNT, LOW, MID, HIGH, TILT и REVERB, линейка Transpose на нуле полутонов"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "Луп записывает звук клавиатуры таким, какой он в этот момент, вместе с Sound FX. Смена волн, Drive или Detune потом не меняет уже записанную запись.",
+      "Пока канал пишет, ваши движения по паду записываются вместе с ним. Они воспроизводятся вместе с лупом. Чтобы менять их вживую, включите LOOP на паде и касайтесь его.",
+      "В редакторе GAIN 50 это исходная громкость. 0 это тишина, а 100 добавляет 12 dB."
+    ],
+    "tipAdvanced": "Если включена хотя бы одна ячейка ритма, канал играет только пока ударные на одном из этих ритмов, а на остальных молчит. Ячейка со значением 3 играет луп 3 раза, когда ударные входят в этот ритм. Бесконечность продолжает, пока ударные остаются на нём. С включённым KEEP PLAYING запись всегда доигрывает до конца, даже когда ударные идут дальше.",
+    "steps": [
+      {
+        "text": "Здесь 32 канала лупера: 8 страниц, от 1 до 8, по 4 канала на каждой. Запись может длиться до 30 минут. На 30:00 она останавливается сама."
+      }
+    ]
+  },
+  "ar": {
+    "id": "loop",
+    "title": "Loop",
+    "sections": [
+      {
+        "id": "loop-pages",
+        "title": "الصفحات والقنوات",
+        "steps": [
+          {
+            "text": "الضغط على رقم صفحة، من 1 إلى 8، يعرض الصفحة."
+          },
+          {
+            "text": "اسم كل قناة يبدأ Ch ورقماً. الضغط في الاسم يغيّره.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-record",
+        "title": "التسجيل والتشغيل",
+        "steps": [
+          {
+            "text": "الضغط على Rec يبدأ التسجيل. ضغط آخر يوقف الأخذ. إذا كان في القناة أخذ من قبل، يمكن لـ Redo أن يعيده.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "تسجيل المفاتيح يُسمع تماماً كما سمعته مباشرة، مع Echo والأوكتاف وEQ لكل موجة.",
+            "img": "/assets/guide/c/keyboard.jpg"
+          },
+          {
+            "text": "الضغط على Play يشغّل القناة. يبقى Play متوقفاً عندما تكون القناة فارغة، إلا إذا كانت تعزف أو تسجّل.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "أثناء عزف الطبول، ينتظر Play بداية المازورة التالية للطبول. البدء والإيقاف وتغييرات الحجم سلسة.",
+            "img": "/assets/guide/c/drum-stop.jpg"
+          },
+          {
+            "text": "الضغط على Stop يوقف القناة نهائياً. أثناء عزف الطبول، لا تشغّلها مربعات الإيقاع في Loop Editor من جديد. تعزف مرة أخرى فقط عندما تضغط Play على هذه القناة.",
+            "img": "/assets/guide/c/loop-rec.jpg"
+          },
+          {
+            "text": "M يكتم القناة وS يجعلها منفردة. M فوق دائرة FX، وS فوق L/R. يصبح S ذهبياً أثناء الانفراد، وكل قناة ليست منفردة تصمت، في الصفحات الثماني كلها.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "يمكنك جعل عدة قنوات منفردة. ضغطة ثانية على S تُخرج القناة من الانفراد، وعندما لا توجد قناة منفردة يعزف كل شيء من جديد. القناة المكتومة والمنفردة معاً تبقى صامتة.",
+            "img": "/assets/guide/c/loop-ms-all.jpg"
+          },
+          {
+            "text": "M يُحفظ مع الجلسة. S لا يُحفظ، لذلك يبدأ التحميل بلا انفراد.",
+            "img": "/assets/guide/c/set-saveas.jpg"
+          },
+          {
+            "text": "شكل موجة القناة يواصل الحركة أثناء كتم القناة أو عدم انفرادها، فتبقى ترى التسجيل. يعرض التسجيل قبل Vol وM وS.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "الضغط على Redo يعيد آخر أخذ فُقد على هذه الشاشة: أخذ مُسح، أو سُجّل فوقه، أو قُصّ في Loop Editor. لا يعمل بينما القناة مشغولة.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "السحب على Vol يحدد الحجم من 0% إلى 100%. الضغط على الرقم يتيح كتابة قيمة. السحب على L/R يحرّك الصوت بين L وR.",
+            "img": "/assets/guide/c/loop-vol.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-files",
+        "title": "الملفات والمشاريع",
+        "steps": [
+          {
+            "text": "النقر على Load يختار ملفاً صوتياً للقناة. أثناء التحميل تُظهر نافذة LOADING AUDIO التقدم الحقيقي، وCANCEL يوقف التحميل.",
+            "img": "/assets/guide/c/loop-btns.jpg"
+          },
+          {
+            "text": "الضغط على Save يسأل كيف تُحفظ القناة. What you hear يحفظ الجزء المحرَّر مع EQ والمؤثرات والتلاشي كملف WAV بدقة 24 بت، دون مستوى القناة. Raw take يحفظ المقطع الأصلي. ثم يسأل الهاتف أين يُحفظ الملف. يبقى Save مطفأً عندما تكون القناة فارغة. الضغط على Clear يمسح القناة وإعدادات Loop Editor الخاصة بها، وRedo يعيد الاثنين.",
+            "img": "/assets/guide/c/loop-ch.jpg"
+          },
+          {
+            "text": "الضغط على Import يختار ملف مشروع ويحمّل مشروع اللوب كله. الضغط على Export يسأل الهاتف أين يحفظ مشروع اللوب كله.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "loop-editor",
+        "title": "Loop Editor",
+        "steps": [
+          {
+            "text": "الضغط على موجة القناة يفتح Loop Editor. يعمل عندما يكون في القناة تسجيل وهي لا تسجّل.",
+            "img": "/assets/guide/c/loop-ch-wave.jpg"
+          },
+          {
+            "text": "القناة ذات التعديلات المحفوظة تحصل على إطار ذهبي. تسمع التغييرات أثناء التعديل.",
+            "img": "/assets/guide/c/le-title-wave.jpg"
+          },
+          {
+            "text": "Trim يحدد الجزء الذي يبقى من الأخذ. Loop يحدد أين يبدأ اللوب وأين ينتهي.",
+            "img": "/assets/guide/c/le-trim.jpg"
+          },
+          {
+            "text": "إيقاعات الطبول: مربع واحد لكل إيقاع في مجموعة الطبول. تحدد المربعات أي إيقاع يُعزف مع اللوب وكم مرة يتكرر. ضغطة قصيرة تشغّل المربع، فيُعزف اللوب مع ذلك الإيقاع، أو تطفئه من جديد.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "صف إيقاعات محرر اللوب: حتى 88 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
+          },
+          {
+            "text": "الضغط المطوّل يفتح Pattern repeats لذلك المربع: من 1 إلى 10، أو خانة تكتب فيها من 1 إلى 88، أو اللانهاية، أو Default الذي يوقف المربع. أثناء عزف الطبول، تتبع القناة المربعات المشغّلة. بلا مربعات مشغّلة، تواصل القناة اللوب وحدها.",
+            "img": "/assets/guide/c/kp-field.jpg"
+          },
+          {
+            "text": "KEEP PLAYING، في أسفل تلك النافذة، يجعل المربع يعزف التسجيل كاملاً. في كل مرة تدخل فيها الطبول ذلك الإيقاع، يُعزف التسجيل مرة واحدة من البداية إلى النهاية، حتى لو انتقلت الطبول أو توقفت.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "العدد 3 يعطي عزفة واحدة لكل من أول 3 دخولات، ويبدأ العدّ من جديد عندما تعزف الطبول من البداية أو عندما تبدّل الطقم. ومع اللانهاية يُعزف التسجيل مرة بعد مرة ما دامت الطبول على ذلك الإيقاع، ثم يكمل حتى نهايته.",
+            "img": "/assets/guide/c/le-rhythms.jpg",
+            "alt": "صف إيقاعات محرر اللوب: حتى 88 مربعاً، مع لمحة من المربع التالي وتلميح للتمرير."
+          },
+          {
+            "text": "وتشغيل KEEP PLAYING لمربع متوقف يضيء المربع بالعدد 1. ومن دونه، يخفت STOP الطبول القناة بلطف بدلاً من قطعها.",
+            "img": "/assets/guide/c/kp-keep.jpg"
+          },
+          {
+            "text": "LOW وMID وHIGH من -30 dB إلى +30 dB. MID HZ يحرّك النطاق الأوسط من 100 Hz إلى 8 kHz. GAIN وSQUEEZE من 0 إلى 100.",
+            "img": "/assets/guide/c/le-knobs.jpg"
+          },
+          {
+            "text": "Reset يعيد كل شيء إلى قيم البداية. Close يخرج دون حفظ.",
+            "img": "/assets/guide/c/le-btns.jpg"
+          },
+          {
+            "text": "Save يحفظ التغييرات، وTrim يقصّ الأخذ. يمكن لـ Redo أن يعيد الأخذ من قبل القص.",
+            "img": "/assets/guide/c/loop-head-left.jpg"
+          },
+          {
+            "text": "إعدادات المحرر تُحفظ مع جلسة اللوب وفي المشروع المصدَّر.",
+            "img": "/assets/guide/c/loop-ie.jpg"
+          }
+        ]
+      },
+      {
+        "id": "looper-fx",
+        "title": "Looper FX",
+        "steps": [
+          {
+            "text": "Looper FX يُفتح من FX على قناة لوب.",
+            "img": "/assets/guide/c/loop-ms.jpg"
+          },
+          {
+            "text": "الضغط على إعداد يختاره. الضغط على الإعداد المختار يوقفه. الإعدادات هي Hook Glue وSpoken Soft وIndie Wash وTrance Stack وPhrase Throw وDouble Lane وPulse Gate وDust Weave.",
+            "img": "/assets/guide/c/lfx13-grid.jpg",
+            "alt": "نافذة Looper FX بإعداداتها الثمانية، وIndie Wash محدد"
+          },
+          {
+            "text": "الضغط المطوّل يفتح مقابض الإعداد: AMOUNT وLOW وMID وHIGH وTILT وREVERB، وتحتها مسطرة Transpose. تظهر LOW وMID وHIGH بوحدة dB. يجري Transpose من 12 نصف درجة إلى الأسفل حتى 12 إلى الأعلى. تبقى الإعدادات فقط ما دام الإعداد مختاراً.",
+            "img": "/assets/guide/c/lfx16-knobs.jpg",
+            "alt": "مقابض Hook Glue: ‏AMOUNT وLOW وMID وHIGH وTILT وREVERB، ومسطرة Transpose على صفر نصف درجة"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "اللوب يسجّل صوت لوحة المفاتيح كما هو في تلك اللحظة، مع Sound FX. تغيير الموجات أو Drive أو Detune لاحقاً لا يغيّر تسجيلاً سبق أن سجلته.",
+      "أثناء تسجيل قناة، تُسجَّل حركاتك على اللوحة معها. وتُعاد مع اللوب. لتغييرها مباشرة، شغّل LOOP على اللوحة والمسها.",
+      "في المحرر، GAIN 50 هو المستوى الأصلي. 0 صمت، و100 يضيف 12 dB."
+    ],
+    "tipAdvanced": "عندما يكون مربع إيقاع واحد على الأقل مشغّلاً، تعزف القناة فقط أثناء وجود الطبول على أحد تلك الإيقاعات، وتصمت في البقية. مربع مضبوط على 3 يعزف اللوب 3 مرات عند دخول الطبول ذلك الإيقاع. اللانهاية تواصل ما دامت الطبول باقية فيه. ومع تشغيل KEEP PLAYING، يُعزف التسجيل دائماً حتى نهايته، حتى عندما تنتقل الطبول.",
+    "steps": [
+      {
+        "text": "فيها 32 قناة لوبر: 8 صفحات، من 1 إلى 8، و4 قنوات في كل صفحة. يمكن أن يستمر التسجيل حتى 30 دقيقة. عند 30:00 يتوقف وحده."
+      }
+    ]
+  }
+}

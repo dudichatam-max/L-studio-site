@@ -1,0 +1,54 @@
+{
+  "he": {
+    "kicker": "אפליקציית מוזיקה לאנדרואיד · גרסה 1.21, זמינה עכשיו בחנות Google Play",
+    "title": "יוצרים מוזיקה בפלאפון.",
+    "body": "L Studio היא אפליקציה ליצירת מוזיקה בפלאפון האנדרואיד. מקליטים לופים, מוסיפים תופים, שרים עם המילים מול העיניים, ואם בא לכם לצאת מהתווים הרגילים, מכוונים כל קליד לתדר משלו.",
+    "ctaPrimary": "לצפייה בסרטון הקצר",
+    "ctaSecondary": "איך זה התחיל",
+    "stat1": "160.5MB",
+    "stat2": "Android 7.0+",
+    "stat3": "ללא פרסומות",
+    "showShot": false,
+    "shotImage": "/assets/hero/app-looper-720.jpg",
+    "shotAlt": "מסך הלופר ב L Studio: עמודים 1 עד 8 עם צבעים, 4 ערוצים בעמוד, ומתחת הקלידים עם התדר של כל קליד."
+  },
+  "en": {
+    "kicker": "Android music app · Version 1.21, on Google Play now",
+    "title": "Make music on your phone.",
+    "body": "L Studio is a music-making app for your Android phone. Record loops, add drums, sing with the lyrics in front of you, and if you want to go beyond the usual notes, tune every key to its own frequency.",
+    "ctaPrimary": "Watch the short",
+    "ctaSecondary": "How it started",
+    "stat1": "160.5 MB",
+    "stat2": "Android 7.0+",
+    "stat3": "No ads",
+    "showShot": false,
+    "shotImage": "/assets/hero/app-looper-720.jpg",
+    "shotAlt": "The L Studio looper: pages 1 to 8 with colors, 4 channels per page, and the keys below with each key's frequency."
+  },
+  "ru": {
+    "kicker": "Музыкальное приложение для Android · Версия 1.21, уже в Google Play",
+    "title": "Создавай музыку на телефоне.",
+    "body": "L Studio это приложение для создания музыки на телефоне с Android. Записывай лупы, добавляй барабаны, пой, глядя на текст песни, а если хочется выйти за привычные ноты, настрой для каждой клавиши свою частоту.",
+    "ctaPrimary": "Смотреть короткое видео",
+    "ctaSecondary": "Как всё началось",
+    "stat1": "160.5 МБ",
+    "stat2": "Android 7.0+",
+    "stat3": "Без рекламы",
+    "showShot": false,
+    "shotImage": "/assets/hero/app-looper-720.jpg",
+    "shotAlt": "Лупер в L Studio: страницы с 1 по 8 с цветами, 4 канала на странице, а внизу клавиши с частотой каждой клавиши."
+  },
+  "ar": {
+    "kicker": "تطبيق موسيقى لأندرويد · الإصدار 1.21، متاح الآن على Google Play",
+    "title": "اصنع الموسيقى على هاتفك.",
+    "body": "L Studio تطبيق لصنع الموسيقى على هاتف أندرويد. سجّل لوبات، أضف طبولاً، غنِّ وكلمات الأغنية أمام عينيك، وإن أردت الخروج عن النوتات المعتادة، اضبط لكل مفتاح تردده الخاص.",
+    "ctaPrimary": "شاهد الفيديو القصير",
+    "ctaSecondary": "كيف بدأ الأمر",
+    "stat1": "160.5 ميغابايت",
+    "stat2": "Android 7.0+",
+    "stat3": "بلا إعلانات",
+    "showShot": false,
+    "shotImage": "/assets/hero/app-looper-720.jpg",
+    "shotAlt": "اللوبر في L Studio: الصفحات من 1 إلى 8 بألوان، 4 قنوات في كل صفحة، وتحتها المفاتيح مع تردد كل مفتاح."
+  }
+}

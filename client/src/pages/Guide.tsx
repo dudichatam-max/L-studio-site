@@ -10,14 +10,14 @@ import { fetchSiteContent } from "@/lib/siteContent";
 import { exclusiveNavLabel } from "@/lib/exclusiveNav";
 import { updatesNavLabel } from "@/lib/updatesCopy";
 import PlayStoreBadge from "@/components/PlayStoreBadge";
+import { picture } from "@/lib/images";
+import footerContent from "@content/general/footer.json";
 
 /** One short step: 1 to 3 sentences, then a crop of the exact part of the screen they describe. */
 type GuideStep = {
   text: string;
   img?: string;
   alt?: string;
-  /** Pixel size [width, height] of the crop. Shown at 1/1.6 of its pixels so the controls keep phone scale. */
-  size?: [number, number];
 };
 
 type GuideSection = {
@@ -59,10 +59,12 @@ type GuideCopy = {
   terms: string;
   features: string;
   architecture: string;
+  topicsLabel: string;
+  levelsLabel: string;
   groups: GuideGroup[];
 };
 
-const chrome: Record<Language, Omit<GuideCopy, "groups" | "intro" | "title" | "titleEm" | "eyebrow">> = {
+const chrome: Record<Language, Omit<GuideCopy, "groups" | "intro" | "title" | "titleEm" | "eyebrow" | "topicsLabel" | "levelsLabel">> = {
   he: { onThisPage: "נושאים", screens: "נושאים", tipBeginner: "טיפים למתחילים", tipAdvanced: "למתקדמים", back: "חזרה לאתר", home: "דף הבית", privacy: "פרטיות", terms: "תנאי שימוש", features: "יכולות", architecture: "איך זה עובד" },
   en: { onThisPage: "Topics", screens: "Topics", tipBeginner: "Tips for beginners", tipAdvanced: "For advanced users", back: "Back to site", home: "Home", privacy: "Privacy", terms: "Terms", features: "Features", architecture: "How it works" },
   ru: { onThisPage: "Темы", screens: "Темы", tipBeginner: "Советы новичкам", tipAdvanced: "Для продвинутых", back: "Вернуться на сайт", home: "Главная", privacy: "Приватность", terms: "Условия", features: "Возможности", architecture: "Как это работает" },
@@ -81,6 +83,8 @@ const emptyCopy = (language: Language): GuideCopy => ({
         ? "اختر موضوعاً من القائمة. ينتهي كل موضوع بثلاث نصائح للمبتدئين ونصيحة واحدة للمتقدمين."
         : "Pick a topic from the menu. Every topic ends with three tips for beginners and one tip for advanced users.",
   ...chrome[language],
+  topicsLabel: "TOPICS",
+  levelsLabel: "BEGINNER + ADVANCED",
   groups: [],
 });
 
@@ -121,27 +125,31 @@ function firstSentence(text: string) {
 function GuideSteps({ steps }: { steps: GuideStep[] }) {
   return (
     <div className="gsteps">
-      {steps.map((step, index) => (
-        <div className="gstep" key={`${index}-${step.img ?? ""}`}>
-          <p>{step.text}</p>
-          {step.img ? (
-            <figure className="gstep-crop">
-              <picture>
-                <source type="image/webp" srcSet={mediaUrl(step.img.replace(/\.jpe?g$/i, ".webp"))} />
-                <img
-                  src={mediaUrl(step.img)}
-                  alt={step.alt || firstSentence(step.text)}
-                  width={step.size?.[0]}
-                  height={step.size?.[1]}
-                  style={step.size ? { width: `${Math.round(step.size[0] / 1.6)}px` } : undefined}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </picture>
-            </figure>
-          ) : null}
-        </div>
-      ))}
+      {steps.map((step, index) => {
+        // Crops are shown at 1/1.6 of their pixels so the controls keep phone scale.
+        const crop = step.img ? picture(step.img) : null;
+        return (
+          <div className="gstep" key={`${index}-${step.img ?? ""}`}>
+            <p>{step.text}</p>
+            {crop ? (
+              <figure className="gstep-crop">
+                <picture>
+                  <source type="image/webp" srcSet={crop.webp} />
+                  <img
+                    src={crop.src}
+                    alt={step.alt || firstSentence(step.text)}
+                    width={crop.width}
+                    height={crop.height}
+                    style={crop.width ? { width: `${Math.round(crop.width / 1.6)}px` } : undefined}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </figure>
+            ) : null}
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -322,9 +330,9 @@ export default function Guide() {
           {text.intro ? <p>{text.intro}</p> : null}
           <div className="guide-hero-meta">
             <BookOpen size={16} />
-            <span>{String(text.groups.length).padStart(2, "0")} TOPICS</span>
+            <span>{String(text.groups.length).padStart(2, "0")} {text.topicsLabel}</span>
             <span className="guide-hero-sep">·</span>
-            <span>BEGINNER + ADVANCED</span>
+            <span>{text.levelsLabel}</span>
           </div>
         </section>
 
@@ -419,7 +427,7 @@ export default function Guide() {
             <Link className="nav-exclusive" href="/exclusive">{exclusiveNavLabel[language]}</Link>
             <span>{guideNavLabel[language]}</span>
           </div>
-          <span className="footer-copy">© 2026 L Studio / BUILT FOR SOUND</span>
+          <span className="footer-copy">{footerContent[language].copyrightLong}</span>
         </div>
       </footer>
     </div>

@@ -1,0 +1,54 @@
+{
+  "he": {
+    "features": "מה יש בפנים",
+    "architecture": "איך זה עובד",
+    "vision": "החזון",
+    "privacy": "פרטיות",
+    "cta": "להכיר את L-Studio",
+    "faq": "שאלות ותשובות",
+    "guide": "מדריך למשתמש",
+    "terms": "תנאי שימוש",
+    "pro": "Pro",
+    "exclusive": "בלעדי",
+    "updates": "עדכונים"
+  },
+  "en": {
+    "features": "What's inside",
+    "architecture": "How it works",
+    "vision": "Vision",
+    "privacy": "Privacy",
+    "cta": "Meet L-Studio",
+    "faq": "FAQ",
+    "guide": "User guide",
+    "terms": "Terms",
+    "pro": "Pro",
+    "exclusive": "Exclusive",
+    "updates": "Updates"
+  },
+  "ru": {
+    "features": "Что внутри",
+    "architecture": "Как это работает",
+    "vision": "Видение",
+    "privacy": "Приватность",
+    "cta": "Познакомиться с L-Studio",
+    "faq": "Вопросы и ответы",
+    "guide": "Руководство",
+    "terms": "Условия",
+    "pro": "Pro",
+    "exclusive": "Эксклюзив",
+    "updates": "Обновления"
+  },
+  "ar": {
+    "features": "ما بداخلها",
+    "architecture": "كيف يعمل",
+    "vision": "الرؤية",
+    "privacy": "الخصوصية",
+    "cta": "تعرّف على L-Studio",
+    "faq": "أسئلة وأجوبة",
+    "guide": "دليل المستخدم",
+    "terms": "الشروط",
+    "pro": "Pro",
+    "exclusive": "حصري",
+    "updates": "التحديثات"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "he": {
+    "label": "MIC",
+    "title": "תכניס את הקול שלך פנימה.",
+    "description": "שישה ערוצי מיקרופון, עם Gain, HPF, Gate, Low, Pres וגם Comp שמעצבים את הטייק כבר בהקלטה, עד 30 דקות לטייק, וחלון מילים שנגלל בזמן שאתם שרים. המיקרופון נמצא בתוך האפליקציה, כך שלא צריך לעבור לאפליקציה אחרת כדי להמשיך ליצור.",
+    "meta": "MIC / RECORD",
+    "slides": [
+      {
+        "image": "/assets/carousel/he/mic-01-w630.jpg",
+        "title": "הקלטת Mic",
+        "text": "שני עמודי ערוצים",
+        "alt": "הקלטת Mic. שני עמודי ערוצים."
+      },
+      {
+        "image": "/assets/carousel/he/mic-02-w630.jpg",
+        "title": "עורך Mic",
+        "text": "חיתוך ולולאה",
+        "alt": "עורך Mic. חיתוך ולולאה."
+      },
+      {
+        "image": "/assets/carousel/he/mic-03-w630.jpg",
+        "title": "מילים",
+        "text": "גללו את המילים",
+        "alt": "מילים. גללו את המילים."
+      },
+      {
+        "image": "/assets/carousel/he/mic-04-w630.jpg",
+        "title": "מאסטרינג",
+        "text": "סגנון, ואז ייצוא",
+        "alt": "מאסטרינג. סגנון, ואז ייצוא."
+      }
+    ]
+  },
+  "en": {
+    "label": "MIC",
+    "title": "Bring your voice in.",
+    "description": "Six mic channels. Gain, HPF, Gate, Low, Pres and Comp shape the take as it is recorded, up to 30 minutes, with a lyrics teleprompter that scrolls while you sing. The microphone lives inside the app, so you never have to switch apps to keep creating.",
+    "meta": "MIC / RECORD",
+    "slides": [
+      {
+        "image": "/assets/carousel/en/mic-01-w630.jpg",
+        "title": "Mic recording.",
+        "text": "Two input pages.",
+        "alt": "Mic recording. Two input pages."
+      },
+      {
+        "image": "/assets/carousel/en/mic-02-w630.jpg",
+        "title": "Mic editor.",
+        "text": "Trim a take.",
+        "alt": "Mic editor. Trim a take."
+      },
+      {
+        "image": "/assets/carousel/en/mic-03-w630.jpg",
+        "title": "Lyrics.",
+        "text": "Scroll your words.",
+        "alt": "Lyrics. Scroll your words."
+      },
+      {
+        "image": "/assets/carousel/en/mic-04-w630.jpg",
+        "title": "Mastering.",
+        "text": "Style, then export.",
+        "alt": "Mastering. Style, then export."
+      }
+    ]
+  },
+  "ru": {
+    "label": "MIC",
+    "title": "Впусти свой голос.",
+    "description": "Шесть каналов микрофона. Gain, HPF, Gate, Low, Pres и Comp формируют тейк уже при записи, до 30 минут, а телесуфлёр текста прокручивается, пока ты поёшь. Микрофон живёт внутри приложения, так что не нужно переключаться в другое приложение, чтобы продолжать творить.",
+    "meta": "MIC / RECORD",
+    "slides": [
+      {
+        "image": "/assets/carousel/ru/mic-01-w630.jpg",
+        "title": "Запись Mic.",
+        "text": "Две страницы входов.",
+        "alt": "Запись Mic. Две страницы входов."
+      },
+      {
+        "image": "/assets/carousel/ru/mic-02-w630.jpg",
+        "title": "Редактор Mic.",
+        "text": "Обрежьте дубль.",
+        "alt": "Редактор Mic. Обрежьте дубль."
+      },
+      {
+        "image": "/assets/carousel/ru/mic-03-w630.jpg",
+        "title": "Текст.",
+        "text": "Прокрутите свои слова.",
+        "alt": "Текст. Прокрутите свои слова."
+      },
+      {
+        "image": "/assets/carousel/ru/mic-04-w630.jpg",
+        "title": "Мастеринг.",
+        "text": "Стиль, затем экспорт.",
+        "alt": "Мастеринг. Стиль, затем экспорт."
+      }
+    ]
+  },
+  "ar": {
+    "label": "MIC",
+    "title": "أدخل صوتك إلى الداخل.",
+    "description": "ست قنوات ميكروفون. Gain وHPF وGate وLow وPres وComp تشكّل المقطع أثناء التسجيل، حتى 30 دقيقة، مع نافذة كلمات تمرّ وأنت تغني. الميكروفون موجود داخل التطبيق، لذا لا تحتاج للانتقال إلى تطبيق آخر لمواصلة الإبداع.",
+    "meta": "MIC / RECORD",
+    "slides": [
+      {
+        "image": "/assets/carousel/ar/mic-01-w630.jpg",
+        "title": "تسجيل Mic.",
+        "text": "صفحتان للمدخلات.",
+        "alt": "تسجيل Mic. صفحتان للمدخلات."
+      },
+      {
+        "image": "/assets/carousel/ar/mic-02-w630.jpg",
+        "title": "محرر Mic.",
+        "text": "قصّ التسجيل.",
+        "alt": "محرر Mic. قصّ التسجيل."
+      },
+      {
+        "image": "/assets/carousel/ar/mic-03-w630.jpg",
+        "title": "كلمات.",
+        "text": "مرّر كلماتك.",
+        "alt": "كلمات. مرّر كلماتك."
+      },
+      {
+        "image": "/assets/carousel/ar/mic-04-w630.jpg",
+        "title": "الماسترنغ.",
+        "text": "أسلوب، ثم التصدير.",
+        "alt": "الماسترنغ. أسلوب، ثم التصدير."
+      }
+    ]
+  }
+}

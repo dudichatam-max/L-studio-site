@@ -1,0 +1,638 @@
+{
+  "he": {
+    "eyebrow": "L-STUDIO / FACTORY PACK / DRUMS",
+    "title": "8 ערכות תופים.",
+    "titleEm": "8 סגנונות בכל ערכה.",
+    "intro": "8 ערכות שונות, בכל אחת 8 סגנונות תופים. זה 64 סגנונות בסך הכול, לא 64 ערכות נפרדות. מסאונד אקוסטי ומחוספס ועד מקצבים אלקטרוניים וגם Experimental. כל ערכה מביאה אופי אחר ל L Studio Pro.",
+    "navLabel": "ערכות תופים",
+    "imageAlt": "כרזת ערכת תופים",
+    "closingTitle": "8 ערכות. 8 סגנונות בכל אחת.",
+    "closingBody": "מ Boom-Bap אקוסטי, דרך Indie, Techno וגם Goa, ועד Experimental עם 8 ערוצים ומקצבים מובנים.",
+    "closingLine": "L Studio Pro נותנת לך לבחור את הסאונד שמתאים לכיוון שלך ולהתחיל ליצור.",
+    "stylesHeading": "סגנונות",
+    "demoLabel": "סרטון",
+    "kits": [
+      {
+        "id": "rap-90",
+        "name": "RAP 90'",
+        "body": "תופים אקוסטיים בסגנון Boom-Bap של שנות התשעים, עם סאונד חם, מחוספס ותחושה אורגנית.",
+        "tech": "8 Styles · 85-95 BPM · 4 Channels",
+        "styles": [
+          "Dusty Boom-Bap",
+          "Hard NYC Crack",
+          "Soft Jazz-Rap",
+          "Vinyl Dust",
+          "Perc Forward",
+          "Soulful Tight",
+          "Organic Found",
+          "Street Acoustic Hard"
+        ],
+        "image": "/assets/drums/01-rap-90.jpg",
+        "demos": []
+      },
+      {
+        "id": "hip-hop-2000s",
+        "name": "HIP-HOP 2000s",
+        "body": "שילוב של תופים אורגניים וגם 808, עם אופי אורבני ואנרגיה של היפ הופ מתחילת שנות האלפיים.",
+        "tech": "8 Styles · 82-96 BPM · 4 Channels",
+        "styles": [
+          "Dusty 808 Thump",
+          "Street Knock",
+          "Grimy Basement",
+          "Southern Bounce",
+          "Chopped Organic",
+          "Hard Knock Life",
+          "Underground Live",
+          "Night Bus 808"
+        ],
+        "image": "/assets/drums/02-hip-hop-2000s.jpg",
+        "demos": []
+      },
+      {
+        "id": "soft-indie",
+        "name": "SOFT INDIE",
+        "body": "תופים רכים ואינטימיים, מברשות וטקסטורות עדינות, עם קיק שנשאר נוכח.",
+        "tech": "8 Styles · 68-84 BPM · 4 Channels",
+        "styles": [
+          "Bedroom Whisper",
+          "Soft Indie Brush",
+          "Rainy Window",
+          "Tape Hiss Room",
+          "Felt Mallets",
+          "Slow Bloom",
+          "Coffee Shop Kit",
+          "Night Drive Soft"
+        ],
+        "image": "/assets/drums/03-soft-indie.jpg",
+        "demos": []
+      },
+      {
+        "id": "psy-progressive-rock",
+        "name": "PSY PROGRESSIVE ROCK",
+        "body": "שילוב של מקצבים אורגניים, כלי הקשה ואנרגיה פסיכדלית, מהאדמה ועד החלל.",
+        "tech": "8 Styles · 92-120 BPM · 4 Channels",
+        "styles": [
+          "Earth Pulse",
+          "Tribal Trail",
+          "Cosmic Floor",
+          "Broken Circuit",
+          "Canyon Echo",
+          "Ritual March",
+          "Soft Nebula",
+          "Peak Lift"
+        ],
+        "image": "/assets/drums/04-psy-progressive-rock.jpg",
+        "demos": []
+      },
+      {
+        "id": "berlin-90s-techno",
+        "name": "BERLIN 90s TECHNO",
+        "body": "תופים יבשים וקשים עם אופי תעשייתי וגרוב היפנוטי בהשראת טכנו של שנות התשעים.",
+        "tech": "8 Styles · 120-138 BPM · 4 Channels",
+        "styles": [
+          "Basement Four",
+          "Warehouse Boom",
+          "Acid Room",
+          "Steel Stairs",
+          "Soft Afterhour",
+          "Hardfloor Knock",
+          "Dusty Tape Deck",
+          "Panic Light"
+        ],
+        "image": "/assets/drums/05-berlin-90s-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "tribal-ambient-trance",
+        "name": "TRIBAL AMBIENT TRANCE",
+        "body": "מקצבים אורגניים שנבנים בהדרגה, מערפל ופעימה ראשונה ועד טקס, שיא ואחריו רגיעה.",
+        "tech": "8 Styles · 96-124 BPM · 4 Channels",
+        "styles": [
+          "Dawn Mist",
+          "Soft Pulse",
+          "Earth Walk",
+          "Fire Circle",
+          "Deep Current",
+          "Rising Path",
+          "Peak Ritual",
+          "Afterglow Sky"
+        ],
+        "image": "/assets/drums/06-tribal-ambient-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "goa-trance",
+        "name": "GOA TRANCE",
+        "body": "מקצבים אלקטרוניים עוצמתיים עם התפתחות הדרגתית, מהפעימה הראשונה ועד לשיא האנרגיה.",
+        "tech": "8 Styles · 128-145 BPM · 4 Channels",
+        "styles": [
+          "Before the Gate",
+          "Armor Pulse",
+          "Warpath",
+          "First Clash",
+          "Mid Storm",
+          "Peak Fury",
+          "Last Stand",
+          "Homeward Dust"
+        ],
+        "image": "/assets/drums/07-goa-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "experimental",
+        "name": "EXPERIMENTAL",
+        "body": "הערכה המורכבת ביותר באוסף. 8 ערוצים: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 וגם Voice, עם מקצבים מובנים ומעברים אוטומטיים.",
+        "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
+        "styles": [
+          "Seed Lab",
+          "Clay Hands",
+          "False Path",
+          "Ancestral Glitch",
+          "Bass Fracture",
+          "Xenon Grove",
+          "Error Cascade",
+          "Last Equation"
+        ],
+        "image": "/assets/drums/08-experimental.jpg",
+        "demos": []
+      }
+    ]
+  },
+  "en": {
+    "eyebrow": "L-STUDIO / FACTORY PACK / DRUMS",
+    "title": "8 drum kits.",
+    "titleEm": "8 styles each.",
+    "intro": "8 different kits, each with 8 drum styles. That is 64 styles in all, not 64 separate kits. From a rough acoustic sound to electronic rhythms and Experimental. Each kit brings a different character to L Studio Pro.",
+    "navLabel": "Drum kits",
+    "imageAlt": "Drum kit poster",
+    "closingTitle": "8 kits. 8 styles each.",
+    "closingBody": "From acoustic Boom-Bap, through Indie, Techno, and Goa, to Experimental with 8 channels and built-in rhythms.",
+    "closingLine": "L Studio Pro lets you choose the sound that fits your direction and start creating.",
+    "stylesHeading": "Styles",
+    "demoLabel": "Video",
+    "kits": [
+      {
+        "id": "rap-90",
+        "name": "RAP 90'",
+        "body": "Acoustic Boom-Bap drums from the 1990s, with a warm, rough sound and an organic feel.",
+        "tech": "8 Styles · 85-95 BPM · 4 Channels",
+        "styles": [
+          "Dusty Boom-Bap",
+          "Hard NYC Crack",
+          "Soft Jazz-Rap",
+          "Vinyl Dust",
+          "Perc Forward",
+          "Soulful Tight",
+          "Organic Found",
+          "Street Acoustic Hard"
+        ],
+        "image": "/assets/drums/01-rap-90.jpg",
+        "demos": []
+      },
+      {
+        "id": "hip-hop-2000s",
+        "name": "HIP-HOP 2000s",
+        "body": "A mix of organic drums and 808, with an urban character and the energy of early-2000s hip-hop.",
+        "tech": "8 Styles · 82-96 BPM · 4 Channels",
+        "styles": [
+          "Dusty 808 Thump",
+          "Street Knock",
+          "Grimy Basement",
+          "Southern Bounce",
+          "Chopped Organic",
+          "Hard Knock Life",
+          "Underground Live",
+          "Night Bus 808"
+        ],
+        "image": "/assets/drums/02-hip-hop-2000s.jpg",
+        "demos": []
+      },
+      {
+        "id": "soft-indie",
+        "name": "SOFT INDIE",
+        "body": "Soft, intimate drums, brushes and delicate textures, with a kick that stays present.",
+        "tech": "8 Styles · 68-84 BPM · 4 Channels",
+        "styles": [
+          "Bedroom Whisper",
+          "Soft Indie Brush",
+          "Rainy Window",
+          "Tape Hiss Room",
+          "Felt Mallets",
+          "Slow Bloom",
+          "Coffee Shop Kit",
+          "Night Drive Soft"
+        ],
+        "image": "/assets/drums/03-soft-indie.jpg",
+        "demos": []
+      },
+      {
+        "id": "psy-progressive-rock",
+        "name": "PSY PROGRESSIVE ROCK",
+        "body": "A mix of organic rhythms, percussion, and psychedelic energy, from the earth to space.",
+        "tech": "8 Styles · 92-120 BPM · 4 Channels",
+        "styles": [
+          "Earth Pulse",
+          "Tribal Trail",
+          "Cosmic Floor",
+          "Broken Circuit",
+          "Canyon Echo",
+          "Ritual March",
+          "Soft Nebula",
+          "Peak Lift"
+        ],
+        "image": "/assets/drums/04-psy-progressive-rock.jpg",
+        "demos": []
+      },
+      {
+        "id": "berlin-90s-techno",
+        "name": "BERLIN 90s TECHNO",
+        "body": "Dry, hard drums with an industrial character and a hypnotic groove inspired by 1990s techno.",
+        "tech": "8 Styles · 120-138 BPM · 4 Channels",
+        "styles": [
+          "Basement Four",
+          "Warehouse Boom",
+          "Acid Room",
+          "Steel Stairs",
+          "Soft Afterhour",
+          "Hardfloor Knock",
+          "Dusty Tape Deck",
+          "Panic Light"
+        ],
+        "image": "/assets/drums/05-berlin-90s-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "tribal-ambient-trance",
+        "name": "TRIBAL AMBIENT TRANCE",
+        "body": "Organic rhythms that build gradually, from mist and a first pulse, through a ritual and a peak, then a calm.",
+        "tech": "8 Styles · 96-124 BPM · 4 Channels",
+        "styles": [
+          "Dawn Mist",
+          "Soft Pulse",
+          "Earth Walk",
+          "Fire Circle",
+          "Deep Current",
+          "Rising Path",
+          "Peak Ritual",
+          "Afterglow Sky"
+        ],
+        "image": "/assets/drums/06-tribal-ambient-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "goa-trance",
+        "name": "GOA TRANCE",
+        "body": "Powerful electronic rhythms with a gradual build, from the first pulse to the energy peak.",
+        "tech": "8 Styles · 128-145 BPM · 4 Channels",
+        "styles": [
+          "Before the Gate",
+          "Armor Pulse",
+          "Warpath",
+          "First Clash",
+          "Mid Storm",
+          "Peak Fury",
+          "Last Stand",
+          "Homeward Dust"
+        ],
+        "image": "/assets/drums/07-goa-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "experimental",
+        "name": "EXPERIMENTAL",
+        "body": "The most complex kit in the collection. 8 channels: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice, with built-in rhythms and automatic transitions.",
+        "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
+        "styles": [
+          "Seed Lab",
+          "Clay Hands",
+          "False Path",
+          "Ancestral Glitch",
+          "Bass Fracture",
+          "Xenon Grove",
+          "Error Cascade",
+          "Last Equation"
+        ],
+        "image": "/assets/drums/08-experimental.jpg",
+        "demos": []
+      }
+    ]
+  },
+  "ru": {
+    "eyebrow": "L-STUDIO / FACTORY PACK / DRUMS",
+    "title": "8 ударных наборов.",
+    "titleEm": "8 стилей в каждом.",
+    "intro": "8 разных наборов, в каждом по 8 стилей ударных. Это 64 стиля всего, а не 64 отдельных наборов. От грубого акустического звука до электронных ритмов и Experimental. Каждый набор приносит свой характер в L Studio Pro.",
+    "navLabel": "Барабаны",
+    "imageAlt": "Постер ударного набора",
+    "closingTitle": "8 наборов. 8 стилей в каждом.",
+    "closingBody": "От акустического Boom-Bap, через Indie, Techno и Goa, до Experimental с 8 каналами и встроенными ритмами.",
+    "closingLine": "L Studio Pro дает вам выбрать звук, который подходит вашему направлению, и начать создавать.",
+    "stylesHeading": "Стили",
+    "demoLabel": "Видео",
+    "kits": [
+      {
+        "id": "rap-90",
+        "name": "RAP 90'",
+        "body": "Акустические барабаны в стиле Boom-Bap 90-х, с теплым, шероховатым звуком и органичным ощущением.",
+        "tech": "8 Styles · 85-95 BPM · 4 Channels",
+        "styles": [
+          "Dusty Boom-Bap",
+          "Hard NYC Crack",
+          "Soft Jazz-Rap",
+          "Vinyl Dust",
+          "Perc Forward",
+          "Soulful Tight",
+          "Organic Found",
+          "Street Acoustic Hard"
+        ],
+        "image": "/assets/drums/01-rap-90.jpg",
+        "demos": []
+      },
+      {
+        "id": "hip-hop-2000s",
+        "name": "HIP-HOP 2000s",
+        "body": "Сочетание органических барабанов и 808, с городским характером и энергией хип-хопа начала 2000-х.",
+        "tech": "8 Styles · 82-96 BPM · 4 Channels",
+        "styles": [
+          "Dusty 808 Thump",
+          "Street Knock",
+          "Grimy Basement",
+          "Southern Bounce",
+          "Chopped Organic",
+          "Hard Knock Life",
+          "Underground Live",
+          "Night Bus 808"
+        ],
+        "image": "/assets/drums/02-hip-hop-2000s.jpg",
+        "demos": []
+      },
+      {
+        "id": "soft-indie",
+        "name": "SOFT INDIE",
+        "body": "Мягкие, камерные барабаны, щетки и тонкие текстуры, с киком, который остается заметным.",
+        "tech": "8 Styles · 68-84 BPM · 4 Channels",
+        "styles": [
+          "Bedroom Whisper",
+          "Soft Indie Brush",
+          "Rainy Window",
+          "Tape Hiss Room",
+          "Felt Mallets",
+          "Slow Bloom",
+          "Coffee Shop Kit",
+          "Night Drive Soft"
+        ],
+        "image": "/assets/drums/03-soft-indie.jpg",
+        "demos": []
+      },
+      {
+        "id": "psy-progressive-rock",
+        "name": "PSY PROGRESSIVE ROCK",
+        "body": "Сочетание органических ритмов, перкуссии и психоделической энергии, от земли до космоса.",
+        "tech": "8 Styles · 92-120 BPM · 4 Channels",
+        "styles": [
+          "Earth Pulse",
+          "Tribal Trail",
+          "Cosmic Floor",
+          "Broken Circuit",
+          "Canyon Echo",
+          "Ritual March",
+          "Soft Nebula",
+          "Peak Lift"
+        ],
+        "image": "/assets/drums/04-psy-progressive-rock.jpg",
+        "demos": []
+      },
+      {
+        "id": "berlin-90s-techno",
+        "name": "BERLIN 90s TECHNO",
+        "body": "Сухие и жесткие барабаны с индустриальным характером и гипнотическим грувом по мотивам техно 90-х.",
+        "tech": "8 Styles · 120-138 BPM · 4 Channels",
+        "styles": [
+          "Basement Four",
+          "Warehouse Boom",
+          "Acid Room",
+          "Steel Stairs",
+          "Soft Afterhour",
+          "Hardfloor Knock",
+          "Dusty Tape Deck",
+          "Panic Light"
+        ],
+        "image": "/assets/drums/05-berlin-90s-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "tribal-ambient-trance",
+        "name": "TRIBAL AMBIENT TRANCE",
+        "body": "Органические ритмы, которые нарастают постепенно: от тумана и первой пульсации, через ритуал и пик, затем спокойствие.",
+        "tech": "8 Styles · 96-124 BPM · 4 Channels",
+        "styles": [
+          "Dawn Mist",
+          "Soft Pulse",
+          "Earth Walk",
+          "Fire Circle",
+          "Deep Current",
+          "Rising Path",
+          "Peak Ritual",
+          "Afterglow Sky"
+        ],
+        "image": "/assets/drums/06-tribal-ambient-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "goa-trance",
+        "name": "GOA TRANCE",
+        "body": "Мощные электронные ритмы с постепенным развитием, от первой пульсации до пика энергии.",
+        "tech": "8 Styles · 128-145 BPM · 4 Channels",
+        "styles": [
+          "Before the Gate",
+          "Armor Pulse",
+          "Warpath",
+          "First Clash",
+          "Mid Storm",
+          "Peak Fury",
+          "Last Stand",
+          "Homeward Dust"
+        ],
+        "image": "/assets/drums/07-goa-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "experimental",
+        "name": "EXPERIMENTAL",
+        "body": "Самый сложный набор в коллекции. 8 каналов: Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice, со встроенными ритмами и автоматическими переходами.",
+        "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
+        "styles": [
+          "Seed Lab",
+          "Clay Hands",
+          "False Path",
+          "Ancestral Glitch",
+          "Bass Fracture",
+          "Xenon Grove",
+          "Error Cascade",
+          "Last Equation"
+        ],
+        "image": "/assets/drums/08-experimental.jpg",
+        "demos": []
+      }
+    ]
+  },
+  "ar": {
+    "eyebrow": "L-STUDIO / FACTORY PACK / DRUMS",
+    "title": "8 حزم طبول.",
+    "titleEm": "8 أساليب في كل حزمة.",
+    "intro": "8 حزم مختلفة، في كل واحدة 8 أساليب طبول. هذا 64 أسلوباً في المجموع، وليس 64 حزمة منفصلة. من صوت أكوستي خشن إلى إيقاعات إلكترونية وExperimental. كل حزمة تجلب طابعاً مختلفاً إلى L Studio Pro.",
+    "navLabel": "الطبول",
+    "imageAlt": "ملصق حزمة الطبول",
+    "closingTitle": "8 حزم. 8 أساليب في كل واحدة.",
+    "closingBody": "من Boom-Bap أكوستي، مروراً بـ Indie وTechno وGoa، وصولاً إلى Experimental مع 8 قنوات وإيقاعات مدمجة.",
+    "closingLine": "L Studio Pro تتيح لك اختيار الصوت الذي يناسب اتجاهك والبدء في الإنشاء.",
+    "stylesHeading": "الأساليب",
+    "demoLabel": "فيديو",
+    "kits": [
+      {
+        "id": "rap-90",
+        "name": "RAP 90'",
+        "body": "طبول أكوستية بأسلوب Boom-Bap من تسعينات القرن الماضي، بصوت دافئ وخشن وإحساس عضوي.",
+        "tech": "8 Styles · 85-95 BPM · 4 Channels",
+        "styles": [
+          "Dusty Boom-Bap",
+          "Hard NYC Crack",
+          "Soft Jazz-Rap",
+          "Vinyl Dust",
+          "Perc Forward",
+          "Soulful Tight",
+          "Organic Found",
+          "Street Acoustic Hard"
+        ],
+        "image": "/assets/drums/01-rap-90.jpg",
+        "demos": []
+      },
+      {
+        "id": "hip-hop-2000s",
+        "name": "HIP-HOP 2000s",
+        "body": "مزيج من طبول عضوية و808، بطابع حضري وطاقة هيب هوب مطلع الألفية.",
+        "tech": "8 Styles · 82-96 BPM · 4 Channels",
+        "styles": [
+          "Dusty 808 Thump",
+          "Street Knock",
+          "Grimy Basement",
+          "Southern Bounce",
+          "Chopped Organic",
+          "Hard Knock Life",
+          "Underground Live",
+          "Night Bus 808"
+        ],
+        "image": "/assets/drums/02-hip-hop-2000s.jpg",
+        "demos": []
+      },
+      {
+        "id": "soft-indie",
+        "name": "SOFT INDIE",
+        "body": "طبول ناعمة وحميمة، فراشي وملامس رقيقة، مع كيك يبقى حاضراً.",
+        "tech": "8 Styles · 68-84 BPM · 4 Channels",
+        "styles": [
+          "Bedroom Whisper",
+          "Soft Indie Brush",
+          "Rainy Window",
+          "Tape Hiss Room",
+          "Felt Mallets",
+          "Slow Bloom",
+          "Coffee Shop Kit",
+          "Night Drive Soft"
+        ],
+        "image": "/assets/drums/03-soft-indie.jpg",
+        "demos": []
+      },
+      {
+        "id": "psy-progressive-rock",
+        "name": "PSY PROGRESSIVE ROCK",
+        "body": "مزيج من إيقاعات عضوية وآلات إيقاع وطاقة سايكدلية، من الأرض إلى الفضاء.",
+        "tech": "8 Styles · 92-120 BPM · 4 Channels",
+        "styles": [
+          "Earth Pulse",
+          "Tribal Trail",
+          "Cosmic Floor",
+          "Broken Circuit",
+          "Canyon Echo",
+          "Ritual March",
+          "Soft Nebula",
+          "Peak Lift"
+        ],
+        "image": "/assets/drums/04-psy-progressive-rock.jpg",
+        "demos": []
+      },
+      {
+        "id": "berlin-90s-techno",
+        "name": "BERLIN 90s TECHNO",
+        "body": "طبول جافة وصلبة بطابع صناعي وغروف منوّم مستوحى من تكنو التسعينات.",
+        "tech": "8 Styles · 120-138 BPM · 4 Channels",
+        "styles": [
+          "Basement Four",
+          "Warehouse Boom",
+          "Acid Room",
+          "Steel Stairs",
+          "Soft Afterhour",
+          "Hardfloor Knock",
+          "Dusty Tape Deck",
+          "Panic Light"
+        ],
+        "image": "/assets/drums/05-berlin-90s-techno.jpg",
+        "demos": []
+      },
+      {
+        "id": "tribal-ambient-trance",
+        "name": "TRIBAL AMBIENT TRANCE",
+        "body": "إيقاعات عضوية تُبنى تدريجياً، من الضباب والنبضة الأولى إلى الطقس والذروة ثم الهدوء.",
+        "tech": "8 Styles · 96-124 BPM · 4 Channels",
+        "styles": [
+          "Dawn Mist",
+          "Soft Pulse",
+          "Earth Walk",
+          "Fire Circle",
+          "Deep Current",
+          "Rising Path",
+          "Peak Ritual",
+          "Afterglow Sky"
+        ],
+        "image": "/assets/drums/06-tribal-ambient-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "goa-trance",
+        "name": "GOA TRANCE",
+        "body": "إيقاعات إلكترونية قوية بتطوّر تدريجي، من النبضة الأولى إلى ذروة الطاقة.",
+        "tech": "8 Styles · 128-145 BPM · 4 Channels",
+        "styles": [
+          "Before the Gate",
+          "Armor Pulse",
+          "Warpath",
+          "First Clash",
+          "Mid Storm",
+          "Peak Fury",
+          "Last Stand",
+          "Homeward Dust"
+        ],
+        "image": "/assets/drums/07-goa-trance.jpg",
+        "demos": []
+      },
+      {
+        "id": "experimental",
+        "name": "EXPERIMENTAL",
+        "body": "الحزمة الأكثر تعقيداً في المجموعة. 8 قنوات: Kick وSnare وHi-Hat وPerc وBass وFX 1 وFX 2 وVoice، مع إيقاعات مدمجة وانتقالات تلقائية.",
+        "tech": "8 Styles · 77-144 BPM · 8 Channels · Built-in Patterns",
+        "styles": [
+          "Seed Lab",
+          "Clay Hands",
+          "False Path",
+          "Ancestral Glitch",
+          "Bass Fracture",
+          "Xenon Grove",
+          "Error Cascade",
+          "Last Equation"
+        ],
+        "image": "/assets/drums/08-experimental.jpg",
+        "demos": []
+      }
+    ]
+  }
+}

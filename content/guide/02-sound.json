@@ -1,0 +1,1270 @@
+{
+  "he": {
+    "id": "sound",
+    "title": "Sound",
+    "sections": [
+      {
+        "id": "wave-panel",
+        "title": "לוח הגל: אוקטבה, גוון ודפים",
+        "steps": [
+          {
+            "text": "לחיצה ארוכה על מקש גל פותחת את הלוח של הגל הזה, מתחת לשורת הגלים. הכותרת מראה את הגל ואת הדף, למשל SQUARE 1 · EQ.",
+            "img": "/assets/guide/c/wave-title.jpg"
+          },
+          {
+            "text": "המקלדות נשארות פתוחות, אז ממשיכים לנגן ושומעים כל שינוי מיד. כל שינוי נשמר לבד. CLOSE סוגר את הלוח.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "לחיצה ארוכה על מקש גל אחר מעבירה את הלוח לגל הזה. יציאה ממסך Sound סוגרת אותו.",
+            "img": "/assets/guide/c/wave-keys.jpg"
+          },
+          {
+            "text": "מקשי האוקטבה הם מ ‎-2 עד ‎+2. גל עם אוקטבה משלו מראה אותה בתג קטן על המקש, למשל ‎-2.",
+            "img": "/assets/guide/c/wave-oct.jpg"
+          },
+          {
+            "text": "האוקטבה הזו קבועה: ‎-1 וגם ‎+1 במסך Sound מזיזים רק את הגלים שהולכים אחרי האוקטבה הראשית. DEFAULT מחזיר את הדף לאוקטבה הראשית ולגוון שטוח.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "כפתורי הגוון הם LOW, ‏MID וגם HIGH, כל אחד מ ‎-12 עד ‎+12 dB, ‏HPF מ OFF עד 2 kHz, ‏LPF מ 20 Hz עד OFF, וגם GAIN מ ‎-24 עד ‎+6 dB. גרירה מסובבת כפתור, והקשה על הערך מאפשרת להקליד אותו.",
+            "img": "/assets/guide/c/wave-knobs.jpg"
+          },
+          {
+            "text": "העקומה מעל הכפתורים מראה את התוצאה. LPF על 0 Hz משתיק את הגל, והעקומה מראה MUTED BY LPF (0 Hz).",
+            "img": "/assets/guide/c/wave-curve.jpg"
+          },
+          {
+            "text": "לכל גל יש 4 דפים. כל דף הוא עוד קול של אותו גל, עם אוקטבה וגוון משלו. דף 1 תמיד דולק, והקשה על מקש הגל מדליקה או מכבה אותו.",
+            "img": "/assets/guide/c/wave-pages.jpg"
+          },
+          {
+            "text": "בדפים 2 עד 4 יש מקש ON וגם OFF בשורת הכותרת. החצים ליד הכותרת, החלקה על הכותרת או על העקומה, והנורות מתחת ל PAGES עוברים בין הדפים. אפשר לערוך גם דף כבוי.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "מקש גל עם יותר מדף דולק אחד מראה את מספר הדפים. נקודה קטנה אומרת שלגל יש אוקטבה או גוון משלו. פריסטים, קובץ עמוד הפריסטים וסשנים שומרים את כל זה.",
+            "img": "/assets/guide/c/wave-badges.jpg"
+          }
+        ]
+      },
+      {
+        "id": "voice-panels",
+        "title": "החלונות מאחורי הכפתורים",
+        "steps": [
+          {
+            "text": "הקשה על שם כפתור פותחת את החלון שלו. לחיצה ארוכה על DETUNE פותחת את Unison. המקלדת נשארת פתוחה, אז שומעים את השינוי תוך כדי נגינה."
+          },
+          {
+            "text": "FILTER ENV יושב על CUTOFF. ‏ATTACK, DECAY, SUSTAIN וגם RELEASE מעצבים את הפילטר.",
+            "img": "/assets/guide/c/vx-filter.jpg",
+            "alt": "חלון מעטפת הפילטר."
+          },
+          {
+            "text": "RESONANCE קובע כמה חדה הפסגה של הפילטר.",
+            "img": "/assets/guide/c/vx-resonance.jpg",
+            "alt": "חלון Resonance."
+          },
+          {
+            "text": "LFO יושב על SUSTAIN. הוא יכול להזיז cutoff, גובה או ווליום.",
+            "img": "/assets/guide/c/vx-lfo.jpg",
+            "alt": "חלון LFO ל cutoff, לגובה או לווליום."
+          },
+          {
+            "text": "AMP ENV יושב על DECAY וגם RELEASE ומעצב את העוצמה.",
+            "img": "/assets/guide/c/vx-amp.jpg",
+            "alt": "חלון מעטפת העוצמה."
+          },
+          {
+            "text": "KEY CLICK יושב על ATTACK ומוסיף קליק בתחילת תו.",
+            "img": "/assets/guide/c/vx-click.jpg",
+            "alt": "חלון Key click."
+          },
+          {
+            "text": "PITCH ENV יושב על GLIDE ומצייר את הגובה מתחילת התו.",
+            "img": "/assets/guide/c/vx-pitch.jpg",
+            "alt": "חלון מעטפת הגובה."
+          },
+          {
+            "text": "UNISON יושב על לחיצה ארוכה של DETUNE ומניח עותקים של התו אחד על השני.",
+            "img": "/assets/guide/c/vx-unison.jpg",
+            "alt": "חלון Unison."
+          },
+          {
+            "text": "ECHO יושב על ECHO MIX.",
+            "img": "/assets/guide/c/vx-echo.jpg",
+            "alt": "חלון Echo."
+          },
+          {
+            "text": "OUTPUT יושב על VOLUME.",
+            "img": "/assets/guide/c/vx-output.jpg",
+            "alt": "חלון Output."
+          }
+        ]
+      },
+      {
+        "id": "sound-fx",
+        "title": "Sound FX",
+        "steps": [
+          {
+            "text": "הקשה על FX פותחת את Sound FX מעל המקלדות. הקלידים ממשיכים לנגן כשהחלון פתוח.",
+            "img": "/assets/guide/c/sfx16-title.jpg"
+          },
+          {
+            "text": "יש 20 אפקטים. הארבעה החדשים ב 1.19 הם Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb, והם בעמוד האחרון. העולמות שלפניהם הם Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod וגם Granular.",
+            "img": "/assets/guide/c/sfx19-last.jpg",
+            "alt": "ארבעה עולמות חדשים בעמוד האחרון: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb. עשרים עולמות Sound FX, שרשרת של עד ארבעה."
+          },
+          {
+            "text": "עם מקלדת אחת וההגדרות סגורות יש 8 אפקטים בעמוד, כלומר שלושה עמודים. עם שתי מקלדות, או כשההגדרות פתוחות, יש 4 אפקטים בעמוד, כלומר חמישה עמודים. פתיחת ההגדרות משנה את מספר העמוד, אז הקשה שסוגרת אותן קופצת לעמוד אחר. החלון יושב מעל המקלדות, כך שממשיכים לנגן."
+          },
+          {
+            "text": "הקשה מדליקה עולם, והקשה נוספת מכבה אותו. עד ארבעה יכולים לפעול יחד כשרשרת אחת, לפי סדר ההדלקה, ולכל אחד נשאר EQ משלו. צמדים שמתנגשים, כמו Floor Pump עם Kick Bond, או Sub Forge עם Depth Drop, או FM עם Sub Forge, לא משתלבים, והודעה קצרה מסבירה למה. אפשר להפעיל לכל היותר שני אפקטים של זמן בבת אחת. גם Shimmer Reverb הוא אפקט זמן, יחד עם Mirror Tape, Analog Delay וגם Granular, ושרשרת מחזיקה לכל היותר שני אפקטי זמן.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "אפשר להחליף אפקט תוך כדי נגינה. המעבר חלק והווליום נשאר בערך אותו דבר. שומעים את האפקט ברמקול, בהקלטת WAV, ובמה שהלופר מקליט.",
+            "img": "/assets/guide/c/sfx-kbd.jpg"
+          },
+          {
+            "text": "האפקטים הולכים לפי הביט של התופים. לפני שהתופים ניגנו, הם רצים ב 120 BPM.",
+            "img": "/assets/guide/c/drum16-knobs.jpg"
+          },
+          {
+            "text": "אחרי שהתופים נעצרים, הם נשארים בטמפו האחרון של התופים. Depth Drop יורד מחדש כל 2 ביטים ובכל תו חדש."
+          },
+          {
+            "text": "לחיצה ארוכה על אפקט פותחת את הכפתורים שלו, ואם הוא כבוי היא גם מדליקה אותו: RATE, AMOUNT, LOW, MID, HIGH, TILT וגם REVERB, ומתחתם סרגל Transpose. הכפתור TILT הופך את הצליל לכהה יותר או לבהיר יותר. כל אפקט שומר את ההגדרות שלו. הסרגל Transpose נע בין 12 חצאי טונים למטה ל 12 למעלה.",
+            "img": "/assets/guide/c/sfx16-tone-knobs.jpg",
+            "alt": "Bass Clamp נבחר ב Sound FX, בשרשרת עם Psy Orbit וגם Analog Delay, עם הכפתורים RATE, ‏AMOUNT, ‏LOW, ‏MID, ‏HIGH, ‏TILT וגם REVERB"
+          },
+          {
+            "text": "ל Analog Delay, ל Bitcrusher, ל Ring Mod ול Granular יש כפתורים משלהם ביחידות אמיתיות, במקום RATE, AMOUNT וגם Transpose. ב Analog Delay: ‏TIME במילישניות, FEEDBACK, ‏DARK, ‏MOD וגם MIX. ב Bitcrusher: ‏BITS, ‏HOLD, ‏SMOOTH וגם MIX. ב Ring Mod: ‏FREQ, ‏WAVE וגם MIX, ו TRACK עוקב אחרי התו הנמוך שמנגנים. ב Granular: ‏SIZE, ‏DENSITY, ‏PITCH, ‏SPRAY וגם MIX, ו FREEZE מקפיא את הצליל. המקש בתחתית עובר ל EQ של האפקט.",
+            "img": "/assets/guide/c/sfx16-new-knobs.jpg",
+            "alt": "Analog Delay פתוח ב Sound FX, עמוד 4 מתוך 4, עם הכפתורים TIME, ‏FEEDBACK, ‏DARK, ‏MOD וגם MIX, ומקש DLY | EQ"
+          },
+          {
+            "text": "Vowel Morph זז בין תנועות. VOWEL בוחר A, E, I, O או U. MORPH זז אל התנועה הבאה בקצב, וגם Q קובע כמה צרה התנועה. MIX מערבב עם הצליל היבש. RATE וגם SYNC נמצאים בעמוד הזה, וגם Transpose מזיז את התנועות בחצאי טונים. VOX | EQ פותח את עמוד ה EQ.",
+            "img": "/assets/guide/c/sfx19-vowel.jpg",
+            "alt": "כפתורי Vowel Morph: VOWEL, MORPH, Q, MIX, RATE, SYNC וגם Transpose."
+          },
+          {
+            "text": "Worn Tape מוסיף קלטת שחוקה. WOW וגם FLUTTER מזיזים את הגובה לאט ומהר. SAT מוסיף רוויה, HISS מוסיף רחש, וגם CRACKLE מוסיף פצפוצי ויניל. MIX מערבב. אין כפתור TONE נפרד בעמוד הזה. TAPE | EQ פותח את עמוד ה EQ.",
+            "img": "/assets/guide/c/sfx19-tape.jpg",
+            "alt": "כפתורי Worn Tape: WOW, FLUTTER, SAT, HISS, CRACKLE וגם MIX."
+          },
+          {
+            "text": "Trance Gate פותח וסוגר את העוצמה לפי תבנית. PATTERN בוחר תבנית אחת מ 8. DEPTH יורד עד 60 dB. SHAPE מרכך את השער, וגם SWING מזיז את הצעדים הזוגיים. RATE וגם SYNC קובעים את הקצב. אין Transpose. GATE | EQ פותח את עמוד ה EQ.",
+            "img": "/assets/guide/c/sfx19-gate.jpg",
+            "alt": "כפתורי Trance Gate: PATTERN, DEPTH, SHAPE, SWING, RATE וגם SYNC."
+          },
+          {
+            "text": "Shimmer Reverb הוא אפקט זמן. SHIMMER קובע כמה מהריוורב מטפס. DECAY נע מ 0.5 שניות עד 12. TONE מבהיר או מחשיך, וגם INTERVAL ננעל על +12, +7, +19 או -12. MIX מערבב. אין RATE, אין SYNC ואין Transpose. SHIM | EQ פותח את עמוד ה EQ.",
+            "img": "/assets/guide/c/sfx19-shimmer.jpg",
+            "alt": "כפתורי Shimmer Reverb: SHIMMER, DECAY, TONE, INTERVAL וגם MIX."
+          },
+          {
+            "text": "FM הוא אפקט FM אמיתי עם 4 אופרטורים. לחיצה ארוכה על FM פותחת את הכפתורים שלו: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY וגם MIX.",
+            "img": "/assets/guide/c/sfx13-fm-knobs.jpg"
+          },
+          {
+            "text": "הקשה על ALGO פותחת בחירה של אחד מ 8 אלגוריתמים: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks, A6 1 to 3, A7 Stack+2 וגם A8 Organ. כל אריח מצייר איזה אופרטור מאפנן את מי.",
+            "img": "/assets/guide/c/sfx13-algos.jpg"
+          },
+          {
+            "text": "מה עושים כפתורי FM: ‏RATIO קובע את גובה המאפנן ביחס לתו, בצעדים מ 0.5 עד 7. ‏INDEX קובע את עומק האפנון, וככל שהוא גבוה יותר הצליל בהיר יותר. ‏FEEDBK מחזיר את אופרטור 1 לתוך עצמו ומוסיף חספוס. ‏DECAY קובע כמה זמן FM דועך, מ 1/16 של ביט עד 4 ביטים. ‏MIX מערבב בין הצליל הנקי ל FM."
+          },
+          {
+            "text": "אפשר לסובב את RATE גם כשהתופים מנגנים, וגם SYNC נועל אותו שוב לתופים. ב FM, ‏FM | EQ מחליף את הכפתורים בין FM ל EQ.",
+            "img": "/assets/guide/c/sfx13-sync-eq.jpg"
+          },
+          {
+            "text": "LOW, MID וגם HIGH עובדים כמו EQ של עורך צורת הגל בכל חלונות האפקטים: Sound FX, Looper FX, Mic FX וגם Drum FX. כל אחד פלוס מינוס 12 dB בצעדים של 0.5 dB, ומוצג ב dB."
+          }
+        ]
+      },
+      {
+        "id": "presets",
+        "title": "Presets",
+        "steps": [
+          {
+            "text": "הקשה על Presets פותחת את חלון הפריסטים. מקשים למעלה עוברים בין Factory, Exclusive וגם Custom. ל Factory יש 8 עמודים, ובכל עמוד מופיע הבאנר שלו. ל Exclusive יש 16 עמודים, אחד לכל סגנון תופים, עם 8 פריסטים בעמוד, ואפשר לערוך אותם. הקשה על מספר עמוד רק מראה את העמוד.",
+            "img": "/assets/guide/c/pre19-exclusive.jpg",
+            "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+          },
+          {
+            "text": "Custom מתחיל בעמוד אחד. + מוסיף עמוד, עד 33, וגם Delete page מוחק את העמוד שפתוח. ב Custom אפשר להחזיק פריסט ולגרור אותו למקום חדש. במשבצת Exclusive שנערכה מופיע Revert, שמחזיר את פריסט החבילה.",
+            "img": "/assets/guide/c/pre19-custom.jpg",
+            "alt": "פריסטי Custom: עמוד 1, הוספת עמוד, וגם Delete page."
+          },
+          {
+            "text": "לחיצה ארוכה על Presets שומרת את הסאונד הנוכחי בפריסט שטעון, והטלפון כותב Preset saved. אם לא טעון פריסט, כתוב No preset loaded. כשהחלון נפתח, הוא מראה את העמוד של הפריסט הטעון.",
+            "img": "/assets/guide/c/sound-presets-key.jpg"
+          },
+          {
+            "text": "הקשה על שם פריסט טוענת אותו. Options בשורה פותח את Save, Edit, Copy וגם Paste. הדבקה על משבצת מלאה שואלת קודם. בשורה ריקה של Custom המקש הוא New, וגם X מנקה פריסט שמור. לחיצה ארוכה על Presets עדיין שומרת בפריסט שטעון, והטלפון כותב Preset saved.",
+            "img": "/assets/guide/c/pre19-options.jpg",
+            "alt": "שורת פריסט עם Options פתוח: Save, Edit, Copy וגם Paste."
+          },
+          {
+            "text": "הכפתור Save שומר גם את ההגדרות של כל 20 העולמות של Sound FX ואת העולמות שדולקים בשרשרת. טעינת הפריסט מחזירה אותם בדיוק. לכל פריסט של Factory 64 יש שרשרת Sound FX משלו. פריסט אף פעם לא משנה את הסולם של המקלדת או את התדרים של הקלידים.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "Save שומר גם אילו גלים דולקים, וגם Load מדליק אותם שוב. פריסט ישן מדליק רק את הגל האחד שלו. Save שומר גם את האוקטבה, הגוון והדפים של כל גל.",
+            "img": "/assets/guide/c/sound-waves.jpg"
+          },
+          {
+            "text": "מתחת לשם העמוד, Import בוחרת קובץ עמוד וגם Save מבקשת מהפלאפון איפה לשמור את העמוד כקובץ. קובץ העמוד שומר גם אילו גלים דולקים ואת האוקטבה, הגוון והדפים של כל גל.",
+            "img": "/assets/guide/c/pre-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "key",
+        "title": "Key וסקאלות",
+        "steps": [
+          {
+            "text": "הקשה על Key פותחת את Scales. בוחרים Scale off, או תו שורש מ C עד B תחת Major או Minor. בחירה סוגרת את החלון, וגם Key נשאר דולק כל עוד סולם פעיל.",
+            "img": "/assets/guide/c/scales.jpg"
+          }
+        ]
+      },
+      {
+        "id": "freq",
+        "title": "Custom Frequency",
+        "steps": [
+          {
+            "text": "Custom Frequency היא השורה הראשונה ב Settings. הקשה פותחת את Tune frequencies (Hz).",
+            "img": "/assets/guide/c/set-freq.jpg"
+          },
+          {
+            "text": "לכל קליד יש תדר ב Hz. אפשר לכוון את המקלדת לתדרים שרוצים, או לנגן מתבנית.",
+            "img": "/assets/guide/c/freq-keys.jpg"
+          },
+          {
+            "text": "Ready scales (D = 261 Hz) הן התבניות: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd, וגם Pentatonic. הקשה על שם מפעילה את התבנית הזאת, עם D על 261 Hz.",
+            "img": "/assets/guide/c/freq-ready.jpg"
+          },
+          {
+            "text": "מתחת לתבניות, ב My Presets יש 8 כפתורים עם שמות שאתם בוחרים. הקשה על אחד טוענת את התדרים שלו למקלדת ובוחרת אותו.",
+            "img": "/assets/guide/c/freq-my.jpg"
+          },
+          {
+            "text": "Save שומר את התדרים הנוכחיים בפריסט שנבחר, או בראשון הריק כשלא נבחר פריסט. Save* אומר שיש שינויים שעוד לא נשמרו.",
+            "img": "/assets/guide/c/freq-save.jpg"
+          },
+          {
+            "text": "Reset בשורת הכותרת.",
+            "img": "/assets/guide/c/freq-title.jpg"
+          },
+          {
+            "text": "Default מעל Close.",
+            "img": "/assets/guide/c/freq-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "RIP מבהיר את הקצה החד העליון. FUZZ מוסיף עיוות מלוכלך. PHAZ מוסיף מערבולת רוחשת. PIANO מקרב את הטון לפסנתר. מדליקים אחד, מנגנים ומקשיבים.",
+      "Attack קובע כמה מהר התו מתחיל. Release קובע כמה זמן הוא דועך אחרי שעוזבים. Cutoff קובע כמה הסאונד בהיר, וגם Resonance מוסיף צבע חד ליד Cutoff, אז מסובבים אותו רק קצת. Glide גורם לתווים להחליק מאחד לשני.",
+      "סקאלה רק מסמנת את המקשים ששייכים אליה. היא לא משנה את התדרים. Oct מזיז את כל המקלדת למעלה או למטה ושומר על היחסים בין המקשים. גל עם אוקטבה משלו נשאר איפה שקבעתם."
+    ],
+    "tipAdvanced": "Sound FX נמצא אחרי WARM ואחרי המקשים C, G וגם F, ולפני Drive. לכן Drive דוחף גם את האפקט. הרמקולים, הלופר והקלטת WAV שומעים את אותה תוצאה.",
+    "steps": [
+      {
+        "text": "Sine, Square, Triangle, Saw וגם Noise נמצאים מתחת לסקופים. הקשה מדליקה או מכבה גל. הקישו על גלים נוספים כדי להוסיף או להסיר אותם, כך שכמה גלים נשמעים יחד.",
+        "img": "/assets/guide/c/sound-waves.jpg"
+      },
+      {
+        "text": "גל אחד תמיד נשאר דולק. שתי המקלדות מנגנות את הגלים הדולקים. המסך נפתח על Saw.",
+        "img": "/assets/guide/c/keyboard.jpg"
+      },
+      {
+        "text": "Volume, Attack, Decay, Sustain, Release, Cutoff, Resonance, Echo Mix, וגם Glide הם הנובים במסך הסאונד. הקשה על המספר פותחת תיבה שבה מקלידים ערך.",
+        "img": "/assets/guide/c/sound-knobs.jpg"
+      },
+      {
+        "text": "Drive הוא הסליידר במסך הסאונד. גרירה קובעת את כמות drive. הקשה על Detune מדליקה או מכבה את detune.",
+        "img": "/assets/guide/c/sound-drive.jpg"
+      },
+      {
+        "text": "הקשה על RIP, FUZZ, PHAZ, או PIANO מדליקה או מכבה את זה.",
+        "img": "/assets/guide/c/sound-tones.jpg"
+      },
+      {
+        "text": "הקשה על -1 מורידה אוקטבה אחת, עד -2. הקשה על +1 מעלה אוקטבה אחת, עד 2. גל עם אוקטבה משלו נשאר איפה שקבעתם.",
+        "img": "/assets/guide/c/sound-head.jpg"
+      },
+      {
+        "text": "על הקלידים כתוב D, R, M, F, S, L, S, L. המספר מתחת לקליד הוא Hz שלו. הם מתחילים ב 222, 299, 333, 355, 396, 444, 463, וגם 477 Hz.",
+        "img": "/assets/guide/c/keyboard-labels.jpg"
+      },
+      {
+        "text": "הקשה על + פותחת מקלדת שנייה מעל הראשונה, אוקטבה אחת גבוה יותר. אותו + נמצא גם במסך Pad, והמקלדת השנייה נשארת פתוחה כשעוברים בין Sound ל Pad.",
+        "img": "/assets/guide/c/kbd16-dual.jpg",
+        "alt": "מסך Sound עם שתי מקלדות פתוחות, והמקש + דולק ליד VOICES, ‏C, ‏G וגם F"
+      },
+      {
+        "text": "החצים ליד PRESET טוענים את הפריסט השמור הבא או הקודם. אם אין שמורים, הטלפון אומר No saved presets.",
+        "img": "/assets/guide/c/sound-preset.jpg"
+      },
+      {
+        "text": "החצים ליד DRUM KIT טוענים את הקיט הבא או הקודם. הם עובדים גם ב LIVE.",
+        "img": "/assets/guide/c/sound-kit.jpg"
+      }
+    ]
+  },
+  "en": {
+    "id": "sound",
+    "title": "Sound",
+    "sections": [
+      {
+        "id": "wave-panel",
+        "title": "Wave panel: octave, EQ, and pages",
+        "steps": [
+          {
+            "text": "A long-press on a wave key opens the panel of that wave, under the wave row. The title shows the wave and the page, such as SQUARE 1 · EQ.",
+            "img": "/assets/guide/c/wave-title.jpg"
+          },
+          {
+            "text": "The keyboards stay open, so you keep playing and hear every change at once. Every change is saved by itself. CLOSE closes the panel.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "A long-press on another wave key moves the panel to that wave. Leaving the Sound screen closes it.",
+            "img": "/assets/guide/c/wave-keys.jpg"
+          },
+          {
+            "text": "The octave keys run from -2 to +2. A wave with its own octave shows it in a small badge on its key, such as -2.",
+            "img": "/assets/guide/c/wave-oct.jpg"
+          },
+          {
+            "text": "That octave is fixed: -1 and +1 on the Sound screen move only the waves that follow the main octave. DEFAULT sets the page back to the main octave and a flat EQ.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "The EQ knobs are LOW, MID, and HIGH, each from -12 to +12 dB, HPF from OFF to 2 kHz, LPF from 20 Hz to OFF, and GAIN from -24 to +6 dB. A drag turns a knob, and a tap on the value lets you type it.",
+            "img": "/assets/guide/c/wave-knobs.jpg"
+          },
+          {
+            "text": "The curve above the knobs shows the result. LPF at 0 Hz mutes that wave, and the curve reads MUTED BY LPF (0 Hz).",
+            "img": "/assets/guide/c/wave-curve.jpg"
+          },
+          {
+            "text": "Every wave has 4 pages. Each page is one more voice of the same wave, with its own octave and EQ. Page 1 is always on, and a tap on the wave key turns it on or off.",
+            "img": "/assets/guide/c/wave-pages.jpg"
+          },
+          {
+            "text": "Pages 2 to 4 have an ON and OFF key in the title row. The arrows beside the title, a swipe on the title or the curve, and the lamps under PAGES move between pages. A page that is off can still be edited.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "A wave key with more than one page on shows the number of pages. A small dot means the wave has its own octave or EQ. Presets, the preset page file, and sessions keep all of it.",
+            "img": "/assets/guide/c/wave-badges.jpg"
+          }
+        ]
+      },
+      {
+        "id": "voice-panels",
+        "title": "The windows behind the knobs",
+        "steps": [
+          {
+            "text": "A tap on a knob's name opens its window. A long-press on DETUNE opens Unison. The keyboard stays open, so you hear the change while you play."
+          },
+          {
+            "text": "FILTER ENV sits on CUTOFF. ATTACK, DECAY, SUSTAIN, and RELEASE shape the filter.",
+            "img": "/assets/guide/c/vx-filter.jpg",
+            "alt": "Filter envelope window."
+          },
+          {
+            "text": "RESONANCE sets how sharp the filter peak is.",
+            "img": "/assets/guide/c/vx-resonance.jpg",
+            "alt": "Resonance window."
+          },
+          {
+            "text": "LFO sits on SUSTAIN. It can move cutoff, pitch, or volume.",
+            "img": "/assets/guide/c/vx-lfo.jpg",
+            "alt": "LFO window for cutoff, pitch, or volume."
+          },
+          {
+            "text": "AMP ENV sits on DECAY and RELEASE and shapes the loudness.",
+            "img": "/assets/guide/c/vx-amp.jpg",
+            "alt": "Amp envelope window."
+          },
+          {
+            "text": "KEY CLICK sits on ATTACK and adds a click at the start of a note.",
+            "img": "/assets/guide/c/vx-click.jpg",
+            "alt": "Key click window."
+          },
+          {
+            "text": "PITCH ENV sits on GLIDE and draws the pitch from the start of the note.",
+            "img": "/assets/guide/c/vx-pitch.jpg",
+            "alt": "Pitch envelope window."
+          },
+          {
+            "text": "UNISON sits on a long-press of DETUNE and stacks copies of the note.",
+            "img": "/assets/guide/c/vx-unison.jpg",
+            "alt": "Unison window."
+          },
+          {
+            "text": "ECHO sits on ECHO MIX.",
+            "img": "/assets/guide/c/vx-echo.jpg",
+            "alt": "Echo window."
+          },
+          {
+            "text": "OUTPUT sits on VOLUME.",
+            "img": "/assets/guide/c/vx-output.jpg",
+            "alt": "Output window."
+          }
+        ]
+      },
+      {
+        "id": "sound-fx",
+        "title": "Sound FX",
+        "steps": [
+          {
+            "text": "A tap on FX opens Sound FX above the keyboards. The keys still play while it is open.",
+            "img": "/assets/guide/c/sfx16-title.jpg"
+          },
+          {
+            "text": "There are 20 effects. The four new ones in 1.19 are Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb, and they sit on the last page. The earlier worlds are Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod, and Granular.",
+            "img": "/assets/guide/c/sfx19-last.jpg",
+            "alt": "Four new worlds on the last page: Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb. Twenty Sound FX worlds, chain up to four."
+          },
+          {
+            "text": "With one keyboard and the settings closed, a page holds 8 effects, so there are 3 pages. With two keyboards, or with the settings open, a page holds 4, so there are 5 pages. Opening the settings changes the page number, so a tap that closes them jumps to another page. The window sits above the keyboards, so you keep playing."
+          },
+          {
+            "text": "A tap turns a world on, and another tap turns it off. Up to four can be on at once, as one chain, in the order you turned them on, and each keeps its own EQ. Pairs that clash, such as Floor Pump with Kick Bond, Sub Forge with Depth Drop, or FM with Sub Forge, are not combined, and a short note says why. Two time effects at once is the limit. Shimmer Reverb is a time effect too, with Mirror Tape, Analog Delay, and Granular, and a chain holds at most two time effects.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "You can switch effects while you play. The change is smooth and the volume stays about the same. You hear the effect in the speakers, in a WAV recording, and in what the looper records.",
+            "img": "/assets/guide/c/sfx-kbd.jpg"
+          },
+          {
+            "text": "The effects follow the drum beat. Before the drums have played, they run at 120 BPM.",
+            "img": "/assets/guide/c/drum16-knobs.jpg"
+          },
+          {
+            "text": "After the drums stop, they keep the last drum tempo. Depth Drop drops again every 2 beats and on each new note."
+          },
+          {
+            "text": "A long-press on an effect opens its knobs, and turns it on first if it is off: RATE, AMOUNT, LOW, MID, HIGH, TILT, and REVERB, with the Transpose ruler below. TILT makes the tone darker or brighter. Each effect keeps its own settings. Transpose runs from 12 semitones down to 12 up.",
+            "img": "/assets/guide/c/sfx16-tone-knobs.jpg",
+            "alt": "Bass Clamp selected in Sound FX, in a chain with Psy Orbit and Analog Delay, with the RATE, AMOUNT, LOW, MID, HIGH, TILT and REVERB knobs"
+          },
+          {
+            "text": "Analog Delay, Bitcrusher, Ring Mod, and Granular have their own knobs in real units instead of RATE, AMOUNT, and Transpose. Analog Delay: TIME in ms, FEEDBACK, DARK, MOD, and MIX. Bitcrusher: BITS, HOLD, SMOOTH, and MIX. Ring Mod: FREQ, WAVE, and MIX, and TRACK follows the lowest note you play. Granular: SIZE, DENSITY, PITCH, SPRAY, and MIX, and FREEZE holds the sound. The key at the bottom switches to that effect's EQ.",
+            "img": "/assets/guide/c/sfx16-new-knobs.jpg",
+            "alt": "Analog Delay open in Sound FX, page 4 of 4, with the TIME, FEEDBACK, DARK, MOD and MIX knobs and DLY | EQ"
+          },
+          {
+            "text": "Vowel Morph moves between vowels. VOWEL picks A, E, I, O, or U. MORPH moves toward the next vowel in time, and Q sets how narrow the vowel is. MIX blends it with the dry sound. RATE and SYNC are on this page, and Transpose shifts the vowels in semitones. VOX | EQ opens the EQ page.",
+            "img": "/assets/guide/c/sfx19-vowel.jpg",
+            "alt": "Vowel Morph knobs: VOWEL, MORPH, Q, MIX, RATE, SYNC, and Transpose."
+          },
+          {
+            "text": "Worn Tape adds a worn cassette. WOW and FLUTTER move the pitch slowly and quickly. SAT adds saturation, HISS adds noise, and CRACKLE adds vinyl ticks. MIX blends it in. This page has no separate TONE knob. TAPE | EQ opens the EQ page.",
+            "img": "/assets/guide/c/sfx19-tape.jpg",
+            "alt": "Worn Tape knobs: WOW, FLUTTER, SAT, HISS, CRACKLE, and MIX."
+          },
+          {
+            "text": "Trance Gate opens and closes the level on a pattern. PATTERN picks 1 of 8. DEPTH goes down to 60 dB. SHAPE softens the gate, and SWING moves the even steps. RATE and SYNC set the speed. There is no Transpose. GATE | EQ opens the EQ page.",
+            "img": "/assets/guide/c/sfx19-gate.jpg",
+            "alt": "Trance Gate knobs: PATTERN, DEPTH, SHAPE, SWING, RATE, and SYNC."
+          },
+          {
+            "text": "Shimmer Reverb is a time effect. SHIMMER sets how much of the reverb climbs. DECAY runs from 0.5 s to 12 s. TONE brightens or darkens it, and INTERVAL snaps to +12, +7, +19, or -12. MIX blends it in. There is no RATE, no SYNC, and no Transpose. SHIM | EQ opens the EQ page.",
+            "img": "/assets/guide/c/sfx19-shimmer.jpg",
+            "alt": "Shimmer Reverb knobs: SHIMMER, DECAY, TONE, INTERVAL, and MIX."
+          },
+          {
+            "text": "FM is a real FM effect with 4 operators. Long-press FM for its knobs: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY and MIX.",
+            "img": "/assets/guide/c/sfx13-fm-knobs.jpg"
+          },
+          {
+            "text": "Tap ALGO to choose one of 8 algorithms: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks, A6 1 to 3, A7 Stack+2 and A8 Organ. Each tile draws which operator modulates which.",
+            "img": "/assets/guide/c/sfx13-algos.jpg"
+          },
+          {
+            "text": "What the FM knobs do: RATIO sets the pitch of the modulator against the note, in steps from 0.5 to 7. INDEX sets how deep the modulation goes, so higher sounds brighter. FEEDBK feeds operator 1 back into itself for a rougher edge. DECAY sets how long the FM fades, from 1/16 of a beat to 4 beats. MIX blends the dry sound with the FM."
+          },
+          {
+            "text": "RATE can be turned even while the drums play, and SYNC locks it to the drums again. On FM, FM | EQ switches the knobs between FM and EQ.",
+            "img": "/assets/guide/c/sfx13-sync-eq.jpg"
+          },
+          {
+            "text": "LOW, MID and HIGH work like the EQ of the waveform editor in every effect window: Sound FX, Looper FX, Mic FX and Drum FX. Each is plus or minus 12 dB in 0.5 dB steps, shown in dB."
+          }
+        ]
+      },
+      {
+        "id": "presets",
+        "title": "Presets",
+        "steps": [
+          {
+            "text": "A tap on Presets opens the preset window. Keys at the top move between Factory, Exclusive, and Custom. Factory has 8 pages, and each page shows its banner. Exclusive has 16 pages, one for each drum style, with 8 presets on a page, and you can edit them. A tap on a page number only shows that page.",
+            "img": "/assets/guide/c/pre19-exclusive.jpg",
+            "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+          },
+          {
+            "text": "Custom starts at one page. + adds a page, up to 33, and Delete page removes the page that is open. On Custom you can hold a preset and drag it to a new place. Edited Exclusive slots show Revert, which puts the factory preset back.",
+            "img": "/assets/guide/c/pre19-custom.jpg",
+            "alt": "Custom presets: page 1, add a page, and Delete page."
+          },
+          {
+            "text": "A long-press on Presets saves the current sound into the preset that is loaded, and the phone says Preset saved. If no preset is loaded, it says No preset loaded. When the window opens, it shows the page of the loaded preset.",
+            "img": "/assets/guide/c/sound-presets-key.jpg"
+          },
+          {
+            "text": "A tap on a preset name loads it. Options on the row opens Save, Edit, Copy, and Paste. Paste onto a filled slot asks first. On an empty Custom row the key is New, and X clears a saved preset. A long-press on Presets still saves into the preset that is loaded, and the phone says Preset saved.",
+            "img": "/assets/guide/c/pre19-options.jpg",
+            "alt": "Preset row with Options open: Save, Edit, Copy, and Paste."
+          },
+          {
+            "text": "Save also stores the settings of all 20 Sound FX and which worlds are on in the chain. Loading the preset brings them back exactly. Every Factory 64 preset comes with its own Sound FX chain. A preset never changes the keyboard scale or the Hz of the keys.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "Save also stores which waves are on, and Load lights them again. An older preset lights only its one wave. Save also stores the octave, the EQ, and the pages of each wave.",
+            "img": "/assets/guide/c/sound-waves.jpg"
+          },
+          {
+            "text": "Under the page name, Import picks a page file and Save asks the phone where to store the page as a file. The page file also keeps which waves are on and the octave, the EQ, and the pages of each wave.",
+            "img": "/assets/guide/c/pre-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "key",
+        "title": "Key and scales",
+        "steps": [
+          {
+            "text": "A tap on Key opens Scales. Pick Scale off, or a root from C to B under Major or Minor. A pick closes the window, and Key stays lit while a scale is on.",
+            "img": "/assets/guide/c/scales.jpg"
+          }
+        ]
+      },
+      {
+        "id": "freq",
+        "title": "Custom Frequency",
+        "steps": [
+          {
+            "text": "Custom Frequency is the first row in Settings. A tap opens Tune frequencies (Hz).",
+            "img": "/assets/guide/c/set-freq.jpg"
+          },
+          {
+            "text": "Each key shows its frequency in Hz. Set the keyboard to the frequencies you want, or play from a template.",
+            "img": "/assets/guide/c/freq-keys.jpg"
+          },
+          {
+            "text": "Ready scales (D = 261 Hz) are the templates: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd, and Pentatonic. A tap on a name applies that template, with D at 261 Hz.",
+            "img": "/assets/guide/c/freq-ready.jpg"
+          },
+          {
+            "text": "Under the templates, My Presets has 8 buttons with your own names. A tap on one loads its frequencies into the keyboard and selects it.",
+            "img": "/assets/guide/c/freq-my.jpg"
+          },
+          {
+            "text": "Save stores the current frequencies in the selected preset, or in the first empty one when none is selected. Save* means there are changes that are not saved yet.",
+            "img": "/assets/guide/c/freq-save.jpg"
+          },
+          {
+            "text": "Reset is on the title row.",
+            "img": "/assets/guide/c/freq-title.jpg"
+          },
+          {
+            "text": "Default is above Close.",
+            "img": "/assets/guide/c/freq-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "RIP brightens the sharp top edge. FUZZ adds dirty distortion. PHAZ adds a whooshy swirl. PIANO moves the tone toward a piano. Turn one on, play, and listen.",
+      "Attack is how fast a note starts. Release is how long it fades after you let go. Cutoff sets how bright the sound is, and Resonance adds a sharp color near the cutoff, so turn it only a little. Glide slides from note to note.",
+      "A scale only marks the keys that belong to it. It does not change the frequencies. Oct moves the whole keyboard up or down and keeps the relations between the keys. A wave with its own octave stays where you set it."
+    ],
+    "tipAdvanced": "Sound FX comes after WARM and after the C, G, and F keys, and before Drive. So Drive pushes the effect too. The speakers, the looper, and a WAV recording all hear the same result.",
+    "steps": [
+      {
+        "text": "Sine, Square, Triangle, Saw, and Noise sit under the scopes. A tap turns a wave on or off. Tap others to add or remove them, so several waves sound together.",
+        "img": "/assets/guide/c/sound-waves.jpg"
+      },
+      {
+        "text": "One wave always stays on. Both keyboards play the lit waves. The screen starts on Saw.",
+        "img": "/assets/guide/c/keyboard.jpg"
+      },
+      {
+        "text": "Volume, Attack, Decay, Sustain, Release, Cutoff, Resonance, Echo Mix, and Glide are the knobs on the sound screen. A tap on the number opens a box where you type a value.",
+        "img": "/assets/guide/c/sound-knobs.jpg"
+      },
+      {
+        "text": "Drive is the slider on the sound screen. A drag sets the drive amount. A tap on Detune turns detune on or off.",
+        "img": "/assets/guide/c/sound-drive.jpg"
+      },
+      {
+        "text": "A tap on RIP, FUZZ, PHAZ, or PIANO turns that one on or off.",
+        "img": "/assets/guide/c/sound-tones.jpg"
+      },
+      {
+        "text": "A tap on -1 lowers the octave by one, down to -2. A tap on +1 raises the octave by one, up to 2. A wave with its own octave stays where you set it.",
+        "img": "/assets/guide/c/sound-head.jpg"
+      },
+      {
+        "text": "The keys read D, R, M, F, S, L, S, L. The number under a key is its Hz. They start at 222, 299, 333, 355, 396, 444, 463, and 477 Hz.",
+        "img": "/assets/guide/c/keyboard-labels.jpg"
+      },
+      {
+        "text": "A tap on + opens a second keyboard above the first, one octave higher. The same + is on the Pad screen, and the second keyboard stays open when you switch between Sound and Pad.",
+        "img": "/assets/guide/c/kbd16-dual.jpg",
+        "alt": "Sound screen with two keyboards open and the + key lit beside VOICES, C, G and F"
+      },
+      {
+        "text": "The arrows beside PRESET load the next or previous saved preset. If none are saved, the phone says No saved presets.",
+        "img": "/assets/guide/c/sound-preset.jpg"
+      },
+      {
+        "text": "The arrows beside DRUM KIT load the next or previous kit. They work in LIVE too.",
+        "img": "/assets/guide/c/sound-kit.jpg"
+      }
+    ]
+  },
+  "ru": {
+    "id": "sound",
+    "title": "Sound",
+    "sections": [
+      {
+        "id": "wave-panel",
+        "title": "Панель волны: октава, EQ и страницы",
+        "steps": [
+          {
+            "text": "Долгое нажатие на клавишу волны открывает панель этой волны под рядом волн. В заголовке видны волна и страница, например SQUARE 1 · EQ.",
+            "img": "/assets/guide/c/wave-title.jpg"
+          },
+          {
+            "text": "Клавиатуры остаются открытыми: можно играть дальше и сразу слышать каждое изменение. Каждое изменение сохраняется само. CLOSE закрывает панель.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "Долгое нажатие на другую клавишу волны переносит панель на эту волну. Уход с экрана Sound закрывает её.",
+            "img": "/assets/guide/c/wave-keys.jpg"
+          },
+          {
+            "text": "Клавиши октавы идут от -2 до +2. Волна со своей октавой показывает её маленькой меткой на клавише, например -2.",
+            "img": "/assets/guide/c/wave-oct.jpg"
+          },
+          {
+            "text": "Эта октава фиксирована: -1 и +1 на экране Sound сдвигают только волны, которые следуют основной октаве. DEFAULT возвращает странице основную октаву и ровный EQ.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "Ручки EQ: LOW, MID и HIGH, каждая от -12 до +12 dB, HPF от OFF до 2 kHz, LPF от 20 Hz до OFF и GAIN от -24 до +6 dB. Перетаскивание крутит ручку, а нажатие на значение позволяет ввести его.",
+            "img": "/assets/guide/c/wave-knobs.jpg"
+          },
+          {
+            "text": "Кривая над ручками показывает результат. LPF на 0 Hz глушит волну, и на кривой появляется MUTED BY LPF (0 Hz).",
+            "img": "/assets/guide/c/wave-curve.jpg"
+          },
+          {
+            "text": "У каждой волны 4 страницы. Каждая страница это ещё один голос той же волны со своей октавой и EQ. Страница 1 всегда включена, а нажатие на клавишу волны включает или выключает её.",
+            "img": "/assets/guide/c/wave-pages.jpg"
+          },
+          {
+            "text": "На страницах 2–4 в строке заголовка есть клавиша ON и OFF. Стрелки у заголовка, свайп по заголовку или кривой и лампы под PAGES переключают страницы. Выключенную страницу всё равно можно править.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "Клавиша волны, у которой включено больше одной страницы, показывает их число. Маленькая точка значит, что у волны своя октава или EQ. Пресеты, файл страницы пресетов и сессии сохраняют всё это.",
+            "img": "/assets/guide/c/wave-badges.jpg"
+          }
+        ]
+      },
+      {
+        "id": "voice-panels",
+        "title": "Окна за ручками",
+        "steps": [
+          {
+            "text": "Нажатие на имя ручки открывает её окно. Долгое нажатие на DETUNE открывает Unison. Клавиатура остаётся открытой, так что изменение слышно во время игры."
+          },
+          {
+            "text": "FILTER ENV стоит на CUTOFF. ATTACK, DECAY, SUSTAIN и RELEASE рисуют фильтр.",
+            "img": "/assets/guide/c/vx-filter.jpg",
+            "alt": "Окно огибающей фильтра."
+          },
+          {
+            "text": "RESONANCE задаёт, насколько острый пик фильтра.",
+            "img": "/assets/guide/c/vx-resonance.jpg",
+            "alt": "Окно Resonance."
+          },
+          {
+            "text": "LFO стоит на SUSTAIN. Он может двигать срез, высоту или громкость.",
+            "img": "/assets/guide/c/vx-lfo.jpg",
+            "alt": "Окно LFO для среза, высоты или громкости."
+          },
+          {
+            "text": "AMP ENV стоит на DECAY и RELEASE и рисует громкость.",
+            "img": "/assets/guide/c/vx-amp.jpg",
+            "alt": "Окно огибающей громкости."
+          },
+          {
+            "text": "KEY CLICK стоит на ATTACK и добавляет щелчок в начале ноты.",
+            "img": "/assets/guide/c/vx-click.jpg",
+            "alt": "Окно Key click."
+          },
+          {
+            "text": "PITCH ENV стоит на GLIDE и рисует высоту от начала ноты.",
+            "img": "/assets/guide/c/vx-pitch.jpg",
+            "alt": "Окно огибающей высоты."
+          },
+          {
+            "text": "UNISON стоит на долгом нажатии DETUNE и складывает копии ноты.",
+            "img": "/assets/guide/c/vx-unison.jpg",
+            "alt": "Окно Unison."
+          },
+          {
+            "text": "ECHO стоит на ECHO MIX.",
+            "img": "/assets/guide/c/vx-echo.jpg",
+            "alt": "Окно Echo."
+          },
+          {
+            "text": "OUTPUT стоит на VOLUME.",
+            "img": "/assets/guide/c/vx-output.jpg",
+            "alt": "Окно Output."
+          }
+        ]
+      },
+      {
+        "id": "sound-fx",
+        "title": "Sound FX",
+        "steps": [
+          {
+            "text": "Нажатие на FX открывает Sound FX над клавиатурами. Клавиши играют, пока окно открыто.",
+            "img": "/assets/guide/c/sfx16-title.jpg"
+          },
+          {
+            "text": "Эффектов 20. Четыре новых в 1.19 это Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb, и они на последней странице. Прежние миры: Sub Forge, Depth Drop, Bass Clamp, Floor Pump, Iron Growl, Psy Orbit, Thick Vein, Kick Bond, Step Ladder, Velvet Rotor, Mirror Tape, FM, Analog Delay, Bitcrusher, Ring Mod и Granular.",
+            "img": "/assets/guide/c/sfx19-last.jpg",
+            "alt": "Четыре новых мира на последней странице: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb. Двадцать миров Sound FX, цепочка до четырёх."
+          },
+          {
+            "text": "С одной клавиатурой и закрытыми настройками на странице 8 эффектов, то есть 3 страницы. С двумя клавиатурами или с открытыми настройками на странице 4, то есть 5 страниц. Открытие настроек меняет номер страницы, поэтому нажатие, которое их закрывает, перескакивает на другую. Окно стоит над клавиатурами, так что можно играть дальше."
+          },
+          {
+            "text": "Нажатие включает мир, повторное нажатие выключает. Одновременно можно включить до четырёх, одной цепочкой, в порядке включения, и у каждого остаётся свой EQ. Конфликтующие пары, например Floor Pump и Kick Bond, Sub Forge и Depth Drop или FM и Sub Forge, не сочетаются, и короткая подсказка объясняет почему. Больше двух эффектов времени сразу нельзя. Shimmer Reverb тоже эффект времени, вместе с Mirror Tape, Analog Delay и Granular, и в цепочке не больше двух эффектов времени.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "Эффекты можно переключать во время игры. Переход плавный, громкость остаётся примерно той же. Эффект слышен в динамике, в записи WAV и в том, что записывает лупер.",
+            "img": "/assets/guide/c/sfx-kbd.jpg"
+          },
+          {
+            "text": "Эффекты идут в такт барабанам. Пока барабаны ещё не играли, темп 120 BPM.",
+            "img": "/assets/guide/c/drum16-knobs.jpg"
+          },
+          {
+            "text": "После остановки барабанов остаётся их последний темп. Depth Drop падает заново каждые 2 доли и на каждой новой ноте."
+          },
+          {
+            "text": "Долгое нажатие на эффект открывает его ручки и сначала включает его, если он выключен: RATE, AMOUNT, LOW, MID, HIGH, TILT и REVERB, а под ними линейку Transpose. TILT делает тон темнее или ярче. Каждый эффект хранит свои настройки. Transpose идёт от 12 полутонов вниз до 12 вверх.",
+            "img": "/assets/guide/c/sfx16-tone-knobs.jpg",
+            "alt": "В Sound FX выбран Bass Clamp, в цепочке с Psy Orbit и Analog Delay, ручки RATE, AMOUNT, LOW, MID, HIGH, TILT и REVERB"
+          },
+          {
+            "text": "У Analog Delay, Bitcrusher, Ring Mod и Granular свои ручки в настоящих единицах вместо RATE, AMOUNT и Transpose. Analog Delay: TIME в мс, FEEDBACK, DARK, MOD и MIX. Bitcrusher: BITS, HOLD, SMOOTH и MIX. Ring Mod: FREQ, WAVE и MIX, а TRACK следует за самой низкой нотой, которую вы играете. Granular: SIZE, DENSITY, PITCH, SPRAY и MIX, а FREEZE удерживает звук. Клавиша внизу переключает на EQ этого эффекта.",
+            "img": "/assets/guide/c/sfx16-new-knobs.jpg",
+            "alt": "Analog Delay открыт в Sound FX, страница 4 из 4, ручки TIME, FEEDBACK, DARK, MOD и MIX и DLY | EQ"
+          },
+          {
+            "text": "Vowel Morph переходит между гласными. VOWEL выбирает A, E, I, O или U. MORPH движется к следующей гласной в такт, а Q задаёт, насколько гласная узкая. MIX смешивает с сухим звуком. RATE и SYNC есть на этой странице, а Transpose сдвигает гласные на полутона. VOX | EQ открывает страницу EQ.",
+            "img": "/assets/guide/c/sfx19-vowel.jpg",
+            "alt": "Ручки Vowel Morph: VOWEL, MORPH, Q, MIX, RATE, SYNC и Transpose."
+          },
+          {
+            "text": "Worn Tape добавляет изношенную кассету. WOW и FLUTTER двигают высоту медленно и быстро. SAT добавляет насыщение, HISS добавляет шум, а CRACKLE добавляет потрескивание винила. MIX подмешивает эффект. На этой странице нет отдельной ручки TONE. TAPE | EQ открывает страницу EQ.",
+            "img": "/assets/guide/c/sfx19-tape.jpg",
+            "alt": "Ручки Worn Tape: WOW, FLUTTER, SAT, HISS, CRACKLE и MIX."
+          },
+          {
+            "text": "Trance Gate открывает и закрывает уровень по паттерну. PATTERN выбирает 1 из 8. DEPTH опускается до 60 дБ. SHAPE смягчает гейт, а SWING сдвигает чётные шаги. RATE и SYNC задают скорость. Transpose нет. GATE | EQ открывает страницу EQ.",
+            "img": "/assets/guide/c/sfx19-gate.jpg",
+            "alt": "Ручки Trance Gate: PATTERN, DEPTH, SHAPE, SWING, RATE и SYNC."
+          },
+          {
+            "text": "Shimmer Reverb это эффект времени. SHIMMER задаёт, какая часть реверберации поднимается. DECAY идёт от 0.5 с до 12 с. TONE делает её ярче или темнее, а INTERVAL встаёт на +12, +7, +19 или -12. MIX подмешивает эффект. Нет RATE, нет SYNC и нет Transpose. SHIM | EQ открывает страницу EQ.",
+            "img": "/assets/guide/c/sfx19-shimmer.jpg",
+            "alt": "Ручки Shimmer Reverb: SHIMMER, DECAY, TONE, INTERVAL и MIX."
+          },
+          {
+            "text": "FM это настоящий эффект FM с 4 операторами. Долгое нажатие на FM открывает его ручки: RATE, ALGO, RATIO, INDEX, FEEDBK, DECAY и MIX.",
+            "img": "/assets/guide/c/sfx13-fm-knobs.jpg"
+          },
+          {
+            "text": "Нажмите ALGO, чтобы выбрать один из 8 алгоритмов: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks, A6 1 to 3, A7 Stack+2 и A8 Organ. Каждая плитка показывает, какой оператор какой модулирует.",
+            "img": "/assets/guide/c/sfx13-algos.jpg"
+          },
+          {
+            "text": "Что делают ручки FM: RATIO задаёт высоту модулятора относительно ноты, шагами от 0.5 до 7. INDEX задаёт глубину модуляции: чем выше, тем ярче звук. FEEDBK подаёт оператор 1 обратно на себя и добавляет жёсткости. DECAY задаёт, как долго затухает FM, от 1/16 доли до 4 долей. MIX смешивает чистый звук с FM."
+          },
+          {
+            "text": "RATE можно крутить, даже когда играют ударные, а SYNC снова привязывает его к ударным. У FM переключатель FM | EQ меняет ручки между FM и EQ.",
+            "img": "/assets/guide/c/sfx13-sync-eq.jpg"
+          },
+          {
+            "text": "LOW, MID и HIGH работают как EQ в редакторе волны во всех окнах эффектов: Sound FX, Looper FX, Mic FX и Drum FX. Каждая полоса плюс или минус 12 dB с шагом 0.5 dB, значения в dB."
+          }
+        ]
+      },
+      {
+        "id": "presets",
+        "title": "Presets",
+        "steps": [
+          {
+            "text": "Нажатие на Presets открывает окно пресетов. Клавиши сверху переключают Factory, Exclusive и Custom. У Factory 8 страниц, и у каждой свой баннер. У Exclusive 16 страниц, по одной на каждый стиль ударных, по 8 пресетов на странице, и их можно править. Нажатие на номер страницы только показывает страницу.",
+            "img": "/assets/guide/c/pre19-exclusive.jpg",
+            "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+          },
+          {
+            "text": "Custom начинается с одной страницы. + добавляет страницу, до 33, а Delete page удаляет открытую страницу. В Custom пресет можно удерживать и перетащить на новое место. У изменённой ячейки Exclusive есть Revert, он возвращает пресет пакета.",
+            "img": "/assets/guide/c/pre19-custom.jpg",
+            "alt": "Пресеты Custom: страница 1, добавить страницу и Delete page."
+          },
+          {
+            "text": "Долгое нажатие на Presets сохраняет текущий звук в загруженный пресет, и телефон пишет Preset saved. Если пресет не загружен, он пишет No preset loaded. Окно открывается на странице загруженного пресета.",
+            "img": "/assets/guide/c/sound-presets-key.jpg"
+          },
+          {
+            "text": "Нажатие на имя пресета загружает его. Options в строке открывает Save, Edit, Copy и Paste. Вставка в занятую ячейку сначала спрашивает. В пустой строке Custom клавиша называется New, а X очищает сохранённый пресет. Долгое нажатие на Presets по-прежнему сохраняет в загруженный пресет, и телефон пишет Preset saved.",
+            "img": "/assets/guide/c/pre19-options.jpg",
+            "alt": "Строка пресета с открытым Options: Save, Edit, Copy и Paste."
+          },
+          {
+            "text": "Save также сохраняет настройки всех 20 Sound FX и то, какие миры включены в цепочке. Загрузка пресета возвращает их точно. У каждого пресета Factory 64 своя цепочка Sound FX. Пресет никогда не меняет гамму клавиатуры и частоты клавиш.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "Save также сохраняет, какие волны включены, и Load включает их снова. Старый пресет включает только свою одну волну. Save также сохраняет октаву, EQ и страницы каждой волны.",
+            "img": "/assets/guide/c/sound-waves.jpg"
+          },
+          {
+            "text": "Под именем страницы Import выбирает файл страницы, а Save спрашивает телефон, куда сохранить страницу как файл. Файл страницы также хранит, какие волны включены, и октаву, EQ и страницы каждой волны.",
+            "img": "/assets/guide/c/pre-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "key",
+        "title": "Key и гаммы",
+        "steps": [
+          {
+            "text": "Нажатие на Key открывает Scales. Выберите Scale off или основной тон от C до B в Major или Minor. Выбор закрывает окно, а Key остаётся подсвеченным, пока лад включён.",
+            "img": "/assets/guide/c/scales.jpg"
+          }
+        ]
+      },
+      {
+        "id": "freq",
+        "title": "Custom Frequency",
+        "steps": [
+          {
+            "text": "Custom Frequency это первая строка в Settings. Нажатие открывает Tune frequencies (Hz).",
+            "img": "/assets/guide/c/set-freq.jpg"
+          },
+          {
+            "text": "У каждой клавиши есть частота в Hz. Можно настроить клавиатуру на нужные частоты или играть по шаблону.",
+            "img": "/assets/guide/c/freq-keys.jpg"
+          },
+          {
+            "text": "Ready scales (D = 261 Hz) это шаблоны: Major, Minor, Harmonic, Dorian, Mixolydian, Hijaz, Kurd и Pentatonic. Нажатие на имя применяет этот шаблон, с D на 261 Hz.",
+            "img": "/assets/guide/c/freq-ready.jpg"
+          },
+          {
+            "text": "Под шаблонами в My Presets есть 8 кнопок с вашими именами. Нажатие на кнопку загружает её частоты в клавиатуру и выбирает её.",
+            "img": "/assets/guide/c/freq-my.jpg"
+          },
+          {
+            "text": "Save сохраняет текущие частоты в выбранный пресет, а если ничего не выбрано, в первый пустой. Save* значит, что есть несохранённые изменения.",
+            "img": "/assets/guide/c/freq-save.jpg"
+          },
+          {
+            "text": "Reset в строке заголовка.",
+            "img": "/assets/guide/c/freq-title.jpg"
+          },
+          {
+            "text": "Default над Close.",
+            "img": "/assets/guide/c/freq-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "RIP делает острый верхний край ярче. FUZZ добавляет грязное искажение. PHAZ добавляет шипящий вихрь. PIANO приближает тон к пианино. Включите один, поиграйте и послушайте.",
+      "Attack задаёт, как быстро начинается нота. Release задаёт, как долго она затихает после отпускания. Cutoff задаёт яркость звука, а Resonance добавляет резкий оттенок около среза, поэтому крутите его совсем немного. Glide плавно переводит звук от ноты к ноте.",
+      "Гамма только отмечает клавиши, которые к ней относятся. Она не меняет частоты. Oct сдвигает всю клавиатуру вверх или вниз и сохраняет соотношения между клавишами. Волна со своей октавой остаётся там, где вы её поставили."
+    ],
+    "tipAdvanced": "Sound FX стоит после WARM и после клавиш C, G и F, и перед Drive. Поэтому Drive усиливает и эффект. Динамики, лупер и запись WAV слышат один и тот же результат.",
+    "steps": [
+      {
+        "text": "Sine, Square, Triangle, Saw и Noise находятся под осциллографами. Нажатие включает или выключает волну. Нажимайте другие, чтобы добавить или убрать их, и несколько волн зазвучат вместе.",
+        "img": "/assets/guide/c/sound-waves.jpg"
+      },
+      {
+        "text": "Одна волна всегда остаётся включённой. Обе клавиатуры играют включённые волны. Экран открывается на Saw.",
+        "img": "/assets/guide/c/keyboard.jpg"
+      },
+      {
+        "text": "Volume, Attack, Decay, Sustain, Release, Cutoff, Resonance, Echo Mix и Glide это регуляторы на экране звука. Нажатие на число открывает поле, где можно ввести значение.",
+        "img": "/assets/guide/c/sound-knobs.jpg"
+      },
+      {
+        "text": "Drive это слайдер на экране звука. Перетаскивание задаёт величину drive. Нажатие на Detune включает или выключает detune.",
+        "img": "/assets/guide/c/sound-drive.jpg"
+      },
+      {
+        "text": "Нажатие на RIP, FUZZ, PHAZ или PIANO включает или выключает это.",
+        "img": "/assets/guide/c/sound-tones.jpg"
+      },
+      {
+        "text": "Нажатие на -1 опускает октаву на одну, до -2. Нажатие на +1 поднимает октаву на одну, до 2. Волна со своей октавой остаётся там, где вы её поставили.",
+        "img": "/assets/guide/c/sound-head.jpg"
+      },
+      {
+        "text": "На клавишах написано D, R, M, F, S, L, S, L. Число под клавишей это её Hz. Они начинают с 222, 299, 333, 355, 396, 444, 463 и 477 Hz.",
+        "img": "/assets/guide/c/keyboard-labels.jpg"
+      },
+      {
+        "text": "Нажатие на + открывает вторую клавиатуру над первой, на октаву выше. Тот же + есть на экране Pad, и вторая клавиатура остаётся открытой при переходе между Sound и Pad.",
+        "img": "/assets/guide/c/kbd16-dual.jpg",
+        "alt": "Экран Sound с двумя открытыми клавиатурами, клавиша + горит рядом с VOICES, C, G и F"
+      },
+      {
+        "text": "Стрелки рядом с PRESET загружают следующий или предыдущий сохранённый пресет. Если сохранённых нет, телефон пишет No saved presets.",
+        "img": "/assets/guide/c/sound-preset.jpg"
+      },
+      {
+        "text": "Стрелки рядом с DRUM KIT загружают следующий или предыдущий набор. Они работают и в LIVE.",
+        "img": "/assets/guide/c/sound-kit.jpg"
+      }
+    ]
+  },
+  "ar": {
+    "id": "sound",
+    "title": "Sound",
+    "sections": [
+      {
+        "id": "wave-panel",
+        "title": "لوحة الموجة: الأوكتاف وEQ والصفحات",
+        "steps": [
+          {
+            "text": "الضغط المطول على مفتاح موجة يفتح لوحة هذه الموجة تحت صف الموجات. يُظهر العنوان الموجة والصفحة، مثل SQUARE 1 · EQ.",
+            "img": "/assets/guide/c/wave-title.jpg"
+          },
+          {
+            "text": "تبقى لوحتا المفاتيح مفتوحتين، فتواصل العزف وتسمع كل تغيير فوراً. كل تغيير يُحفظ وحده. CLOSE يغلق اللوحة.",
+            "img": "/assets/guide/c/wave-panel.jpg"
+          },
+          {
+            "text": "الضغط المطول على مفتاح موجة أخرى ينقل اللوحة إليها. مغادرة شاشة Sound تغلقها.",
+            "img": "/assets/guide/c/wave-keys.jpg"
+          },
+          {
+            "text": "مفاتيح الأوكتاف من ‎-2 إلى ‎+2. الموجة التي لها أوكتاف خاص تُظهره في شارة صغيرة على مفتاحها، مثل ‎-2.",
+            "img": "/assets/guide/c/wave-oct.jpg"
+          },
+          {
+            "text": "هذا الأوكتاف ثابت: ‎-1 و‎+1 في شاشة Sound يحرّكان فقط الموجات التي تتبع الأوكتاف الرئيسي. DEFAULT يعيد الصفحة إلى الأوكتاف الرئيسي وEQ مستوٍ.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "مقابض EQ هي LOW وMID وHIGH، كل منها من ‎-12 إلى ‎+12 dB، وHPF من OFF إلى 2 kHz، وLPF من 20 Hz إلى OFF، وGAIN من ‎-24 إلى ‎+6 dB. السحب يدير المقبض، والنقر على القيمة يتيح كتابتها.",
+            "img": "/assets/guide/c/wave-knobs.jpg"
+          },
+          {
+            "text": "المنحنى فوق المقابض يُظهر النتيجة. LPF على 0 Hz يكتم الموجة، ويظهر على المنحنى MUTED BY LPF (0 Hz).",
+            "img": "/assets/guide/c/wave-curve.jpg"
+          },
+          {
+            "text": "لكل موجة 4 صفحات. كل صفحة صوت إضافي من الموجة نفسها، بأوكتاف وEQ خاصين بها. الصفحة 1 مفعّلة دائماً، والنقر على مفتاح الموجة يشغّلها أو يطفئها.",
+            "img": "/assets/guide/c/wave-pages.jpg"
+          },
+          {
+            "text": "في الصفحات من 2 إلى 4 مفتاح ON وOFF في صف العنوان. الأسهم بجانب العنوان، والسحب على العنوان أو المنحنى، والمصابيح تحت PAGES تنقل بين الصفحات. يمكن تعديل الصفحة المطفأة أيضاً.",
+            "img": "/assets/guide/c/wave-default.jpg"
+          },
+          {
+            "text": "مفتاح الموجة الذي فيه أكثر من صفحة مفعّلة يُظهر عدد الصفحات. النقطة الصغيرة تعني أن للموجة أوكتافاً أو EQ خاصاً. الإعدادات المسبقة وملف صفحة الإعدادات والجلسات تحفظ كل ذلك.",
+            "img": "/assets/guide/c/wave-badges.jpg"
+          }
+        ]
+      },
+      {
+        "id": "voice-panels",
+        "title": "النوافذ خلف المقابض",
+        "steps": [
+          {
+            "text": "الضغط على اسم مقبض يفتح نافذته. الضغط المطوّل على DETUNE يفتح Unison. تبقى لوحة المفاتيح مفتوحة، فتسمع التغيير أثناء العزف."
+          },
+          {
+            "text": "يقف FILTER ENV على CUTOFF. يشكّل ATTACK وDECAY وSUSTAIN وRELEASE المرشح.",
+            "img": "/assets/guide/c/vx-filter.jpg",
+            "alt": "نافذة غلاف المرشح."
+          },
+          {
+            "text": "يحدد RESONANCE مدى حدة قمة المرشح.",
+            "img": "/assets/guide/c/vx-resonance.jpg",
+            "alt": "نافذة Resonance."
+          },
+          {
+            "text": "يقف LFO على SUSTAIN. يمكنه تحريك القطع أو الطبقة أو المستوى.",
+            "img": "/assets/guide/c/vx-lfo.jpg",
+            "alt": "نافذة LFO للقطع أو الطبقة أو المستوى."
+          },
+          {
+            "text": "يقف AMP ENV على DECAY وRELEASE ويشكّل الجهارة.",
+            "img": "/assets/guide/c/vx-amp.jpg",
+            "alt": "نافذة غلاف الجهارة."
+          },
+          {
+            "text": "يقف KEY CLICK على ATTACK ويضيف طقطقة في بداية النغمة.",
+            "img": "/assets/guide/c/vx-click.jpg",
+            "alt": "نافذة Key click."
+          },
+          {
+            "text": "يقف PITCH ENV على GLIDE ويرسم الطبقة من بداية النغمة.",
+            "img": "/assets/guide/c/vx-pitch.jpg",
+            "alt": "نافذة غلاف الطبقة."
+          },
+          {
+            "text": "يقف UNISON على ضغط مطوّل لـ DETUNE ويكدّس نسخاً من النغمة.",
+            "img": "/assets/guide/c/vx-unison.jpg",
+            "alt": "نافذة Unison."
+          },
+          {
+            "text": "يقف ECHO على ECHO MIX.",
+            "img": "/assets/guide/c/vx-echo.jpg",
+            "alt": "نافذة Echo."
+          },
+          {
+            "text": "يقف OUTPUT على VOLUME.",
+            "img": "/assets/guide/c/vx-output.jpg",
+            "alt": "نافذة Output."
+          }
+        ]
+      },
+      {
+        "id": "sound-fx",
+        "title": "Sound FX",
+        "steps": [
+          {
+            "text": "الضغط على FX يفتح Sound FX فوق لوحات المفاتيح. المفاتيح تبقى تعزف والنافذة مفتوحة.",
+            "img": "/assets/guide/c/sfx16-title.jpg"
+          },
+          {
+            "text": "هناك 20 مؤثراً. الأربعة الجديدة في 1.19 هي Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb، وهي في الصفحة الأخيرة. العوالم السابقة هي Sub Forge وDepth Drop وBass Clamp وFloor Pump وIron Growl وPsy Orbit وThick Vein وKick Bond وStep Ladder وVelvet Rotor وMirror Tape وFM وAnalog Delay وBitcrusher وRing Mod وGranular.",
+            "img": "/assets/guide/c/sfx19-last.jpg",
+            "alt": "أربعة عوالم جديدة في الصفحة الأخيرة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb. عشرون عالماً في Sound FX، وسلسلة حتى أربعة."
+          },
+          {
+            "text": "مع لوحة مفاتيح واحدة والإعدادات مغلقة تضم الصفحة 8 مؤثرات، أي 3 صفحات. مع لوحتي مفاتيح، أو والإعدادات مفتوحة، تضم الصفحة 4، أي 5 صفحات. فتح الإعدادات يغيّر رقم الصفحة، فالضغط الذي يغلقها يقفز إلى صفحة أخرى. تقع النافذة فوق لوحات المفاتيح، فتواصل العزف."
+          },
+          {
+            "text": "الضغط يشغّل العالم، والضغط مرة أخرى يطفئه. يمكن تشغيل حتى أربعة معاً كسلسلة واحدة، بترتيب تشغيلها، ويحتفظ كل منها بـ EQ خاص. الأزواج المتعارضة، مثل Floor Pump مع Kick Bond، أو Sub Forge مع Depth Drop، أو FM مع Sub Forge، لا تُجمع، وتشرح رسالة قصيرة السبب. الحد الأقصى مؤثران زمنيان في الوقت نفسه. ويُعد Shimmer Reverb مؤثر زمن أيضاً، مع Mirror Tape وAnalog Delay وGranular، والسلسلة تحمل مؤثرَي زمن على الأكثر.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "يمكنك تبديل المؤثر أثناء العزف. الانتقال ناعم ويبقى مستوى الصوت تقريباً كما هو. تسمع المؤثر في السماعة وفي تسجيل WAV وفيما يسجّله اللوبر.",
+            "img": "/assets/guide/c/sfx-kbd.jpg"
+          },
+          {
+            "text": "المؤثرات تتبع إيقاع الطبول. قبل أن تعزف الطبول تعمل على 120 BPM.",
+            "img": "/assets/guide/c/drum16-knobs.jpg"
+          },
+          {
+            "text": "بعد توقف الطبول تبقى على آخر سرعة للطبول. Depth Drop يهبط من جديد كل 2 نبضة ومع كل نغمة جديدة."
+          },
+          {
+            "text": "الضغط المطول على مؤثر يفتح مقابضه، ويشغّله أولاً إن كان مطفأً: RATE وAMOUNT وLOW وMID وHIGH وTILT وREVERB، وتحتها مسطرة Transpose. يجعل TILT النغمة أغمق أو أسطع. يحتفظ كل مؤثر بإعداداته. يمتد Transpose من 12 نصف تون للأسفل حتى 12 للأعلى.",
+            "img": "/assets/guide/c/sfx16-tone-knobs.jpg",
+            "alt": "Bass Clamp محدد في Sound FX، في سلسلة مع Psy Orbit وAnalog Delay، مع مقابض RATE وAMOUNT وLOW وMID وHIGH وTILT وREVERB"
+          },
+          {
+            "text": "لكل من Analog Delay وBitcrusher وRing Mod وGranular مقابض خاصة بوحدات حقيقية بدلاً من RATE وAMOUNT وTranspose. في Analog Delay: ‏TIME بالملّي ثانية وFEEDBACK وDARK وMOD وMIX. في Bitcrusher: ‏BITS وHOLD وSMOOTH وMIX. في Ring Mod: ‏FREQ وWAVE وMIX، وTRACK يتبع أخفض نغمة تعزفها. في Granular: ‏SIZE وDENSITY وPITCH وSPRAY وMIX، وFREEZE يثبّت الصوت. المفتاح في الأسفل ينتقل إلى EQ الخاص بالمؤثر.",
+            "img": "/assets/guide/c/sfx16-new-knobs.jpg",
+            "alt": "Analog Delay مفتوح في Sound FX، الصفحة 4 من 4، مع مقابض TIME وFEEDBACK وDARK وMOD وMIX ومفتاح DLY | EQ"
+          },
+          {
+            "text": "ينتقل Vowel Morph بين الحركات. يختار VOWEL واحدة من A أو E أو I أو O أو U. يتحرك MORPH نحو الحركة التالية مع الإيقاع، ويحدد Q مدى ضيق الحركة. يمزج MIX مع الصوت الجاف. RATE وSYNC موجودان في هذه الصفحة، وTranspose يزيح الحركات بأنصاف النغمات. يفتح VOX | EQ صفحة EQ.",
+            "img": "/assets/guide/c/sfx19-vowel.jpg",
+            "alt": "مقابض Vowel Morph: VOWEL وMORPH وQ وMIX وRATE وSYNC وTranspose."
+          },
+          {
+            "text": "يضيف Worn Tape شريطاً بالياً. يحرّك WOW وFLUTTER الطبقة ببطء وبسرعة. يضيف SAT تشبعاً، ويضيف HISS حفيفاً، ويضيف CRACKLE طقطقة فينيل. يمزج MIX. لا يوجد مقبض TONE منفصل في هذه الصفحة. يفتح TAPE | EQ صفحة EQ.",
+            "img": "/assets/guide/c/sfx19-tape.jpg",
+            "alt": "مقابض Worn Tape: WOW وFLUTTER وSAT وHISS وCRACKLE وMIX."
+          },
+          {
+            "text": "يفتح Trance Gate مستوى الصوت ويغلقه حسب نمط. يختار PATTERN نمطاً واحداً من 8. ينزل DEPTH حتى 60 dB. يلطّف SHAPE البوابة، وSWING يزيح الخطوات الزوجية. يحدد RATE وSYNC السرعة. لا يوجد Transpose. يفتح GATE | EQ صفحة EQ.",
+            "img": "/assets/guide/c/sfx19-gate.jpg",
+            "alt": "مقابض Trance Gate: PATTERN وDEPTH وSHAPE وSWING وRATE وSYNC."
+          },
+          {
+            "text": "Shimmer Reverb مؤثر زمن. يحدد SHIMMER كم من الريفيرب يصعد. يجري DECAY من 0.5 ثانية إلى 12. يفتح TONE أو يغمّق، وينقفل INTERVAL على +12 أو +7 أو +19 أو -12. يمزج MIX. لا يوجد RATE ولا SYNC ولا Transpose. يفتح SHIM | EQ صفحة EQ.",
+            "img": "/assets/guide/c/sfx19-shimmer.jpg",
+            "alt": "مقابض Shimmer Reverb: SHIMMER وDECAY وTONE وINTERVAL وMIX."
+          },
+          {
+            "text": "FM مؤثر FM حقيقي بأربعة مشغلات. الضغط المطوّل على FM يفتح مقابضه: RATE وALGO وRATIO وINDEX وFEEDBK وDECAY وMIX.",
+            "img": "/assets/guide/c/sfx13-fm-knobs.jpg"
+          },
+          {
+            "text": "انقر على ALGO لتختار واحدة من 8 خوارزميات: A1 Stack وA2 Y وA3 Branch وA4 Twin mod وA5 2 Stacks وA6 1 to 3 وA7 Stack+2 وA8 Organ. كل مربع يرسم أي مشغل يعدّل أي مشغل.",
+            "img": "/assets/guide/c/sfx13-algos.jpg"
+          },
+          {
+            "text": "ماذا تفعل مقابض FM: يحدد RATIO طبقة المُعدِّل بالنسبة للنغمة، بخطوات من 0.5 إلى 7. ويحدد INDEX عمق التعديل، فكلما ارتفع صار الصوت أكثر سطوعاً. ويعيد FEEDBK المشغل 1 إلى نفسه فيضيف خشونة. ويحدد DECAY مدة خفوت FM، من 1/16 نبضة إلى 4 نبضات. ويمزج MIX الصوت الأصلي مع FM."
+          },
+          {
+            "text": "يمكن تدوير RATE حتى أثناء عزف الطبول، وSYNC يربطه مجدداً بالطبول. في FM، يبدّل FM | EQ المقابض بين FM وEQ.",
+            "img": "/assets/guide/c/sfx13-sync-eq.jpg"
+          },
+          {
+            "text": "LOW وMID وHIGH تعمل مثل EQ محرر شكل الموجة في كل نوافذ المؤثرات: Sound FX وLooper FX وMic FX وDrum FX. كل منها زائد أو ناقص 12 dB بخطوات 0.5 dB، وتظهر بوحدة dB."
+          }
+        ]
+      },
+      {
+        "id": "presets",
+        "title": "Presets",
+        "steps": [
+          {
+            "text": "الضغط على Presets يفتح نافذة الإعدادات. مفاتيح في الأعلى تنتقل بين Factory وExclusive وCustom. لدى Factory ‏8 صفحات، ولكل صفحة لافتتها. لدى Exclusive ‏16 صفحة، واحدة لكل أسلوب طبول، مع 8 إعدادات في الصفحة، ويمكن تعديلها. الضغط على رقم صفحة يعرض الصفحة فقط.",
+            "img": "/assets/guide/c/pre19-exclusive.jpg",
+            "alt": "Exclusive presets, 8 per page, pages 1 to 16."
+          },
+          {
+            "text": "يبدأ Custom بصفحة واحدة. يضيف + صفحة، حتى 33، وDelete page يحذف الصفحة المفتوحة. في Custom يمكنك إمساك إعداد وسحبه إلى مكان جديد. في خانة Exclusive المعدّلة يظهر Revert، ويعيد إعداد الحزمة.",
+            "img": "/assets/guide/c/pre19-custom.jpg",
+            "alt": "إعدادات Custom: الصفحة 1 وإضافة صفحة وDelete page."
+          },
+          {
+            "text": "الضغط المطوّل على Presets يحفظ الصوت الحالي في الإعداد المحمّل، ويكتب الهاتف Preset saved. إذا لم يكن هناك إعداد محمّل، يكتب No preset loaded. عند فتح النافذة تظهر صفحة الإعداد المحمّل.",
+            "img": "/assets/guide/c/sound-presets-key.jpg"
+          },
+          {
+            "text": "الضغط على اسم الإعداد يحمّله. يفتح Options في الصف Save وEdit وCopy وPaste. اللصق على خانة ممتلئة يسأل أولاً. في صف Custom فارغ المفتاح هو New، وX يمسح إعداداً محفوظاً. الضغط المطوّل على Presets ما زال يحفظ في الإعداد المحمّل، ويكتب الهاتف Preset saved.",
+            "img": "/assets/guide/c/pre19-options.jpg",
+            "alt": "صف إعداد مع Options مفتوح: Save وEdit وCopy وPaste."
+          },
+          {
+            "text": "يحفظ Save أيضاً إعدادات كل عوالم Sound FX العشرين وأي العوالم مشغّلة في السلسلة. تحميل الإعداد يعيدها كما هي تماماً. لكل إعداد في Factory 64 سلسلة Sound FX خاصة. الإعداد لا يغيّر أبداً سلم لوحة المفاتيح أو ترددات المفاتيح.",
+            "img": "/assets/guide/c/sfx13-on.jpg"
+          },
+          {
+            "text": "Save يحفظ أيضاً أي الموجات مفعّلة، وLoad يفعّلها من جديد. الإعداد القديم يفعّل موجته الواحدة فقط. ويحفظ Save أيضاً الأوكتاف وEQ والصفحات لكل موجة.",
+            "img": "/assets/guide/c/sound-waves.jpg"
+          },
+          {
+            "text": "تحت اسم الصفحة، Import يختار ملف صفحة وSave يسأل الهاتف أين يحفظ الصفحة كملف. ويحفظ ملف الصفحة أيضاً الموجات المفعّلة والأوكتاف وEQ والصفحات لكل موجة.",
+            "img": "/assets/guide/c/pre-name.jpg"
+          }
+        ]
+      },
+      {
+        "id": "key",
+        "title": "Key والسلالم",
+        "steps": [
+          {
+            "text": "الضغط على Key يفتح Scales. اختر Scale off، أو نغمة أساس من C إلى B تحت Major أو Minor. الاختيار يغلق النافذة، ويبقى Key مضاءً ما دام سلم مفعّلاً.",
+            "img": "/assets/guide/c/scales.jpg"
+          }
+        ]
+      },
+      {
+        "id": "freq",
+        "title": "Custom Frequency",
+        "steps": [
+          {
+            "text": "Custom Frequency هو الصف الأول في Settings. الضغط يفتح Tune frequencies (Hz).",
+            "img": "/assets/guide/c/set-freq.jpg"
+          },
+          {
+            "text": "لكل مفتاح تردد بالـ Hz. اضبط لوحة المفاتيح على الترددات التي تريد، أو اعزف من قالب.",
+            "img": "/assets/guide/c/freq-keys.jpg"
+          },
+          {
+            "text": "Ready scales (D = 261 Hz) هي القوالب: Major وMinor وHarmonic وDorian وMixolydian وHijaz وKurd وPentatonic. الضغط على اسم يطبّق ذلك القالب، مع D على 261 Hz.",
+            "img": "/assets/guide/c/freq-ready.jpg"
+          },
+          {
+            "text": "تحت القوالب، في My Presets ثمانية أزرار بأسمائك. الضغط على زر يحمّل تردداته إلى لوحة المفاتيح ويختاره.",
+            "img": "/assets/guide/c/freq-my.jpg"
+          },
+          {
+            "text": "Save يحفظ الترددات الحالية في الإعداد المختار، أو في أول إعداد فارغ عندما لا يكون أي إعداد مختاراً. Save* يعني أن هناك تغييرات لم تُحفظ بعد.",
+            "img": "/assets/guide/c/freq-save.jpg"
+          },
+          {
+            "text": "Reset في سطر العنوان.",
+            "img": "/assets/guide/c/freq-title.jpg"
+          },
+          {
+            "text": "Default فوق Close.",
+            "img": "/assets/guide/c/freq-bottom.jpg"
+          }
+        ]
+      }
+    ],
+    "tipsBeginner": [
+      "RIP يجعل الحافة الحادة العليا أكثر سطوعاً. FUZZ يضيف تشويهاً خشناً. PHAZ يضيف دوامة تشبه الهسهسة. PIANO يقرّب النغمة من البيانو. شغّل واحداً، واعزف، واستمع.",
+      "Attack يحدد سرعة بدء النوتة. Release يحدد مدة خفوتها بعد أن تتركها. Cutoff يحدد سطوع الصوت، وResonance يضيف لوناً حاداً قرب القطع، لذا حرّكه قليلاً فقط. Glide ينزلق من نوتة إلى أخرى.",
+      "السلّم يضع علامة فقط على المفاتيح التابعة له، ولا يغيّر الترددات. Oct يحرّك لوحة المفاتيح كلها لأعلى أو لأسفل ويحافظ على النسب بين المفاتيح. والموجة التي لها أوكتاف خاص تبقى حيث ضبطتها."
+    ],
+    "tipAdvanced": "Sound FX يأتي بعد WARM وبعد المفاتيح C وG وF، وقبل Drive. لذلك يدفع Drive التأثير أيضاً. السماعات واللوبر وتسجيل WAV تسمع النتيجة نفسها.",
+    "steps": [
+      {
+        "text": "توجد Sine وSquare وTriangle وSaw وNoise تحت شاشات الموجة. النقر يشغّل الموجة أو يطفئها. انقر على موجات أخرى لإضافتها أو إزالتها، فتعزف عدة موجات معًا.",
+        "img": "/assets/guide/c/sound-waves.jpg"
+      },
+      {
+        "text": "تبقى موجة واحدة مضاءة دائمًا. لوحتا المفاتيح تعزفان الموجات المضاءة. تبدأ الشاشة على Saw.",
+        "img": "/assets/guide/c/keyboard.jpg"
+      },
+      {
+        "text": "Volume وAttack وDecay وSustain وRelease وCutoff وResonance وEcho Mix وGlide مقابض على شاشة الصوت. الضغط على الرقم يفتح خانة تكتب فيها قيمة.",
+        "img": "/assets/guide/c/sound-knobs.jpg"
+      },
+      {
+        "text": "Drive هو المنزلق على شاشة الصوت. السحب يحدد مقدار drive. الضغط على Detune يشغّل detune أو يوقفه.",
+        "img": "/assets/guide/c/sound-drive.jpg"
+      },
+      {
+        "text": "الضغط على RIP أو FUZZ أو PHAZ أو PIANO يشغّل ذلك أو يوقفه.",
+        "img": "/assets/guide/c/sound-tones.jpg"
+      },
+      {
+        "text": "الضغط على -1 يخفض الأوكتاف واحداً، حتى -2. الضغط على +1 يرفع الأوكتاف واحداً، حتى 2. والموجة التي لها أوكتاف خاص تبقى حيث ضبطتها.",
+        "img": "/assets/guide/c/sound-head.jpg"
+      },
+      {
+        "text": "على المفاتيح D وR وM وF وS وL وS وL. الرقم تحت المفتاح هو Hz. تبدأ على 222 و299 و333 و355 و396 و444 و463 و477 Hz.",
+        "img": "/assets/guide/c/keyboard-labels.jpg"
+      },
+      {
+        "text": "الضغط على + يفتح لوحة مفاتيح ثانية فوق الأولى، أوكتافاً أعلى. نفس الـ + موجود على شاشة Pad، وتبقى لوحة المفاتيح الثانية مفتوحة عند التنقل بين Sound وPad.",
+        "img": "/assets/guide/c/kbd16-dual.jpg",
+        "alt": "شاشة Sound مع لوحتي مفاتيح مفتوحتين، وزر + مضاء بجانب VOICES وC وG وF"
+      },
+      {
+        "text": "الأسهم بجانب PRESET تحمّل الإعداد المحفوظ التالي أو السابق. إذا لم يوجد محفوظ، يقول الهاتف No saved presets.",
+        "img": "/assets/guide/c/sound-preset.jpg"
+      },
+      {
+        "text": "الأسهم بجانب DRUM KIT تحمّل الطقم التالي أو السابق. وهي تعمل في LIVE أيضاً.",
+        "img": "/assets/guide/c/sound-kit.jpg"
+      }
+    ]
+  }
+}
