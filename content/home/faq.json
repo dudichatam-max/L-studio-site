@@ -251,8 +251,7 @@
         "question": "What are the Analog Mixer and the Mastering window?",
         "answer": [
           "The Analog Mixer opens with a tap on LIVE SCOPE at the top of the screen. Drums, Looper, and Mic each have a strip with Drive, HPF, High, Mid, Low, Comp, Pan, Width, M, S, and a fader. The Master strip works on the whole mix. SPECTRUM and MIX MAP show where the channels sit and where they clash. There are 8 presets.",
-          "The Mastering window finishes a WAV recording or an imported song for streaming. In Beginner, pick one of 8 styles, listen to A (before) and B (the style), then tap Start mastering and export. Advanced opens Tone, Dynamics, Stereo and Loudness, with your own LUFS target. It opens after a WAV recording (Master this take) or from MASTERING in Settings.",
-          "Both are part of version 1.21 on Google Play."
+          "The Mastering window finishes a WAV recording or an imported song for streaming. In Beginner, pick one of 8 styles, listen to A (before) and B (the style), then tap Start mastering and export. Advanced opens Tone, Dynamics, Stereo and Loudness, with your own LUFS target. It opens after a WAV recording (Master this take) or from MASTERING in Settings."
         ]
       },
       {
