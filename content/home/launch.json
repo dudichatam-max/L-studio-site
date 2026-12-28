@@ -1,22 +1,22 @@
 {
   "he": {
     "headline": "זמין עכשיו בחנות Google Play.",
-    "price": "L Studio Pro.",
-    "note": "זמין עכשיו בחנות Google Play. L Studio Pro."
+    "price": "L Studio",
+    "note": "זמין עכשיו בחנות Google Play. L Studio 1.22."
   },
   "en": {
-    "headline": "Available now on Google Play.",
-    "price": "L Studio Pro.",
-    "note": "Available now on Google Play. L Studio Pro."
+    "headline": "Available now in the Google Play Store.",
+    "price": "L Studio",
+    "note": "Available now in the Google Play Store. L Studio 1.22."
   },
   "ru": {
-    "headline": "Уже в Google Play.",
-    "price": "L Studio Pro.",
-    "note": "Уже в Google Play. L Studio Pro."
+    "headline": "Доступно в Google Play Store.",
+    "price": "L Studio",
+    "note": "Доступно в Google Play Store. L Studio 1.22."
   },
   "ar": {
-    "headline": "متاح الآن على Google Play.",
-    "price": "L Studio Pro.",
-    "note": "متاح الآن على Google Play. L Studio Pro."
+    "headline": "متوفر الآن في متجر جوجل بلاي.",
+    "price": "L Studio",
+    "note": "متوفر الآن في متجر جوجل بلاي. L Studio 1.22."
   }
 }
