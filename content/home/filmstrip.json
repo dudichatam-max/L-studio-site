@@ -1,153 +1,153 @@
 {
   "he": {
     "caption": "AVAILABLE ON GOOGLE PLAY",
-    "href": "/updates#app-1-21",
+    "href": "/updates#app-1-22",
     "slides": [
       {
-        "image": "/assets/updates/121/04-see-the-sounds.jpg",
-        "alt": "See the sounds. Every frequency you play draws a different shape."
+        "image": "/assets/1000045535.webp",
+        "alt": "מנוע DSP מותאם אישית וכיוון תדר בחינם Hz"
       },
       {
-        "image": "/assets/updates/121/01-space-pad-and-vinyl.jpg",
-        "alt": "Space Pad and Vinyl Record. Two pad pages: the live performance pad and the vinyl record."
+        "image": "/assets/1000045539.webp",
+        "alt": "עצב את הצלילים שלך. מעטפת מגבר, יוניסון, חלון הצליל ו-EQ לכל גל."
       },
       {
-        "image": "/assets/updates/121/02-design-your-sounds.jpg",
-        "alt": "Design your sounds. Amp envelope, unison, the Sound window, and an EQ for each wave."
+        "image": "/assets/1000045567.webp",
+        "alt": "20 עולמות אפקטים קוליים"
       },
       {
-        "image": "/assets/updates/121/03-drums-by-style.jpg",
-        "alt": "Drums built by style. 16 styles, and Random builds a beat for the style you pick."
+        "image": "/assets/1000045559.webp",
+        "alt": "מכונת תופים"
       },
       {
-        "image": "/assets/updates/121/05-looper-and-mic.jpg",
-        "alt": "Looper and Mic. Record, loop and sing, with lyrics on screen."
+        "image": "/assets/1000045565.webp",
+        "alt": "לפני ה-DAWs"
       },
       {
-        "image": "/assets/updates/121/06-analog-mixer.jpg",
-        "alt": "Analog Mixer. Mix drums, looper, mic and keys, then master the song."
+        "image": "/assets/1000045580.webp",
+        "alt": "משטח לעכבר ותקליט ויניל"
       },
       {
-        "image": "/assets/updates/121/07-twenty-sound-fx-worlds.jpg",
-        "alt": "20 effect worlds. Up to four at once."
+        "image": "/assets/1000045598.webp",
+        "alt": "לופר והקלטה"
       },
       {
-        "image": "/assets/updates/121/08-scales-and-presets.jpg",
-        "alt": "Tune every key. Scales, 64 Factory presets and 128 Exclusive presets."
+        "image": "/assets/1000045599.webp",
+        "alt": "מיקס ומאסטרינג"
       }
     ]
   },
   "en": {
     "caption": "AVAILABLE ON GOOGLE PLAY",
-    "href": "/updates#app-1-21",
+    "href": "/updates#app-1-22",
     "slides": [
       {
-        "image": "/assets/updates/121/04-see-the-sounds.jpg",
-        "alt": "See the sounds. Every frequency you play draws a different shape."
+        "image": "/assets/1000045535.webp",
+        "alt": "Custom DSP ENGINE & FREE FREQUENCY TUNING Hz"
       },
       {
-        "image": "/assets/updates/121/01-space-pad-and-vinyl.jpg",
-        "alt": "Space Pad and Vinyl Record. Two pad pages: the live performance pad and the vinyl record."
-      },
-      {
-        "image": "/assets/updates/121/02-design-your-sounds.jpg",
+        "image": "/assets/1000045539.webp",
         "alt": "Design your sounds. Amp envelope, unison, the Sound window, and an EQ for each wave."
       },
       {
-        "image": "/assets/updates/121/03-drums-by-style.jpg",
-        "alt": "Drums built by style. 16 styles, and Random builds a beat for the style you pick."
+        "image": "/assets/1000045567.webp",
+        "alt": "20 Sound fx worlds"
       },
       {
-        "image": "/assets/updates/121/05-looper-and-mic.jpg",
-        "alt": "Looper and Mic. Record, loop and sing, with lyrics on screen."
+        "image": "/assets/1000045559.webp",
+        "alt": "Drum machine"
       },
       {
-        "image": "/assets/updates/121/06-analog-mixer.jpg",
-        "alt": "Analog Mixer. Mix drums, looper, mic and keys, then master the song."
+        "image": "/assets/1000045565.webp",
+        "alt": "Before the DAWs"
       },
       {
-        "image": "/assets/updates/121/07-twenty-sound-fx-worlds.jpg",
-        "alt": "20 effect worlds. Up to four at once."
+        "image": "/assets/1000045580.webp",
+        "alt": "Space pad and Vinyl record"
       },
       {
-        "image": "/assets/updates/121/08-scales-and-presets.jpg",
-        "alt": "Tune every key. Scales, 64 Factory presets and 128 Exclusive presets."
+        "image": "/assets/1000045598.webp",
+        "alt": "Loop and record"
+      },
+      {
+        "image": "/assets/1000045599.webp",
+        "alt": "Mix and mastering"
       }
     ]
   },
   "ru": {
     "caption": "AVAILABLE ON GOOGLE PLAY",
-    "href": "/updates#app-1-21",
+    "href": "/updates#app-1-22",
     "slides": [
       {
-        "image": "/assets/updates/121/04-see-the-sounds.jpg",
-        "alt": "See the sounds. Every frequency you play draws a different shape."
+        "image": "/assets/1000045535.webp",
+        "alt": "Кастомный DSP-движок и бесплатная настройка частоты в Гц"
       },
       {
-        "image": "/assets/updates/121/01-space-pad-and-vinyl.jpg",
-        "alt": "Space Pad and Vinyl Record. Two pad pages: the live performance pad and the vinyl record."
+        "image": "/assets/1000045539.webp",
+        "alt": "Создавайте свои звуки. Огибающая усилителя, унисон, окно звука и эквалайзер для каждой волны."
       },
       {
-        "image": "/assets/updates/121/02-design-your-sounds.jpg",
-        "alt": "Design your sounds. Amp envelope, unison, the Sound window, and an EQ for each wave."
+        "image": "/assets/1000045567.webp",
+        "alt": "20 миров звуковых эффектов"
       },
       {
-        "image": "/assets/updates/121/03-drums-by-style.jpg",
-        "alt": "Drums built by style. 16 styles, and Random builds a beat for the style you pick."
+        "image": "/assets/1000045559.webp",
+        "alt": "Драм-машина"
       },
       {
-        "image": "/assets/updates/121/05-looper-and-mic.jpg",
-        "alt": "Looper and Mic. Record, loop and sing, with lyrics on screen."
+        "image": "/assets/1000045565.webp",
+        "alt": "До цифровых звуковых рабочих станций"
       },
       {
-        "image": "/assets/updates/121/06-analog-mixer.jpg",
-        "alt": "Analog Mixer. Mix drums, looper, mic and keys, then master the song."
+        "image": "/assets/1000045580.webp",
+        "alt": "Космический коврик и виниловая пластинка"
       },
       {
-        "image": "/assets/updates/121/07-twenty-sound-fx-worlds.jpg",
-        "alt": "20 effect worlds. Up to four at once."
+        "image": "/assets/1000045598.webp",
+        "alt": "Зациклить и записать"
       },
       {
-        "image": "/assets/updates/121/08-scales-and-presets.jpg",
-        "alt": "Tune every key. Scales, 64 Factory presets and 128 Exclusive presets."
+        "image": "/assets/1000045599.webp",
+        "alt": "Сведение и мастеринг"
       }
     ]
   },
   "ar": {
     "caption": "AVAILABLE ON GOOGLE PLAY",
-    "href": "/updates#app-1-21",
+    "href": "/updates#app-1-22",
     "slides": [
       {
-        "image": "/assets/updates/121/04-see-the-sounds.jpg",
-        "alt": "See the sounds. Every frequency you play draws a different shape."
+        "image": "/assets/1000045535.webp",
+        "alt": "محرك معالجة رقمية مخصص وتوليف مجاني للترددات بالهرتز"
       },
       {
-        "image": "/assets/updates/121/01-space-pad-and-vinyl.jpg",
-        "alt": "Space Pad and Vinyl Record. Two pad pages: the live performance pad and the vinyl record."
+        "image": "/assets/1000045539.webp",
+        "alt": "صمم أصواتك. غلاف مكبر الصوت، والاتحاد، نافذة الصوت، وموازن صوت (EQ) لكل موجة."
       },
       {
-        "image": "/assets/updates/121/02-design-your-sounds.jpg",
-        "alt": "Design your sounds. Amp envelope, unison, the Sound window, and an EQ for each wave."
+        "image": "/assets/1000045567.webp",
+        "alt": "20 عالم تأثيرات صوتية"
       },
       {
-        "image": "/assets/updates/121/03-drums-by-style.jpg",
-        "alt": "Drums built by style. 16 styles, and Random builds a beat for the style you pick."
+        "image": "/assets/1000045559.webp",
+        "alt": "آلة إيقاع"
       },
       {
-        "image": "/assets/updates/121/05-looper-and-mic.jpg",
-        "alt": "Looper and Mic. Record, loop and sing, with lyrics on screen."
+        "image": "/assets/1000045565.webp",
+        "alt": "قبل أنظمة محطات العمل الصوتية الرقمية"
       },
       {
-        "image": "/assets/updates/121/06-analog-mixer.jpg",
-        "alt": "Analog Mixer. Mix drums, looper, mic and keys, then master the song."
+        "image": "/assets/1000045580.webp",
+        "alt": "وسادة الفضاء وتسطيح الفينيل"
       },
       {
-        "image": "/assets/updates/121/07-twenty-sound-fx-worlds.jpg",
-        "alt": "20 effect worlds. Up to four at once."
+        "image": "/assets/1000045598.webp",
+        "alt": "حلقة وتسجيل"
       },
       {
-        "image": "/assets/updates/121/08-scales-and-presets.jpg",
-        "alt": "Tune every key. Scales, 64 Factory presets and 128 Exclusive presets."
+        "image": "/assets/1000045599.webp",
+        "alt": "المزيج والإنتاج النهائي"
       }
     ]
   }
