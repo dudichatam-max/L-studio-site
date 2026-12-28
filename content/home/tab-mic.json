@@ -34,31 +34,31 @@
   "en": {
     "label": "MIC",
     "title": "Bring your voice in.",
-    "description": "Six mic channels. Gain, HPF, Gate, Low, Pres and Comp shape the take as it is recorded, up to 30 minutes, with a lyrics teleprompter that scrolls while you sing. The microphone lives inside the app, so you never have to switch apps to keep creating.",
+    "description": "Six microphone channels, with Gain, HPF, Gate, Low, Pres, and also Comp that shape the take right during recording, up to 30 minutes per take, and a scrolling lyrics window while you sing. The microphone is inside the app, so you don't need to switch to another app to keep creating.",
     "meta": "MIC / RECORD",
     "slides": [
       {
-        "image": "/assets/carousel/en/mic-01-w630.jpg",
-        "title": "Mic recording.",
-        "text": "Two input pages.",
-        "alt": "Mic recording. Two input pages."
+        "image": "/assets/1000045650.webp",
+        "title": "Mic Recording",
+        "text": "Two channel pages",
+        "alt": "Mic recording. Two channel pages."
       },
       {
-        "image": "/assets/carousel/en/mic-02-w630.jpg",
-        "title": "Mic editor.",
-        "text": "Trim a take.",
-        "alt": "Mic editor. Trim a take."
+        "image": "/assets/1000045654.webp",
+        "title": "Mic Editor",
+        "text": "Trim and Loop",
+        "alt": "Mic editor. Trim and loop."
       },
       {
-        "image": "/assets/carousel/en/mic-03-w630.jpg",
-        "title": "Lyrics.",
-        "text": "Scroll your words.",
-        "alt": "Lyrics. Scroll your words."
+        "image": "/assets/1000045656.webp",
+        "title": "Lyrics",
+        "text": "גללו את המילים",
+        "alt": "Lyrics. Scroll the lyrics."
       },
       {
-        "image": "/assets/carousel/en/mic-04-w630.jpg",
-        "title": "Mastering.",
-        "text": "Style, then export.",
+        "image": "/assets/1000045599.webp",
+        "title": "Mastering",
+        "text": "Style, then export",
         "alt": "Mastering. Style, then export."
       }
     ]
@@ -70,25 +70,25 @@
     "meta": "MIC / RECORD",
     "slides": [
       {
-        "image": "/assets/carousel/ru/mic-01-w630.jpg",
+        "image": "/assets/1000045650.webp",
         "title": "Запись Mic.",
         "text": "Две страницы входов.",
         "alt": "Запись Mic. Две страницы входов."
       },
       {
-        "image": "/assets/carousel/ru/mic-02-w630.jpg",
+        "image": "/assets/1000045654.webp",
         "title": "Редактор Mic.",
         "text": "Обрежьте дубль.",
         "alt": "Редактор Mic. Обрежьте дубль."
       },
       {
-        "image": "/assets/carousel/ru/mic-03-w630.jpg",
+        "image": "/assets/1000045656.webp",
         "title": "Текст.",
         "text": "Прокрутите свои слова.",
         "alt": "Текст. Прокрутите свои слова."
       },
       {
-        "image": "/assets/carousel/ru/mic-04-w630.jpg",
+        "image": "/assets/1000045599.webp",
         "title": "Мастеринг.",
         "text": "Стиль, затем экспорт.",
         "alt": "Мастеринг. Стиль, затем экспорт."
@@ -102,25 +102,25 @@
     "meta": "MIC / RECORD",
     "slides": [
       {
-        "image": "/assets/carousel/ar/mic-01-w630.jpg",
+        "image": "/assets/1000045650.webp",
         "title": "تسجيل Mic.",
         "text": "صفحتان للمدخلات.",
         "alt": "تسجيل Mic. صفحتان للمدخلات."
       },
       {
-        "image": "/assets/carousel/ar/mic-02-w630.jpg",
+        "image": "/assets/1000045654.webp",
         "title": "محرر Mic.",
         "text": "قصّ التسجيل.",
         "alt": "محرر Mic. قصّ التسجيل."
       },
       {
-        "image": "/assets/carousel/ar/mic-03-w630.jpg",
+        "image": "/assets/1000045656.webp",
         "title": "كلمات.",
         "text": "مرّر كلماتك.",
         "alt": "كلمات. مرّر كلماتك."
       },
       {
-        "image": "/assets/carousel/ar/mic-04-w630.jpg",
+        "image": "/assets/1000045599.webp",
         "title": "الماسترنغ.",
         "text": "أسلوب، ثم التصدير.",
         "alt": "الماسترنغ. أسلوب، ثم التصدير."
