@@ -125,11 +125,11 @@
         ]
       },
       {
-        "question": "מה זה PRO וגם LIVE בשורה העליונה?",
+        "question": "מה זה STUDIO וגם LIVE בשורה העליונה?",
         "answer": [
-          "PRO הוא המצב הרגיל, עם הכול פתוח. LIVE נועל כמה כפתורים כדי שתוכלו להתרכז בנגינה, וכדי שהקשה בטעות לא תמחק הקלטה ולא תטען קובץ.",
+          "STUDIO הוא המצב הרגיל של האולפן עם הכול פתוח. LIVE נועל כמה כפתורים כדי שתוכלו להתרכז בנגינה, וכדי לחיצה בטעות לא תמחק הקלטה ולא תטען קובץ.",
           "LIVE נועל Clear בערוצי הלופר והמיק, Load בשורות התופים ובערוצי הלופר, טעינה, שינוי שם, מחיקה וגם הדבקה של סאמפלי Custom בתופים, שמות של ערוצים, Import והקלדת מספר על נוב. במיקסר האנלוגי הוא נועל שינוי שם של פריסט.",
-          "הוא משאיר פתוחים Rec, Play, Stop, השתקה וסולו, Save, Export, מעבר בין עמודים, פריסטים, החלפת קיט תופים וכל מה שמנגנים. הקשה נוספת על הכפתור מחזירה ל PRO."
+          "הוא משאיר פתוחים Rec, Play, Stop, השתקה וסולו, Save, Export, מעבר בין עמודים, פריסטים, החלפת קיט תופים וכל מה שמנגנים. הקשה נוספת על הכפתור מחזירה ל STUDIO."
         ]
       },
       {
@@ -170,7 +170,7 @@
         "answer": [
           "לופר: 32 ערוצים, כלומר 8 עמודים וגם 4 ערוצים בכל עמוד. הקלטה יכולה להימשך עד 30 דקות, וב 30:00 היא נעצרת לבד.",
           "מיקרופון: שישה ערוצים בשני עמודים. הקלטה יכולה להימשך עד 30 דקות בכל ערוץ. בסוף הזמן היא נעצרת לבד, והטייק נשמר.",
-          "תופים: 8 שורות (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice), עד 88 מקצבים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק Custom של עד 88 סאמפלים שלכם, עד 30 שניות כל אחד, ומספר החזרות של מקצב מגיע עד 88.",
+          "תופים: 8 שורות ערוצי בסיס (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) עד 32 ערוצים, עד 120 מקצבים מתוכנתים בכל ערכה, ושישה עשר צעדים בכל שורה. לכל שורה יש גם בנק Custom של עד 120 סאמפלים שלכם, עד 30 שניות כל אחד, והגדרות מספר החזרות של כל מקצב.",
           "פריסטים: 64 משבצות Factory, 128 משבצות Exclusive, ועמודי Custom שמוסיפים, עד 33. מיקסר אנלוגי: שלושה ערוצים (תופים, לופר, מיקרופון) וערוץ מאסטר, עם 8 פריסטים. מאסטרינג: 8 סגנונות ועד 12 סגנונות שמורים משלכם (My style)."
         ]
       },
@@ -184,11 +184,17 @@
         ]
       },
       {
-        "question": "איך מקבלים עזרה, ומה לגבי החזר כספי?",
+        "question": "איך מקבלים תמיכה?",
         "answer": [
           "כותבים ל dudichatam@gmail.com. כדאי לצרף דגם טלפון, גרסת אנדרואיד, גרסת אפליקציה ומה עשיתם.",
           "האתר הזה לא מוכר כלום ואין בו מדיניות החזר משלו. הרכישה היא דרך Google Play, ולשאלות על רכישה אפשר לכתוב לאותה כתובת.",
           "מה השתנה בכל גרסה אפשר לראות בעמוד Updates באתר."
+        ]
+      },
+      {
+        "question": "האם יש דמו לניסיון?",
+        "answer": [
+          "לא אין כרגע דמו אבל קיים החזר כספי מלא בחנות של גוגל במידה ולא אהבת."
         ]
       }
     ]
@@ -312,18 +318,18 @@
       {
         "question": "How do I turn a few drum rhythms into a whole song?",
         "answer": [
-          "Long-press a rhythm number to open Pattern repeats and pick 1 to 10 repeats, type up to 88, or pick infinity or Default. Give rhythms 1, 2, and 3 the value 4, and the drums play rhythm 1 four times, then 2, then 3, and back to 1.",
+          "Long press on a rhythm number, open Pattern repeats and choose 1 to 10 repeats, type up to 120, or choose infinite or Default. Give rhythms 1, 2, and also 3 the value 4, and the drums play rhythm 1 four times, then 2, then 3, and return to 1.",
           "Rhythms left on Default are skipped. Infinity stays on that rhythm until you change it.",
           "To copy a rhythm: long-press the rhythm you want to copy and tap COPY. Then long-press the rhythm you want to change and tap PASTE. The paste replaces its steps, samples, volumes, and sound knobs, and that rhythm keeps its own repeat count, BPM, and swing. REDO undoes a paste.",
           "Looper channels can follow the rhythms too: turn on rhythm boxes in Loop Editor, and the channel plays only while the drums are on one of those rhythms. With KEEP PLAYING on, the take always plays to its end, even when the drums move on."
         ]
       },
       {
-        "question": "What are PRO and LIVE in the top bar?",
+        "question": "What is both STUDIO and LIVE in the top row?",
         "answer": [
-          "PRO is the normal mode, with everything open. LIVE locks some buttons so you can focus on playing, and a stray tap can't clear a take or load a file.",
+          "STUDIO is the normal studio mode with everything open. LIVE locks a few buttons so you can focus on playing, and so an accidental press won't delete a recording or load a file.",
           "LIVE locks Clear on Looper and Mic channels, Load on the drum rows and on Looper channels, loading, renaming, deleting, and pasting Custom drum samples, channel names, Import, and typing a number on a knob. In the Analog Mixer it locks renaming a preset.",
-          "It leaves open Rec, Play, Stop, mute and solo, Save, Export, switching pages, presets, switching drum kits, and everything you play. Another tap on the chip goes back to PRO."
+          "It leaves open Rec, Play, Stop, Mute and Solo, Save, Export, page navigation, presets, drum kit switching, and everything being played. Another press of the button returns to STUDIO."
         ]
       },
       {
@@ -364,7 +370,7 @@
         "answer": [
           "Looper: 32 channels, which is 8 pages with 4 channels on each. A recording can run up to 30 minutes, and at 30:00 it stops by itself.",
           "Mic: six channels on two pages. A recording can run up to 30 minutes on every channel. At the limit it stops by itself and keeps the take.",
-          "Drums: 8 rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, and Voice), up to 88 rhythms in each kit, and 16 steps in each row. Each row also has a Custom bank of up to 88 of your own samples, up to 30 seconds each, and a pattern repeat count goes up to 88.",
+          "Drums: 8 base channel rows (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) up to 32 channels, up to 120 programmed rhythms per kit, and sixteen steps per row. Each row also has a Custom bank of up to 120 of your own samples, up to 30 seconds each, and settings for the number of repetitions of each rhythm.",
           "Presets: 64 Factory slots, 128 Exclusive slots, and Custom pages you add, up to 33. Analog Mixer: three channel strips (Drums, Looper, Mic) and a Master strip, with 8 presets. Mastering: 8 styles and up to 12 saved My styles."
         ]
       },
@@ -378,11 +384,17 @@
         ]
       },
       {
-        "question": "How do I get help, and what about refunds?",
+        "question": "How do I get support?",
         "answer": [
           "Write to dudichatam@gmail.com. It helps to include your phone model, Android version, app version, and what you did.",
           "This website sells nothing and has no refund policy of its own. The purchase goes through Google Play, and for questions about a purchase you can write to the same address.",
           "The Updates page on this site shows what changed in each version."
+        ]
+      },
+      {
+        "question": "Is there a demo to try?",
+        "answer": [
+          "No, there is no demo currently, but there is a full refund in the Google store if you don't like it."
         ]
       }
     ]
@@ -394,22 +406,22 @@
       {
         "question": "L Studio уже в Google Play?",
         "answer": [
-          "L Studio для Android теперь доступна в Google Play Store с единовременным платежом, без подписок и без встроенных покупок. Двадцать миров звуковых эффектов, до четырех в цепочке, каждый со своим эквалайзером, восемь ударных каналов (бочка, малый барабан, хай-хэт, перкуссия, бас, FX 1, FX 2, а также голос), до 32 ударных каналов с 4754 встроенными семплами ударных в шестнадцати стилях, до 120 ритмов на набор, 64 заводских пресета, а также 128 эксклюзивных пресетов, аналоговый микшер и мастеринг. Приложение не содержит рекламы, не требует создания учетной записи и не запрашивает разрешение на доступ в интернет, поэтому все работает на телефоне в автономном режиме. Новые версии поступают в виде автоматического обновления через Google Play после их одобрения.",
+          "L Studio для Android теперь доступна в Google Play Store с единоразовым платежом, без подписки и без встроенных покупок. Двадцать миров звуковых эффектов (Sound FX), до четырех в цепочке, каждый со своим эквалайзером, восемь барабанных каналов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, а также Voice), до 32 барабанных каналов с 4 754 встроенными семплами ударных в шестнадцати стилях, до 120 ритмов на набор, 64 заводских пресета, а также 128 эксклюзивных пресетов, аналоговый микшер и мастеринг. Приложение не содержит рекламы, не требует учетной записи и не запрашивает разрешение на доступ к интернету, поэтому всё работает на телефоне в автономном режиме. Новые версии поступают в виде автоматического обновления через Google Play после их одобрения.",
           "Купить приложение можно через Google Play. Этот сайт не продаёт приложение, и кнопки скачивания здесь нет."
         ]
       },
       {
-        "question": "Что входит в Pro?",
+        "question": "Что включено?",
         "answer": [
-          "Версия приложения одна: Pro. Это всё приложение: Factory Pack с 64 пресетами, 128 звуковыми пресетами Exclusive и восемью наборами ударных, а также одиннадцать паков ударных Exclusive, без доплаты. Кнопки скачивания для Exclusive нет.",
-          "В Pro нет рекламы, подписки, встроенных покупок и входа в аккаунт. Всё открыто с первого запуска, а семплы и пресеты уже лежат в телефоне.",
-          "Паки Exclusive можно посмотреть на странице Exclusive этого сайта."
+          "Все включено. Заводской комплект с 64 пресетами, 128 эксклюзивными звуковыми пресетами и восемью наборами ударных, а также одиннадцатью эксклюзивными пакетами ударных без дополнительной платы. У Exclusive нет кнопки загрузки.",
+          "Никакой рекламы, никаких подписок, никаких покупок в приложении и входа в систему. Всё разблокировано с самого первого запуска, а семплы и пресеты уже находятся на вашем телефоне.",
+          "Вы можете посмотреть эксклюзивные пакеты на странице «Эксклюзив» этого сайта."
         ]
       },
       {
-        "question": "На каких устройствах работает и на каких языках?",
+        "question": "На каких устройствах оно работает и на каких языках?",
         "answer": [
-          "L Studio это приложение для Android. Нужен Android 7.0 или новее. Текущая версия 1.21. Версии для iPhone пока нет.",
+          "L Studio это приложение для Android. Оно требует Android 7.0 и выше. В настоящее время версии для iPhone нет.",
           "Приложение проверялось на разных телефонах с Android. На планшетах оно не проверялось, поэтому поддержка планшетов не обещается.",
           "На телефоне приложение остаётся вертикальным, в портретной ориентации.",
           "Приложение на четырёх языках: английском, иврите, русском и арабском. Язык меняется в Settings, в строке Language."
@@ -514,11 +526,11 @@
         ]
       },
       {
-        "question": "Что такое PRO и LIVE в верхней строке?",
+        "question": "Что находится одновременно в STUDIO и в LIVE в верхнем ряду?",
         "answer": [
-          "PRO обычный режим, где всё открыто. LIVE блокирует некоторые кнопки, чтобы вы могли сосредоточиться на игре, а случайное нажатие не стёрло запись и не загрузило файл.",
+          "STUDIO — это обычный режим студии, в котором все открыто. LIVE блокирует некоторые кнопки, чтобы вы могли сосредоточиться на игре, а случайное нажатие не привело к удалению записи или загрузке файла.",
           "LIVE блокирует Clear в каналах Looper и Mic, Load в рядах ударных и в каналах Looper, загрузку, переименование, удаление и вставку сэмплов Custom, имена каналов, Import и ввод числа на ручке. В аналоговом микшере он блокирует переименование пресета.",
-          "Открытыми остаются Rec, Play, Stop, mute и solo, Save, Export, переключение страниц, пресеты, смена наборов ударных и всё, что вы играете. Ещё одно нажатие на значок возвращает PRO."
+          "Он оставляет открытыми функции записи (Rec), воспроизведения (Play), остановки (Stop), отключения звука (Mute) и соло (Solo), сохранения (Save), экспорта (Export), навигации по страницам, пресетов, переключения наборов ударных и всего, что воспроизводится. Повторное нажатие кнопки возвращает в режим STUDIO."
         ]
       },
       {
@@ -559,7 +571,7 @@
         "answer": [
           "Looper: 32 канала, то есть 8 страниц по 4 канала. Запись может идти до 30 минут, а на 30:00 она останавливается сама.",
           "Mic: шесть каналов на двух страницах. Запись может длиться до 30 минут на каждом канале. На пределе она останавливается сама и сохраняет тейк.",
-          "Ударные: 8 рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 и Voice), до 88 ритмов в каждом наборе и 16 шагов в каждом ряду. У каждого ряда также есть банк Custom до 88 ваших семплов, до 30 секунд каждый, а число повторов паттерна доходит до 88.",
+          "Барабаны: 8 базовых канальных рядов (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) до 32 каналов, до 120 запрограммированных ритмов на комплект и шестнадцать шагов на ряд. Каждый ряд также имеет пользовательский банк (Custom) емкостью до 120 собственных семплов длительностью до 30 секунд каждый и настройки количества повторений каждого ритма.",
           "Пресеты: 64 ячейки Factory, 128 ячеек Exclusive и страницы Custom, которые вы добавляете, до 33. Analog Mixer: три канальные линейки (Drums, Looper, Mic) и линейка Master, с 8 пресетами. Мастеринг: 8 стилей и до 12 сохранённых My style."
         ]
       },
@@ -579,6 +591,12 @@
           "Этот сайт ничего не продаёт, и у него нет собственных правил возврата. Покупка идёт через Google Play, а с вопросами о покупке можно писать на тот же адрес.",
           "Что изменилось в каждой версии, видно на странице Updates этого сайта."
         ]
+      },
+      {
+        "question": "Есть ли демо-версия для пробы?",
+        "answer": [
+          "Нет, демоверсии на данный момент нет, но в магазине Google действует полный возврат средств, если вам не понравится."
+        ]
       }
     ]
   },
@@ -589,22 +607,22 @@
       {
         "question": "هل L Studio على Google Play الآن؟",
         "answer": [
-          "L Studio Pro لأندرويد متاح الآن على Google Play، بدفعة واحدة، بلا اشتراك وبلا مشتريات داخل التطبيق. الإصدار الحالي هو 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة في سلسلة ولكل واحد EQ خاص به، وثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2, Voice) مع 4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، وحتى 88 إيقاعاً في كل طقم، و64 إعداد Factory و128 إعداد Exclusive، والميكسر التناظري والماسترنغ. بلا إعلانات وبلا حساب، ولا يطلب إذن الإنترنت، لذلك يعمل كل شيء على هاتفك دون اتصال. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+          "L Studio لنظام أندرويد متاح الآن على متجر Google Play، بدفع لمرة واحدة، بدون اشتراك وبدون عمليات شراء داخل التطبيق. عشرون عالماً لـ Sound FX، حتى أربعة في السلسلة ولكل منها معادلة صوت (EQ) الخاصة بها، ثماني قنوات طبول (Kick, Snare, Hi-Hat, Perc, Bass, FX 1, FX 2 وأيضاً Voice) حتى 32 قناة طبول مع 4,754 عينة طبول على الجهاز في ستة عشر نمطاً، حتى 120 إيقاعاً لكل طقم، 64 إعداداً مسبقاً من المصنع (Factory) وأيضاً 128 إعداداً مسبقاً حصرياً (Exclusive)، الخلاط التناظري والميلتي (الماسترينغ). لا توجد فيها إعلانات، ولا تتطلب حساباً ولا تطلب إذن إنترنت، ولذلك كل شيء يعمل على الهاتف، بدون إنترنت (أوفلاين). الإصدارات الجديدة تصل كتحديث تلقائي عبر Google Play بعد الموافقة عليها.",
           "تشتريه عبر Google Play. هذا الموقع لا يبيع التطبيق وليس فيه زر تنزيل."
         ]
       },
       {
-        "question": "ماذا يشمل Pro؟",
+        "question": "ماذا يتضمن؟",
         "answer": [
-          "للتطبيق نسخة واحدة: Pro. وهي التطبيق كله: Factory Pack بـ 64 Preset و128 إعداد صوت Exclusive وثماني مجموعات طبول، وكذلك إحدى عشرة حزمة طبول Exclusive، بلا تكلفة إضافية. لا يوجد زر تنزيل لـ Exclusive.",
-          "لا توجد في Pro إعلانات ولا اشتراك ولا مشتريات داخل التطبيق ولا تسجيل دخول. كل شيء مفتوح من أول تشغيل، والعيّنات والإعدادات موجودة على هاتفك مسبقاً.",
+          "الكل مشمول. حزمة Factory مع 64 بريست (إعداد مسبق)، 128 بريست صوتي من Exclusive، وثماني مجموعات طبول، وأيضاً إحدى عشرة حزمة طبول من Exclusive، بدون تكلفة إضافية. لا يوجد زر تنزيل لدى Exclusive.",
+          "لا توجد إعلانات، لا يوجد اشتراك، لا توجد عمليات شراء داخل التطبيق ولا حاجة لتسجيل الدخول. كل شيء متاح منذ التشغيل الأول، والعينات والإعدادات المسبقة موجودة بالفعل على الهاتف.",
           "يمكنك رؤية حزم Exclusive في صفحة Exclusive على هذا الموقع."
         ]
       },
       {
         "question": "على أي أجهزة يعمل وبأي لغات؟",
         "answer": [
-          "L Studio تطبيق لأندرويد. يحتاج Android 7.0 أو أحدث. الإصدار الحالي هو 1.21. لا توجد حالياً نسخة لآيفون.",
+          "L Studio هو تطبيق للأندرويد. يتطلب أندرويد 7.0 أو الأحدث. لا توجد نسخة آيفون حالياً.",
           "جُرّب التطبيق على هواتف أندرويد مختلفة. ولم يُجرَّب على التابلت، لذلك لا نَعِد بدعم التابلت.",
           "على الهاتف يبقى التطبيق قائماً، بوضع طولي.",
           "التطبيق بأربع لغات: الإنجليزية والعبرية والروسية والعربية. تبدّل اللغة من Settings، في صف Language."
@@ -641,19 +659,19 @@
         "answer": [
           "يُفتح الميكسر التناظري بالنقر على LIVE SCOPE في أعلى الشاشة. لكل من Drums وLooper وMic قناة فيها Drive وHPF وHigh وMid وLow وComp وPan وWidth وM وS ومنزلق. قناة Master تعمل على المزيج كله. يُظهر SPECTRUM وMIX MAP أين تقع القنوات وأين تتصادم. وفيه 8 إعدادات.",
           "تُنهي نافذة الماسترنغ تسجيل WAV أو أغنية مستوردة لخدمات البث. في Beginner اختر أحد 8 أساليب، واستمع إلى A (قبل) وB (الأسلوب)، ثم المس Start mastering وصدّر. يفتح Advanced كلاً من Tone وDynamics وStereo وLoudness مع هدف LUFS خاص بك. تُفتح النافذة بعد تسجيل WAV ‏(Master this take) أو من MASTERING في Settings.",
-          "كلاهما جزء من الإصدار 1.21 على Google Play."
+          "كلاهما مدرج في الإصدار 1.22 على Google Play."
         ]
       },
       {
         "question": "هل أستطيع استخدام أصواتي وملفاتي الصوتية؟",
         "answer": [
           "نعم، في صفوف الطبول وفي قنوات Looper. قنوات Mic ليس فيها Load: فهي تسجّل من الميكروفون، وSave يكتب ملف WAV.",
-          "الطبول: في شاشة Drum، الضغط على اسم صف (Kick وSnare وغيرهما) يفتح قائمة أصوات. التبويبات هي Factory وExclusive وGenre وCustom، وفي Voice يوجد أيضاً Authentic. يختار Load في الصف ملفاً صوتياً واحداً إلى Custom. يختار LOAD في تبويب Custom ملفاً واحداً أو عدة ملفات دفعة واحدة. لكل صف من الصفوف الثمانية بنك Custom خاص يصل إلى 88 عينة، ويسع Genre حتى 120. تقف العينات 4 في الصفحة. يمكنك قص أي عينة وتشكيلها بـ GAIN من ‎-18 dB إلى ‎+18 dB وSQUEEZE وATTACK وRELEASE وREVERB وSUSTAIN وPAN وPITCH وLOW وMID وHIGH وCUTOFF. ينسخ COPY العينة وقصّها وهذه المقابض. يضيف PASTE العينة في نهاية Custom أو Genre.",
+          "الطبول: في شاشة Drum، يؤدي النقر على اسم سطر (Kick، Snare وغيرها) إلى فتح قائمة بالصوتيات. علامات التبويب هي Factory، Exclusive، Genre وأيضاً Custom، وفي Voice يوجد أيضاً Authentic. اختيار Load في السطر يحدد ملف صوتي واحد إلى Custom. اختيار LOAD في علامة التبويب Custom يحدد ملفاً واحداً أو عدة ملفات دفعة واحدة. لكل واحد من الأسطر الـ 8 بنك Custom خاص به يضم ما يصل إلى 88 عينة (samples)، كما يحتوي Genre على ما يصل إلى 120 عينة. يتم عرض العينات بواقع 4 عينات في الصفحة. يمكن قص كل عينة وتصميمها باستخدام GAIN من ‎-18 dB إلى ‎+18 dB، و SQUEEZE، و ATTACK، و RELEASE، و REVERB، و SUSTAIN، و PAN، و PITCH، و LOW، و MID، و HIGH وأيضاً CUTOFF. يقوم COPY بانسخ العينة، القص وتلك الأزرار. يضيف PASTE العينة في نهاية Custom أو Genre.",
           "Looper: Load على قناة يختار ملفاً صوتياً لتلك القناة ويستبدل التسجيل الذي عليها. لن يعيد Redo التسجيل السابق. هناك 32 قناة، وملف واحد لكل قناة.",
           "أي الملفات: أي ملف صوتي يستطيع أندرويد في هاتفك تشغيله وفك ترميزه. ليست لدى L Studio قائمة صيغ خاصة بها، لذلك تفشل الصيغة التي لا يفك الهاتف ترميزها مع رسالة (Could not load audio أو Could not load the audio file).",
           "كيف يُقرأ الملف: الملف الستيريو يُدمج إلى أحادي. وأي معدل عيّنات يُحوَّل إلى معدل التطبيق، وهو معدل خرج الصوت في هاتفك (44.1 kHz إذا لم يُبلغ الهاتف عنه).",
           "الطول: لصف الطبول، من الملف الأطول من 30 ثانية تبقى أول 30 ثانية، ويخبرك التطبيق بذلك. لقناة Looper، الملف الأطول من 30:00 يُقطع عند 30:00 دون رسالة.",
-          "في وضع LIVE يكون Load مقفلاً. ارجع إلى PRO لتحمّل.",
+          "في وضع البث المباشر (LIVE)، يكون التحميل مقفلاً. ارجع إلى وضع الاحترافي (STUDIO) للتحميل.",
           "أثناء تحميل ملف إلى قناة Looper، تُظهر نافذة LOADING AUDIO التقدم الحقيقي، وCANCEL يوقفه.",
           "الماسترنغ: Import audio file في نافذة الماسترنغ يفتح أغنية من الهاتف (WAV أو MP3 أو AAC أو FLAC أو M4A). تُفك على الهاتف ولا تُرفع إلى أي مكان."
         ]
@@ -709,15 +727,15 @@
         ]
       },
       {
-        "question": "ما هما PRO وLIVE في الشريط العلوي؟",
+        "question": "ما هو STUDIO وأيضاً LIVE في الصف العلوي؟",
         "answer": [
-          "PRO هو الوضع العادي، وكل شيء فيه مفتوح. LIVE يقفل بعض الأزرار لتركّز على العزف، فلا تمسح نقرة بالخطأ تسجيلاً ولا تحمّل ملفاً.",
+          "STUDIO هو الوضع العادي للأستوديو مع إتاحة كل شيء. LIVE يقفل بعض الأزرار لكي تتمكنوا من التركيز على العزف، ولتجنب أي ضغطة خاطئة قد تحذف تسجيلاً أو تحمل ملفاً.",
           "LIVE يقفل Clear في قنوات Looper وMic، وLoad في صفوف الطبول وفي قنوات Looper، وتحميل عينات Custom وتغيير أسمائها وحذفها ولصقها، وأسماء القنوات، وImport، وكتابة رقم على مقبض. وفي الميكسر التناظري يقفل إعادة تسمية الإعداد.",
-          "ويترك مفتوحاً Rec وPlay وStop وكتم الصوت والعزل وSave وExport والتبديل بين الصفحات والـ Presets وتبديل أطقم الطبول وكل ما تعزفه. نقرة أخرى على الشارة تعيدك إلى PRO."
+          "وهو يبقي أزرار التسجيل (Rec)، التشغيل (Play)، الإيقاف (Stop)، كاتم الصوت (Mute) والمنفرد (Solo)، الحفظ (Save)، التصدير (Export)، التنقل بين الصفحات، الإعدادات المسبقة (Presets)، تبديل طقم الطبول وكل ما يتم عزفه مفتوحة. ضغطة إضافية على الزر تعيد الوضع إلى STUDIO."
         ]
       },
       {
-        "question": "مسحت تسجيلاً أو سجّلت فوقه بالخطأ. هل يمكن استرجاعه؟",
+        "question": "لقد قمحطت أو سجلت فوق لقطة عن طريق الخطأ. هل يمكنني استرجاعها؟",
         "answer": [
           "نعم. في شاشتي Loop وMic مفتاح Redo بجانب مفاتيح الصفحات. يعيد آخر تسجيل فقدته في تلك الشاشة: تسجيل مُسح أو سُجّل فوقه أو قُصّ في المحرر. لا يعمل أثناء انشغال القناة.",
           "لكل من Looper وMic استرجاع مستقل.",
@@ -773,6 +791,12 @@
           "اكتب إلى dudichatam@gmail.com. من المفيد ذكر طراز الهاتف وإصدار أندرويد وإصدار التطبيق وما فعلته.",
           "هذا الموقع لا يبيع شيئاً وليست له سياسة استرداد خاصة به. الشراء عبر Google Play، ولأسئلة الشراء يمكنك الكتابة إلى العنوان نفسه.",
           "ما تغيّر في كل إصدار تراه في صفحة Updates على هذا الموقع."
+        ]
+      },
+      {
+        "question": "هل يوجد عرض توضيحي للتجربة؟",
+        "answer": [
+          "لا، لا توجد نسخة تجريبية حالياً، ولكن يتوفر استرداد كامل للمبلغ في متجر جوجل إذا لم يعجبك التطبيق."
         ]
       }
     ]
