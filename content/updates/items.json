@@ -2,6 +2,22 @@
   "he": {
     "items": [
       {
+        "id": "upd-0d8eaebe00fa",
+        "status": "shipped",
+        "title": "גירסה 1.22 זמינה בגוגל פליי",
+        "ticker": "שנה חדשה עיצוב חדש, גירסה 1.22 זמינה בגוגל פליי",
+        "summary": "פותחים שנה חדשה עם עיצוב חדש\nגירסה 1.22 זמינה בגוגל פליי.",
+        "stills": [
+          {
+            "image": "/assets/1000045535.webp",
+            "alt": "כיוון תדרים חופשי, מעטפת סאונד מלאה, נגינה בשני מקלדות."
+          }
+        ],
+        "imagesCarousel": false,
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk",
+        "videoTitle": "גירסה 1.22"
+      },
+      {
         "id": "app-1-21",
         "status": "shipped",
         "title": "גרסה 1.21 זמינה עכשיו בחנות Google Play",
@@ -117,7 +133,8 @@
               "64 פריסטי Factory וגם 128 פריסטי Exclusive."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-19",
@@ -196,7 +213,8 @@
               "הסשנים נשמרים במשקל נמוך בהרבה. סשנים ישנים נטענים בלי שינוי."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-17",
@@ -217,7 +235,8 @@
               "תיקוני תצוגה ויציבות."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-16-sfx",
@@ -521,6 +540,7 @@
             "alt": "אריחי האלגוריתמים של FM בגרסה 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (נבחר), A6 1 to 3, A7 Stack+2 ו A8 Organ."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "לפתיחת המדריך"
       },
@@ -529,7 +549,7 @@
         "status": "shipped",
         "title": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג",
         "ticker": "גרסה 1.12 עם מיקסר אנלוגי וחלון מאסטרינג",
-        "summary": "",
+        "imagesCarousel": false,
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "סרטון: מיקסר אנלוגי בגרסה 1.12",
         "carousel": {
@@ -681,6 +701,7 @@
             "alt": "החלון PATTERN REPEATS 1 שנפתח מתיבת מקצב ב Loop Editor: מקשי 1 עד 10, שדה שכתוב בו 1-88, אינסוף דולק, DEFAULT, KEEP PLAYING עם נורית זהב דולקת, ו CLOSE."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "לפתיחת המדריך"
       },
@@ -784,6 +805,7 @@
             ]
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "לפתיחת המדריך"
       },
@@ -793,6 +815,7 @@
         "title": "חדש ב 1.09: כמה גלים יחד",
         "ticker": "חדש ב 1.09: כמה גלים יחד ותופים בזמן אמת",
         "summary": "בחנות Google Play, גרסה 1.09: על כל כפתור גל יש אייקון של הגל. לחיצה ארוכה מוסיפה או מורידה גל, כך שקליד אחד מנגן כמה גלים יחד, והפריסטים זוכרים אילו גלים דולקים. לחיצה ארוכה על Presets שומרת את הפריסט הטעון, והחלון נפתח בעמוד שלו. במסך התופים, BPM, Swing והווליום של השורות שמשנים תוך כדי נגינה עוברים לפטרנים הבאים.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "לפתיחת המדריך"
       },
@@ -802,6 +825,7 @@
         "title": "Sound FX מאז גרסה 1.08",
         "ticker": "Sound FX מאז גרסה 1.08",
         "summary": "מאז גרסה 1.08: 8 אפקטי Sound FX חדשים שהולכים לפי הביט של התופים, ואפשר להחליף ביניהם תוך כדי נגינה. פריסטים שומרים את ההגדרות של כל ה 8. הנובים מראים את הערך בטבעת זהב, והמדריך באפליקציה מלמד את כל זה.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "למדריך"
       },
@@ -817,6 +841,7 @@
             "alt": "פוסטר Exclusive ל Pro: 11 ערכות תופים, פתיחה מתוך האפליקציה."
           }
         ],
+        "imagesCarousel": false,
         "href": "/exclusive",
         "cta": "לעמוד Exclusive"
       },
@@ -825,12 +850,28 @@
         "status": "shipped",
         "title": "מצב Live, מילים, Mic FX ו Drum FX",
         "ticker": "מצב Live, מילים, Mic FX ו Drum FX",
-        "summary": "מאז גרסה 1.08: מצב LIVE נועל שמות, Clear וטעינת קבצים בזמן נגינה. חלון המילים גולל את הטקסט בזמן שאתם שרים. למיקרופון ולתופים יש 8 אפקטים לכל אחד, לכל ערוץ לופ יש Looper FX, וכפתור Back אחד מחזיר את ההקלטה האחרונה שנמחקה."
+        "summary": "מאז גרסה 1.08: מצב LIVE נועל שמות, Clear וטעינת קבצים בזמן נגינה. חלון המילים גולל את הטקסט בזמן שאתם שרים. למיקרופון ולתופים יש 8 אפקטים לכל אחד, לכל ערוץ לופ יש Looper FX, וכפתור Back אחד מחזיר את ההקלטה האחרונה שנמחקה.",
+        "imagesCarousel": false
       }
     ]
   },
   "en": {
     "items": [
+      {
+        "id": "upd-0d8eaebe00fa",
+        "status": "shipped",
+        "title": "Version 1.22 is available on Google Play",
+        "ticker": "New year new design, version 1.22 is available on Google Play",
+        "summary": "Starting a new year with a new design\nVersion 1.22 is available on Google Play.",
+        "stills": [
+          {
+            "image": "/assets/1000045535.webp",
+            "alt": "Free frequency tuning, full sound envelope, playing on two keyboards."
+          }
+        ],
+        "imagesCarousel": false,
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+      },
       {
         "id": "app-1-21",
         "status": "shipped",
@@ -947,7 +988,8 @@
               "64 Factory and 128 Exclusive presets."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-19",
@@ -1026,7 +1068,8 @@
               "Sessions save in a much smaller size. Older sessions load unchanged."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-17",
@@ -1047,7 +1090,8 @@
               "Display and stability fixes."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-16-sfx",
@@ -1351,6 +1395,7 @@
             "alt": "The FM algorithm tiles in 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (selected), A6 1 to 3, A7 Stack+2 and A8 Organ."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Open the guide"
       },
@@ -1359,7 +1404,7 @@
         "status": "shipped",
         "title": "Version 1.12 with an analog mixer and a mastering window",
         "ticker": "Version 1.12 with an analog mixer and a mastering window",
-        "summary": "",
+        "imagesCarousel": false,
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Video: version 1.12 analog mixer",
         "carousel": {
@@ -1511,6 +1556,7 @@
             "alt": "The PATTERN REPEATS 1 window opened from a Loop Editor rhythm box: keys 1 to 10, a field marked 1-88, infinity lit, DEFAULT, KEEP PLAYING with its gold light on, and CLOSE."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Open the guide"
       },
@@ -1614,6 +1660,7 @@
             ]
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Open the guide"
       },
@@ -1623,6 +1670,7 @@
         "title": "New in 1.09: layered waves",
         "ticker": "New in 1.09: layered waves and live drums",
         "summary": "On Google Play, version 1.09: Each wave button shows an icon of its wave. A long-press adds or removes a wave, so one key can play several waves at once, and presets remember which waves are on. A long-press on Presets saves the loaded preset, and the window opens on its page. On Drum, BPM, Swing, and row volumes you change while playing carry into the next patterns.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Open guide"
       },
@@ -1632,6 +1680,7 @@
         "title": "Sound FX since version 1.08",
         "ticker": "Sound FX since version 1.08",
         "summary": "Since version 1.08: 8 new Sound FX that follow the drum beat, and you can switch them while you play. Presets keep the settings of all 8. Knobs show their value with a gold ring, and the in-app tutorial covers all of it.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Open guide"
       },
@@ -1647,6 +1696,7 @@
             "alt": "Exclusive Pro poster: 11 drum kits, unlocked in the app with Pro."
           }
         ],
+        "imagesCarousel": false,
         "href": "/exclusive",
         "cta": "View Exclusive"
       },
@@ -1655,12 +1705,28 @@
         "status": "shipped",
         "title": "Live mode, lyrics, Mic FX, Drum FX",
         "ticker": "Live mode, lyrics, Mic FX and Drum FX",
-        "summary": "Since version 1.08: LIVE mode locks names, Clear, and file loading while you play. A lyrics window scrolls your words while you sing. The mic and the drums get 8 effects each, every loop channel has Looper FX, and one Back button brings back the last cleared take."
+        "summary": "Since version 1.08: LIVE mode locks names, Clear, and file loading while you play. A lyrics window scrolls your words while you sing. The mic and the drums get 8 effects each, every loop channel has Looper FX, and one Back button brings back the last cleared take.",
+        "imagesCarousel": false
       }
     ]
   },
   "ru": {
     "items": [
+      {
+        "id": "upd-0d8eaebe00fa",
+        "status": "shipped",
+        "title": "Версия 1.22 доступна в Google Play",
+        "ticker": "Новый год, новый дизайн, версия 1.22 доступна в Google Play",
+        "summary": "Начните новый год с новым дизайном\nВерсия 1.22 доступна в Google Play.",
+        "stills": [
+          {
+            "image": "/assets/1000045535.webp",
+            "alt": "Бесплатная настройка частоты, полная звуковая оболочка, игра на двух клавиатурах."
+          }
+        ],
+        "imagesCarousel": false,
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+      },
       {
         "id": "app-1-21",
         "status": "shipped",
@@ -1777,7 +1843,8 @@
               "64 пресета Factory и 128 пресетов Exclusive."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-19",
@@ -1856,7 +1923,8 @@
               "Сессии сохраняются в гораздо меньшем размере. Старые сессии загружаются без изменений."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-17",
@@ -1877,7 +1945,8 @@
               "Исправления отображения и стабильности."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-16-sfx",
@@ -2181,6 +2250,7 @@
             "alt": "Плитки алгоритмов FM в версии 1.13: A1 Stack, A2 Y, A3 Branch, A4 Twin mod, A5 2 Stacks (выбран), A6 1 to 3, A7 Stack+2 и A8 Organ."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Открыть руководство"
       },
@@ -2189,7 +2259,7 @@
         "status": "shipped",
         "title": "Версия 1.12 с аналоговым микшером и окном мастеринга",
         "ticker": "Версия 1.12 с аналоговым микшером и окном мастеринга",
-        "summary": "",
+        "imagesCarousel": false,
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "Видео: аналоговый микшер в версии 1.12",
         "carousel": {
@@ -2341,6 +2411,7 @@
             "alt": "Окно PATTERN REPEATS 1, открытое из ячейки ритма в Loop Editor: клавиши от 1 до 10, поле с надписью 1-88, горящая бесконечность, DEFAULT, KEEP PLAYING с горящим золотым огоньком и CLOSE."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Открыть руководство"
       },
@@ -2444,6 +2515,7 @@
             ]
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Открыть руководство"
       },
@@ -2453,6 +2525,7 @@
         "title": "Новое в 1.09: несколько волн сразу",
         "ticker": "Новое в 1.09: несколько волн сразу и живые ударные",
         "summary": "В Google Play, версия 1.09: На каждой кнопке волны есть значок этой волны. Долгое нажатие добавляет или убирает волну, так что одна клавиша играет несколько волн сразу, а пресеты помнят, какие волны включены. Долгое нажатие на Presets сохраняет загруженный пресет, а окно открывается на его странице. На экране Drum BPM, Swing и громкость дорожек, изменённые во время игры, переходят в следующие паттерны.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Открыть руководство"
       },
@@ -2462,6 +2535,7 @@
         "title": "Sound FX с версии 1.08",
         "ticker": "Sound FX с версии 1.08",
         "summary": "С версии 1.08: 8 новых Sound FX, которые идут в такт барабанам, и их можно переключать прямо во время игры. Пресеты сохраняют настройки всех 8. Регуляторы показывают значение золотым кольцом, а тур в приложении показывает всё это.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "Открыть гид"
       },
@@ -2477,6 +2551,7 @@
             "alt": "Постер Exclusive для Pro: 11 наборов ударных, открытие внутри приложения."
           }
         ],
+        "imagesCarousel": false,
         "href": "/exclusive",
         "cta": "Открыть Exclusive"
       },
@@ -2485,12 +2560,28 @@
         "status": "shipped",
         "title": "Режим Live, текст, Mic FX, Drum FX",
         "ticker": "Режим Live, текст, Mic FX и Drum FX",
-        "summary": "С версии 1.08: режим LIVE блокирует имена, Clear и загрузку файлов во время игры. Окно текста прокручивает слова, пока вы поете. У микрофона и у ударных по 8 эффектов, на каждом канале лупера есть Looper FX, а одна кнопка Back возвращает последний стёртый дубль."
+        "summary": "С версии 1.08: режим LIVE блокирует имена, Clear и загрузку файлов во время игры. Окно текста прокручивает слова, пока вы поете. У микрофона и у ударных по 8 эффектов, на каждом канале лупера есть Looper FX, а одна кнопка Back возвращает последний стёртый дубль.",
+        "imagesCarousel": false
       }
     ]
   },
   "ar": {
     "items": [
+      {
+        "id": "upd-0d8eaebe00fa",
+        "status": "shipped",
+        "title": "الإصدار 1.22 متوفر على جوجل بلاي",
+        "ticker": "عام جديد وتصميم جديد، الإصدار 1.22 متوفر على جوجل بلاي",
+        "summary": "نبدأ عاماً جديداً بتصميم جديد\nالإصدار 1.22 متوفر على جوجل بلاي.",
+        "stills": [
+          {
+            "image": "/assets/1000045535.webp",
+            "alt": "ضبط التردد المجاني، غلاف الصوت الكامل، العزف على لوحتي مفاتيح."
+          }
+        ],
+        "imagesCarousel": false,
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+      },
       {
         "id": "app-1-21",
         "status": "shipped",
@@ -2607,7 +2698,8 @@
               "64 إعداد Factory و128 إعداد Exclusive."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-19",
@@ -2686,7 +2778,8 @@
               "تُحفظ الجلسات بحجم أصغر بكثير. الجلسات القديمة تُحمَّل دون تغيير."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-17",
@@ -2707,7 +2800,8 @@
               "إصلاحات في العرض والثبات."
             ]
           }
-        ]
+        ],
+        "imagesCarousel": false
       },
       {
         "id": "app-1-16-sfx",
@@ -3011,6 +3105,7 @@
             "alt": "مربعات خوارزميات FM في الإصدار 1.13: A1 Stack وA2 Y وA3 Branch وA4 Twin mod وA5 2 Stacks (محدد) وA6 1 to 3 وA7 Stack+2 وA8 Organ."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "افتح الدليل"
       },
@@ -3019,7 +3114,7 @@
         "status": "shipped",
         "title": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ",
         "ticker": "الإصدار 1.12 مع مازج تناظري ونافذة ماسترينغ",
-        "summary": "",
+        "imagesCarousel": false,
         "videoId": "f6bLB0IP1ks",
         "videoTitle": "فيديو: مازج تناظري في الإصدار 1.12",
         "carousel": {
@@ -3171,6 +3266,7 @@
             "alt": "نافذة PATTERN REPEATS 1 مفتوحة من مربع إيقاع في Loop Editor: المفاتيح من 1 إلى 10، وخانة مكتوب فيها 1-88، واللانهاية مضاءة، وDEFAULT، وKEEP PLAYING بضوئه الذهبي مضاءً، وCLOSE."
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "افتح الدليل"
       },
@@ -3274,6 +3370,7 @@
             ]
           }
         ],
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "افتح الدليل"
       },
@@ -3283,6 +3380,7 @@
         "title": "جديد في 1.09: عدة موجات معاً",
         "ticker": "جديد في 1.09: عدة موجات معاً وطبول مباشرة",
         "summary": "في Google Play، الإصدار 1.09: على كل زر موجة أيقونة لتلك الموجة. الضغط المطوّل يضيف موجة أو يزيلها، فيعزف مفتاح واحد عدة موجات معاً، والإعدادات تتذكر أي الموجات مفعّلة. الضغط المطوّل على Presets يحفظ الإعداد المحمّل، والنافذة تفتح على صفحته. في شاشة Drum، تنتقل قيم BPM وSwing وحجم الصفوف التي تغيّرها أثناء العزف إلى الأنماط التالية.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "افتح الدليل"
       },
@@ -3292,6 +3390,7 @@
         "title": "Sound FX منذ الإصدار 1.08",
         "ticker": "Sound FX منذ الإصدار 1.08",
         "summary": "منذ الإصدار 1.08: ثمانية مؤثرات Sound FX جديدة تتبع إيقاع الطبول، ويمكنك التبديل بينها أثناء العزف. الإعدادات المحفوظة تحفظ إعدادات المؤثرات الثمانية كلها. المقابض تعرض القيمة بحلقة ذهبية، والجولة داخل التطبيق تشرح كل ذلك.",
+        "imagesCarousel": false,
         "href": "/guide",
         "cta": "فتح الدليل"
       },
@@ -3307,6 +3406,7 @@
             "alt": "ملصق Exclusive لـ Pro: 11 حزمة طبول، والفتح داخل التطبيق."
           }
         ],
+        "imagesCarousel": false,
         "href": "/exclusive",
         "cta": "عرض Exclusive"
       },
@@ -3315,7 +3415,8 @@
         "status": "shipped",
         "title": "وضع Live والكلمات وMic FX وDrum FX",
         "ticker": "وضع Live والكلمات وMic FX وDrum FX",
-        "summary": "منذ الإصدار 1.08: وضع LIVE يقفل الأسماء وClear وتحميل الملفات أثناء العزف. نافذة الكلمات تمرّر النص وأنت تغني. للميكروفون وللطبول ثمانية مؤثرات لكل منهما، وفي كل قناة لوب يوجد Looper FX، وزر Back واحد يعيد آخر تسجيل تم مسحه."
+        "summary": "منذ الإصدار 1.08: وضع LIVE يقفل الأسماء وClear وتحميل الملفات أثناء العزف. نافذة الكلمات تمرّر النص وأنت تغني. للميكروفون وللطبول ثمانية مؤثرات لكل منهما، وفي كل قناة لوب يوجد Looper FX، وزر Back واحد يعيد آخر تسجيل تم مسحه.",
+        "imagesCarousel": false
       }
     ]
   }
