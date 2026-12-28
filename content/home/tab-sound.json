@@ -6,28 +6,28 @@
     "meta": "SOUND / KEYS",
     "slides": [
       {
-        "image": "/assets/carousel/he/sound-01-w630.jpg",
-        "title": "כפתורי האפקט",
-        "text": "לחצו ארוכות על עולם",
-        "alt": "כפתורי האפקט. לחצו ארוכות על עולם."
+        "image": "/assets/1000045646.webp",
+        "title": "חלון הסאונד",
+        "text": "תשעה לחצני שליטה של סאונד, פדאל אפקטים ומקדלת.",
+        "alt": "תשעה לחצני שליטה של סאונד, פדאל אפקטים ומקדלת."
       },
       {
-        "image": "/assets/carousel/he/sound-02-w630.jpg",
-        "title": "בחרו סולם,",
-        "text": "הקישו על סולם ירוק",
-        "alt": "בחרו סולם, הקישו על סולם ירוק."
-      },
-      {
-        "image": "/assets/carousel/he/sound-03-w630.jpg",
+        "image": "/assets/1000045639.webp",
         "title": "שתי מקלדות",
         "text": "הקישו על הפלוס",
         "alt": "שתי מקלדות. הקישו על הפלוס."
       },
       {
-        "image": "/assets/carousel/he/sound-04-w630.jpg",
-        "title": "ארבעה עולמות חדשים.",
-        "text": "בעמוד האחרון.",
-        "alt": "ארבעה עולמות חדשים בעמוד האחרון: Vowel Morph, Worn Tape, Trance Gate וגם Shimmer Reverb. עשרים עולמות Sound FX, שרשרת של עד ארבעה."
+        "image": "/assets/1000045644.webp",
+        "title": "בחרו סולם,",
+        "text": "הקישו על סולם ירוק",
+        "alt": "בחרו סולם, הקישו על סולם ירוק."
+      },
+      {
+        "image": "/assets/1000045642.webp",
+        "title": "כפתורי האפקט",
+        "text": "לחצו ארוכות על עולם",
+        "alt": "כפתורי האפקט. לחצו ארוכות על עולם."
       }
     ]
   },
@@ -38,28 +38,28 @@
     "meta": "SOUND / KEYS",
     "slides": [
       {
-        "image": "/assets/carousel/en/sound-01-w630.jpg",
-        "title": "Effect knobs.",
-        "text": "Long press a world.",
-        "alt": "Effect knobs. Long press a world."
+        "image": "/assets/1000045646.webp",
+        "title": "The sound window",
+        "text": "Nine sound control buttons, an effects pedal, and a keyboard.",
+        "alt": "Nine sound control buttons, an effects pedal, and a keyboard."
       },
       {
-        "image": "/assets/carousel/en/sound-02-w630.jpg",
-        "title": "Pick a scale.",
-        "text": "Tap a green scale.",
-        "alt": "Pick a scale. Tap a green scale."
-      },
-      {
-        "image": "/assets/carousel/en/sound-03-w630.jpg",
+        "image": "/assets/1000045639.webp",
         "title": "Two keyboards.",
         "text": "Tap the plus.",
         "alt": "Two keyboards. Tap the plus."
       },
       {
-        "image": "/assets/carousel/en/sound-04-w630.jpg",
-        "title": "Four new worlds.",
-        "text": "On the last page.",
-        "alt": "Four new worlds on the last page: Vowel Morph, Worn Tape, Trance Gate, and Shimmer Reverb. Twenty Sound FX worlds, chain up to four."
+        "image": "/assets/1000045644.webp",
+        "title": "Pick a scale.",
+        "text": "Tap a green scale.",
+        "alt": "Pick a scale. Tap a green scale."
+      },
+      {
+        "image": "/assets/1000045642.webp",
+        "title": "Effect knobs.",
+        "text": "Long press a world.",
+        "alt": "Effect knobs. Long press a world."
       }
     ]
   },
@@ -70,28 +70,28 @@
     "meta": "SOUND / KEYS",
     "slides": [
       {
-        "image": "/assets/carousel/ru/sound-01-w630.jpg",
-        "title": "Ручки эффекта.",
-        "text": "Долгое нажатие на мир.",
-        "alt": "Ручки эффекта. Долгое нажатие на мир."
+        "image": "/assets/1000045646.webp",
+        "title": "окно звука",
+        "text": "Девять кнопок управления звуком, педаль эффектов и клавиатура.",
+        "alt": "Девять кнопок управления звуком, педаль эффектов и клавиатура."
       },
       {
-        "image": "/assets/carousel/ru/sound-02-w630.jpg",
-        "title": "Выберите гамму.",
-        "text": "Нажмите зелёную гамму.",
-        "alt": "Выберите гамму. Нажмите зелёную гамму."
-      },
-      {
-        "image": "/assets/carousel/ru/sound-03-w630.jpg",
+        "image": "/assets/1000045639.webp",
         "title": "Две клавиатуры.",
         "text": "Нажмите плюс.",
         "alt": "Две клавиатуры. Нажмите плюс."
       },
       {
-        "image": "/assets/carousel/ru/sound-04-w630.jpg",
-        "title": "Четыре новых мира.",
-        "text": "На последней странице.",
-        "alt": "Четыре новых мира на последней странице: Vowel Morph, Worn Tape, Trance Gate и Shimmer Reverb. Двадцать миров Sound FX, цепочка до четырёх."
+        "image": "/assets/1000045644.webp",
+        "title": "Выберите гамму.",
+        "text": "Нажмите зелёную гамму.",
+        "alt": "Выберите гамму. Нажмите зелёную гамму."
+      },
+      {
+        "image": "/assets/1000045642.webp",
+        "title": "Ручки эффекта.",
+        "text": "Долгое нажатие на мир.",
+        "alt": "Ручки эффекта. Долгое нажатие на мир."
       }
     ]
   },
@@ -102,28 +102,28 @@
     "meta": "SOUND / KEYS",
     "slides": [
       {
-        "image": "/assets/carousel/ar/sound-01-w630.jpg",
-        "title": "مقابض المؤثر.",
-        "text": "اضغط مطولاً على عالم.",
-        "alt": "مقابض المؤثر. اضغط مطولاً على عالم."
+        "image": "/assets/1000045646.webp",
+        "title": "نافذة الصوت",
+        "text": "تسعة أزرار للتحكم في الصوت، دواسة مؤثرات، ولوحة مفاتيح.",
+        "alt": "تسعة أزرار للتحكم في الصوت، دواسة مؤثرات، ولوحة مفاتيح."
       },
       {
-        "image": "/assets/carousel/ar/sound-02-w630.jpg",
-        "title": "اختر سلماً.",
-        "text": "المس سلماً أخضر.",
-        "alt": "اختر سلماً. المس سلماً أخضر."
-      },
-      {
-        "image": "/assets/carousel/ar/sound-03-w630.jpg",
+        "image": "/assets/1000045639.webp",
         "title": "لوحتا مفاتيح.",
         "text": "المس علامة الزائد.",
         "alt": "لوحتا مفاتيح. المس علامة الزائد."
       },
       {
-        "image": "/assets/carousel/ar/sound-04-w630.jpg",
-        "title": "أربعة عوالم جديدة.",
-        "text": "في الصفحة الأخيرة.",
-        "alt": "أربعة عوالم جديدة في الصفحة الأخيرة: Vowel Morph وWorn Tape وTrance Gate وShimmer Reverb. عشرون عالماً في Sound FX، وسلسلة حتى أربعة."
+        "image": "/assets/1000045644.webp",
+        "title": "اختر سلماً.",
+        "text": "المس سلماً أخضر.",
+        "alt": "اختر سلماً. المس سلماً أخضر."
+      },
+      {
+        "image": "/assets/1000045642.webp",
+        "title": "مقابض المؤثر.",
+        "text": "اضغط مطولاً على عالم.",
+        "alt": "مقابض المؤثر. اضغط مطولاً على عالم."
       }
     ]
   }
