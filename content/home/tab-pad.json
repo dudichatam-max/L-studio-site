@@ -1,20 +1,21 @@
 {
   "he": {
-    "label": "PAD",
+    "label": "SPACE PAD & VINYL RECORD",
     "title": "לשחק עם הסאונד בזמן אמת.",
     "description": "פד ההופעה שולט בסאונד בזמן הנגינה. על הסינתיסייזר הוא נותן Wah, אוקטבה, Chorus, Vibrato, Stutter, אקורד, חיתוך והקפאה, וגם SUB, WARM וגם VIBE. בתופים, בלופר ובמיקרופון שמסומנים בפד, התזוזה שולטת בימין ושמאל, בעוצמת LFO, בבס ובאפקט Stutter.",
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
-        "image": "/assets/carousel/he/pad-01-w630.jpg",
-        "title": "משטח נגינה חי",
-        "text": "גוררים והצליל עוקב",
-        "alt": "משטח נגינה חי. גוררים והצליל עוקב."
+        "image": "/assets/1000045666.webp",
+        "title": "תקליט ויניל",
+        "text": "פאד תקליט ויניל, סקראץ', פיץ', סנכרון Bpm, כל נגיעה נשמרת בהקלטה.",
+        "alt": "פדלי המשטח."
       },
       {
-        "image": "/assets/carousel/he/pad-02-w630.jpg",
-        "title": "פדלי המשטח",
-        "alt": "פדלי המשטח."
+        "image": "/assets/1000045665.webp",
+        "title": "משטח נגינה חי",
+        "text": "גוררים והצליל עוקב, שליטה סטריאו ימין ושמאל לפי תזוזת הפאד.",
+        "alt": "משטח נגינה חי. גוררים והצליל עוקב."
       }
     ]
   },
@@ -25,15 +26,15 @@
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
+        "image": "/assets/carousel/en/pad-02-w630.jpg",
+        "title": "Pad pedals.",
+        "alt": "Pad pedals."
+      },
+      {
         "image": "/assets/carousel/en/pad-01-w630.jpg",
         "title": "Live pad.",
         "text": "The sound follows.",
         "alt": "Live pad. The sound follows."
-      },
-      {
-        "image": "/assets/carousel/en/pad-02-w630.jpg",
-        "title": "Pad pedals.",
-        "alt": "Pad pedals."
       }
     ]
   },
@@ -44,15 +45,15 @@
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
+        "image": "/assets/carousel/ru/pad-02-w630.jpg",
+        "title": "Педали пэда.",
+        "alt": "Педали пэда."
+      },
+      {
         "image": "/assets/carousel/ru/pad-01-w630.jpg",
         "title": "Живой пэд.",
         "text": "Звук следует за вами.",
         "alt": "Живой пэд. Звук следует за вами."
-      },
-      {
-        "image": "/assets/carousel/ru/pad-02-w630.jpg",
-        "title": "Педали пэда.",
-        "alt": "Педали пэда."
       }
     ]
   },
@@ -63,15 +64,15 @@
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
+        "image": "/assets/carousel/ar/pad-02-w630.jpg",
+        "title": "دواسات Pad.",
+        "alt": "دواسات Pad."
+      },
+      {
         "image": "/assets/carousel/ar/pad-01-w630.jpg",
         "title": "لوحة العزف الحي.",
         "text": "الصوت يتبع.",
         "alt": "لوحة العزف الحي. الصوت يتبع."
-      },
-      {
-        "image": "/assets/carousel/ar/pad-02-w630.jpg",
-        "title": "دواسات Pad.",
-        "alt": "دواسات Pad."
       }
     ]
   }
