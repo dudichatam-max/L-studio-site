@@ -3,7 +3,7 @@
     "navLabel": "עדכונים",
     "pageKicker": "L-STUDIO / עדכונים",
     "pageTitle": "מה חדש בתוכנת L Studio?",
-    "pageIntro": "L Studio Pro זמין עכשיו בחנות Google Play, עם גרסה 1.21. יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם שמונה ערוצי תופים ועד 88 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
+    "pageIntro": "L Studio זמין עכשיו בחנות Google Play, עם גרסה 1.22 עם עיצוב חדש בסגנון חומרה אמיתית, יש בה עשרים עולמות Sound FX, עד ארבעה יחד, וגם 4,754 סאמפלים של תופים על המכשיר בשישה עשר סגנונות, עם עד 32 ערוצי תופים ועד 120 מקצבים לערכה. יש 128 פריסטי Exclusive וגם 64 פריסטי Factory, המיקסר האנלוגי והמאסטרינג. זו רכישה אחת, בלי פרסומות, בלי רכישות בתוך האפליקציה, בלי חשבון ובלי הרשאת אינטרנט. גרסאות חדשות מגיעות כעדכון אוטומטי דרך Google Play אחרי שהן מאושרות.",
     "tickerLabel": "עדכונים",
     "statusLabels": {
       "in_progress": "בעבודה",
@@ -20,7 +20,7 @@
     "navLabel": "Updates",
     "pageKicker": "L-STUDIO / UPDATES",
     "pageTitle": "What's new in L Studio?",
-    "pageIntro": "L Studio Pro is available now on Google Play, with version 1.21. It has twenty Sound FX worlds, up to four at once, and 4,754 drum samples on the device in 16 styles, with eight drum channels and up to 88 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the Analog Mixer and Mastering. It is one purchase, with no ads, no in-app purchases, no account and no internet permission. New versions arrive as automatic updates through Google Play once they are approved.",
+    "pageIntro": "L Studio is now available on the Google Play Store, with version 1.22 featuring a new real hardware-style design, containing twenty Sound FX worlds, up to four at once, as well as 4,754 on-device drum samples across sixteen styles, with up to 32 drum channels and up to 120 rhythms per kit. There are 128 Exclusive presets and 64 Factory presets, the analog mixer, and mastering. It is a single purchase, with no ads, no in-app purchases, no account, and no internet permission. New versions arrive as an automatic update via Google Play once approved.",
     "tickerLabel": "Updates",
     "statusLabels": {
       "in_progress": "In progress",
@@ -37,7 +37,7 @@
     "navLabel": "Обновления",
     "pageKicker": "L-STUDIO / ОБНОВЛЕНИЯ",
     "pageTitle": "Что нового в L Studio?",
-    "pageIntro": "L Studio Pro уже доступен в Google Play, с версией 1.21. В ней двадцать миров Sound FX, до четырёх сразу, и 4754 сэмпла ударных на устройстве в шестнадцати стилях, с восемью каналами ударных и до 88 ритмов в наборе. Есть 128 пресетов Exclusive и 64 пресета Factory, Analog Mixer и мастеринг. Это одна покупка, без рекламы, без встроенных покупок, без аккаунта и без разрешения на интернет. Новые версии приходят как автоматические обновления через Google Play после одобрения.",
+    "pageIntro": "Приложение L Studio теперь доступно в Google Play Store, а версия 1.22 отличается новым дизайном в стиле реального «железа», содержит двадцать миров звуковых эффектов (до четырех одновременно), а также 4754 встроенных семпла ударных в шестнадцати стилях, с поддержкой до 32 каналов ударных и до 120 ритмов на набор. В нем имеется 128 эксклюзивных пресетов и 64 заводских пресета, аналоговый микшер и мастеринг. Это разовая покупка без рекламы, встроенных покупок, необходимости создания аккаунта и разрешений на доступ в интернет. Новые версии поступают в виде автоматического обновления через Google Play после прохождения модерации.",
     "tickerLabel": "Обновления",
     "statusLabels": {
       "in_progress": "В работе",
@@ -54,7 +54,7 @@
     "navLabel": "التحديثات",
     "pageKicker": "L-STUDIO / التحديثات",
     "pageTitle": "ما الجديد في L Studio؟",
-    "pageIntro": "L Studio Pro متاح الآن على Google Play، مع الإصدار 1.21. فيه عشرون عالماً في Sound FX، حتى أربعة معاً، و4754 عيّنة طبول على الجهاز في ستة عشر أسلوباً، مع ثماني قنوات طبول وحتى 88 إيقاعاً في الطقم. هناك 128 إعداد Exclusive و64 إعداد Factory، والميكسر التناظري والماسترنغ. هو شراء بدفعة واحدة، بلا إعلانات وبلا مشتريات داخل التطبيق وبلا حساب وبلا إذن إنترنت. تصل الإصدارات الجديدة كتحديثات تلقائية عبر Google Play بعد الموافقة عليها.",
+    "pageIntro": "L Studio متوفر الآن في متجر Google Play، مع الإصدار 1.22 بتصميم جديد بأسلوب الأجهزة الحقيقية، ويحتوي على عشرين عالماً من مؤثرات الصوت (Sound FX)، حتى أربعة معاً، وأيضاً 4,754 عينة طبول على الجهاز بستة عشر اسلوباً، مع ما يصل إلى 32 قناة طبول وما يصل إلى 120 إيقاعاً للعدة. يوجد 128 إعداداً مسبقاً حصرياً (Exclusive) وأيضاً 64 إعداداً مسبقاً من المصنع (Factory)، الخلاط التناظري والميلزم (Mastering). هذه عملية شراء واحدة، بدون إعلانات، بدون عمليات شراء داخل التطبيق، بدون حساب وبدون إذن إنترنت. الإصدارات الجديدة تصل كتحديث تلقائي عبر Google Play بعد اعتمادها.",
     "tickerLabel": "التحديثات",
     "statusLabels": {
       "in_progress": "قيد العمل",
