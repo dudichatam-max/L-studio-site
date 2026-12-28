@@ -6,25 +6,19 @@
     "meta": "LOOP / LAYERS / WAV",
     "slides": [
       {
-        "image": "/assets/carousel/he/loop-01-w630.jpg",
+        "image": "/assets/1000045658.webp",
         "title": "Looper",
-        "text": "שמונה עמודים",
+        "text": "שמונה עמודים, 32 ערוצים, עד חצי שעה הקלטה לערוץ.",
         "alt": "Looper. שמונה עמודים."
       },
       {
-        "image": "/assets/carousel/he/loop-02-w630.jpg",
+        "image": "/assets/1000045660.webp",
         "title": "עורך לולאות",
         "text": "חיתוך ולולאה",
         "alt": "עורך לולאות. חיתוך ולולאה."
       },
       {
-        "image": "/assets/carousel/he/loop-03-w630.jpg",
-        "title": "מיקסר אנלוגי",
-        "text": "ערוצים ומאסטר",
-        "alt": "מיקסר אנלוגי. ערוצים ומאסטר."
-      },
-      {
-        "image": "/assets/carousel/he/loop-04-w630.jpg",
+        "image": "/assets/1000045662.webp",
         "title": "אפקטי Looper",
         "text": "שמונה פריסטים",
         "alt": "אפקטי Looper. שמונה פריסטים."
@@ -48,12 +42,6 @@
         "title": "Loop editor.",
         "text": "Trim, loop, EQ.",
         "alt": "Loop editor. Trim, loop, EQ."
-      },
-      {
-        "image": "/assets/carousel/en/loop-03-w630.jpg",
-        "title": "Analog mixer.",
-        "text": "Drive, EQ, a fader.",
-        "alt": "Analog mixer. Drive, EQ, a fader."
       },
       {
         "image": "/assets/carousel/en/loop-04-w630.jpg",
@@ -82,12 +70,6 @@
         "alt": "Редактор лупа. Обрезка, луп, EQ."
       },
       {
-        "image": "/assets/carousel/ru/loop-03-w630.jpg",
-        "title": "Аналоговый микшер.",
-        "text": "Drive, EQ и фейдер.",
-        "alt": "Аналоговый микшер. Drive, EQ и фейдер."
-      },
-      {
         "image": "/assets/carousel/ru/loop-04-w630.jpg",
         "title": "Looper FX.",
         "text": "Восемь пресетов FX.",
@@ -112,12 +94,6 @@
         "title": "محرر اللوب.",
         "text": "قصّ، لوب، وEQ.",
         "alt": "محرر اللوب. قصّ، لوب، وEQ."
-      },
-      {
-        "image": "/assets/carousel/ar/loop-03-w630.jpg",
-        "title": "ميكسر تناظري.",
-        "text": "Drive وEQ ومنزلق.",
-        "alt": "ميكسر تناظري. Drive وEQ ومنزلق."
       },
       {
         "image": "/assets/carousel/ar/loop-04-w630.jpg",
