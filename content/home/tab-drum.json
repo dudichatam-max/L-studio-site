@@ -2,124 +2,175 @@
   "he": {
     "label": "DRUM",
     "title": "התופים שלך. החוקים שלך.",
-    "description": "התופים עובדים על שמונה ערוצים ושישה עשר צעדים, עם עד 88 מקצבים בכל ערכה, ולכל ערוץ Pan וגם Pitch משלו. כפתור Random כותב מקצב חדש בכל הקשה, לפי אחד משישה עשר הסגנונות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. לכל סגנון יש 33 סאמפלים בכל ערוץ, ועם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון.",
+    "description": "התופים עובדים על עד 32 ערוצים, שמונה בסיסים של קיק, באס, סנייר וכו'.. עם סמפלים בכל ערוץ מסודרים לפי ז'אנרים ושישה עשר צעדים, עם עד 120 מקצבים בכל ערכה, ולכל ערוץ Pan וגם Pitch משלו. כפתור Random כותב מקצב חדש בכל הקשה, לפי אחד משישה עשר הסגנונות: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) וגם Techno (Detroit, Minimal, Melodic, Hard Techno). כשהמתג Auto דולק, הסגנון קובע גם BPM, Swing, Ratchet וגם Humanize. לכל סגנון יש 33 סאמפלים בכל ערוץ, ועם Pro מקבלים גם 8 חבילות Factory ועוד 11 חבילות Exclusive, 152 ערכות בסך הכול, שמורות בטלפון.",
     "meta": "DRUM / BEATS / BPM",
     "slides": [
       {
-        "image": "/assets/carousel/he/drum-01-w630.jpg",
+        "image": "/assets/1000045671.webp",
         "title": "כל שמונה השורות",
         "text": "פלוס ומינוס",
         "alt": "כל שמונה השורות. פלוס ומינוס."
       },
       {
-        "image": "/assets/carousel/he/drum-02-w630.jpg",
-        "title": "קצבים לפי ז׳אנר",
-        "alt": "קצבים לפי ז׳אנר."
-      },
-      {
-        "image": "/assets/carousel/he/drum-03-w630.jpg",
+        "image": "/assets/1000045673.webp",
         "title": "בנקי דגימות",
         "text": "בורר לכל שורת תופים",
         "alt": "בנקי דגימות. בורר לכל שורת תופים."
       },
       {
-        "image": "/assets/carousel/he/drum-04-w630.jpg",
+        "image": "/assets/1000045672.webp",
+        "title": "קצבים לפי ז׳אנר",
+        "alt": "קצבים לפי ז׳אנר."
+      },
+      {
+        "image": "/assets/1000045674.webp",
         "title": "הדגימות שלכם",
         "text": "חותכים ושומרים",
         "alt": "הדגימות שלכם. חותכים ושומרים."
+      },
+      {
+        "image": "/assets/1000045676.webp",
+        "title": "אפקטים תופים",
+        "text": "שמונה אפקטים לתופים",
+        "alt": "שמונה אפקטים תופים"
+      },
+      {
+        "image": "/assets/1000045678.webp",
+        "title": "ערכות תופים מוכנות מראש",
+        "text": "88 ערכות תופים אקסלוסיביות מוכנות מראש",
+        "alt": "חלון הערכות האקסקלוסיבייות"
       }
     ]
   },
   "en": {
     "label": "DRUM",
     "title": "Your drums. Your rules.",
-    "description": "Drums run on 8 channels and 16 steps, with up to 88 rhythms in every kit, and each channel has its own Pan and Pitch. The Random button writes a fresh rhythm on every tap, in one of 16 styles: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and Techno (Detroit, Minimal, Melodic, Hard Techno). With Auto on, the style also sets BPM, Swing, Ratchet and Humanize. Every style has 33 samples per channel, and Pro also includes 8 Factory drum packs and 11 Exclusive drum packs, 152 kits in all, stored on the phone.",
+    "description": "The drums work on up to 32 channels, eight kick bases, bass, snare, etc., with samples on each channel arranged by genres and sixteen steps, with up to 120 rhythms per kit, and each channel has its own Pan and Pitch. The Random button writes a new rhythm with each hit, according to one of sixteen styles: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) and also Techno (Detroit, Minimal, Melodic, Hard Techno). When the Auto switch is on, the style also determines BPM, Swing, Ratchet and Humanize. Each style has 33 samples per channel, and with Pro you also get 8 Factory packs and another 11 Exclusive packs, 152 kits in total, saved on the phone.",
     "meta": "DRUM / BEATS / BPM",
     "slides": [
       {
-        "image": "/assets/carousel/en/drum-01-w630.jpg",
+        "image": "/assets/1000045671.webp",
         "title": "All eight rows.",
         "text": "Tap plus or minus.",
         "alt": "All eight rows. Tap plus or minus."
       },
       {
-        "image": "/assets/carousel/en/drum-02-w630.jpg",
-        "title": "Rhythms by genre.",
-        "alt": "Rhythms by genre."
-      },
-      {
-        "image": "/assets/carousel/en/drum-03-w630.jpg",
+        "image": "/assets/1000045673.webp",
         "title": "Sample banks.",
         "text": "One picker per row.",
         "alt": "Sample banks. One picker per row."
       },
       {
-        "image": "/assets/carousel/en/drum-04-w630.jpg",
+        "image": "/assets/1000045672.webp",
+        "title": "Rhythms by genre.",
+        "text": "16 genre",
+        "alt": "Rhythms by genre."
+      },
+      {
+        "image": "/assets/1000045673.webp",
         "title": "Your own samples.",
         "text": "Trim, save, rename.",
         "alt": "Your own samples. Trim, save, rename."
+      },
+      {
+        "image": "/assets/1000045676.webp",
+        "title": "Drum effects",
+        "text": "Eight drum effects",
+        "alt": "Eight drum effects"
+      },
+      {
+        "image": "/assets/1000045678.webp",
+        "title": "Ready-made drum kits",
+        "text": "88 exclusive ready-made drum kits",
+        "alt": "The exclusive kits window"
       }
     ]
   },
   "ru": {
     "label": "DRUM",
     "title": "Твои барабаны. Твои правила.",
-    "description": "Ударные работают на 8 каналах и 16 шагах, до 88 ритмов в каждом наборе, и у каждого канала свои Pan и Pitch. Кнопка Random пишет новый ритм при каждом нажатии, в одном из 16 стилей: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi) и Techno (Detroit, Minimal, Melodic, Hard Techno). Если включён Auto, стиль также задаёт BPM, Swing, Ratchet и Humanize. В каждом стиле по 33 семпла на канал, а в Pro также входят 8 паков Factory и 11 паков Exclusive, всего 152 набора, они хранятся в телефоне.",
+    "description": "Драм-машины работают на макимум 32 каналах восемь бочек, бас, малый барабан и т. д. Сэмплы на каждом канале распределены по жанрам и шестнадцати шагам, до 120 ритмов на набор, а каждый канал имеет собственные настройки панорамы и высоты тона. Кнопка Random создает новый ритм при каждом нажатии в соответствии с одним из шестнадцати стилей: Rock (Classic, Hard, Punk, Indie), Trance (Psytrance, Goa, Hi-Tech, Progressive), Rap (Boom Bap, Trap, Drill, Lo-fi), а также Techno (Detroit, Minimal, Melodic, Hard Techno). Когда включен переключатель Auto, стиль также определяет BPM, свинг, рэтчет и гуманизацию. Каждый стиль содержит 33 сэмпла на канал, а с версией Pro вы также получаете 8 заводских наборов и еще 11 эксклюзивных наборов (всего 152 набора), сохраненных на телефоне.",
     "meta": "DRUM / BEATS / BPM",
     "slides": [
       {
-        "image": "/assets/carousel/ru/drum-01-w630.jpg",
+        "image": "/assets/1000045671.webp",
         "title": "Все восемь рядов.",
         "text": "Нажмите плюс или минус.",
         "alt": "Все восемь рядов. Нажмите плюс или минус."
       },
       {
-        "image": "/assets/carousel/ru/drum-02-w630.jpg",
-        "title": "Ритмы по жанрам.",
-        "alt": "Ритмы по жанрам."
-      },
-      {
-        "image": "/assets/carousel/ru/drum-03-w630.jpg",
+        "image": "/assets/1000045674.webp",
         "title": "Банки сэмплов.",
         "text": "Свой выбор в каждом ряду.",
         "alt": "Банки сэмплов. Свой выбор в каждом ряду."
       },
       {
-        "image": "/assets/carousel/ru/drum-04-w630.jpg",
+        "image": "/assets/1000045672.webp",
+        "title": "Ритмы по жанрам.",
+        "text": "16 жанров",
+        "alt": "Ритмы по жанрам."
+      },
+      {
+        "image": "/assets/1000045673.webp",
         "title": "Свои сэмплы.",
         "text": "Обрезка, сохранение, переименование.",
         "alt": "Свои сэмплы. Обрезка, сохранение, переименование."
+      },
+      {
+        "image": "/assets/1000045676.webp",
+        "title": "Эффекты ударных",
+        "text": "Восемь эффектов ударных",
+        "alt": "Восемь эффектов ударных"
+      },
+      {
+        "image": "/assets/1000045678.webp",
+        "title": "Готовые наборы ударных",
+        "text": "88 эксклюзивных готовых наборов ударных",
+        "alt": "Окно эксклюзивных наборов"
       }
     ]
   },
   "ar": {
     "label": "DRUM",
     "title": "إيقاعاتك. قواعدك.",
-    "description": "تعمل الطبول على 8 قنوات و16 خطوة، مع حتى 88 إيقاعاً في كل مجموعة، ولكل قناة Pan وPitch خاصان. زر Random يكتب إيقاعاً جديداً مع كل ضغطة، في أحد 16 أسلوباً: Rock (Classic, Hard, Punk, Indie)، وTrance (Psytrance, Goa, Hi-Tech, Progressive)، وRap (Boom Bap, Trap, Drill, Lo-fi)، وTechno (Detroit, Minimal, Melodic, Hard Techno). عندما يكون Auto مشغّلاً، يضبط الأسلوب أيضاً BPM وSwing وRatchet وHumanize. لكل أسلوب 33 عيّنة لكل قناة، ويشمل Pro أيضاً 8 حزم Factory و11 حزمة Exclusive، أي 152 مجموعة إجمالاً، محفوظة على الهاتف.",
+    "description": "تععمل الطبول على ما يصل إلى 32 قناة، وثمانية طبول باس (kick)، وباس، وسنير، إلخ، مع عينات على كل قناة مرتبة حسب الأنواع وستة عشر خطوة، مع ما يصل إلى 120 إيقاعاً لكل طقم، وكل قناة لها تأثير التوزيع المكاني (Pan) وطبقة الصوت (Pitch) الخاصين بها. يكتب زر العشوائي (Random) إيقاعاً جديداً مع كل ضربة، وفقاً لأحد ستة عشر نمطاً: روك (كلاسيك، هارد، بانك، إندي)، ترانس (سايتترانس، جوا، هاي-تك، بروجรสيف)، راب (بوم باب، تراب، دريل، لو-فاي) وأيضاً تكنو (ديترويت، مينيمال، ميلوديك، هارد تكنو). عندما يكون مفتاح التشغيل التلقائي (Auto) قيد التشغيل، يحدد النمط أيضاً سرعة الإيقاع (BPM)، والتأرجح (Swing)، والتقسيم الإيقاعي (Ratchet)، والملمس البشري (Humanize). يحتوي كل نمط على 33 عينة لكل قناة، ومع إصدار برو (Pro) تحصل أيضاً على 8 حزم مصنع و11 حزمة حصرية أخرى، بإجمالي 152 طقماً، محفوظة على الهاتف.",
     "meta": "DRUM / BEATS / BPM",
     "slides": [
       {
-        "image": "/assets/carousel/ar/drum-01-w630.jpg",
+        "image": "/assets/1000045671.webp",
         "title": "كل الصفوف الثمانية.",
         "text": "المس زائد أو ناقص.",
         "alt": "كل الصفوف الثمانية. المس زائد أو ناقص."
       },
       {
-        "image": "/assets/carousel/ar/drum-02-w630.jpg",
-        "title": "إيقاعات حسب النوع.",
-        "alt": "إيقاعات حسب النوع."
-      },
-      {
-        "image": "/assets/carousel/ar/drum-03-w630.jpg",
+        "image": "/assets/1000045674.webp",
         "title": "بنوك العينات.",
         "text": "منتقي لكل صف.",
         "alt": "بنوك العينات. منتقي لكل صف."
       },
       {
-        "image": "/assets/carousel/ar/drum-04-w630.jpg",
+        "image": "/assets/1000045672.webp",
+        "title": "إيقاعات حسب النوع.",
+        "text": "16 نوعاً موسيقياً",
+        "alt": "إيقاعات حسب النوع."
+      },
+      {
+        "image": "/assets/1000045673.webp",
         "title": "عيناتك.",
         "text": "قصّ، احفظ، أعد التسمية.",
         "alt": "عيناتك. قصّ، احفظ، أعد التسمية."
+      },
+      {
+        "image": "/assets/1000045676.webp",
+        "title": "تأثيرات الطبول",
+        "text": "ثمانية تأثيرات للطبول",
+        "alt": "ثمانية تأثيرات للطبول"
+      },
+      {
+        "image": "/assets/1000045678.webp",
+        "title": "مجموعات طبول جاهزة",
+        "text": "88 مجموعة طبول حصرية جاهزة",
+        "alt": "نافذة المجموعات الحصرية"
       }
     ]
   }
