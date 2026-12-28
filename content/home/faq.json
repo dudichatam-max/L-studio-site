@@ -215,7 +215,7 @@
       {
         "question": "Which devices does it run on, and in which languages?",
         "answer": [
-          "L Studio is an Android app. It needs Android 7.0 or newer. The current version is 1.21. There is no iPhone version for now.",
+          "L Studio is an Android app. It requires Android 7.0 and up. There is currently no iPhone version.",
           "It was tested on various Android phones. It was not tested on tablets, so tablet support is not promised.",
           "On a phone the app stays upright, in portrait.",
           "The app comes in four languages: English, Hebrew, Russian, and Arabic. You switch in Settings, on the Language row."
