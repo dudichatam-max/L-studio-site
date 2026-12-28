@@ -20,59 +20,62 @@
     ]
   },
   "en": {
-    "label": "PAD",
+    "label": "SPACE PAD & VINYL RECORD",
     "title": "Play with the sound in real time.",
     "description": "The Performance Pad shapes the sound while you play. On the synth it gives Wah, octave, Chorus, Vibrato, Stutter, chord, chop and freeze, plus SUB, WARM and VIBE. On the drums, looper and mic you select, movement steers pan, LFO, bass and Stutter.",
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
-        "image": "/assets/carousel/en/pad-02-w630.jpg",
-        "title": "Pad pedals.",
-        "alt": "Pad pedals."
+        "image": "/assets/1000045666.webp",
+        "title": "VINYL RECORD",
+        "text": "Vinyl record pad, scratch, pitch, BPM sync, every touch is saved in the recording.",
+        "alt": "Vinyl record"
       },
       {
-        "image": "/assets/carousel/en/pad-01-w630.jpg",
-        "title": "Live pad.",
-        "text": "The sound follows.",
+        "image": "/assets/1000045665.webp",
+        "title": "SPACE PAD",
+        "text": "Drag and the sound follows, stereo control right and left according to the pad movement.",
         "alt": "Live pad. The sound follows."
       }
     ]
   },
   "ru": {
-    "label": "PAD",
+    "label": "КОВРИК ДЛЯ МЫШИ И ВИНИЛОВАЯ ПЛАСТИНКА",
     "title": "Играй со звуком в реальном времени.",
     "description": "Performance Pad формирует звук во время игры. На синтезаторе он даёт Wah, октаву, Chorus, Vibrato, Stutter, аккорд, нарезку и заморозку, а также SUB, WARM и VIBE. На выбранных ударных, лупере и микрофоне движение управляет панорамой, LFO, басом и Stutter.",
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
-        "image": "/assets/carousel/ru/pad-02-w630.jpg",
-        "title": "Педали пэда.",
+        "image": "/assets/1000045666.webp",
+        "title": "ВИНИЛОВАЯ ПЛАСТИНКА",
+        "text": "Виниловый мат, скретч, питч, синхронизация BPM, каждое касание сохраняется в записи.",
         "alt": "Педали пэда."
       },
       {
-        "image": "/assets/carousel/ru/pad-01-w630.jpg",
-        "title": "Живой пэд.",
-        "text": "Звук следует за вами.",
-        "alt": "Живой пэд. Звук следует за вами."
+        "image": "/assets/1000045665.webp",
+        "title": "КОСМИЧЕСКАЯ ПЛОЩАДКА",
+        "text": "Перетащите, и звук последует за ним: стереобаланс смещается влево и вправо в соответствии с движением по панели.",
+        "alt": "Живой пэд. Звук следует за ним."
       }
     ]
   },
   "ar": {
-    "label": "PAD",
+    "label": "SPACE PAD & VINYL RECORD",
     "title": "العب بالصوت في الوقت الفعلي.",
-    "description": "تشكّل Performance Pad الصوت أثناء العزف. على السنث تمنح Wah والأوكتاف وChorus وVibrato وStutter والكورد والتقطيع والتجميد، إضافة إلى SUB وWARM وVIBE. على الطبول واللوبر والميكروفون المحددة، تتحكم الحركة بالبان وLFO والباس وStutter.",
+    "description": "لوحة الأداء تتحكم في الصوت أثناء العزف. على السินثسيزر، تمنح Wah، أوكتاف، Chorus، Vibrato، Stutter، وتر، تقطيع وتجميد، وأيضاً SUB، WARM وأيضاً VIBE. في الطبول، واللوبر، والميكروفون المحددة على اللوحة، تتحكم الحركة في اليمين واليسار، في قوة LFO، في الباص وفي تأثير Stutter.",
     "meta": "PAD / PLAY LIVE",
     "slides": [
       {
-        "image": "/assets/carousel/ar/pad-02-w630.jpg",
-        "title": "دواسات Pad.",
-        "alt": "دواسات Pad."
+        "image": "/assets/1000045666.webp",
+        "title": "اسطوانة فينيل",
+        "text": "لوحة اسطوانة فينيل، سكراتش، بيتش، مزامنة Bpm، كل لمسة يتم حفظها في التسجيل.",
+        "alt": "دواسات اللوحة."
       },
       {
-        "image": "/assets/carousel/ar/pad-01-w630.jpg",
-        "title": "لوحة العزف الحي.",
-        "text": "الصوت يتبع.",
-        "alt": "لوحة العزف الحي. الصوت يتبع."
+        "image": "/assets/1000045665.webp",
+        "title": "لوحة العزف الحي",
+        "text": "تسحب والصوت يتبع، تحكم ستيريو يمين ويسار حسب حركة اللوحة.",
+        "alt": "لوحة العزف الحي. تسحب والصوت يتبع."
       }
     ]
   }
