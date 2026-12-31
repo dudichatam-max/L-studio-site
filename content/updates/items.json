@@ -2,6 +2,37 @@
   "he": {
     "items": [
       {
+        "id": "upd-d8953c1734d5",
+        "status": "upcoming",
+        "title": "1.23 בקרוב!",
+        "ticker": "גירסה 1.23 בקרוב בגוגל פליי",
+        "stills": [
+          {
+            "image": "/assets/1000045990.webp"
+          },
+          {
+            "image": "/assets/1000045742.webp",
+            "alt": "Pink cat, wired headphones, broken look."
+          },
+          {
+            "image": "/assets/1000045747.webp"
+          },
+          {
+            "image": "/assets/1000045746.webp"
+          },
+          {
+            "image": "/assets/1000045756.webp"
+          },
+          {
+            "image": "/assets/1000045991.webp"
+          }
+        ],
+        "imagesCarousel": true,
+        "bannerAlt": "עדכון 1.23",
+        "videoId": "8WkBTb3VQhI?si=xUMh-aHk8zEmyM3x",
+        "videoTitle": "תכירו את אל"
+      },
+      {
         "id": "upd-0d8eaebe00fa",
         "status": "shipped",
         "title": "גירסה 1.22 זמינה בגוגל פליי",
@@ -848,13 +879,45 @@
   "en": {
     "items": [
       {
+        "id": "upd-d8953c1734d5",
+        "status": "upcoming",
+        "title": "1.23 Coming soon!",
+        "ticker": "Version 1.23 coming soon to Google Play",
+        "stills": [
+          {
+            "image": "/assets/1000045990.webp"
+          },
+          {
+            "image": "/assets/1000045742.webp",
+            "alt": "Pink cat, wired headphones, broken look."
+          },
+          {
+            "image": "/assets/1000045747.webp"
+          },
+          {
+            "image": "/assets/1000045746.webp"
+          },
+          {
+            "image": "/assets/1000045756.webp"
+          },
+          {
+            "image": "/assets/1000045991.webp"
+          }
+        ],
+        "imagesCarousel": true,
+        "bannerAlt": "Update 1.23",
+        "videoId": "8WkBTb3VQhI?si=xUMh-aHk8zEmyM3x",
+        "videoTitle": "Meet El"
+      },
+      {
         "id": "upd-0d8eaebe00fa",
         "status": "shipped",
         "title": "Version 1.22 is available on Google Play",
         "ticker": "New year new design, version 1.22 is available on Google Play",
         "summary": "Starting a new year with a new design\nVersion 1.22 is available on Google Play.",
         "imagesCarousel": false,
-        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk",
+        "videoTitle": "Version 1.22"
       },
       {
         "id": "app-1-21",
@@ -1693,13 +1756,45 @@
   "ru": {
     "items": [
       {
+        "id": "upd-d8953c1734d5",
+        "status": "upcoming",
+        "title": "1.23 Скоро выйдет!",
+        "ticker": "Версия 1.23 скоро появится в Google Play",
+        "stills": [
+          {
+            "image": "/assets/1000045990.webp"
+          },
+          {
+            "image": "/assets/1000045742.webp",
+            "alt": "Розовый кот, проводные наушники, отрешенный взгляд."
+          },
+          {
+            "image": "/assets/1000045747.webp"
+          },
+          {
+            "image": "/assets/1000045746.webp"
+          },
+          {
+            "image": "/assets/1000045756.webp"
+          },
+          {
+            "image": "/assets/1000045991.webp"
+          }
+        ],
+        "imagesCarousel": true,
+        "bannerAlt": "Обновление 1.23",
+        "videoId": "8WkBTb3VQhI?si=xUMh-aHk8zEmyM3x",
+        "videoTitle": "Встречайте Эль"
+      },
+      {
         "id": "upd-0d8eaebe00fa",
         "status": "shipped",
         "title": "Версия 1.22 доступна в Google Play",
         "ticker": "Новый год, новый дизайн, версия 1.22 доступна в Google Play",
         "summary": "Начните новый год с новым дизайном\nВерсия 1.22 доступна в Google Play.",
         "imagesCarousel": false,
-        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk",
+        "videoTitle": "Версия 1.22"
       },
       {
         "id": "app-1-21",
@@ -2538,13 +2633,45 @@
   "ar": {
     "items": [
       {
+        "id": "upd-d8953c1734d5",
+        "status": "upcoming",
+        "title": "1.23 قريباً!",
+        "ticker": "الإصدار 1.23 قريباً على جوجل بلاي",
+        "stills": [
+          {
+            "image": "/assets/1000045990.webp"
+          },
+          {
+            "image": "/assets/1000045742.webp",
+            "alt": "Pink cat, wired headphones, broken look."
+          },
+          {
+            "image": "/assets/1000045747.webp"
+          },
+          {
+            "image": "/assets/1000045746.webp"
+          },
+          {
+            "image": "/assets/1000045756.webp"
+          },
+          {
+            "image": "/assets/1000045991.webp"
+          }
+        ],
+        "imagesCarousel": true,
+        "bannerAlt": "تحديث 1.23",
+        "videoId": "8WkBTb3VQhI?si=xUMh-aHk8zEmyM3x",
+        "videoTitle": "تعرفوا على إل"
+      },
+      {
         "id": "upd-0d8eaebe00fa",
         "status": "shipped",
         "title": "الإصدار 1.22 متوفر على جوجل بلاي",
         "ticker": "عام جديد وتصميم جديد، الإصدار 1.22 متوفر على جوجل بلاي",
         "summary": "نبدأ عاماً جديداً بتصميم جديد\nالإصدار 1.22 متوفر على جوجل بلاي.",
         "imagesCarousel": false,
-        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk"
+        "videoId": "sOdRvQhhl9Y?si=26N6iXMydSbJvjtk",
+        "videoTitle": "الإصدار 1.22"
       },
       {
         "id": "app-1-21",
